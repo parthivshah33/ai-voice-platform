@@ -1,0 +1,28 @@
+# Python environments and caches
+.venv/
+.venv-gpu/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Model downloads and generated data
+.hf-cache/
+.cache/
+notebooks/zerodha_chunks.jsonl
+notebooks/zerodha_crawled_pages.jsonl
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.vscode/
+.idea/
+
+# Local copies of notebooks with outputs
+.local-notebooks/
