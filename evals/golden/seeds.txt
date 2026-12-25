@@ -1,0 +1,3 @@
+# Real customer-style question seeds (one per line, optional).
+# Add real support / voice-agent queries here to include them in the dataset
+# and calibrate lexical overlap caps (R2/R3) to their 90th percentile.

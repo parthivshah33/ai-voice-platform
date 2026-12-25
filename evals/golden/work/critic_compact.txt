@@ -1,0 +1,1207 @@
+
+## c_s000 definition_concept
+Q: so what happens to my shares if trading in a stock gets suspended?
+ - A suspended stock cannot be traded and disappears from the Kite holdings.
+   QTE: you cannot trade it and it disappears from your Kite holdings
+ - Suspended stocks can still be viewed in Console if the investor owns them.
+   QTE: you can still view suspended stocks in Console if you own them
+ - If the company complies with regulations, the exchange may revoke the suspension and trading resumes.
+   QTE: The exchange may revoke the suspension, and trading resumes.
+ - If the company closes permanently, the shares have to be written off as a loss.
+   QTE: You will need to write off your shares as a loss.
+
+## c_s001 definition_concept
+Q: what does a demat account mean
+ - A demat account, short for dematerialised account, is a digital storage space for investments.
+   QTE: A demat account, short for "dematerialised account," is a digital storage space for your investments.
+ - A demat account stores shares and investments electronically instead of as physical share certificates.
+   QTE: Instead of getting physical share certificates that you need to keep safe, everything is stored electronically.
+
+## c_s002 numeric_policy
+Q: How is the maintenance charge decided for a basic services demat account?
+ - The AMC for a BSDA is charged based on the value of the holdings.
+   QTE: for BSDA is charged based on the value of your holdings.
+ - For resident individuals with a BSDA value up to ₹4,00,000, the AMC is ₹0.
+   QTE: Up to ₹4,00,000   |  ₹0
+ - For resident individuals with a BSDA value of ₹4,00,001 to ₹10,00,000, the AMC is ₹25 per quarter plus 18% GST.
+   QTE: ₹4,00,001 to ₹10,00,000   |  ₹25 per quarter + 18% GST
+
+## c_s003 troubleshooting
+Q: my market order got rejected saying there are no trades, what now
+ - The error appears when a market order is placed for equity stocks or F&O contracts that have no volume.
+   QTE: This error message is displayed when you place market orders for equity stocks or F&O contracts that have no volume
+ - To trade in such instruments, a limit order should be placed.
+   QTE: To trade in such instruments, place a [ limit order. ](https://support.zerodha.com/category/trading-and-markets/product-and-order-types/order/articles/what-are-limit-and-market-ord
+
+## c_s004 factual_lookup
+Q: which depository details do I give my old broker to shift my shares here
+ - Zerodha's DP name is Zerodha Broking Ltd.
+   QTE: DP Name: Zerodha Broking Ltd
+ - Zerodha's DP ID is 12081600/12081601/12081602.
+   QTE: DP ID: 12081600/12081601/12081602
+ - The Client ID for the transfer is the 8-digit Zerodha client ID.
+   QTE: Client ID: Your 8-digit Zerodha client ID
+
+## c_s005 numeric_policy
+Q: How much does it cost to switch the PIS bank linked to my NRI account, and how long does it take?
+ - Changing the PIS account linked with Zerodha costs ₹25 + 18% GST, debited from the Zerodha account.
+   QTE: ₹25 + 18% GST, debited from your Zerodha account.
+ - Zerodha processes the PIS account change within 3 working days of receiving the documents.
+   QTE: Zerodha processes the request within 3 working days of receiving the documents
+
+## c_s006 factual_lookup
+Q: In which cases can an NRI skip getting documents notarised for account opening?
+ - NRIs do not need to notarise documents if the KYC status is Non-resident.
+   QTE: You do not need to notarise your documents if your KYC status is Non-resident
+ - NRIs do not need to notarise documents if the Aadhaar is linked to an active Indian mobile number.
+   QTE: or if your Aadhaar is linked to an active Indian mobile number.
+ - If the KYC is not registered as Non-resident and the NRI has no access to Aadhaar, the documents must be attested or notarised.
+   QTE: If your KYC is not registered as Non-resident and you do not have access to your Aadhaar, your documents must be attested or notarised
+
+## c_s007 definition_concept
+Q: What are delayed payment charges on my funds statement?
+ - Delayed payment charges appear when the Zerodha account shows a negative balance.
+   QTE: You will see delayed payment charges when your account shows a negative balance
+ - Zerodha charges interest at 0.05% per day or 18% per annum on the debit balance.
+   QTE: Zerodha charges interest at 0.05% per day (₹50 per lakh) or 18% per annum on your debit balance
+ - GST does not apply to the interest charged on a debit balance.
+   QTE: GST does not apply to this interest charge
+
+## c_s008 definition_concept
+Q: Which financial statements does an AOP need to submit when its KYC is already registered?
+ - An AOP with registered KYC must submit the balance sheet of the latest two financial years with the seal and signature of the authorised signatory or members.
+   QTE: A copy of the balance sheet of the latest two financial years with the seal and signature of the authorised signatory or members.
+ - The AOP balance sheet must be attested by a Chartered Accountant.
+   QTE: The balance sheet must also be attested by a Chartered Accountant (CA)
+ - A newly incorporated AOP must submit a net-worth certificate from the chartered accountant with the UDIN number specified.
+   QTE: If the AOP is newly incorporated, then a net-worth certificate from the chartered accountant with UDIN number specified
+
+## c_s009 howto_procedure
+Q: LLP partner is a company extra documents
+ - The additional documents required when one LLP partner is a company depend on the KYC status of the company.
+   QTE: The additional documents required if one partner in the LLP is a company depend on the KYC status of the company.
+ - If the partner company's KYC is not registered, a board resolution on the company letterhead is required.
+   QTE: Board resolution on the company letterhead
+ - If the partner company's KYC is not registered, the company's certificate of incorporation with seal and signature is required.
+   QTE: A copy of the certificate of incorporation with seal and signature of authorised signatory or director.
+
+## c_s010 howto_procedure
+Q: Which papers do I need to send to update the address on an HUF account?
+ - HUF address change needs an account modification form sealed and signed only on Column F.
+   QTE: Account modification form  with the HUF seal and signature only on Column _F_
+ - HUF address change needs a non-individual KYC form with the HUF seal, signature and photos of the Karta and co-parceners.
+   QTE: with the seal and signature of the HUF and the photos of the Karta and co-parceners
+ - HUF address change needs the updated HUF address proof, sealed and signed.
+   QTE: Updated HUF address proof with the seal and signature
+ - HUF address change needs the sealed and signed HUF PAN card copy.
+   QTE: HUF PAN card copy with seal and signature
+
+## c_s011 numeric_policy
+Q: hey, how long does it take to add a new co-parcener to our HUF account?
+ - A co-parcener is added to an HUF account within 7 working days.
+   QTE: The co-parcener will be added within 7 working days
+
+## c_s012 factual_lookup
+Q: Does a corporate trading account get more leverage than an individual one?
+ - Zerodha does not offer higher leverage for corporate accounts.
+   QTE: No, Zerodha will not offer you higher leverage for corporate accounts.
+ - Zerodha does not distinguish between clients and maintains a standard leverage system.
+   QTE: Zerodha does not distinguish between clients and has always maintained a standard leverage system.
+ - All brokerage firms in India offer the same maximum intraday leverage.
+   QTE: All brokerage firms in India offer the same maximum intraday leverage.
+
+## c_s013 numeric_policy
+Q: zerodha intraday brokerage per trade
+ - Zerodha charges a flat ₹20 for intraday and F&O trades.
+   QTE: flat ₹20 intraday and F&O trades
+ - Zerodha offers free equity delivery and direct mutual funds.
+   QTE: Free equity delivery
+
+## c_s014 howto_procedure
+Q: Where can I see which trading segments are active on my account?
+ - On the Kite app, the active segments can be checked by tapping on the Client ID and then on Profile.
+   QTE: Tap on the _Client ID._
+ - On Kite web, the active segments can be checked by clicking on the Client ID and then on the name.
+   QTE: Click on the _Client ID._
+ - Clicking on any active segment redirects to Console, where the segment can be disabled using the Kill switch.
+   QTE: you will be redirected to Console, where you can disable them using the [ Kill switch ](https://support.zerodha.com/category/console/profile/killswitch/articles/what-is-the-kill-sw
+
+## c_s015 troubleshooting
+Q: can you tell me why my sell GTT didn't go through?
+ - A sell GTT order can be rejected if the holdings were not authorised using CDSL TPIN.
+   QTE: You need to pre-authorise sell GTT orders using [ CDSL TPIN ](https://support.zerodha.com/category/trading-and-markets/trading-faqs/articles/tpin-preauthorisation)
+ - A GTT order is rejected if there are not enough holdings of the stock in the demat account.
+   QTE: If you do not have enough holdings of the specific stock in your demat account, the exchange will reject your GTT order.
+ - The exchange rejects GTT orders if the shares have undergone a series change.
+   QTE: The exchange rejects GTT orders if the shares have undergone a [ series change. ](https://support.zerodha.com/category/trading-and-markets/trading-faqs/trading-categories-and-group
+ - GTT orders are rejected if the segment was disabled using the Kill switch.
+   QTE: feature, the exchange will reject GTT orders triggered for that segment.
+
+## c_s016 definition_concept
+Q: Why does selling shares I already own affect an MTF buy position taken the same day?
+ - At day end, the system nets off an MTF buy and a CNC sell in the same stock.
+   QTE: At the end of the trading day, the system nets off these two transactions.
+ - The MTF buy position gets offset by the CNC sell order, so no MTF position is created.
+   QTE: Your MTF buy position for 100 shares gets offset by the CNC sell order, and no MTF position is created
+ - Selling holdings on the same day as an MTF buy should be avoided.
+   QTE: Avoid selling shares from regular holdings on the same day as an MTF buy
+
+## c_s017 howto_procedure
+Q: stop spam stock tip messages
+ - Zerodha has started an initiative at fightstocktips.zerodha.com to help stop unsolicited stock tip messages.
+   QTE: Zerodha has started an initiative at [ fightstocktips.zerodha.com ](https://fightstocktips.zerodha.com/) to help stop this nuisance.
+ - Zerodha warns users if a penny stock is potentially being used for a pump-and-dump scheme.
+   QTE: Zerodha also warns you if a penny stock is potentially being used for a pump-and-dump scheme
+ - The TRAI DND 3.0 mobile app allows reporting unsolicited calls and SMS.
+   QTE: The app allows you to report unsolicited calls and SMS
+
+## c_s018 factual_lookup
+Q: if I pause a segment with kill switch, will my GTT orders still go through?
+ - If a segment is disabled, GTT orders triggered in that segment are rejected.
+   QTE: if you have disabled the segment, your orders will be rejected.
+ - Basket orders and SIPs that get triggered are also rejected if the segment is disabled.
+   QTE: The same applies to basket orders and SIPs that get triggered.
+ - The demat account remains open with Zerodha even if a segment is disabled, so AMC is still charged.
+   QTE: remains open with Zerodha. Hence, you will still be charged
+
+## c_s019 troubleshooting
+Q: Why can't I find my rejected order in the order book?
+ - Zerodha rejects some orders through an additional layer of order validation before they are sent to the exchanges.
+   QTE: Zerodha rejects them before they are sent to the exchanges.
+ - Orders rejected by Zerodha's validation cannot be found in the order book.
+   QTE: You cannot find such orders in the order book
+ - The rejection reason for such orders can be seen in the order status notification.
+   QTE: you can see the rejection reason in the order status notification.
+
+## c_s020 definition_concept
+Q: Why are intraday orders blocked on certain stocks?
+ - Zerodha blocks intraday orders during high volatility periods to prevent losses beyond the available account funds.
+   QTE: Zerodha blocks intraday orders during high volatility periods to prevent losses beyond your available account funds
+ - Intraday orders cannot be placed for stocks with low liquidity or trading volume.
+   QTE: You cannot place intraday orders for stocks with low liquidity or trading volume
+ - Zerodha blocks intraday orders for stocks with narrow circuit limits.
+   QTE: Zerodha blocks intraday orders for stocks with narrow [ circuit limits ](https://support.zerodha.com/category/trading-and-markets/trading-faqs/articles/what-does-circuit-limits-i-e
+ - Intraday orders cannot be placed for stocks in special categories including Trade-to-Trade (T2T) and Graded Surveillance Measures (GSM).
+   QTE: You cannot place intraday orders for stocks in special categories including [ Trade-to-Trade (T2T), ](https://support.zerodha.com/category/trading-and-markets/trading-faqs/general/
+
+## c_s021 troubleshooting
+Q: why are my buys blocked with a message that credit is not allowed
+ - The rejection message is displayed when buying P or ZP category stocks.
+   QTE: This rejection message is displayed when you buy P or ZP category stocks.
+ - P or ZP category stocks are not listed on CDSL and cannot be delivered to the demat account.
+   QTE: These stocks are not listed on CDSL and cannot be delivered to your demat account.
+ - If CDSL does not list a security, Zerodha cannot credit the shares in the demat account, and buy orders are blocked.
+   QTE: If CDSL does not list a security, Zerodha cannot credit the shares in your demat account, and buy orders are blocked.
+
+## c_s022 howto_procedure
+Q: so can I turn off that popup that says my big order will be split?
+ - The order slicing nudge can be disabled by request through creating a ticket.
+   QTE: You can request to disable this nudge by [ creating a ticket. ](https://support.zerodha.com/contact-us?article=disable-order-slicing-nudge&category=kite-alerts)
+ - A request to disable the order slicing nudge is processed within 3 working days.
+   QTE: Your request will be processed within 3 working days.
+ - Disabling the nudge does not affect the order slicing functionality.
+   QTE: Disabling the nudge will not affect the order slicing functionality.
+
+## c_s023 howto_procedure
+Q: how do I switch off futures and options on my account?
+ - The F&O segment can be deactivated by filling the account modification form.
+   QTE: You can deactivate your F&O segment by submitting an account modification form
+ - For individual accounts, the account modification form is e-signed and submitted by creating a ticket.
+   QTE: Submit the form by [ creating a ticket. ](https://support.zerodha.com/contact-us?article=how-do-i-deactivate-f-o-on-my-account&category=account-modification)
+ - The F&O segment is deactivated within 2 working days.
+   QTE: Your F&O segment will be deactivated within 2 working days.
+
+## c_s024 factual_lookup
+Q: after shifting from Orbis to a non PIS setup, which products can I use
+ - A Non-PIS account allows trading equity delivery, intraday, and BTST.
+   QTE: Trade equity delivery, intraday, and BTST
+ - A Non-PIS account allows trading Futures & Options (F&O) directly.
+   QTE: Trade Futures & Options (F&O) ](https://support.zerodha.com/category/console/segments/segment-addition/articles/how-do-i-enable-trading-futures-and-options) directly
+ - A Non-PIS account allows pledging securities for margin and investing in mutual funds.
+   QTE: Pledge securities ](https://support.zerodha.com/category/console/portfolio/pledging/articles/how-do-i-pledge-my-shares-to-get-collateral-margin) for margin
+ - NRO Non-PIS accounts pay reduced brokerage of 0.5% or ₹50 per executed order, whichever is lower.
+   QTE: NRO Non-PIS accounts will pay reduced brokerage of 0.5% or ₹50 per executed order (whichever is lower)
+
+## c_s025 factual_lookup
+Q: can one NRI portfolio scheme account be linked with two brokers
+ - Only one broker can be mapped to each PIS account.
+   QTE: only one broker can be mapped to each PIS account.
+ - NRIs who want to trade with multiple brokers can use a PIS extension account with select banks that offer this facility.
+   QTE: you can use a PIS extension account with select banks that offer this facility.
+ - HDFC Bank, Axis Bank, IndusInd Bank and ICICI Bank offer PIS extension accounts.
+   QTE: Banks that offer PIS extension accounts:
+
+## c_s026 howto_procedure
+Q: I forgot my CDSL TPIN, how can I get it again from the Kite app?
+ - On the Kite app, the TPIN can be regenerated by tapping on Portfolio, then the authorise icon, then Forgot CDSL TPIN.
+   QTE: Tap on _Forgot CDSL TPIN?_
+ - The TPIN is sent to the registered email and phone number.
+   QTE: TPIN will be sent to the registered email and phone number.
+ - For NRI accounts, CDSL sends the TPIN only to the registered email address.
+   QTE: For NRI accounts, CDSL sends the TPIN only to your registered email address.
+
+## c_s027 numeric_policy
+Q: NRI address change charges and time
+ - An NRI address change costs ₹25 + 18% GST, debited from the Zerodha account.
+   QTE: ₹25 + 18% GST, debited from your Zerodha account.
+ - Zerodha processes an NRI address change within 3 working days of receiving the documents.
+   QTE: Zerodha processes the request within 3 working days of receiving the documents
+
+## c_s028 definition_concept
+Q: so what are those warning alerts that pop up on kite before I place an order?
+ - Nudges are real-time alerts shown on Kite that warn users of risks associated with a trade before execution.
+   QTE: Nudges are real-time alerts shown on Kite, our trading platform, that warn users of risks associated with a particular trade
+ - Nudge alerts show up on the order window.
+   QTE: Nudge alerts show up on the order window.
+ - A nudge is displayed when trading in Trade to Trade (T2T) stocks.
+   QTE: This nudge is displayed when trading in T2T stocks.
+ - A nudge is displayed for stocks undergoing corporate action such as bonus or stock split.
+   QTE: This nudge is displayed to inform the users that the sudden drop in the stock price is due to a corporate action
+
+## c_s029 numeric_policy
+Q: How does brokerage differ between PIS and Non-PIS accounts for NRIs?
+ - For a PIS account, brokerage is 0.5% or ₹200 per executed order, whichever is lower.
+   QTE: Brokerage is 0.5% or ₹200 per executed order, whichever is lower.
+ - For a Non-PIS account, brokerage is 0.5% or ₹50 per executed order, whichever is lower.
+   QTE: Brokerage is 0.5% or ₹50 per executed order, whichever is lower.
+ - Banks charge up to ₹300 per contract note for PIS accounts, while Non-PIS accounts have no charges for contract notes.
+   QTE: Banks charge up to ₹300 per contract note (per day of trading).
+
+## c_s030 troubleshooting
+Q: I added money to my PIS account but it's not showing in Zerodha, why?
+ - PIS funds update one day after they are added to the PIS account, only during market hours.
+   QTE: Funds update one day after you add them to your PIS account, only during market hours.
+ - PIS funds may not appear if the PIS account is not mapped to Zerodha.
+   QTE: Your PIS account may not be mapped to Zerodha.
+ - Funds transferred on bank holidays are updated one working day after the next bank working day.
+   QTE: Funds transferred on bank holidays will be updated one working day after the next bank working day.
+
+## c_s031 howto_procedure
+Q: can you tell me how to raise a complaint with Zerodha support?
+ - Queries or complaints can be submitted by creating a ticket on Zerodha's support portal.
+   QTE: You can submit queries or raise complaints by creating a ticket on Zerodha's support portal.
+ - To create a ticket, the user scrolls to the bottom of the relevant support article and taps on Create ticket.
+   QTE: Scroll to the bottom of the page and tap on _Create ticket._
+ - Zerodha replies to a ticket within 2 working days.
+   QTE: Zerodha will reply to your ticket within 2 working days.
+
+## c_s032 factual_lookup
+Q: can I sell a T2T stock on the same day I bought it?
+ - Intraday trading is not allowed in Trade to Trade (T2T) stocks.
+   QTE: You cannot trade these stocks intraday, as all buy and sell transactions require compulsory delivery.
+ - A T2T stock bought today can only be sold on the next trading day (T+1 day).
+   QTE: You can only sell your T2T stocks on the next trading day (T+1 day).
+
+## c_s033 definition_concept
+Q: what exactly is a smallcase basket
+ - A smallcase is a basket of stocks that reflects an idea.
+   QTE: A smallcase is a basket of stocks that reflects an idea
+
+## c_s034 howto_procedure
+Q: which paperwork is required to switch from NRO PIS to NRO non PIS
+ - Converting an NRO PIS account to an NRO Non-PIS account requires creating a ticket with Zerodha.
+   QTE: You need to [ create a ticket ](https://support.zerodha.com/contact-us?article=convert-nro-pis-account-to-nro-non-pis-account&category=pis-non-pis) with Zerodha and submit the foll
+ - The conversion requires an account modification form.
+   QTE: Download and fill the account modification form
+ - The conversion requires a tariff sheet signed in the Client Signature box.
+   QTE: Sign in the _Client Signature box_
+ - Zerodha updates the new account details within 3 working days.
+   QTE: Zerodha will update your new account details within 3 working days.
+
+## c_s035 numeric_policy
+Q: What is the yearly demat maintenance charge for an individual account and for an NRI account?
+ - For individual, HUF, and partnership firm accounts, the annual AMC is ₹300 + 18% GST.
+   QTE: Individual, HUF, and partnership firms   |  ₹300 + 18% GST
+ - For NRI accounts, the annual AMC is ₹500 + 18% GST.
+   QTE: NRI   |  ₹500 + 18% GST
+ - There is no AMC for minor accounts at Zerodha.
+   QTE: There is no AMC for [ minor accounts at Zerodha. ](https://zerodha.com/open-account/minor/)
+
+## c_s036 definition_concept
+Q: what's the difference between coin and console?
+ - Console is the central dashboard for a Zerodha account.
+   QTE: The central dashboard for your Zerodha account.
+ - Coin lets users buy direct mutual funds online, commission-free.
+   QTE: Buy direct mutual funds online, commission-free, delivered directly to your Demat account.
+
+## c_s037 numeric_policy
+Q: how much of a single Indian company can one NRI own under PIS?
+ - An individual NRI cannot invest more than 5% in any single Indian company.
+   QTE: You cannot invest more than 5% in any single Indian company.
+ - All NRIs combined cannot exceed certain investment percentages (10%, 24%, 30%, 40%, or 49%) in any company.
+   QTE: All NRIs combined cannot exceed certain investment percentages (10%, 24%, 30%, 40%, or 49%) in any company
+
+## c_s038 factual_lookup
+Q: can I buy shares of a company that is going through insolvency proceedings?
+ - As per Zerodha's policy, fresh buying is blocked in stocks under IRP stage 1 and above.
+   QTE: fresh buying is blocked in stocks under IRP stage 1 and above
+ - IRP, or Corporate Insolvency Resolution Process, is a procedure established under the Insolvency and Bankruptcy Code, 2016.
+   QTE: IRP, or Corporate Insolvency Resolution Process, is a procedure established under the Insolvency and Bankruptcy Code, 2016.
+
+## c_s039 factual_lookup
+Q: can I buy direct mutual funds through Zerodha, and how much commission do I save?
+ - Zerodha lets investors invest in over 2000 direct mutual funds directly without a distributor.
+   QTE: Invest in over 2000 direct mutual funds directly without a distributor.
+ - Investing in direct mutual funds saves up to 1.5% in commissions every year.
+   QTE: Save up to 1.5% in commissions every year.
+
+## c_s040 numeric_policy
+Q: how much does the kite connect API cost per month?
+ - The Kite Connect Personal plan is free.
+   QTE: Personal (Free)
+ - The Kite Connect plan with realtime WebSocket streaming and historical candle data costs ₹500 per month.
+   QTE: historical candle data for ₹ 500 / month
+
+## c_s041 numeric_policy
+Q: what's the account opening fee for a foreign national, and how long does processing take?
+ - The account opening charge for a foreign national is ₹500 for equity trading and demat accounts.
+   QTE: The account opening charge is ₹500 for equity trading and demat accounts.
+ - The processing time for a foreign national account is up to 72 working hours.
+   QTE: Up to 72 working hours
+ - Foreign nationals living in blacklisted countries cannot open an account with Zerodha.
+   QTE: Foreign nationals living in blacklisted countries, as per the list, cannot open an account with Zerodha.
+
+## c_s042 factual_lookup
+Q: can I bid for an IPO on kite and pay through UPI
+ - IPOs can be applied for online using a BHIM UPI app.
+   QTE: invest in companies listing on the Indian exchanges with an IPO (Initial Public Offering) with your BHIM UPI app.
+
+## c_s043 factual_lookup
+Q: why must I send the HDFC E-Net form, and how many days does approval take
+ - The HDFC E-Net form (CBX) is submitted to view the PIS account balance and update the available funds in Kite.
+   QTE: You need to submit the HDFC E-Net form (CBX) to view your [ PIS account ](https://support.zerodha.com/category/account-opening/nri-account-opening/pis-non-pis/articles/what-is-a-pi
+ - HDFC Bank approves the CBX form within 3-5 working days after receiving it.
+   QTE: HDFC Bank will approve your CBX form within 3-5 working days after receiving it.
+ - HDFC Bank rejects the form if the name and signature do not match HDFC Bank's records.
+   QTE: HDFC Bank will reject your form if these details don't match.
+
+## c_s044 ambiguous_underspecified
+Q: rupeeflo document attestation countries
+ - Zerodha has partnered with a service to assist NRIs with attesting or notarising documents.
+   QTE: Zerodha has partnered with to assist NRIs with attesting or notarising documents.
+ - The online attestation service is available to NRIs in the USA, United Kingdom, Singapore, UAE, Saudi Arabia and all European countries.
+   QTE: You can use this service if you are an NRI in the following countries:    * USA    * United Kingdom    * Singapore    * UAE    * Saudi Arabia    * All European countries
+
+## c_s045 factual_lookup
+Q: I'm moving abroad, can I change my resident account to an NRI one, and how long does that take?
+ - A resident demat account can be converted to an NRI demat account by couriering the required forms and documents and a ₹500 account opening fee to Zerodha.
+   QTE: and a ₹500 account opening fee (by cheque) to Zerodha.
+ - A resident account can only be converted to a Non-Resident Ordinary (NRO) account, not a Non-Resident External (NRE) account.
+   QTE: You can only convert to a Non-Resident Ordinary (NRO) account, not a Non-Resident External (NRE) account.
+ - The conversion takes up to 7 working days, during which Kite cannot be accessed.
+   QTE: The conversion takes up to 7 working days, during which you cannot access Kite
+
+## c_s046 howto_procedure
+Q: which paperwork should I keep ready to open an account online
+ - Opening a Zerodha account online requires the PAN number.
+   QTE: PAN number
+ - Opening a Zerodha account online requires an Aadhaar card linked with a phone number for OTP verification.
+   QTE: Aadhaar Card (Linked with a phone number for OTP verification)
+ - Opening a Zerodha account online requires a cancelled cheque or bank account statement to link the bank account.
+   QTE: Cancelled cheque or bank account statement (To link your bank account)
+ - Income proof is required only to trade in Futures & Options.
+   QTE: Income proof (Required only if you wish to trade in Futures & options)
+
+## c_s047 multi_fact
+Q: How is a minor's investment income taxed, and can Console give me tax-ready reports for it?
+ - Income earned by a minor from investments, such as capital gains and dividends, is generally clubbed with the income of the higher-earning parent.
+   QTE: is generally clubbed with the income of the higher-earning parent.
+ - Console provides tax-ready reports covering capital gains and the grandfathering clause for a full financial year.
+   QTE: Tax-ready reports covering everything from capital gains to “grandfathering clause” for a full financial year
+ - Console shows per-trade charge breakdowns showing brokerage and STT.
+   QTE: with per-trade charge breakdowns showing brokerage, STT etc.
+
+## c_s048 multi_fact
+Q: For NRI accounts, when is an immigration proof needed, and which income proofs are accepted?
+ - If an NRI submits documents physically or notarises them while visiting India, Zerodha requires proof of physical presence.
+   QTE: Zerodha requires proof of your current physical presence in the country.
+ - Physical presence in India can be verified with the passport page showing the latest immigration arrival stamp.
+   QTE: submitting a copy of your passport page displaying your latest immigration arrival stamp.
+ - NRIs must submit income proof when opening an account because NRIs are Clients of Special Category (CSC).
+   QTE: Because NRIs are classified as Clients of Special Category (CSC), you must submit income proof when opening an account.
+
+## c_s049 multi_fact
+Q: if KYC is already registered, what balance sheet and annexure must a trust and a company each submit beforehand, roughly
+ - A trust with registered KYC must submit the latest two years' balance sheet, sealed and signed.
+   QTE: The latest two financial years' balance sheet copy with the seal and signature of the authorised signatory or trustee.
+ - A trust with registered KYC must submit Annexure 4 on trust letterhead.
+   QTE: Annexure 4 on the trust letterhead
+ - A company with registered KYC must submit a board resolution on company letterhead.
+   QTE: Board resolution on the company letterhead
+ - A company with registered KYC must submit a declaration for its MOA and AOA.
+   QTE: Declaration for Memorandum of Association (MOA) and Articles of Association (AOA)
+
+## c_s050 multi_fact
+Q: why is my kite balance smaller than my PIS balance, how do I top up a non-PIS wallet, and can NRIs do intraday
+ - Zerodha updates funds on Kite after reducing 0.5% of the PIS closing balance.
+   QTE: 0.5% of your PIS closing balance
+ - Zerodha reduces bank reporting charges of ₹118 (₹100 + 18% GST) from the PIS balance.
+   QTE: Bank reporting charges of ₹118 (₹100 + 18% GST)
+ - For NRO Non-PIS accounts, fund transfer using IMPS/NEFT/RTGS is free at Zerodha.
+   QTE: Fund transfer using [ IMPS/NEFT/RTGS ](https://support.zerodha.com/category/funds/adding-funds/how-to-add-funds/articles/how-do-i-add-money-to-my-trading-account-using-imps-neft-or
+ - Intraday equity trading is not allowed for NRE-PIS accounts.
+   QTE: Intraday Equity Trading   |  Allowed   |  Not allowed
+
+## c_s051 multi_fact
+Q: why would Zerodha ask me to redo KYC, and what happens if I skip it? Also, can NRIs trade intraday?
+ - A Re-KYC request may be sent when there is no trading activity for 24 consecutive months.
+   QTE: No trading activity for 24 consecutive months.
+ - Failure to complete the Re-KYC process could lead to the deactivation of the Zerodha account.
+   QTE: Failure to complete the process could lead to the deactivation of the Zerodha account.
+ - Intraday equity trading is prohibited for NRIs under RBI and exchange regulations.
+   QTE: intraday equity trading is prohibited for NRIs under RBI and exchange regulations.
+
+## c_s052 multi_fact
+Q: BSE transaction fee revision from January 2027, plus delivery brokerage
+ - From January 1, 2027, BSE equity cash transaction charges are reduced from ₹375 to ₹300 per crore of turnover.
+   QTE: Transaction charges in the equity cash segment have been reduced from ₹375 to ₹300 per crore of turnover
+ - From January 1, 2027, BSE transaction charges for Sensex and Bankex options are increased from ₹3,250 to ₹3,550 per crore of premium turnover.
+   QTE: charges for Sensex and Bankex options have been increased from ₹3,250 to ₹3,550 per crore of premium turnover.
+ - Transaction charges for index futures and stock F&O contracts remain unchanged.
+   QTE: Transaction charges for index futures and stock F&O contracts remain unchanged.
+ - Zerodha charges zero brokerage on delivery equity.
+   QTE: All equity delivery investments (NSE, BSE), are absolutely free — ₹ 0 brokerage.
+
+## c_s053 multi_fact
+Q: what does impact cost tell me about a stock, how do I hedge shares I already hold using futures, and what is earmarking exactly?
+ - Impact cost gives a sense of liquidity.
+   QTE: Impact cost gives a sense of liquidity.
+ - The higher the liquidity in a stock, the lower is the impact cost.
+   QTE: The higher the liquidity in a stock, the lower is the impact cost.
+ - To hedge a long spot position, a counter short position is entered in the futures market.
+   QTE: Since the position in the spot is ‘**long** ’, we have to ‘**short** ’ in the futures market.
+ - Under earmarking, shares are no longer debited from the client's account and are only earmarked for settlement.
+   QTE: shares are no longer debited from the client’s account; they are only earmarked for settlement.
+
+## c_s054 multi_fact
+Q: What does it cost to change a co-parcener's signature on an HUF account, and who counts as an ultimate beneficial owner for a partnership?
+ - Changing a co-parcener's signature costs ₹25 + 18% GST, debited from the Zerodha account.
+   QTE: ₹25 + 18% GST, debited from your Zerodha account.
+ - Zerodha processes a co-parcener signature change within 3 working days of receiving the documents.
+   QTE: Zerodha processes the request within 3 working days of receiving the documents.
+ - An individual is identified as an ultimate beneficiary if the individual has shareholding, capital or profits of 10% or more.
+   QTE: An individual is identified as an ultimate beneficiary if they have shareholding, capital or profits of 10% or more in the company.
+
+## c_s055 numeric_policy
+Q: brokerage on options, plus HUF equity delivery fees roughly
+ - Zerodha charges a flat Rs. 20 per executed order for F&O options.
+   QTE: Flat Rs. 20 per executed order
+ - For an HUF account, equity delivery brokerage is ₹20 per executed order or 0.1% of turnover, whichever is lower.
+   QTE: Equity delivery: ₹20 per executed order or 0.1% of turnover, whichever is lower.
+ - Except for the equity delivery charge, the brokerage for an HUF account is the same as that for an individual account.
+   QTE: Except for the equity delivery charge, the brokerage for an HUF account is the same as that for an individual account.
+
+## c_s056 multi_fact
+Q: futures discount backwardation, order book vs trade book, SSE eligible entities
+ - When futures trade cheaper than the spot, the futures are said to be trading at a discount.
+   QTE: This situation is when the futures is said to be trading at a discount to the spot.
+ - Futures trading at a discount to spot is called backwardation in commodities.
+   QTE: In the commodities world, the same situation is referred to as **“backwardation”**.
+ - The order book tracks all orders sent to the exchange, and the trade book tracks all trades.
+   QTE: The order book keeps track of all the orders you have sent to the exchange, and the trade book tracks all the trades.
+ - Non-profit organizations and for-profit social enterprises can list on the social stock exchange.
+   QTE: two types of entities – non-profit organizations (NPOs) and for-profit social enterprises (FPEs) – can list on the social stock exchange.
+
+## c_s057 multi_fact
+Q: how much does it cost to open a trust account, and what signatures are needed on documents for changing a karta's name?
+ - The account opening charge for a trust account is ₹500.
+   QTE: Account opening charges   |    * ₹500
+ - The AMC for a trust account is ₹75 + 18% GST every three months starting from the account opening date.
+   QTE: ₹75 + 18% GST every three months starting from the account opening date.
+ - All documents for updating the Karta's or coparcener's name must carry a wet signature from the relevant client, followed by the HUF seal.
+   QTE: All documents must carry a wet signature from the relevant client, followed by the HUF seal.
+
+## c_s058 multi_fact
+Q: how often can I trade a GSM stage three stock, and how does the kite app code behave when I log in on web?
+ - GSM Stage III scrips are permitted for trading only once a week.
+   QTE: Scrips will be permitted for trading only once a week (Every Monday or the 1st trading day of the week)
+ - For GSM Stage III scrips, the buyer must deposit an Additional Surveillance Deposit of 100% of the trade value.
+   QTE: an Additional Surveillance Deposit (ASD) of 100% of the trade value to be deposited by the buyer.
+ - On Kite web login, the second factor is the App Code shown on the logged-in Kite mobile app.
+   QTE: You are prompted to enter the App Code that pops up on your logged in session on the Kite App on your mobile device.
+ - The 2FA App Code is only valid for a few seconds.
+   QTE: the 2FA App Code, which is only valid for a few seconds, pops up on your authenticated Kite mobile app
+
+## c_s059 multi_fact
+Q: who is treated as the ultimate beneficial owner of a society, and what does opening a society account cost?
+ - An individual is a society's ultimate beneficiary with 10% or more of its shareholding, capital or profits.
+   QTE: An individual is identified as an ultimate beneficiary if they have shareholding, capital or profits of 10% or more in the society.
+ - If no individual is identified as the ultimate beneficiary, the senior managing official may be the UBO.
+   QTE: In case no individual is identified, the senior managing official may be considered as the UBO
+ - The account opening charge for a society account is ₹500.
+   QTE: ₹500
+ - The society account DP charge is ₹13 (₹9.50 Zerodha + ₹3.50 CDSL) + 18% GST.
+   QTE: ₹13 (₹9.50 Zerodha charges + ₹3.50 CDSL charges) + 18% GST.
+
+## c_s060 multi_fact
+Q: Can Zerodha guarantee that my order gets cancelled if I ask for it, and does Zerodha sell my data if its products are free?
+ - Zerodha cannot guarantee the cancellation or modification of an order pursuant to a client's request.
+   QTE: Zerodha cannot guarantee the cancellation or modification of an order pursuant to a Client’s request to that effect.
+ - An order is cancelled or modified only if the request reaches the Exchange before the order is executed.
+   QTE: The order will be cancelled or modified only if the Client’s request for cancellation or modification is received by the Exchange before it is executed.
+ - Zerodha offers equity delivery and a wide range of products for free, charging only a nominal annual maintenance fee.
+   QTE: We offer equity delivery and a wide range of products for free, charging only a nominal annual maintenance fee.
+
+## c_s061 multi_fact
+Q: which income proofs work for F&O when converting NRI to resident, and what is the NRI joint account fee?
+ - Income proof for F&O can be a net worth certificate above ₹10,00,000.
+   QTE: Net worth certificate above ₹10,00,000
+ - Income proof for F&O can be a six-month bank statement with an average balance above ₹10,000.
+   QTE: Bank statement for the last six months with an average balance above ₹10,000
+ - An NRI joint account requires a ₹500 cheque to Zerodha Broking Limited for equity trading account opening charges.
+   QTE: a cheque in favour of Zerodha Broking Limited for ₹500 towards equity trading account opening charges
+
+## c_s062 multi_fact
+Q: Why does Zerodha collect sensitive personal information, and where can I see past platform outages?
+ - Zerodha may ask for Sensitive Personal Data or Information while opening a trading and demat account to complete KYC.
+   QTE: you may be asked for certain Sensitive Personal Data or Information
+ - Zerodha collects personal information for identity verification and background checking for account opening as per KYC and AML rules.
+   QTE: identity verification and background checking for account opening as per KYC & AML Rules
+ - On 5th December 2025, order placement was affected between 02:26 PM and 02:42 PM due to a global outage at Cloudflare.
+   QTE: Cloudflare, the leading global network security provider, suffered a significant global outage.
+
+## c_s063 multi_fact
+Q: so when I short a stock, must I buy it back the same day, and what really is a social stock exchange, simply put
+ - When shorting a stock, the stock must be bought back the same day before the market closes.
+   QTE: when you short a stock, you must ensure that you buy back the stock the same day before the market closes.
+ - A short position in the cash market works only on an intraday basis.
+   QTE: a short position in the cash market works only on an intraday basis.
+ - A Social Stock Exchange (SSE) acts as a bridge between less-informed but willing donors and legitimate organizations doing real social work.
+   QTE: An SSE will act as a bridge between the less-informed but willing donors and legitimate organizations doing real social work.
+
+## c_s064 numeric_policy
+Q: is the interest I earn in an NRO account taxed, and what about an NRE account?
+ - Interest earned in an NRE bank account is tax-free.
+   QTE: Interest earned is tax-free.
+ - Interest earned in an NRO bank account is taxed at 30.9%.
+   QTE: Interest earned is taxed at 30.9% (30% tax rate + education cess and surcharge if any).
+ - An NRI cannot open a regular savings bank account in India and can only open an NRE or NRO bank account.
+   QTE: can only either open a  Non-Resident External Account (NRE) bank account or a Non-Resident Ordinary Account (NRO) bank account.
+
+## c_s065 howto_procedure
+Q: which paperwork is required to replace a partner in a partnership account
+ - Changing a partner requires an account modification form.
+   QTE: Account modification form
+ - Changing a partner requires the latest partnership deed signed by the partner or authorised signatory, with the firm seal.
+   QTE: Latest partnership deed with the partner’s or the authorised signatory’s signature and the firm seal.
+ - Changing a partner requires an authority letter on the firm letterhead.
+   QTE: Authority letter on the firm letterhead with the partner’s or authorised signatory's signature and the firm seal.
+ - Changing a partner requires an account closure form signed by the existing partner or authorised signatory, with the firm seal.
+   QTE: Account closure form with the existing partner’s or authorised signatory's signature and the firm seal.
+
+## c_s066 factual_lookup
+Q: can a nominee be added for an HUF demat account
+ - As per CDSL guidelines, the nomination facility is available only for individual demat accounts.
+   QTE: the nomination facility is available only for individual demat accounts.
+ - Non-individual account holders cannot add a nominee.
+   QTE: Non-individual account holders cannot add a nominee.
+
+## c_s067 numeric_policy
+Q: how long does it take to add commodities to a non-individual account that already has equity?
+ - Opening a non-individual commodity account takes up to 5 working days.
+   QTE: Up to 5 working days
+ - Adding a commodity segment to a non-individual account requires a segment addition form signed by the authorised person or Karta.
+   QTE: Segment addition form signed by the authorised person/Karta.
+
+## c_s068 definition_concept
+Q: what does ancestral PAN mean for an HUF
+ - An ancestral PAN is issued to a Hindu Undivided Family (HUF) that spans multiple generations and holds inherited assets.
+   QTE: An ancestral PAN is issued to a Hindu Undivided Family (HUF) that spans multiple generations and holds inherited assets.
+ - An ancestral HUF comes into existence through inheritance from ancestors.
+   QTE: An ancestral HUF comes into existence through inheritance from ancestors
+ - A newly created HUF is formed by an individual with their spouse and children.
+   QTE: a newly created HUF, which an individual forms with their spouse and children.
+
+## c_s069 factual_lookup
+Q: who is allowed to open an NRI demat account
+ - An NRI demat account can be opened by an Indian citizen or a Person of Indian Origin (PIO) living outside India for more than 182 days.
+   QTE: You can open one if you are an Indian citizen or a Person of Indian Origin (PIO) living outside India for more than 182 days.
+ - An NRI demat account lets the holder hold and trade Indian shares, mutual funds and IPOs while living abroad.
+   QTE: An NRI demat account lets you hold and trade Indian shares, mutual funds and IPOs while you live abroad.
+
+## c_s070 numeric_policy
+Q: what's the maintenance charge for an LLP account, and is it charged every quarter?
+ - The AMC for an LLP account is ₹250 + 18% GST every three months starting from the account opening date.
+   QTE: ₹250 + 18% GST every three months starting from the account opening date.
+ - The account opening charge for an LLP account is ₹500.
+   QTE: ₹500
+ - Call and trade services for an LLP account cost ₹50 + 18% GST per order placed by the dealer.
+   QTE: ₹50 + 18% GST per order placed by the dealer at Zerodha.
+
+## c_s071 howto_procedure
+Q: my father was the karta and passed away, what extra papers are needed if the new karta is a woman?
+ - If the new Karta is female, a self-declaration form must be submitted.
+   QTE: Self-declaration form
+ - If the new Karta is female, a No Objection Certificate (NOC) signed by the co-parceners or members must be submitted.
+   QTE: No Objection Certificate (NOC) signed by the co-parceners or members.
+ - If the new Karta is female, an undertaking by the Karta and Coparceners of the HUF must be submitted.
+   QTE: Undertaking by Karta and Coparceners of HUF
+
+## c_s072 numeric_policy
+Q: How long does it take to open a PMS, AIF or FPI trading account, and what is the fee?
+ - A PMS/AIF/FPI account requires a cheque of ₹500 in favour of Zerodha Broking Limited.
+   QTE: a cheque of ₹500 in favour of Zerodha Broking Limited
+ - A PMS/AIF/FPI account is opened within 3 working days after Zerodha receives the documents.
+   QTE: Your account will be opened within 3 working days after Zerodha receives your documents.
+
+## c_s073 numeric_policy
+Q: What brokerage does a partnership account pay on equity delivery, and what is the DP charge?
+ - For a partnership account, equity delivery brokerage is ₹20 per executed order or 0.1% of turnover, whichever is lower.
+   QTE: Equity delivery: ₹20 per executed order or 0.1% of turnover, whichever is lower.
+ - The DP charge for a partnership account is ₹13 (₹9.50 Zerodha charges + ₹3.50 CDSL charges) + 18% GST.
+   QTE: ₹13 (₹9.50 Zerodha charges + ₹3.50 CDSL charges) + 18% GST.
+
+## c_s074 factual_lookup
+Q: can a one person company open a trading account with Zerodha?
+ - A One-Person Company (OPC) account cannot be opened with Zerodha.
+   QTE: No, you cannot open a One-Person Company (OPC) account with Zerodha.
+ - An OPC cannot carry out Non-Banking Financial Investment activities, including investment in securities.
+   QTE: an OPC cannot carry out Non-Banking Financial Investment activities, including investment in securities.
+
+## c_s075 factual_lookup
+Q: can a company or partnership sign up for a Zerodha account online
+ - Non-individual accounts, except HUF accounts, can only be opened offline.
+   QTE: Non-individual accounts, except HUF accounts, can only be opened offline.
+ - Individual and HUF accounts can be opened online.
+   QTE: Individual and HUF accounts can be opened online.
+
+## c_s076 factual_lookup
+Q: tax advantages of an HUF demat account
+ - A HUF is treated as a separate tax entity with its own PAN.
+   QTE: A HUF is treated as a separate tax entity with its own PAN
+ - A HUF gets its own basic exemption limit under the Income Tax Act.
+   QTE: gets its own basic exemption limit under the Income Tax Act.
+ - Income and capital gains from HUF investments are taxed separately from the individual members' income.
+   QTE: the income and capital gains from HUF investments are taxed separately from the individual members' income
+
+## c_s077 factual_lookup
+Q: can a daughter become the karta of our HUF after my father passes away?
+ - The eldest daughter can become the Karta of her father's HUF after the demise of the father.
+   QTE: Yes, the eldest daughter can become the Karta of her father's HUF after the demise of the father.
+ - The eldest child can act as a Karta in the event of the decease of the present Karta.
+   QTE: The eldest child can act as a Karta in the event of the decease of a present Karta.
+ - The wife of the deceased Karta can only be a member of the HUF.
+   QTE: The wife of the deceased Karta can only be a member of the HUF.
+
+## c_s078 numeric_policy
+Q: what are the signup and yearly maintenance fees for a corporate account
+ - The account opening charge for a corporate account is ₹500.
+   QTE: ₹500
+ - The AMC for a corporate account is ₹250 + 18% GST every three months starting from the account opening date.
+   QTE: ₹250 + 18% GST every three months starting from the account opening date.
+ - Call and trade services for a corporate account cost ₹50 per order placed by the dealer.
+   QTE: ₹50 per order placed by the dealer at Zerodha.
+
+## c_s079 howto_procedure
+Q: if I start an HUF account after the earlier karta passed away, what extra paperwork is needed?
+ - If the HUF account is opened after the previous Karta's death, a notarised death certificate copy with the HUF seal and signature must be provided.
+   QTE: provide a notarised death certificate copy with the HUF seal and signature.
+ - For the online process, the death certificate can be merged with the HUF PAN and uploaded together.
+   QTE: you can merge this document with the HUF PAN and upload it together.
+ - Guardians must sign on behalf of minor coparceners.
+   QTE: Guardians must sign on behalf of minor coparceners.
+
+## c_s080 factual_lookup
+Q: can a partnership firm keep both trading and demat accounts in the firm own name, legally speaking
+ - Both trading and demat accounts cannot be opened entirely in a partnership firm's or private trust's own name.
+   QTE: You cannot open both trading and demat accounts entirely in a partnership firm's or private trust's own name.
+ - The trading account can be in the partnership firm's or private trust's name, but the demat account is in authorised individuals' names.
+   QTE: the demat account is opened in the names of authorised individuals.
+ - For partnership firms, the demat account is opened in the names of a minimum of two authorised partners.
+   QTE: the demat account is opened in the names of a minimum of two authorised partners.
+
+## c_s081 definition_concept
+Q: what does overseas corporate body mean, and can it put money into Indian equities from abroad?
+ - An Overseas Corporate Body (OCB) is a company, partnership firm, society or any other corporate body owned directly or indirectly by a Non-Resident Indian.
+   QTE: An Overseas Corporate Body (OCB) is a company, partnership firm, society or any other corporate body owned directly or indirectly by a Non-Resident Indian.
+ - OCBs cannot invest in the Indian markets.
+   QTE: OCBs cannot invest in the Indian markets
+
+## c_s082 factual_lookup
+Q: can I invest in a smallcase regularly through SIPs?
+ - smallcase supports investing regularly with SIPs.
+   QTE: Invest regularly with SIPs
+ - smallcase lets users buy multiple stocks in 1 click.
+   QTE: Buy multiple stocks in 1 click
+
+## c_s083 factual_lookup
+Q: how many family members' portfolios can I track together on console?
+ - Console allows adding up to 10 family member portfolios (Zerodha accounts).
+   QTE: Add up to 10 family member portfolios (Zerodha accounts)
+ - The consolidated family portfolio can be tracked through one account.
+   QTE: track the consolidated portfolio through one account.
+ - Console lets users gift stocks and ETFs to friends and loved ones.
+   QTE: Now gift stocks & ETFs to your friends and loved ones.
+
+## c_s084 factual_lookup
+Q: can I trade commodity futures like gold or oil with Zerodha?
+ - Zerodha supports trading metals, oil, and agri commodities on MCX.
+   QTE: Trade metals, oil, and agri commodities on MCX
+ - Zerodha supports trading stock and index futures and options on NSE.
+   QTE: stock and index futures and options on NSE.
+
+## c_s085 factual_lookup
+Q: Which Zerodha app should I use to buy direct mutual funds?
+ - Coin is used to buy direct mutual funds online, commission-free.
+   QTE: Buy direct mutual funds online, commission-free, delivered directly to your Demat account.
+ - Kite is Zerodha's flagship trading platform with streaming market data and advanced charts.
+   QTE: Our ultra-fast flagship trading platform with streaming market data, advanced charts, an elegant UI, and more.
+
+## c_s086 definition_concept
+Q: What does the free Personal plan of Kite Connect include?
+ - The Kite Connect Personal plan is free.
+   QTE: Personal (Free)
+ - The Personal plan includes full-fledged order, GTT and alerts management.
+   QTE: Full fledged order, GTT, alerts management.
+ - The Personal plan includes margin computation and portfolio management.
+   QTE: Margin computation, portfolio management etc.
+
+## c_s087 troubleshooting
+Q: where can I see why my order was rejected if it is missing from the order book?
+ - Orders rejected by Zerodha's validation cannot be found in the order book.
+   QTE: You cannot find such orders in the order book
+ - The rejection reason can be seen in the order status notification.
+   QTE: you can see the rejection reason in the order status notification.
+ - Zerodha blocks orders placed with a quantity greater than 1,00,000 shares.
+   QTE: Blocks orders placed with a quantity greater than 1,00,000.
+
+## c_s088 numeric_policy
+Q: how often is the maintenance charge on a BSDA deducted, and can I pay it in advance?
+ - AMC is charged quarterly, every 91 days from the account opening date, and deducted from the Zerodha account.
+   QTE: AMC is charged quarterly (i.e., every 91 days from your account opening date) and deducted from your Zerodha account.
+ - AMC can be paid in advance for 1 to 5 years.
+   QTE: pay your AMC in advance ](https://support.zerodha.com/category/account-opening/resident-individual/ri-charges/articles/upfront-amc) for 1 to 5 years.
+ - AMC charges are reflected in the funds statement.
+   QTE: These charges are reflected in your funds statement
+
+## c_s089 factual_lookup
+Q: when did social stock exchanges first start, and how many countries have set one up?
+ - Starting with Brazil in 2003, at least seven countries established a social stock exchange (SSE).
+   QTE: Starting with Brazil in 2003, at least seven countries established a social stock exchange (SSE).
+ - Not all social stock exchanges established in other countries have survived.
+   QTE: Not all have survived.
+
+## c_s090 ambiguous_underspecified
+Q: delivery brokerage calculator zero
+ - All equity delivery investments on NSE and BSE are absolutely free, with ₹0 brokerage.
+   QTE: All equity delivery investments (NSE, BSE), are absolutely free — ₹ 0 brokerage.
+
+## c_s091 numeric_policy
+Q: Is opening a Zerodha account free, and is equity delivery free?
+ - Zerodha offers free account opening.
+   QTE: Free account
+ - Zerodha offers free equity delivery and direct mutual funds.
+   QTE: Free equity delivery
+ - Zerodha charges flat fees and has no hidden charges.
+   QTE: Flat fees and no hidden charges.
+
+## c_s092 factual_lookup
+Q: do I have to take delivery of shares that are in the trade to trade segment?
+ - All purchases of T2T stocks must be taken as delivery.
+   QTE: You must take delivery of all T2T stock purchases and cannot square off positions on the same day.
+ - Trade to Trade (T2T) stocks are highly speculative stocks or those suspected of price manipulation.
+   QTE: Trade to Trade (T2T) stocks are highly speculative stocks or those suspected of price manipulation
+
+## c_s093 howto_procedure
+Q: How do I regenerate my CDSL TPIN from the CDSL website?
+ - To regenerate the TPIN from the CDSL website, the 16-digit demat ID and PAN are entered.
+   QTE: Enter your [ 16-digit demat ID ](https://support.zerodha.com/category/your-zerodha-account/dp-id-and-bank-details/dp-id-bo-id/articles/dp-name-dp-id-bo-id-and-demat-id) and PAN.
+ - The captcha is entered and Next is tapped.
+   QTE: Enter the captcha and tap on _Next._
+ - The OTP received on the registered email and number is entered.
+   QTE: Enter the OTP received on the registered email and number.
+ - The TPIN is sent to the registered email and mobile number.
+   QTE: TPIN will be sent to the registered email and mobile number.
+
+## c_s094 howto_procedure
+Q: how do I protect shares I already hold if I expect the price to fall?
+ - To hedge a long position in the spot market, a counter position is entered in the futures market.
+   QTE: In order to hedge the position in spot, we simply have to enter a counter position in the futures market.
+ - If the spot position is long, the futures position taken is short.
+   QTE: Since the position in the spot is ‘**long** ’, we have to ‘**short** ’ in the futures market.
+
+## c_s095 numeric_policy
+Q: What STT applies to futures and to options?
+ - STT on F&O futures is 0.05% on the sell side.
+   QTE: 0.05% on the sell side
+ - STT on options is 0.15% on the sell side (on premium).
+   QTE: 0.15% on sell side (on premium)
+ - STT of 0.15% of the intrinsic value applies on options that are bought and exercised.
+   QTE: 0.15% of the intrinsic value on options that are bought and exercised
+
+## c_s096 howto_procedure
+Q: how do I set up a cash and carry arbitrage when the futures price is above its fair value?
+ - The thumb rule in a spread trade is to buy the cheaper asset and sell the expensive one.
+   QTE: The thumb rule in any sort of ‘spread trade’ is to buy the cheaper asset and sell the expensive one.
+ - In cash and carry arbitrage, the futures are sold and the stock is bought in the spot market when futures trade above fair value.
+   QTE: we can sell Wipro Futures on one hand and simultaneously buy Wipro in the spot market.
+ - Cash and carry is a spread where one can buy in the spot and sell in the futures.
+   QTE: Cash and carry is a spread where one can buy in the spot and sell in the futures.
+
+## c_s097 howto_procedure
+Q: How can I report unsolicited stock tip SMS messages?
+ - The TRAI DND 3.0 mobile app allows reporting unsolicited calls and SMS with a one-click process from the call log.
+   QTE: The app allows you to report unsolicited calls and SMS with a simple one-click process from your call log.
+ - Unsolicited messages can also be reported on the stock exchange website.
+   QTE: You can report them on the on the exchange website.
+
+## c_s098 numeric_policy
+Q: is it free to open a demat account with Zerodha, and is there any maintenance charge in the first year?
+ - Zerodha account opening is completely free.
+   QTE: Yes, It is completely free.
+ - There is no AMC for the first year on all new resident individual accounts opened from June 1, 2026.
+   QTE: There is no AMC for the first year on all new resident individual accounts opened from June 1, 2026.
+ - For non-BSDA accounts, the AMC from the second year is ₹300 per year + GST.
+   QTE: For non-Basic Services Demat Account: ₹300 per year + GST.
+
+## c_s099 howto_procedure
+Q: how do I shift my holdings to Zerodha if my current broker is on NSDL?
+ - If the current broker is on NSDL, a Delivery Instruction Slip (DIS) is submitted to the current broker with Zerodha's DP details.
+   QTE: submit a [ Delivery Instruction Slip (DIS) ](https://support.zerodha.com/category/your-zerodha-account/transfer-of-shares-and-conversion-of-shares/dis/articles/how-do-i-fill-in-a-d
+ - An offline transfer via DIS slip is usually processed within one to two working days.
+   QTE: The transfer is usually processed within one to two working days.
+ - If both the current broker and Zerodha are on CDSL, holdings can be transferred online.
+   QTE: you can transfer your holdings online
+
+## c_s100 factual_lookup
+Q: where can I check if a stock I own has been halted?
+ - The list of suspended stocks can be checked on the BSE and NSE websites.
+   QTE: You can check the list of suspended stocks on the  BSE  and NSE  websites.
+ - Suspended stocks can still be viewed in Console if owned.
+   QTE: you can still view suspended stocks in Console if you own them.
+
+## c_s101 howto_procedure
+Q: How do I authorise holdings for a sell GTT, and how long does the authorisation last?
+ - Sell GTT orders need to be pre-authorised using CDSL TPIN if the trading account was opened without submitting the physical POA or DDPI.
+   QTE: You need to pre-authorise sell GTT orders using [ CDSL TPIN ](https://support.zerodha.com/category/trading-and-markets/trading-faqs/articles/tpin-preauthorisation)
+ - CDSL TPIN authorisations are valid for only one day.
+   QTE: The authorisations are valid for only one day
+ - A fresh authorisation must be made every trading day after 7 AM.
+   QTE: you must make a fresh authorisation every trading day after 7 AM
+
+## c_s102 numeric_policy
+Q: What interest is charged if I do not keep enough cash margin for F&O positions?
+ - For F&O positions, 50% of the margin must be maintained in cash or cash-equivalent collateral.
+   QTE: you must maintain 50% of the margin in cash or cash-equivalent collateral
+ - Zerodha levies interest of 0.035% per day or 12.775% per annum on the cash margin shortfall.
+   QTE: Zerodha will levy interest of 0.035% per day (₹35 per lakh) or 12.775% per annum on your shortfall
+ - An 18% GST is levied on the interest charged on the cash margin shortfall.
+   QTE: An 18% GST is levied on this charge
+
+## c_s103 howto_procedure
+Q: how can I modify the price of an order that is still waiting?
+ - The order book can be reached by clicking the Orders tab.
+   QTE: You can navigate to the order book by clicking the Orders tab.
+ - Hovering over pending orders shows the option to modify or cancel the order.
+   QTE: If you hover over the pending orders, you can find the option to modify or cancel the order.
+ - Clicking modify invokes the order form, where the desired changes can be made.
+   QTE: By clicking ‘modify,’ the order form will be invoked, and you can make the desired changes to the order.
+
+## c_s104 howto_procedure
+Q: how can I bid for an IPO online?
+ - IPOs of companies listing on the Indian exchanges can be applied for online with a BHIM UPI app.
+   QTE: with an IPO (Initial Public Offering) with your BHIM UPI app.
+
+## c_s105 definition_concept
+Q: what does impact cost mean
+ - Impact cost is the cost that a buyer or a seller needs to bear when executing a transaction in a given security.
+   QTE: Impact Cost is defined as the cost that a buyer or a seller needs to bear when executing a transaction in a given security.
+ - Impact cost is a measure to gauge market liquidity.
+   QTE: It is a measure to gauge the market liquidity
+ - Impact cost is measured separately for the buy-side and the sell-side and varies according to the size of the transaction.
+   QTE: It is measured separately for the buy-side & the sell-side and varies according to the size of the transaction.
+
+## c_s106 howto_procedure
+Q: how do I keep my MTF position from getting cancelled?
+ - Selling shares from regular holdings on the same day as an MTF buy should be avoided to keep the MTF position unaffected.
+   QTE: Avoid selling shares from regular holdings on the same day as an MTF buy
+ - At the end of the trading day, the system nets off the MTF buy and the CNC sell in the same stock.
+   QTE: At the end of the trading day, the system nets off these two transactions.
+
+## c_s107 howto_procedure
+Q: what do I need for the first login to the kite mobile app?
+ - The first login to Kite mobile requires a username and password and an SMS OTP.
+   QTE: The first login to Kite mobile requires a username and password (1FA) and an SMS OTP (2FA)
+ - After the first login, the biometric device lock kicks in for subsequent 2FA.
+   QTE: after which, the biometric device lock kicks in for subsequent 2FA.
+ - The Kite mobile app has a mandatory biometric device lock.
+   QTE: The Kite mobile app has a mandatory biometric device lock
+
+## c_s108 factual_lookup
+Q: which securities do the revised BSE equity cash transaction charges cover exactly?
+ - The revised BSE equity cash charges apply to securities in groups A, B, E, F, FC, G, GC, NS, NT, W and T.
+   QTE: The revised equity cash charges apply to securities in groups A, B, E, F, FC, G, GC, NS, NT, W and T.
+ - The revised BSE transaction charges are effective January 1, 2027.
+   QTE: effective January 1, 2027.
+
+## c_s109 ambiguous_underspecified
+Q: secondary demat account AMC
+ - A secondary demat account is charged ₹300 + 18% GST annually for each account separately.
+   QTE: you will be charged ₹300 + 18% GST annually (₹75 + 18% GST quarterly) for each account separately
+ - Accounts do not qualify as BSDA accounts when there are multiple demat accounts.
+   QTE: Your accounts will not qualify as BSDA accounts when you have multiple demat accounts.
+ - Referral points can be used to pay AMC, and the waiver for one year of AMC requires 900 reward points.
+   QTE: The waiver for one year of AMC requires 900 reward points.
+
+## c_s110 definition_concept
+Q: so what happens to my shares after I sell them, with this earmarking thing?
+ - Under earmarking, shares are no longer debited from the client's account and are only earmarked for settlement.
+   QTE: shares are no longer debited from the client’s account; they are only earmarked for settlement.
+ - On settlement day, the shares are debited from the investor's account and credited to the clearing corporation.
+   QTE: On settlement day, the shares are debited from the investor’s account and credited to the clearing corporation.
+ - The earmarking process has been made mandatory from November 2022.
+   QTE: The new earmarking process has been made mandatory from November 2022.
+
+## c_s111 howto_procedure
+Q: how do I short sell shares and buy them back afterwards, roughly?
+ - To short a stock, the stock to be shorted is selected and sell is clicked.
+   QTE: you select the stock you wish to short and click on sell.
+ - When shorting, the stock is first sold at a price perceived as high and bought back at a lower price later.
+   QTE: you first sell at a price you perceive as high to buy it back at a lower price later.
+ - Shorting reflects a bearish view, and the trade profits if the stock price goes down.
+   QTE: When you short, you have a bearish view of the stock. You profit if the stock price goes down.
+
+## c_s112 definition_concept
+Q: what does IRP mean for a company facing insolvency
+ - IRP, or Corporate Insolvency Resolution Process, is a procedure established under the Insolvency and Bankruptcy Code, 2016.
+   QTE: IRP, or Corporate Insolvency Resolution Process, is a procedure established under the Insolvency and Bankruptcy Code, 2016.
+ - Financial creditors can initiate the insolvency resolution process when a corporate debtor defaults on repayment of creditors' dues.
+   QTE: Financial creditors can initiate the insolvency resolution process when a corporate debtor defaults on repayment of creditors' dues.
+ - Once the NCLT admits the application, the company's assets freeze for six months.
+   QTE: Once the NCLT admits the application, the company's assets freeze for six months.
+
+## c_s113 howto_procedure
+Q: Which documents are required to open a minor account online?
+ - Opening a minor account online requires the child's PAN and Aadhaar.
+   QTE: Child’s PAN & Aadhaar
+ - Opening a minor account online requires the guardian's PAN and the guardian's address proof.
+   QTE: Guardian’s PAN
+ - Proof of date of birth can be a birth certificate, school leaving certificate, passport or mark sheet issued by a higher secondary board.
+   QTE: Birth certificate, school leaving certificate, passport or mark sheet issued by a higher secondary board as proof of date of birth
+ - Zerodha accounts can be opened for multiple children.
+   QTE: Yes, you can open accounts for multiple children.
+
+## c_s114 factual_lookup
+Q: which kinds of organisations are allowed to list themselves on the social stock exchange?
+ - As per Sebi, non-profit organizations (NPOs) and for-profit social enterprises (FPEs) can list on the social stock exchange.
+   QTE: two types of entities – non-profit organizations (NPOs) and for-profit social enterprises (FPEs) – can list on the social stock exchange.
+ - India offers NPOs and FPEs a shared platform on the social stock exchange.
+   QTE: India offers both these entities a shared platform.
+
+## c_s115 howto_procedure
+Q: how do I wake up my dormant Zerodha account, and how long does it take?
+ - The reactivation process is started by visiting signup.zerodha.com/rekyc.
+   QTE: Visit signup.zerodha.com/rekyc to start the reactivation process.
+ - The account is reactivated within 24 - 48 hours of completing the steps.
+   QTE: The account will be reactivated within 24 - 48 hours of completing the steps.
+ - Dormant account holders continue to receive cash and stock dividends.
+   QTE: dormant account holders will continue to receive cash and stock dividends.
+
+## c_s116 troubleshooting
+Q: market order got rejected, should I try a limit order instead
+ - The error is displayed when market orders are placed for equity stocks or F&O contracts that have no volume.
+   QTE: This error message is displayed when you place market orders for equity stocks or F&O contracts that have no volume
+ - To trade in instruments with no volume, a limit order should be placed.
+   QTE: To trade in such instruments, place a [ limit order. ](https://support.zerodha.com/category/trading-and-markets/product-and-order-types/order/articles/what-are-limit-and-market-ord
+
+## c_s117 troubleshooting
+Q: I deactivated F&O on my account, how do I get it back?
+ - Once the F&O segment is deactivated, the F&O activation process must be completed to activate it again.
+   QTE: you’ll need to complete the [ F&O activation process to activate it again ](https://support.zerodha.com/category/console/segments/segment-addition/articles/how-do-i-enable-trading-
+ - The F&O segment is deactivated within 2 working days.
+   QTE: Your F&O segment will be deactivated within 2 working days.
+
+## c_s118 troubleshooting
+Q: my mobile isn't linked to aadhaar, can I still open a demat account?
+ - If the mobile number is not linked to Aadhaar, the offline account opening process can be followed.
+   QTE: If your mobile number is not linked to your Aadhaar, you can follow the [ offline account opening process. ](https://support.zerodha.com/category/account-opening/resident-individua
+ - Opening a demat account online requires a mobile number linked to Aadhaar for verification.
+   QTE: You'll need your mobile number linked to your Aadhaar for verification.
+
+## c_s119 howto_procedure
+Q: I paused trading with kill switch, how do I turn my segment back on?
+ - To enable a segment, the user visits console.zerodha.com/account/segment-activation.
+   QTE: Visit [ console.zerodha.com/account/segment-activation. ](https://console.zerodha.com/account/segment-activation)
+ - The toggle switch for the particular segment is clicked, followed by Continue.
+   QTE: Click on the toggle switch for the particular segment and then _Continue._
+ - E-mail or Mobile is selected to receive the OTP, and Continue is clicked.
+   QTE: Select _E-mail or Mobile_ to receive the OTP to your registered e-mail ID or mobile number and click on _Continue._
+ - The OTP received is entered and Verify is clicked.
+   QTE: Enter the OTP you received and click on _Verify._
+
+## c_s120 troubleshooting
+Q: why won't kite let me place an intraday order on this stock?
+ - Intraday orders cannot be placed for stocks with low liquidity or trading volume.
+   QTE: You cannot place intraday orders for stocks with low liquidity or trading volume
+ - Zerodha blocks intraday orders for stocks with high margin requirements.
+   QTE: Zerodha blocks intraday orders for stocks with high margin requirements
+ - Intraday orders cannot be placed for stocks in special categories including Trade-to-Trade (T2T), Graded Surveillance Measures (GSM), and the Unsolicited SMS category.
+   QTE: and the Unsolicited SMS category.
+
+## c_s121 troubleshooting
+Q: why did kite warn me that the stock price dropped because of a bonus or split?
+ - A nudge is displayed for stocks undergoing corporate action such as bonus or stock split.
+   QTE: This nudge is displayed to inform the users that the sudden drop in the stock price is due to a corporate action and not because of a loss.
+ - A nudge is displayed for companies undergoing the Insolvency Resolution Process (IRP).
+   QTE: This nudge is displayed for companies that are undergoing IRP
+ - Stocks with market cap under ₹100 crores tend to be illiquid.
+   QTE: Stocks with market cap under ₹100 crores tend to be illiquid.
+
+## c_s122 troubleshooting
+Q: why can't I buy this stock, it says purchases are blocked?
+ - The rejection message is displayed when buying P or ZP category stocks.
+   QTE: This rejection message is displayed when you buy P or ZP category stocks.
+ - P or ZP category stocks are not listed on CDSL and cannot be delivered to the demat account.
+   QTE: These stocks are not listed on CDSL and cannot be delivered to your demat account.
+
+## c_s123 numeric_policy
+Q: How many files can I attach to a support ticket, and how long does Zerodha take to reply?
+ - A support ticket can have a maximum of 6 attached files, each smaller than 5 MB.
+   QTE: maximum 6 files, each smaller than 5 MB
+ - Zerodha replies to a ticket within 2 working days.
+   QTE: Zerodha will reply to your ticket within 2 working days.
+
+## c_s124 troubleshooting
+Q: why does kite warn that my big order will be split into smaller orders?
+ - The order slicing nudge informs that a large order will be split into multiple smaller orders to comply with exchange freeze quantity limits.
+   QTE: your large order will be split into multiple smaller orders to comply with exchange freeze quantity limits.
+ - Disabling the nudge does not affect the order slicing functionality.
+   QTE: Disabling the nudge will not affect the order slicing functionality.
+
+## c_s125 troubleshooting
+Q: I'm an NRI living in a grey-listed country, can I still open the account online?
+ - NRIs living in an FATF grey-listed country can apply online but must print, sign and courier the forms to Zerodha.
+   QTE: If you live in an FATF grey-listed country, you can apply online but must print, sign and courier the forms to us.
+ - An NRI demat account can be opened online by applying, completing video verification and eSign.
+   QTE: You can apply, complete video verification and eSign fully online.
+
+## c_s126 troubleshooting
+Q: my residential status on the income tax site still shows resident, is that a problem for opening an NRI account?
+ - NRIs and PIOs must ensure that their residential status is marked as Non-resident on the Income Tax Department (ITD) website before opening an account.
+   QTE: must ensure that their residential status is marked as Non-resident on the Income Tax Department (ITD) website before opening an account.
+ - Soft copies of all required supporting documents can be uploaded while submitting the application for an NRI demat account online.
+   QTE: You can upload soft copies of all required supporting documents while submitting your application
+
+## c_s127 troubleshooting
+Q: I can't find where my active trading segments are listed on the Kite app
+ - On the Kite app, active segments are checked by tapping on the Client ID and then on Profile.
+   QTE: Tap on the _Client ID._
+ - Clicking on any active segment redirects to Console, where the segment can be disabled using the Kill switch.
+   QTE: you will be redirected to Console, where you can disable them using the [ Kill switch ](https://support.zerodha.com/category/console/profile/killswitch/articles/what-is-the-kill-sw
+
+## c_s128 troubleshooting
+Q: my PIS account is already mapped to another broker, can I still link it to Zerodha?
+ - Only one broker can be mapped to each PIS account.
+   QTE: only one broker can be mapped to each PIS account.
+ - If a PIS account is already mapped to another broker, the same account cannot be directly mapped to Zerodha.
+   QTE: you cannot directly map the same account to Zerodha.
+ - NRIs who want to trade with multiple brokers can use a PIS extension account with select banks.
+   QTE: you can use a PIS extension account with select banks that offer this facility.
+ - IDFC Bank, Yes Bank and Kotak Mahindra Bank do not offer PIS extension accounts.
+   QTE: Banks that do not offer PIS extension accounts:
+
+## c_s129 troubleshooting
+Q: Can I move money from my NRO account to my NRE account?
+ - Funds cannot be transferred from an NRO account to an NRE account.
+   QTE: Funds cannot be transferred from an NRO account to an NRE account.
+ - Funds can be transferred from an NRE account to an NRO account.
+   QTE: Funds can be transferred from an NRE account to an NRO account.
+
+## c_s130 howto_procedure
+Q: check KYC status NRI
+ - KYC status can be checked by clicking on KYC inquiry, entering the PAN and captcha, and clicking Submit.
+   QTE: Click on KYC inquiry.
+ - The KRA and KYC Status column identifies the KYC Registration Agency (KRA) where the KYC is registered.
+   QTE: Check the KRA and KYC Status column to identify the KYC Registration Agency (KRA) where your KYC is registered.
+ - If the KYC status shows validated or registered, the KYC is up to date.
+   QTE: If the KYC status shows validated/registered, your KYC is up to date.
+
+## c_s131 troubleshooting
+Q: I am a foreign national living in a greylisted country, can I open a Zerodha account?
+ - Foreign nationals living in greylisted countries can open an account only after approval by Zerodha's compliance team.
+   QTE: Foreign nationals living in greylisted countries can open an account only after Zerodha's compliance team's approval.
+ - Foreign nationals living in blacklisted countries cannot open an account with Zerodha.
+   QTE: Foreign nationals living in blacklisted countries, as per the list, cannot open an account with Zerodha.
+
+## c_s132 troubleshooting
+Q: My HDFC E-Net form was rejected, what could be the reason?
+ - HDFC Bank rejects the E-Net form if the name and signature do not match HDFC Bank's records.
+   QTE: HDFC Bank will reject your form if these details don't match.
+ - The name and signature on the E-Net form must match HDFC Bank's records exactly.
+   QTE: Ensure all your details match HDFC Bank's records exactly
+
+## c_s133 ambiguous_underspecified
+Q: why can't I see some of my shares on kite except on Mondays?
+ - Shares under surveillance may not be visible on Kite on days other than Mondays, but can be checked on Console.
+   QTE: The shares held by you will not be visible on Kite on days other than Mondays but you can check them on [Console](https://console.zerodha.com/portfolio/holdings).
+ - Scrips under GSM Stage III are permitted for trading only once a week.
+   QTE: Scrips will be permitted for trading only once a week (Every Monday or the 1st trading day of the week)
+ - Scrips under ESM Stage II are under the Trade to Trade category with a price band of 2%.
+   QTE: Scrips will be under Trade to Trade category with a price band of 2%
+
+## c_s134 numeric_policy
+Q: when will I receive my contract note
+ - Zerodha sends an electronic contract note by email within 24 hours of the trade, subject to receipt of files from the Exchange.
+   QTE: This shall be sent within 24 hours of the trade, subject to receipt of files from the Exchange.
+ - Errors in contract notes must be notified to Zerodha in writing by email within 24 hours of receipt.
+   QTE: Any such discrepancies shall be notified by the Client to Zerodha in writing by email within 24 hours of receipt
+
+## c_s135 ambiguous_underspecified
+Q: can I get a copy of my personal data stored by the broker
+ - Under Regulation 5 of the IT Rules, 2011, Zerodha is obliged to provide every registered user a readable copy of the personal information provided.
+   QTE: Zerodha is obliged to provide every registered user of Zerodha with a readable copy of the personal information you have provided us.
+ - Zerodha collects Personal Information only when the user voluntarily uses Zerodha's services or opens an account.
+   QTE: We collect Personal Information from you only when you voluntarily use the services provided by Zerodha
+
+## c_s136 ambiguous_underspecified
+Q: where can I see past platform issues
+ - On 6 July 2026, some users experienced intermittent issues while adding funds via the UPI intent flow.
+   QTE: Some of our users experienced intermittent issues while adding funds via UPI intent flow
+ - On 3 February 2026, there were intermittent issues with fetching margins in the Kite order window and loading the positions page.
+   QTE: there were intermittent issues with fetching margins in the Kite order window, loading the positions page
+
+## c_s137 factual_lookup
+Q: Does Zerodha track or profile its users?
+ - Zerodha does not engage in tracking, profiling, and user engagement practices.
+   QTE: There is no direct or indirect tracking or profiling of customer behaviour in any form.
+
+## c_s138 ambiguous_underspecified
+Q: charges for updating my NRI address
+ - An NRI address change costs ₹25 + 18% GST, debited from the Zerodha account.
+   QTE: ₹25 + 18% GST, debited from your Zerodha account.
+ - Zerodha processes an NRI address change within 3 working days of receiving the documents.
+   QTE: Zerodha processes the request within 3 working days of receiving the documents
+
+## c_s139 ambiguous_underspecified
+Q: Moving back to India account conversion
+ - Converting an NRI account to a resident account requires an account modification form.
+   QTE: Account modification form sample copy
+ - Converting an NRI account to resident requires a self-attested PAN copy.
+   QTE: PAN copy (Self-attested).
+ - Indian address proof for the conversion can be a driving licence, passport, voter ID, or masked Aadhaar.
+   QTE: Driving licence, passport, voter ID, or [ masked Aadhaar. ](https://support.zerodha.com/category/account-opening/resident-individual/ri-online/articles/masked-aadhar)
+
+## c_s140 howto_procedure
+Q: I came into India through the eGates and there's no stamp in my passport, what can I submit instead?
+ - NRIs who entered India using the eGates without a physical stamp can upload the FTI-TTP approval email.
+   QTE: The official email confirming your Trusted Traveller status.
+ - A recent boarding pass or air ticket that clearly shows the arrival date can be uploaded as proof of travel.
+   QTE: A recent boarding pass or air ticket that clearly shows your arrival date.
+ - Travel details or history can be downloaded from the portal records.
+   QTE: Download your travel details or history by logging into the
+
+## c_s141 ambiguous_underspecified
+Q: how is a HUF taxed on its investments and gains, separately from members, roughly speaking?
+ - A HUF is treated as a separate tax entity with its own PAN.
+   QTE: A HUF is treated as a separate tax entity with its own PAN
+ - Income and capital gains from HUF investments are taxed separately from the individual members' income.
+   QTE: the income and capital gains from HUF investments are taxed separately from the individual members' income
+
+## c_s142 ambiguous_underspecified
+Q: getting documents notarised as an NRI
+ - If the NRI's country is not in the supported list, documents must be notarised by an authority such as the Indian embassy or a public notary.
+   QTE: you must get your documents notarised by any one of the following authorities:
+ - The attesting authority should affix a verified with original stamp and mention their name, designation, signature, and date.
+   QTE: The attesting authority should affix a "verified with original" stamp
+ - Zerodha has partnered with a service to assist NRIs with attesting or notarising documents.
+   QTE: Zerodha has partnered with to assist NRIs with attesting or notarising documents.

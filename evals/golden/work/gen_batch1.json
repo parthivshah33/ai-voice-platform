@@ -1,0 +1,797 @@
+[
+ {
+  "source_id": "s000",
+  "query": "so what happens to my shares if trading in a stock gets suspended?",
+  "statements": [
+   {
+    "text": "A suspended stock cannot be traded and disappears from the Kite holdings.",
+    "quote": "you cannot trade it and it disappears from your Kite holdings",
+    "url": "https://support.zerodha.com/category/trading-and-markets/trading-faqs/trading-categories-and-groups/articles/what-does-suspension-of-trading-in-a-stock-mean"
+   },
+   {
+    "text": "Suspended stocks can still be viewed in Console if the investor owns them.",
+    "quote": "you can still view suspended stocks in Console if you own them",
+    "url": "https://support.zerodha.com/category/trading-and-markets/trading-faqs/trading-categories-and-groups/articles/what-does-suspension-of-trading-in-a-stock-mean"
+   },
+   {
+    "text": "If the company complies with regulations, the exchange may revoke the suspension and trading resumes.",
+    "quote": "The exchange may revoke the suspension, and trading resumes.",
+    "url": "https://support.zerodha.com/category/trading-and-markets/trading-faqs/trading-categories-and-groups/articles/what-does-suspension-of-trading-in-a-stock-mean"
+   },
+   {
+    "text": "If the company closes permanently, the shares have to be written off as a loss.",
+    "quote": "You will need to write off your shares as a loss.",
+    "url": "https://support.zerodha.com/category/trading-and-markets/trading-faqs/trading-categories-and-groups/articles/what-does-suspension-of-trading-in-a-stock-mean"
+   }
+  ],
+  "time_sensitive": false,
+  "query_type_override": null,
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s001",
+  "query": "demat account meaning",
+  "statements": [
+   {
+    "text": "A demat account, short for dematerialised account, is a digital storage space for investments.",
+    "quote": "A demat account, short for \"dematerialised account,\" is a digital storage space for your investments.",
+    "url": "https://support.zerodha.com/category/account-opening/glossary/stock-markets/articles/what-is-a-demat-account"
+   },
+   {
+    "text": "A demat account stores shares and investments electronically instead of as physical share certificates.",
+    "quote": "Instead of getting physical share certificates that you need to keep safe, everything is stored electronically.",
+    "url": "https://support.zerodha.com/category/account-opening/glossary/stock-markets/articles/what-is-a-demat-account"
+   }
+  ],
+  "time_sensitive": false,
+  "query_type_override": null,
+  "style_override": null,
+  "gen_note": "assigned passage p0078 was about opening; used the definition passage on the same page"
+ },
+ {
+  "source_id": "s002",
+  "query": "How is the maintenance charge decided for a basic services demat account?",
+  "statements": [
+   {
+    "text": "The AMC for a BSDA is charged based on the value of the holdings.",
+    "quote": "for BSDA is charged based on the value of your holdings.",
+    "url": "https://support.zerodha.com/category/account-opening/offline-account-opening/bsda/articles/how-to-open-a-basic-service-demat-account-at-zerodha"
+   },
+   {
+    "text": "For resident individuals with a BSDA value up to ₹4,00,000, the AMC is ₹0.",
+    "quote": "Up to ₹4,00,000   |  ₹0",
+    "url": "https://support.zerodha.com/category/account-opening/offline-account-opening/bsda/articles/how-to-open-a-basic-service-demat-account-at-zerodha"
+   },
+   {
+    "text": "For resident individuals with a BSDA value of ₹4,00,001 to ₹10,00,000, the AMC is ₹25 per quarter plus 18% GST.",
+    "quote": "₹4,00,001 to ₹10,00,000   |  ₹25 per quarter + 18% GST",
+    "url": "https://support.zerodha.com/category/account-opening/offline-account-opening/bsda/articles/how-to-open-a-basic-service-demat-account-at-zerodha"
+   }
+  ],
+  "time_sensitive": true,
+  "query_type_override": "numeric_policy",
+  "style_override": null,
+  "gen_note": "source suits numeric_policy better than definition"
+ },
+ {
+  "source_id": "s003",
+  "query": "market order rejected no trades in instrument",
+  "statements": [
+   {
+    "text": "The error appears when a market order is placed for equity stocks or F&O contracts that have no volume.",
+    "quote": "This error message is displayed when you place market orders for equity stocks or F&O contracts that have no volume",
+    "url": "https://support.zerodha.com/category/trading-and-markets/alerts-and-nudges/kite-error-messages/articles/market-order-rejected-fno"
+   },
+   {
+    "text": "To trade in such instruments, a limit order should be placed.",
+    "quote": "To trade in such instruments, place a  limit order.",
+    "url": "https://support.zerodha.com/category/trading-and-markets/alerts-and-nudges/kite-error-messages/articles/market-order-rejected-fno"
+   }
+  ],
+  "time_sensitive": false,
+  "query_type_override": "troubleshooting",
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s004",
+  "query": "What are Zerodha's DP details for moving shares from another broker?",
+  "statements": [
+   {
+    "text": "Zerodha's DP name is Zerodha Broking Ltd.",
+    "quote": "DP Name: Zerodha Broking Ltd",
+    "url": "https://support.zerodha.com/category/your-zerodha-account/transfer-of-shares-and-conversion-of-shares/transfer-securities/articles/refund-of-transfer-charges"
+   },
+   {
+    "text": "Zerodha's DP ID is 12081600/12081601/12081602.",
+    "quote": "DP ID: 12081600/12081601/12081602",
+    "url": "https://support.zerodha.com/category/your-zerodha-account/transfer-of-shares-and-conversion-of-shares/transfer-securities/articles/refund-of-transfer-charges"
+   },
+   {
+    "text": "The Client ID for the transfer is the 8-digit Zerodha client ID.",
+    "quote": "Client ID: Your 8-digit Zerodha client ID",
+    "url": "https://support.zerodha.com/category/your-zerodha-account/transfer-of-shares-and-conversion-of-shares/transfer-securities/articles/refund-of-transfer-charges"
+   }
+  ],
+  "time_sensitive": false,
+  "query_type_override": "factual_lookup",
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s005",
+  "query": "How much does it cost to switch the PIS bank linked to my NRI account, and how long does it take?",
+  "statements": [
+   {
+    "text": "Changing the PIS account linked with Zerodha costs ₹25 + 18% GST, debited from the Zerodha account.",
+    "quote": "₹25 + 18% GST, debited from your Zerodha account.",
+    "url": "https://support.zerodha.com/category/account-opening/nri-account-opening/pis-non-pis/articles/pis-account-yes-bank-change"
+   },
+   {
+    "text": "Zerodha processes the PIS account change within 3 working days of receiving the documents.",
+    "quote": "Zerodha processes the request within 3 working days of receiving the documents",
+    "url": "https://support.zerodha.com/category/account-opening/nri-account-opening/pis-non-pis/articles/pis-account-yes-bank-change"
+   }
+  ],
+  "time_sensitive": true,
+  "query_type_override": "numeric_policy",
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s006",
+  "query": "In which cases can an NRI skip getting documents notarised for account opening?",
+  "statements": [
+   {
+    "text": "NRIs do not need to notarise documents if the KYC status is Non-resident.",
+    "quote": "You do not need to notarise your documents if your KYC status is Non-resident",
+    "url": "https://support.zerodha.com/category/account-opening/nri-account-opening/process-nri/articles/nri-notarised-documents"
+   },
+   {
+    "text": "NRIs do not need to notarise documents if the Aadhaar is linked to an active Indian mobile number.",
+    "quote": "or if your Aadhaar is linked to an active Indian mobile number.",
+    "url": "https://support.zerodha.com/category/account-opening/nri-account-opening/process-nri/articles/nri-notarised-documents"
+   },
+   {
+    "text": "If the KYC is not registered as Non-resident and the NRI has no access to Aadhaar, the documents must be attested or notarised.",
+    "quote": "If your KYC is not registered as Non-resident and you do not have access to your Aadhaar, your documents must be attested or notarised",
+    "url": "https://support.zerodha.com/category/account-opening/nri-account-opening/process-nri/articles/nri-notarised-documents"
+   }
+  ],
+  "time_sensitive": false,
+  "query_type_override": "factual_lookup",
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s007",
+  "query": "What are delayed payment charges on my funds statement?",
+  "statements": [
+   {
+    "text": "Delayed payment charges appear when the Zerodha account shows a negative balance.",
+    "quote": "You will see delayed payment charges when your account shows a negative balance",
+    "url": "https://support.zerodha.com/category/console/ledger/articles/interest-charges"
+   },
+   {
+    "text": "Zerodha charges interest at 0.05% per day or 18% per annum on the debit balance.",
+    "quote": "Zerodha charges interest at 0.05% per day (₹50 per lakh) or 18% per annum on your debit balance",
+    "url": "https://support.zerodha.com/category/console/ledger/articles/interest-charges"
+   },
+   {
+    "text": "GST does not apply to the interest charged on a debit balance.",
+    "quote": "GST does not apply to this interest charge",
+    "url": "https://support.zerodha.com/category/console/ledger/articles/interest-charges"
+   }
+  ],
+  "time_sensitive": true,
+  "query_type_override": null,
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s008",
+  "query": "Which financial statements does an AOP need to submit when its KYC is already registered?",
+  "statements": [
+   {
+    "text": "An AOP with registered KYC must submit the balance sheet of the latest two financial years with the seal and signature of the authorised signatory or members.",
+    "quote": "A copy of the balance sheet of the latest two financial years with the seal and signature of the authorised signatory or members.",
+    "url": "https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/partnership/articles/documents-required-to-open-an-association-of-persons-aop-account"
+   },
+   {
+    "text": "The AOP balance sheet must be attested by a Chartered Accountant.",
+    "quote": "The balance sheet must also be attested by a Chartered Accountant (CA)",
+    "url": "https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/partnership/articles/documents-required-to-open-an-association-of-persons-aop-account"
+   },
+   {
+    "text": "A newly incorporated AOP must submit a net-worth certificate from the chartered accountant with the UDIN number specified.",
+    "quote": "If the AOP is newly incorporated, then a net-worth certificate from the chartered accountant with UDIN number specified",
+    "url": "https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/partnership/articles/documents-required-to-open-an-association-of-persons-aop-account"
+   }
+  ],
+  "time_sensitive": false,
+  "query_type_override": null,
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s009",
+  "query": "LLP partner is a company extra documents",
+  "statements": [
+   {
+    "text": "The additional documents required when one LLP partner is a company depend on the KYC status of the company.",
+    "quote": "The additional documents required if one partner in the LLP is a company depend on the KYC status of the company.",
+    "url": "https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/llp/articles/documents-for-llp"
+   },
+   {
+    "text": "If the partner company's KYC is not registered, a board resolution on the company letterhead is required.",
+    "quote": "Board resolution on the company letterhead",
+    "url": "https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/llp/articles/documents-for-llp"
+   },
+   {
+    "text": "If the partner company's KYC is not registered, the company's certificate of incorporation with seal and signature is required.",
+    "quote": "A copy of the certificate of incorporation with seal and signature of authorised signatory or director.",
+    "url": "https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/llp/articles/documents-for-llp"
+   }
+  ],
+  "time_sensitive": false,
+  "query_type_override": "factual_lookup",
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s010",
+  "query": "Which papers do I need to send to update the address on an HUF account?",
+  "statements": [
+   {
+    "text": "An HUF address change requires an account modification form with the HUF seal and signature only on Column F.",
+    "quote": "Account modification form  with the HUF seal and signature only on Column _F_",
+    "url": "https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/huf/articles/what-is-the-procedure-to-change-the-address-for-a-huf-account"
+   },
+   {
+    "text": "An HUF address change requires a non-individual KYC form with the seal and signature of the HUF and the photos of the Karta and co-parceners.",
+    "quote": "with the seal and signature of the HUF and the photos of the Karta and co-parceners",
+    "url": "https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/huf/articles/what-is-the-procedure-to-change-the-address-for-a-huf-account"
+   },
+   {
+    "text": "An HUF address change requires the updated HUF address proof with the seal and signature.",
+    "quote": "Updated HUF address proof with the seal and signature",
+    "url": "https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/huf/articles/what-is-the-procedure-to-change-the-address-for-a-huf-account"
+   },
+   {
+    "text": "An HUF address change requires the HUF PAN card copy with seal and signature.",
+    "quote": "HUF PAN card copy with seal and signature",
+    "url": "https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/huf/articles/what-is-the-procedure-to-change-the-address-for-a-huf-account"
+   }
+  ],
+  "time_sensitive": false,
+  "query_type_override": "howto_procedure",
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s011",
+  "query": "hey, how long does it take to add a new co-parcener to our HUF account?",
+  "statements": [
+   {
+    "text": "A co-parcener is added to an HUF account within 7 working days.",
+    "quote": "The co-parcener will be added within 7 working days",
+    "url": "https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/huf/articles/add-a-co-parcener"
+   }
+  ],
+  "time_sensitive": true,
+  "query_type_override": "numeric_policy",
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s012",
+  "query": "Does a corporate trading account get more leverage than an individual one?",
+  "statements": [
+   {
+    "text": "Zerodha does not offer higher leverage for corporate accounts.",
+    "quote": "No, Zerodha will not offer you higher leverage for corporate accounts.",
+    "url": "https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/company/articles/what-will-be-the-leverage-given-to-a-company-account"
+   },
+   {
+    "text": "Zerodha does not distinguish between clients and maintains a standard leverage system.",
+    "quote": "Zerodha does not distinguish between clients and has always maintained a standard leverage system.",
+    "url": "https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/company/articles/what-will-be-the-leverage-given-to-a-company-account"
+   },
+   {
+    "text": "All brokerage firms in India offer the same maximum intraday leverage.",
+    "quote": "All brokerage firms in India offer the same maximum intraday leverage.",
+    "url": "https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/company/articles/what-will-be-the-leverage-given-to-a-company-account"
+   }
+  ],
+  "time_sensitive": false,
+  "query_type_override": "factual_lookup",
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s013",
+  "query": "zerodha intraday brokerage per trade",
+  "statements": [
+   {
+    "text": "Zerodha charges a flat ₹20 for intraday and F&O trades.",
+    "quote": "flat ₹20 intraday and F&O trades",
+    "url": "https://zerodha.com/"
+   },
+   {
+    "text": "Zerodha offers free equity delivery and direct mutual funds.",
+    "quote": "Free equity delivery",
+    "url": "https://zerodha.com/"
+   }
+  ],
+  "time_sensitive": true,
+  "query_type_override": "numeric_policy",
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s014",
+  "query": "Where can I see which trading segments are active on my account?",
+  "statements": [
+   {
+    "text": "On the Kite app, the active segments can be checked by tapping on the Client ID and then on Profile.",
+    "quote": "Tap on the _Client ID._",
+    "url": "https://support.zerodha.com/category/console/segments/segment-addition/articles/segments-enabled"
+   },
+   {
+    "text": "On Kite web, the active segments can be checked by clicking on the Client ID and then on the name.",
+    "quote": "Click on the _Client ID._",
+    "url": "https://support.zerodha.com/category/console/segments/segment-addition/articles/segments-enabled"
+   },
+   {
+    "text": "Clicking on any active segment redirects to Console, where the segment can be disabled using the Kill switch.",
+    "quote": "you will be redirected to Console, where you can disable them using the  Kill switch  feature.",
+    "url": "https://support.zerodha.com/category/console/segments/segment-addition/articles/segments-enabled"
+   }
+  ],
+  "time_sensitive": false,
+  "query_type_override": "howto_procedure",
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s015",
+  "query": "can you tell me why my sell GTT didn't go through?",
+  "statements": [
+   {
+    "text": "A sell GTT order can be rejected if the holdings were not authorised using CDSL TPIN.",
+    "quote": "You need to pre-authorise sell GTT orders using  CDSL TPIN",
+    "url": "https://support.zerodha.com/category/trading-and-markets/charts-and-orders/gtt/articles/why-was-my-sell-gtt-order-rejected"
+   },
+   {
+    "text": "A GTT order is rejected by the exchange if there are not enough holdings of the stock in the demat account.",
+    "quote": "If you do not have enough holdings of the specific stock in your demat account, the exchange will reject your GTT order.",
+    "url": "https://support.zerodha.com/category/trading-and-markets/charts-and-orders/gtt/articles/why-was-my-sell-gtt-order-rejected"
+   },
+   {
+    "text": "The exchange rejects GTT orders if the shares have undergone a series change.",
+    "quote": "The exchange rejects GTT orders if the shares have undergone a  series change.",
+    "url": "https://support.zerodha.com/category/trading-and-markets/charts-and-orders/gtt/articles/why-was-my-sell-gtt-order-rejected"
+   },
+   {
+    "text": "GTT orders are rejected if the segment was disabled using the Kill switch.",
+    "quote": "If you have disabled the segment using the  Kill Switch  feature, the exchange will reject GTT orders triggered for that segment.",
+    "url": "https://support.zerodha.com/category/trading-and-markets/charts-and-orders/gtt/articles/why-was-my-sell-gtt-order-rejected"
+   }
+  ],
+  "time_sensitive": false,
+  "query_type_override": "troubleshooting",
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s016",
+  "query": "Why does selling shares I already own affect an MTF buy position taken the same day?",
+  "statements": [
+   {
+    "text": "At the end of the trading day, the system nets off an MTF buy position and a CNC sell order in the same stock.",
+    "quote": "At the end of the trading day, the system nets off these two transactions.",
+    "url": "https://support.zerodha.com/category/trading-and-markets/margins/margin-trading-facility/articles/selling-holdings-with-open-buy-mtf-position"
+   },
+   {
+    "text": "The MTF buy position gets offset by the CNC sell order, so no MTF position is created.",
+    "quote": "Your MTF buy position for 100 shares gets offset by the CNC sell order, and no MTF position is created",
+    "url": "https://support.zerodha.com/category/trading-and-markets/margins/margin-trading-facility/articles/selling-holdings-with-open-buy-mtf-position"
+   },
+   {
+    "text": "Selling shares from regular holdings on the same day as an MTF buy should be avoided to keep the MTF position unaffected.",
+    "quote": "Avoid selling shares from regular holdings on the same day as an MTF buy",
+    "url": "https://support.zerodha.com/category/trading-and-markets/margins/margin-trading-facility/articles/selling-holdings-with-open-buy-mtf-position"
+   }
+  ],
+  "time_sensitive": false,
+  "query_type_override": null,
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s017",
+  "query": "stop spam stock tip messages",
+  "statements": [
+   {
+    "text": "Zerodha has started an initiative at fightstocktips.zerodha.com to help stop unsolicited stock tip messages.",
+    "quote": "Zerodha has started an initiative at  fightstocktips.zerodha.com  to help stop this nuisance.",
+    "url": "https://support.zerodha.com/category/your-zerodha-account/your-profile/general-profile-questions/articles/i-am-getting-a-lot-of-unsolicited-stocks-tips-sms-messages-ever-since-i-opened-a-trading-account-how"
+   },
+   {
+    "text": "Zerodha warns users if a penny stock is potentially being used for a pump-and-dump scheme.",
+    "quote": "Zerodha also warns you if a penny stock is potentially being used for a pump-and-dump scheme",
+    "url": "https://support.zerodha.com/category/your-zerodha-account/your-profile/general-profile-questions/articles/i-am-getting-a-lot-of-unsolicited-stocks-tips-sms-messages-ever-since-i-opened-a-trading-account-how"
+   },
+   {
+    "text": "The TRAI DND 3.0 mobile app allows reporting unsolicited calls and SMS.",
+    "quote": "The app allows you to report unsolicited calls and SMS",
+    "url": "https://support.zerodha.com/category/your-zerodha-account/your-profile/general-profile-questions/articles/i-am-getting-a-lot-of-unsolicited-stocks-tips-sms-messages-ever-since-i-opened-a-trading-account-how"
+   }
+  ],
+  "time_sensitive": false,
+  "query_type_override": "howto_procedure",
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s018",
+  "query": "if I pause a segment with kill switch, will my GTT orders still go through?",
+  "statements": [
+   {
+    "text": "If a segment is disabled, GTT orders triggered in that segment are rejected.",
+    "quote": "if you have disabled the segment, your orders will be rejected.",
+    "url": "https://support.zerodha.com/category/console/profile/killswitch/articles/what-is-the-kill-switch"
+   },
+   {
+    "text": "Basket orders and SIPs that get triggered are also rejected if the segment is disabled.",
+    "quote": "The same applies to basket orders and SIPs that get triggered.",
+    "url": "https://support.zerodha.com/category/console/profile/killswitch/articles/what-is-the-kill-switch"
+   },
+   {
+    "text": "The demat account remains open with Zerodha even if a segment is disabled, so AMC is still charged.",
+    "quote": "remains open with Zerodha. Hence, you will still be charged",
+    "url": "https://support.zerodha.com/category/console/profile/killswitch/articles/what-is-the-kill-switch"
+   }
+  ],
+  "time_sensitive": true,
+  "query_type_override": "factual_lookup",
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s019",
+  "query": "Why can't I find my rejected order in the order book?",
+  "statements": [
+   {
+    "text": "Zerodha rejects some orders through an additional layer of order validation before they are sent to the exchanges.",
+    "quote": "Zerodha rejects them before they are sent to the exchanges.",
+    "url": "https://support.zerodha.com/category/trading-and-markets/alerts-and-nudges/kite-error-messages/articles/kite-order-rejections"
+   },
+   {
+    "text": "Orders rejected by Zerodha's validation cannot be found in the order book.",
+    "quote": "You cannot find such orders in the order book",
+    "url": "https://support.zerodha.com/category/trading-and-markets/alerts-and-nudges/kite-error-messages/articles/kite-order-rejections"
+   },
+   {
+    "text": "The rejection reason for such orders can be seen in the order status notification.",
+    "quote": "you can see the rejection reason in the order status notification.",
+    "url": "https://support.zerodha.com/category/trading-and-markets/alerts-and-nudges/kite-error-messages/articles/kite-order-rejections"
+   }
+  ],
+  "time_sensitive": false,
+  "query_type_override": null,
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s020",
+  "query": "Why are intraday orders blocked on certain stocks?",
+  "statements": [
+   {
+    "text": "Zerodha blocks intraday orders during high volatility periods to prevent losses beyond the available account funds.",
+    "quote": "Zerodha blocks intraday orders during high volatility periods to prevent losses beyond your available account funds",
+    "url": "https://support.zerodha.com/category/trading-and-markets/trading-faqs/general/articles/mis-not-allowed-on-certain-scrips"
+   },
+   {
+    "text": "Intraday orders cannot be placed for stocks with low liquidity or trading volume.",
+    "quote": "You cannot place intraday orders for stocks with low liquidity or trading volume",
+    "url": "https://support.zerodha.com/category/trading-and-markets/trading-faqs/general/articles/mis-not-allowed-on-certain-scrips"
+   },
+   {
+    "text": "Zerodha blocks intraday orders for stocks with narrow circuit limits.",
+    "quote": "Zerodha blocks intraday orders for stocks with narrow  circuit limits",
+    "url": "https://support.zerodha.com/category/trading-and-markets/trading-faqs/general/articles/mis-not-allowed-on-certain-scrips"
+   },
+   {
+    "text": "Intraday orders cannot be placed for stocks in special categories including Trade-to-Trade (T2T) and Graded Surveillance Measures (GSM).",
+    "quote": "You cannot place intraday orders for stocks in special categories including  Trade-to-Trade (T2T)",
+    "url": "https://support.zerodha.com/category/trading-and-markets/trading-faqs/general/articles/mis-not-allowed-on-certain-scrips"
+   }
+  ],
+  "time_sensitive": false,
+  "query_type_override": null,
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s021",
+  "query": "purchases blocked CDSL doesn't allow credit",
+  "statements": [
+   {
+    "text": "The rejection message is displayed when buying P or ZP category stocks.",
+    "quote": "This rejection message is displayed when you buy P or ZP category stocks.",
+    "url": "https://support.zerodha.com/category/trading-and-markets/alerts-and-nudges/kite-error-messages/articles/p-zp-category-stocks"
+   },
+   {
+    "text": "P or ZP category stocks are not listed on CDSL and cannot be delivered to the demat account.",
+    "quote": "These stocks are not listed on CDSL and cannot be delivered to your demat account.",
+    "url": "https://support.zerodha.com/category/trading-and-markets/alerts-and-nudges/kite-error-messages/articles/p-zp-category-stocks"
+   },
+   {
+    "text": "If CDSL does not list a security, Zerodha cannot credit the shares in the demat account, and buy orders are blocked.",
+    "quote": "If CDSL does not list a security, Zerodha cannot credit the shares in your demat account, and buy orders are blocked.",
+    "url": "https://support.zerodha.com/category/trading-and-markets/alerts-and-nudges/kite-error-messages/articles/p-zp-category-stocks"
+   }
+  ],
+  "time_sensitive": false,
+  "query_type_override": "troubleshooting",
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s022",
+  "query": "so can I turn off that popup that says my big order will be split?",
+  "statements": [
+   {
+    "text": "The order slicing nudge can be disabled by request through creating a ticket.",
+    "quote": "You can request to disable this nudge by  creating a ticket.",
+    "url": "https://support.zerodha.com/category/trading-and-markets/alerts-and-nudges/nudges/articles/disable-order-slicing-nudge"
+   },
+   {
+    "text": "A request to disable the order slicing nudge is processed within 3 working days.",
+    "quote": "Your request will be processed within 3 working days.",
+    "url": "https://support.zerodha.com/category/trading-and-markets/alerts-and-nudges/nudges/articles/disable-order-slicing-nudge"
+   },
+   {
+    "text": "Disabling the nudge does not affect the order slicing functionality.",
+    "quote": "Disabling the nudge will not affect the order slicing functionality.",
+    "url": "https://support.zerodha.com/category/trading-and-markets/alerts-and-nudges/nudges/articles/disable-order-slicing-nudge"
+   }
+  ],
+  "time_sensitive": true,
+  "query_type_override": "howto_procedure",
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s023",
+  "query": "how do I switch off futures and options on my account?",
+  "statements": [
+   {
+    "text": "The F&O segment can be deactivated by filling the account modification form.",
+    "quote": "You can deactivate your F&O segment by submitting an account modification form",
+    "url": "https://support.zerodha.com/category/your-zerodha-account/account-modification-and-segment-addition/account-modification/articles/how-do-i-deactivate-f-o-on-my-account"
+   },
+   {
+    "text": "For individual accounts, the account modification form is e-signed and submitted by creating a ticket.",
+    "quote": "Submit the form by  creating a ticket.",
+    "url": "https://support.zerodha.com/category/your-zerodha-account/account-modification-and-segment-addition/account-modification/articles/how-do-i-deactivate-f-o-on-my-account"
+   },
+   {
+    "text": "The F&O segment is deactivated within 2 working days.",
+    "quote": "Your F&O segment will be deactivated within 2 working days.",
+    "url": "https://support.zerodha.com/category/your-zerodha-account/account-modification-and-segment-addition/account-modification/articles/how-do-i-deactivate-f-o-on-my-account"
+   }
+  ],
+  "time_sensitive": true,
+  "query_type_override": "howto_procedure",
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s024",
+  "query": "What can I trade after moving from Orbis to a Zerodha Non-PIS account?",
+  "statements": [
+   {
+    "text": "A Non-PIS account allows trading equity delivery, intraday, and BTST.",
+    "quote": "Trade equity delivery, intraday, and BTST",
+    "url": "https://support.zerodha.com/category/account-opening/nri-account-opening/pis-non-pis/articles/migrate-from-orbis-to-zerodha-s-non-pis"
+   },
+   {
+    "text": "A Non-PIS account allows trading Futures & Options (F&O) directly.",
+    "quote": "Trade Futures & Options (F&O)  directly",
+    "url": "https://support.zerodha.com/category/account-opening/nri-account-opening/pis-non-pis/articles/migrate-from-orbis-to-zerodha-s-non-pis"
+   },
+   {
+    "text": "A Non-PIS account allows pledging securities for margin and investing in mutual funds.",
+    "quote": "Pledge securities  for margin",
+    "url": "https://support.zerodha.com/category/account-opening/nri-account-opening/pis-non-pis/articles/migrate-from-orbis-to-zerodha-s-non-pis"
+   },
+   {
+    "text": "NRO Non-PIS accounts pay reduced brokerage of 0.5% or ₹50 per executed order, whichever is lower.",
+    "quote": "NRO Non-PIS accounts will pay reduced brokerage of 0.5% or ₹50 per executed order (whichever is lower)",
+    "url": "https://support.zerodha.com/category/account-opening/nri-account-opening/pis-non-pis/articles/migrate-from-orbis-to-zerodha-s-non-pis"
+   }
+  ],
+  "time_sensitive": true,
+  "query_type_override": null,
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s025",
+  "query": "Can an NRI use one PIS account with two different brokers?",
+  "statements": [
+   {
+    "text": "Only one broker can be mapped to each PIS account.",
+    "quote": "only one broker can be mapped to each PIS account.",
+    "url": "https://support.zerodha.com/category/account-opening/nri-account-opening/pis-non-pis/articles/pis-account-mapping-to-zerodha-account"
+   },
+   {
+    "text": "NRIs who want to trade with multiple brokers can use a PIS extension account with select banks that offer this facility.",
+    "quote": "you can use a PIS extension account with select banks that offer this facility.",
+    "url": "https://support.zerodha.com/category/account-opening/nri-account-opening/pis-non-pis/articles/pis-account-mapping-to-zerodha-account"
+   },
+   {
+    "text": "HDFC Bank, Axis Bank, IndusInd Bank and ICICI Bank offer PIS extension accounts.",
+    "quote": "Banks that offer PIS extension accounts:",
+    "url": "https://support.zerodha.com/category/account-opening/nri-account-opening/pis-non-pis/articles/pis-account-mapping-to-zerodha-account"
+   }
+  ],
+  "time_sensitive": false,
+  "query_type_override": null,
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s026",
+  "query": "I forgot my CDSL TPIN, how can I get it again from the Kite app?",
+  "statements": [
+   {
+    "text": "On the Kite app, the TPIN can be regenerated by tapping on Portfolio, then the authorise icon, then Forgot CDSL TPIN.",
+    "quote": "Tap on _Forgot CDSL TPIN?_",
+    "url": "https://support.zerodha.com/category/trading-and-markets/trading-faqs/general/articles/generate-cdsl-tpin"
+   },
+   {
+    "text": "The TPIN is sent to the registered email and phone number.",
+    "quote": "TPIN will be sent to the registered email and phone number.",
+    "url": "https://support.zerodha.com/category/trading-and-markets/trading-faqs/general/articles/generate-cdsl-tpin"
+   },
+   {
+    "text": "For NRI accounts, CDSL sends the TPIN only to the registered email address.",
+    "quote": "For NRI accounts, CDSL sends the TPIN only to your registered email address.",
+    "url": "https://support.zerodha.com/category/trading-and-markets/trading-faqs/general/articles/generate-cdsl-tpin"
+   }
+  ],
+  "time_sensitive": false,
+  "query_type_override": "howto_procedure",
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s027",
+  "query": "NRI address change charges and time",
+  "statements": [
+   {
+    "text": "An NRI address change costs ₹25 + 18% GST, debited from the Zerodha account.",
+    "quote": "₹25 + 18% GST, debited from your Zerodha account.",
+    "url": "https://support.zerodha.com/category/account-opening/nri-account-opening/process-nri/articles/address-change-nri-account"
+   },
+   {
+    "text": "Zerodha processes an NRI address change within 3 working days of receiving the documents.",
+    "quote": "Zerodha processes the request within 3 working days of receiving the documents",
+    "url": "https://support.zerodha.com/category/account-opening/nri-account-opening/process-nri/articles/address-change-nri-account"
+   }
+  ],
+  "time_sensitive": true,
+  "query_type_override": "numeric_policy",
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s028",
+  "query": "so what are those warning alerts that pop up on kite before I place an order?",
+  "statements": [
+   {
+    "text": "Nudges are real-time alerts shown on Kite that warn users of risks associated with a trade before execution.",
+    "quote": "Nudges are real-time alerts shown on Kite, our trading platform, that warn users of risks associated with a particular trade",
+    "url": "https://support.zerodha.com/category/trading-and-markets/kite-features/nudges/articles/what-is-nudge"
+   },
+   {
+    "text": "Nudge alerts show up on the order window.",
+    "quote": "Nudge alerts show up on the order window.",
+    "url": "https://support.zerodha.com/category/trading-and-markets/kite-features/nudges/articles/what-is-nudge"
+   },
+   {
+    "text": "A nudge is displayed when trading in Trade to Trade (T2T) stocks.",
+    "quote": "This nudge is displayed when trading in T2T stocks.",
+    "url": "https://support.zerodha.com/category/trading-and-markets/kite-features/nudges/articles/what-is-nudge"
+   },
+   {
+    "text": "A nudge is displayed for stocks undergoing corporate action such as bonus or stock split.",
+    "quote": "This nudge is displayed to inform the users that the sudden drop in the stock price is due to a corporate action",
+    "url": "https://support.zerodha.com/category/trading-and-markets/kite-features/nudges/articles/what-is-nudge"
+   }
+  ],
+  "time_sensitive": false,
+  "query_type_override": "definition_concept",
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s029",
+  "query": "How does brokerage differ between PIS and Non-PIS accounts for NRIs?",
+  "statements": [
+   {
+    "text": "For a PIS account, brokerage is 0.5% or ₹200 per executed order, whichever is lower.",
+    "quote": "Brokerage is 0.5% or ₹200 per executed order, whichever is lower.",
+    "url": "https://support.zerodha.com/category/account-opening/nri-account-opening/pis-non-pis/articles/difference-between-pis-and-non-pis"
+   },
+   {
+    "text": "For a Non-PIS account, brokerage is 0.5% or ₹50 per executed order, whichever is lower.",
+    "quote": "Brokerage is 0.5% or ₹50 per executed order, whichever is lower.",
+    "url": "https://support.zerodha.com/category/account-opening/nri-account-opening/pis-non-pis/articles/difference-between-pis-and-non-pis"
+   },
+   {
+    "text": "Banks charge up to ₹300 per contract note for PIS accounts, while Non-PIS accounts have no charges for contract notes.",
+    "quote": "Banks charge up to ₹300 per contract note (per day of trading).",
+    "url": "https://support.zerodha.com/category/account-opening/nri-account-opening/pis-non-pis/articles/difference-between-pis-and-non-pis"
+   }
+  ],
+  "time_sensitive": true,
+  "query_type_override": "numeric_policy",
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s030",
+  "query": "I added money to my PIS account but it's not showing in Zerodha, why?",
+  "statements": [
+   {
+    "text": "PIS funds update one day after they are added to the PIS account, only during market hours.",
+    "quote": "Funds update one day after you add them to your PIS account, only during market hours.",
+    "url": "https://support.zerodha.com/category/account-opening/nri-account-opening/pis-non-pis/articles/nri-funds-not-seen-on-trading-account"
+   },
+   {
+    "text": "PIS funds may not appear if the PIS account is not mapped to Zerodha.",
+    "quote": "Your PIS account may not be mapped to Zerodha.",
+    "url": "https://support.zerodha.com/category/account-opening/nri-account-opening/pis-non-pis/articles/nri-funds-not-seen-on-trading-account"
+   },
+   {
+    "text": "Funds transferred on bank holidays are updated one working day after the next bank working day.",
+    "quote": "Funds transferred on bank holidays will be updated one working day after the next bank working day.",
+    "url": "https://support.zerodha.com/category/account-opening/nri-account-opening/pis-non-pis/articles/nri-funds-not-seen-on-trading-account"
+   }
+  ],
+  "time_sensitive": true,
+  "query_type_override": "troubleshooting",
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s031",
+  "query": "can you tell me how to raise a complaint with Zerodha support?",
+  "statements": [
+   {
+    "text": "Queries or complaints can be submitted by creating a ticket on Zerodha's support portal.",
+    "quote": "You can submit queries or raise complaints by creating a ticket on Zerodha's support portal.",
+    "url": "https://support.zerodha.com/category/your-zerodha-account/your-profile/ticket-creation/articles/how-do-i-create-a-ticket-at-zerodha"
+   },
+   {
+    "text": "To create a ticket, the user scrolls to the bottom of the relevant support article and taps on Create ticket.",
+    "quote": "Scroll to the bottom of the page and tap on _Create ticket._",
+    "url": "https://support.zerodha.com/category/your-zerodha-account/your-profile/ticket-creation/articles/how-do-i-create-a-ticket-at-zerodha"
+   },
+   {
+    "text": "Zerodha replies to a ticket within 2 working days.",
+    "quote": "Zerodha will reply to your ticket within 2 working days.",
+    "url": "https://support.zerodha.com/category/your-zerodha-account/your-profile/ticket-creation/articles/how-do-i-create-a-ticket-at-zerodha"
+   }
+  ],
+  "time_sensitive": true,
+  "query_type_override": "howto_procedure",
+  "style_override": null,
+  "gen_note": null
+ }
+]

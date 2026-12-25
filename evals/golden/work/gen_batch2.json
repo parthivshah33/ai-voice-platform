@@ -1,0 +1,502 @@
+[
+ {
+  "source_id": "s032",
+  "query": "can I sell a T2T stock on the same day I bought it?",
+  "statements": [
+   {
+    "text": "Intraday trading is not allowed in Trade to Trade (T2T) stocks.",
+    "quote": "You cannot trade these stocks intraday, as all buy and sell transactions require compulsory delivery.",
+    "url": "https://support.zerodha.com/category/trading-and-markets/corporate-actions/general/articles/what-are-trade-to-trade-stocks"
+   },
+   {
+    "text": "A T2T stock bought today can only be sold on the next trading day (T+1 day).",
+    "quote": "You can only sell your T2T stocks on the next trading day (T+1 day).",
+    "url": "https://support.zerodha.com/category/trading-and-markets/corporate-actions/general/articles/what-are-trade-to-trade-stocks"
+   }
+  ],
+  "time_sensitive": false,
+  "query_type_override": null,
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s033",
+  "query": "What is a smallcase?",
+  "statements": [
+   {
+    "text": "A smallcase is a basket of stocks that reflects an idea.",
+    "quote": "A smallcase is a basket of stocks that reflects an idea",
+    "url": "https://smallcase.zerodha.com/"
+   }
+  ],
+  "time_sensitive": false,
+  "query_type_override": "definition_concept",
+  "style_override": null,
+  "gen_note": "assigned passage was testimonials; used the definition on the same page"
+ },
+ {
+  "source_id": "s034",
+  "query": "Which documents are needed to move from an NRO PIS account to an NRO Non-PIS account?",
+  "statements": [
+   {
+    "text": "Converting an NRO PIS account to an NRO Non-PIS account requires creating a ticket with Zerodha.",
+    "quote": "You need to  create a ticket  with Zerodha and submit the following documents",
+    "url": "https://support.zerodha.com/category/account-opening/nri-account-opening/pis-non-pis/articles/convert-nro-pis-account-to-nro-non-pis-account"
+   },
+   {
+    "text": "The conversion requires an account modification form.",
+    "quote": "Download and fill the account modification form",
+    "url": "https://support.zerodha.com/category/account-opening/nri-account-opening/pis-non-pis/articles/convert-nro-pis-account-to-nro-non-pis-account"
+   },
+   {
+    "text": "The conversion requires a tariff sheet signed in the Client Signature box.",
+    "quote": "Sign in the _Client Signature box_",
+    "url": "https://support.zerodha.com/category/account-opening/nri-account-opening/pis-non-pis/articles/convert-nro-pis-account-to-nro-non-pis-account"
+   },
+   {
+    "text": "Zerodha updates the new account details within 3 working days.",
+    "quote": "Zerodha will update your new account details within 3 working days.",
+    "url": "https://support.zerodha.com/category/account-opening/nri-account-opening/pis-non-pis/articles/convert-nro-pis-account-to-nro-non-pis-account"
+   }
+  ],
+  "time_sensitive": true,
+  "query_type_override": null,
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s035",
+  "query": "What is the yearly demat maintenance charge for an individual account and for an NRI account?",
+  "statements": [
+   {
+    "text": "For individual, HUF, and partnership firm accounts, the annual AMC is ₹300 + 18% GST.",
+    "quote": "Individual, HUF, and partnership firms   |  ₹300 + 18% GST",
+    "url": "https://support.zerodha.com/category/account-opening/charges-at-zerodha/articles/what-is-the-annual-maintenance-charge"
+   },
+   {
+    "text": "For NRI accounts, the annual AMC is ₹500 + 18% GST.",
+    "quote": "NRI   |  ₹500 + 18% GST",
+    "url": "https://support.zerodha.com/category/account-opening/charges-at-zerodha/articles/what-is-the-annual-maintenance-charge"
+   },
+   {
+    "text": "There is no AMC for minor accounts at Zerodha.",
+    "quote": "There is no AMC for  minor accounts at Zerodha.",
+    "url": "https://support.zerodha.com/category/account-opening/charges-at-zerodha/articles/what-is-the-annual-maintenance-charge"
+   }
+  ],
+  "time_sensitive": true,
+  "query_type_override": "numeric_policy",
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s036",
+  "query": "what's the difference between coin and console?",
+  "statements": [
+   {
+    "text": "Console is the central dashboard for a Zerodha account.",
+    "quote": "The central dashboard for your Zerodha account.",
+    "url": "https://zerodha.com/products"
+   },
+   {
+    "text": "Coin lets users buy direct mutual funds online, commission-free.",
+    "quote": "Buy direct mutual funds online, commission-free, delivered directly to your Demat account.",
+    "url": "https://zerodha.com/products"
+   }
+  ],
+  "time_sensitive": false,
+  "query_type_override": null,
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s037",
+  "query": "how much of a single Indian company can one NRI own under PIS?",
+  "statements": [
+   {
+    "text": "An individual NRI cannot invest more than 5% in any single Indian company.",
+    "quote": "You cannot invest more than 5% in any single Indian company.",
+    "url": "https://support.zerodha.com/category/account-opening/nri-account-opening/pis-non-pis/articles/what-is-a-pis-letter-and-how-do-i-get-this-pis-letter"
+   },
+   {
+    "text": "All NRIs combined cannot exceed certain investment percentages (10%, 24%, 30%, 40%, or 49%) in any company.",
+    "quote": "All NRIs combined cannot exceed certain investment percentages (10%, 24%, 30%, 40%, or 49%) in any company",
+    "url": "https://support.zerodha.com/category/account-opening/nri-account-opening/pis-non-pis/articles/what-is-a-pis-letter-and-how-do-i-get-this-pis-letter"
+   }
+  ],
+  "time_sensitive": true,
+  "query_type_override": "numeric_policy",
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s038",
+  "query": "can I buy shares of a company that is going through insolvency proceedings?",
+  "statements": [
+   {
+    "text": "As per Zerodha's policy, fresh buying is blocked in stocks under IRP stage 1 and above.",
+    "quote": "fresh buying is blocked in stocks under IRP stage 1 and above",
+    "url": "https://support.zerodha.com/category/trading-and-markets/corporate-actions/general/articles/irp-stage-insolvency-resolution-process-ibc"
+   },
+   {
+    "text": "IRP, or Corporate Insolvency Resolution Process, is a procedure established under the Insolvency and Bankruptcy Code, 2016.",
+    "quote": "IRP, or Corporate Insolvency Resolution Process, is a procedure established under the Insolvency and Bankruptcy Code, 2016.",
+    "url": "https://support.zerodha.com/category/trading-and-markets/corporate-actions/general/articles/irp-stage-insolvency-resolution-process-ibc"
+   }
+  ],
+  "time_sensitive": false,
+  "query_type_override": null,
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s039",
+  "query": "can I buy direct mutual funds through Zerodha, and how much commission do I save?",
+  "statements": [
+   {
+    "text": "Zerodha lets investors invest in over 2000 direct mutual funds directly without a distributor.",
+    "quote": "Invest in over 2000 direct mutual funds directly without a distributor.",
+    "url": "https://zerodha.com/investments"
+   },
+   {
+    "text": "Investing in direct mutual funds saves up to 1.5% in commissions every year.",
+    "quote": "Save up to 1.5% in commissions every year.",
+    "url": "https://zerodha.com/investments"
+   }
+  ],
+  "time_sensitive": false,
+  "query_type_override": null,
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s040",
+  "query": "how much does the kite connect API cost per month?",
+  "statements": [
+   {
+    "text": "The Kite Connect Personal plan is free.",
+    "quote": "Personal (Free)",
+    "url": "https://zerodha.com/products/api"
+   },
+   {
+    "text": "The Kite Connect plan with realtime WebSocket streaming and historical candle data costs ₹500 per month.",
+    "quote": "historical candle data for ₹ 500 / month",
+    "url": "https://zerodha.com/products/api"
+   }
+  ],
+  "time_sensitive": true,
+  "query_type_override": "numeric_policy",
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s041",
+  "query": "what's the account opening fee for a foreign national, and how long does processing take?",
+  "statements": [
+   {
+    "text": "The account opening charge for a foreign national is ₹500 for equity trading and demat accounts.",
+    "quote": "The account opening charge is ₹500 for equity trading and demat accounts.",
+    "url": "https://support.zerodha.com/category/account-opening/nri-account-opening/process-nri/articles/what-is-the-procedure-for-a-foreign-national-to-open-an-account-at-zerodha"
+   },
+   {
+    "text": "The processing time for a foreign national account is up to 72 working hours.",
+    "quote": "Up to 72 working hours",
+    "url": "https://support.zerodha.com/category/account-opening/nri-account-opening/process-nri/articles/what-is-the-procedure-for-a-foreign-national-to-open-an-account-at-zerodha"
+   },
+   {
+    "text": "Foreign nationals living in blacklisted countries cannot open an account with Zerodha.",
+    "quote": "Foreign nationals living in blacklisted countries, as per the list, cannot open an account with Zerodha.",
+    "url": "https://support.zerodha.com/category/account-opening/nri-account-opening/process-nri/articles/what-is-the-procedure-for-a-foreign-national-to-open-an-account-at-zerodha"
+   }
+  ],
+  "time_sensitive": true,
+  "query_type_override": "numeric_policy",
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s042",
+  "query": "can I apply for an IPO through kite using UPI?",
+  "statements": [
+   {
+    "text": "IPOs can be applied for online using a BHIM UPI app.",
+    "quote": "invest in companies listing on the Indian exchanges with an IPO (Initial Public Offering) with your BHIM UPI app.",
+    "url": "https://zerodha.com/products/kite"
+   }
+  ],
+  "time_sensitive": false,
+  "query_type_override": null,
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s043",
+  "query": "why do I need to submit the HDFC E-Net form, and how long does HDFC take to approve it?",
+  "statements": [
+   {
+    "text": "The HDFC E-Net form (CBX) is submitted to view the PIS account balance and update the available funds in Kite.",
+    "quote": "You need to submit the HDFC E-Net form (CBX) to view your  PIS account  balance and update the available funds in Kite.",
+    "url": "https://support.zerodha.com/category/account-opening/nri-account-opening/pis-non-pis/articles/hdfc-enet-form-cbx"
+   },
+   {
+    "text": "HDFC Bank approves the CBX form within 3-5 working days after receiving it.",
+    "quote": "HDFC Bank will approve your CBX form within 3-5 working days after receiving it.",
+    "url": "https://support.zerodha.com/category/account-opening/nri-account-opening/pis-non-pis/articles/hdfc-enet-form-cbx"
+   },
+   {
+    "text": "HDFC Bank rejects the form if the name and signature do not match HDFC Bank's records.",
+    "quote": "HDFC Bank will reject your form if these details don't match.",
+    "url": "https://support.zerodha.com/category/account-opening/nri-account-opening/pis-non-pis/articles/hdfc-enet-form-cbx"
+   }
+  ],
+  "time_sensitive": true,
+  "query_type_override": null,
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s044",
+  "query": "rupeeflo document attestation countries",
+  "statements": [
+   {
+    "text": "Zerodha has partnered with Rupeeflo to assist NRIs with attesting or notarising documents.",
+    "quote": "Zerodha has partnered with to assist NRIs with attesting or notarising documents.",
+    "url": "https://support.zerodha.com/category/account-opening/nri-account-opening/process-nri/articles/nri-proof-attestation-rupeeflo"
+   },
+   {
+    "text": "The Rupeeflo service is available to NRIs in the USA, United Kingdom, Singapore, UAE, Saudi Arabia and all European countries.",
+    "quote": "All European countries",
+    "url": "https://support.zerodha.com/category/account-opening/nri-account-opening/process-nri/articles/nri-proof-attestation-rupeeflo"
+   }
+  ],
+  "time_sensitive": false,
+  "query_type_override": null,
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s045",
+  "query": "I'm moving abroad, can I change my resident account to an NRI one, and how long does that take?",
+  "statements": [
+   {
+    "text": "A resident demat account can be converted to an NRI demat account by couriering the required forms and documents and a ₹500 account opening fee to Zerodha.",
+    "quote": "and a ₹500 account opening fee (by cheque) to Zerodha.",
+    "url": "https://support.zerodha.com/category/account-opening/nri-account-opening/process-nri/articles/convert-resident-account-to-nri-account"
+   },
+   {
+    "text": "A resident account can only be converted to a Non-Resident Ordinary (NRO) account, not a Non-Resident External (NRE) account.",
+    "quote": "You can only convert to a Non-Resident Ordinary (NRO) account, not a Non-Resident External (NRE) account.",
+    "url": "https://support.zerodha.com/category/account-opening/nri-account-opening/process-nri/articles/convert-resident-account-to-nri-account"
+   },
+   {
+    "text": "The conversion takes up to 7 working days, during which Kite cannot be accessed.",
+    "quote": "The conversion takes up to 7 working days, during which you cannot access Kite",
+    "url": "https://support.zerodha.com/category/account-opening/nri-account-opening/process-nri/articles/convert-resident-account-to-nri-account"
+   }
+  ],
+  "time_sensitive": true,
+  "query_type_override": null,
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s046",
+  "query": "Which documents do I need to open a Zerodha account online?",
+  "statements": [
+   {
+    "text": "Opening a Zerodha account online requires the PAN number.",
+    "quote": "PAN number",
+    "url": "https://zerodha.com/open-account"
+   },
+   {
+    "text": "Opening a Zerodha account online requires an Aadhaar card linked with a phone number for OTP verification.",
+    "quote": "Aadhaar Card (Linked with a phone number for OTP verification)",
+    "url": "https://zerodha.com/open-account"
+   },
+   {
+    "text": "Opening a Zerodha account online requires a cancelled cheque or bank account statement to link the bank account.",
+    "quote": "Cancelled cheque or bank account statement (To link your bank account)",
+    "url": "https://zerodha.com/open-account"
+   },
+   {
+    "text": "Income proof is required only to trade in Futures & Options.",
+    "quote": "Income proof (Required only if you wish to trade in Futures & options)",
+    "url": "https://zerodha.com/open-account"
+   }
+  ],
+  "time_sensitive": false,
+  "query_type_override": null,
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s047",
+  "query": "How is a minor's investment income taxed, and can Console give me tax-ready reports for it?",
+  "statements": [
+   {
+    "text": "Income earned by a minor from investments, such as capital gains and dividends, is generally clubbed with the income of the higher-earning parent.",
+    "quote": "is generally clubbed with the income of the higher-earning parent.",
+    "url": "https://zerodha.com/open-account/minor"
+   },
+   {
+    "text": "Console provides tax-ready reports covering capital gains and the grandfathering clause for a full financial year.",
+    "quote": "Tax-ready reports covering everything from capital gains to “grandfathering clause” for a full financial year",
+    "url": "https://zerodha.com/products/console"
+   },
+   {
+    "text": "Console shows per-trade charge breakdowns showing brokerage and STT.",
+    "quote": "with per-trade charge breakdowns showing brokerage, STT etc.",
+    "url": "https://zerodha.com/products/console"
+   }
+  ],
+  "time_sensitive": false,
+  "query_type_override": null,
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s048",
+  "query": "For NRI accounts, when is an immigration proof needed, and which income proofs are accepted? Also, how long does closing a non-individual account take?",
+  "statements": [
+   {
+    "text": "If an NRI submits documents physically in India or gets them notarised while visiting India, Zerodha requires proof of current physical presence in the country.",
+    "quote": "Zerodha requires proof of your current physical presence in the country.",
+    "url": "https://support.zerodha.com/category/account-opening/nri-account-opening/process-nri/articles/immigration-document-for-nri"
+   },
+   {
+    "text": "Physical presence in India can be verified with a copy of the passport page displaying the latest immigration arrival stamp.",
+    "quote": "submitting a copy of your passport page displaying your latest immigration arrival stamp.",
+    "url": "https://support.zerodha.com/category/account-opening/nri-account-opening/process-nri/articles/immigration-document-for-nri"
+   },
+   {
+    "text": "NRIs must submit income proof when opening an account because NRIs are classified as Clients of Special Category (CSC).",
+    "quote": "Because NRIs are classified as Clients of Special Category (CSC), you must submit income proof when opening an account.",
+    "url": "https://support.zerodha.com/category/account-opening/nri-account-opening/process-nri/articles/documents-required-for-nri"
+   },
+   {
+    "text": "Once Zerodha receives the documents, closure of a non-individual account is completed within 48 working hours.",
+    "quote": "the closure process will be completed within 48 working hours.",
+    "url": "https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/company/articles/process-to-close-a-non-individual-zerodha-account"
+   }
+  ],
+  "time_sensitive": true,
+  "query_type_override": null,
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s049",
+  "query": "when the KYC is already registered, what balance sheet and annexure do a trust and a company each have to submit?",
+  "statements": [
+   {
+    "text": "A trust with registered KYC must submit the latest two financial years' balance sheet copy with the seal and signature of the authorised signatory or trustee.",
+    "quote": "The latest two financial years' balance sheet copy with the seal and signature of the authorised signatory or trustee.",
+    "url": "https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/company/articles/trust-account"
+   },
+   {
+    "text": "A trust with registered KYC must submit Annexure 4 on the trust letterhead.",
+    "quote": "Annexure 4 on the trust letterhead",
+    "url": "https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/company/articles/trust-account"
+   },
+   {
+    "text": "A company with registered KYC must submit a board resolution on the company letterhead.",
+    "quote": "Board resolution on the company letterhead",
+    "url": "https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/company/articles/how-to-open-a-corporate-account-for-a-private-or-public-company"
+   },
+   {
+    "text": "A company with registered KYC must submit a declaration for Memorandum of Association (MOA) and Articles of Association (AOA).",
+    "quote": "Declaration for Memorandum of Association (MOA) and Articles of Association (AOA)",
+    "url": "https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/company/articles/how-to-open-a-corporate-account-for-a-private-or-public-company"
+   }
+  ],
+  "time_sensitive": false,
+  "query_type_override": null,
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s050",
+  "query": "why is my kite balance lower than my PIS balance, how do I add money to a non-PIS account, and can NRIs do intraday on NRE-PIS?",
+  "statements": [
+   {
+    "text": "Zerodha updates funds on Kite after reducing 0.5% of the PIS closing balance.",
+    "quote": "0.5% of your PIS closing balance",
+    "url": "https://support.zerodha.com/category/account-opening/nri-account-opening/pis-non-pis/articles/mismatch-between-the-pis-account-balance-and-what-is-updated-on-kite"
+   },
+   {
+    "text": "Zerodha reduces bank reporting charges of ₹118 (₹100 + 18% GST) from the PIS balance.",
+    "quote": "Bank reporting charges of ₹118 (₹100 + 18% GST)",
+    "url": "https://support.zerodha.com/category/account-opening/nri-account-opening/pis-non-pis/articles/mismatch-between-the-pis-account-balance-and-what-is-updated-on-kite"
+   },
+   {
+    "text": "For NRO Non-PIS accounts, fund transfer using IMPS/NEFT/RTGS is free at Zerodha.",
+    "quote": "Fund transfer using  IMPS/NEFT/RTGS  is free at Zerodha.",
+    "url": "https://support.zerodha.com/category/account-opening/nri-account-opening/trading/articles/what-is-the-trading-process-and-rules-for-nri-accounts"
+   },
+   {
+    "text": "Intraday equity trading is not allowed for NRE-PIS accounts.",
+    "quote": "Intraday Equity Trading   |  Allowed   |  Not allowed",
+    "url": "https://support.zerodha.com/category/account-opening/nri-account-opening/trading/articles/segments-in-which-nris-are-allowed-to-trade"
+   }
+  ],
+  "time_sensitive": true,
+  "query_type_override": null,
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s051",
+  "query": "Why would Zerodha ask me to redo KYC, and what happens if I don't? Also, can NRIs trade intraday?",
+  "statements": [
+   {
+    "text": "A Re-KYC request may be sent when there is no trading activity for 24 consecutive months.",
+    "quote": "No trading activity for 24 consecutive months.",
+    "url": "https://account.zerodha.com/account"
+   },
+   {
+    "text": "Failure to complete the Re-KYC process could lead to the deactivation of the Zerodha account.",
+    "quote": "Failure to complete the process could lead to the deactivation of the Zerodha account.",
+    "url": "https://account.zerodha.com/account"
+   },
+   {
+    "text": "Intraday equity trading is prohibited for NRIs under RBI and exchange regulations.",
+    "quote": "intraday equity trading is prohibited for NRIs under RBI and exchange regulations.",
+    "url": "https://support.zerodha.com/category/account-opening/nri-account-opening/process-nri/articles/can-nri-account-be-opened-online"
+   }
+  ],
+  "time_sensitive": false,
+  "query_type_override": null,
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s052",
+  "query": "BSE transaction charges January 2027 change, delivery brokerage",
+  "statements": [
+   {
+    "text": "From January 1, 2027, BSE transaction charges in the equity cash segment are reduced from ₹375 to ₹300 per crore of turnover.",
+    "quote": "Transaction charges in the equity cash segment have been reduced from ₹375 to ₹300 per crore of turnover",
+    "url": "https://zerodha.com/marketintel/bulletin/465704/revision-in-bse-transaction-charges-from-january-1-2027"
+   },
+   {
+    "text": "From January 1, 2027, BSE transaction charges for Sensex and Bankex options are increased from ₹3,250 to ₹3,550 per crore of premium turnover.",
+    "quote": "charges for Sensex and Bankex options have been increased from ₹3,250 to ₹3,550 per crore of premium turnover.",
+    "url": "https://zerodha.com/marketintel/bulletin/465704/revision-in-bse-transaction-charges-from-january-1-2027"
+   },
+   {
+    "text": "Transaction charges for index futures and stock F&O contracts remain unchanged.",
+    "quote": "Transaction charges for index futures and stock F&O contracts remain unchanged.",
+    "url": "https://zerodha.com/marketintel/bulletin/465704/revision-in-bse-transaction-charges-from-january-1-2027"
+   },
+   {
+    "text": "Zerodha charges zero brokerage on delivery equity.",
+    "quote": "Delivery equity",
+    "url": "https://zerodha.com/brokerage-calculator"
+   }
+  ],
+  "time_sensitive": true,
+  "query_type_override": null,
+  "style_override": null,
+  "gen_note": "delivery brokerage quote is weak (calculator label); critic should check"
+ }
+]

@@ -1,0 +1,15 @@
+# Reference: notebooks/crawler.ipynb
+# Tenant overrides for Zerodha. Collection suffix follows the active embedding model slug.
+
+tenant_id: zerodha
+site_url: https://zerodha.com/
+seed_urls:
+  - https://zerodha.com/
+  - https://support.zerodha.com/
+  - https://zerodha.com/varsity/
+collection_suffix: baai_bge_base_en_v1_5
+allow_hosts:
+  - zerodha.com
+  - www.zerodha.com
+  - support.zerodha.com
+  - account.zerodha.com

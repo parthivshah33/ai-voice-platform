@@ -1,0 +1,146 @@
+===== URL https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/huf/articles/huf-faqs
+TITLE: FAQs on Hindu Undivided Family (HUF) demat account
+SECTION support cluster 9
+[p0274] # Hindu Undivided Family (HUF) FAQs
+Need help? 
+
+##  1. What is a Hindu Undivided Family (HUF)? 
+A Hindu Undivided Family (HUF) is a family unit recognised as a separate legal entity for tax and investment purposes. 
+
+##  2. Who is called the Karta in a HUF? 
+The head of a HUF is called the Karta. It is the senior-most co-parcener of the family.
+
+[p0275] ##  3. Who can be a co-parcener in a HUF? 
+A co-parcener is a person who has a legal right to ancestral property by birth and is a member of a Hindu Undivided Family (HUF). All children of a co-parcener (male or female) automatically gain co-parcenary rights. However: 
+  * A married woman who joins the HUF does not gain co-parcenary rights but becomes a member of the family 
+  * The Karta's wife cannot become a co-parcener
+
+[p0276] ##  4. How many co-parceners are required to open a HUF trading and demat account? 
+You need at least one co-parcener to open a HUF trading and demat account. 
+
+##  5. Can the Karta act as a co-parcener in a HUF? 
+Yes, a Karta can act as a co-parcener in the HUF.
+
+[p0277] ##  6. Who can become a co-parcener in a HUF? 
+The Karta's children can become co-parceners of the HUF. The age of the children does not matter to become co-parceners. 
+
+##  7. Can the Karta's wife become a co-parcener in the husband's HUF? 
+No, the Karta's wife cannot become a co-parcener in the HUF. However, she can be considered a member of the HUF.
+
+[p0278] ##  8. Can a husband and wife open a HUF trading and demat account with Zerodha? 
+Yes, a husband and wife can open a HUF trading and demat account with Zerodha even without any co-parceners. 
+
+##  9. Can a husband, wife and child open a HUF trading and demat account? 
+Yes, the husband will be the Karta and act as 1 co-parcener, and the child will be the 2nd co-parcener. The wife will be a member of the HUF.
+
+[p0279] ##  10. Can a female become the Karta of a HUF? 
+Yes, the eldest daughter can become the Karta of her father's HUF after the demise of the father. 
+
+##  11. Who can act as a Karta in the event of the decease of the present Karta? 
+The eldest child can act as a Karta in the event of the decease of a present Karta. The wife of the deceased Karta can only be a member of the HUF.
+
+[p0280] ##  12. Can a younger child act as a Karta in a HUF? 
+In the event of the current Karta's demise, if the eldest son or daughter declines to act as the Karta, the younger son or daughter may assume the role by submitting a signed and notarised legal agreement or declaration.
+
+[p0281] ##  13. Can the Karta's siblings become co-parceners to open a HUF trading and demat account? 
+No, the Karta's siblings cannot become co-parceners to open a HUF trading and demat account. 
+
+##  14. Can two siblings come together to form HUF? 
+No, a HUF cannot be formed among siblings. However, it can be formed with their father as the Karta. Upon the father's demise, one of the siblings can become the new Karta and continue the HUF.
+
+[p0282] ##  15. Can a minor son or daughter become the Karta? 
+Yes, a minor son or daughter can become the Karta if the current Karta dies. The mother will continue to remain a member of the HUF and will act as the guardian, having signing authority.
+
+[p0283] ##  16. Can the HUF account continue to exist if the Karta passes away and has only one child along with the mother? 
+Yes, the HUF account can continue to exist even if the Karta passes away, as long as there is a mother and one child, since a minimum of one member and one co-parcener are required in an HUF.
+
+[p0284] ##  17. What documents are required if the wife (coparcener/member) of the HUF has passed away or if there is a divorce? 
+You must submit a death certificate in case of death, or a divorce certificate in case of divorce.
+
+===== URL https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/company/articles/what-is-the-brokerage-and-charges-for-trading-with-a-corporate-account-at-zerodha
+TITLE: What are the account opening, brokerage and other transactional charges applicable to a corporate account at Zerodha?
+SECTION support cluster 0
+[p0245] # What are the account opening, brokerage and other transactional charges applicable to a corporate account at Zerodha?
+The charges applicable for a corporate account are as follows:   
+|  **Type of charge**  |  **Amount**  |  
+| --- | --- |  
+|  Account opening charges   | 
+  * ₹500 
+
+ |  
+|  Account Maintenance Charge (AMC)   | 
+  * ₹250 + 18% GST every three months starting from the account opening date. 
+
+ |  
+|  Brokerage   | 
+  * Equity delivery: ₹20 per executed order or 0.1% of turnover, whichever is lower. 
+  * Equity intraday: ₹20 per executed order or 0.03% of turnover, whichever is lower. 
+  * Futures: ₹20 per executed order or 0.03% of turnover, whichever is lower. 
+  * Options: ₹20 per executed order.   
+
+
+ |  
+|  Depository Participant (DP) charge   | 
+  * ₹13 (₹9.50 Zerodha charges + ₹3.50 CDSL charges) + 18% GST. 
+
+ |  
+|  Account with a debit balance   | 
+  * If the Zerodha account has a negative balance, or if the collateral margin cash shortfall exceeds ₹5 lakhs, [ a brokerage of ₹40 per executed order will be charged instead of ₹20 ](https://support.zerodha.com/category/trading-and-markets/trading-faqs/f-otrading/articles/40rs-brokerage) when placing an F&O order. Regulations require at least 50% of F&O margin to be in cash or cash equivalents, with the remaining 50% from pledged securities. 
+
+ |  
+|  [ Call and trade services ](https://support.zerodha.com/category/account-opening/resident-individual/ri-charges/articles/auto-square-off)  | 
+  * ₹50 per order placed by the dealer at Zerodha. 
+
+ |  
+Except for the equity delivery charge, the brokerage for a corporate account is the same as an individual account. However, account opening charges are higher due to higher compliance costs. To learn the various charges, see [ List of all fees, charges, and taxes on trading and investing – Zerodha. ](https://zerodha.com/charges/#tab-equities)
+
+===== URL https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/huf/articles/huf-account-opening
+TITLE: How to open a HUF account at Zerodha online?
+SECTION support cluster 9
+[p0257] # How to open an HUF account at Zerodha online?
+Need help? 
+You can open a Hindu Undivided Family (HUF) account at Zerodha entirely online, and it is completely free. Your account will be opened within 2 working days. For other applicable charges, refer to the [ HUF charges guide. ](https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/huf/articles/what-is-the-brokerage-and-charges-to-open-huf-accounts-at-zerodha)
+If the Karta's Aadhaar isn't linked to their mobile number, or if the Karta is an NRI, the [ HUF account can be opened offline ](https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/huf/articles/huf-account-opening-offline) by submitting the required documents to Zerodha and completing IPV. To learn more, refer to [ Hindu Undivided Family (HUF) FAQs. ](https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/huf/articles/huf-faqs)
+
+[p0258] ##  Online process 
+  1. Visit [ signup.zerodha.com/huf ](https://signup.zerodha.com/huf) and enter the OTP sent to your email and mobile number. You will receive the mobile OTP on WhatsApp. The contact details used can be new details or the same as the Karta's or any coparcener's existing Zerodha account.   
+
+  2. Enter the HUF name as per the HUF PAN, the HUF PAN, and the date of incorporation. If the date of incorporation is listed as ancestral, tick the [ ancestral PAN ](https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/huf/articles/ancestral-pan) option and continue.   
+
+  3. Enter the HUF profile details: Karta's father's name, mother's name, place of incorporation, annual income, trading experience, occupation, preference for running account settlement, and [ Politically Exposed Person (PEP) ](https://support.zerodha.com/category/account-opening/resident-individual/ri-online/articles/who-is-pep) status.   
+
+  4. Enter the HUF bank account number and IFSC code, then select the MICR code. Upload the bank statement or passbook as bank proof. The bank proof must mention "HUF" in the account name. As this document also serves as address proof, it must show recent transactions and be dated within the last 2 months. 
+  5. Enter the HUF address exactly as it appears on the uploaded bank statement. 
+  6. Enter the Karta and coparcener details, including the coparcener's passport-size photo and their wet signatures. Complete the DigiLocker and Aadhaar verification using the Karta's details. The Karta must also complete the [ In-Person Verification (IPV). ](https://support.zerodha.com/category/account-opening/resident-individual/ri-online/articles/what-is-in-person-verification-and-why-is-it-needed)
+  7. Upload the required documents: Karta's PAN, Karta's signature with the HUF seal affixed, and HUF PAN. 
+  8. Complete the e-sign process using Karta's Aadhaar. 
+
+
+Your account will open with the equity segment enabled by default within 2 working days. The option to enable derivative segments online will be available soon.
+
+[p0259] ##  Things to keep in mind 
+  * As per Central Depository Services Limited (CDSL) guidelines, the nomination facility is available only for individual demat accounts. Non-individual account holders cannot add a nominee. 
+  * If you are opening the HUF account after the previous Karta's death, provide a notarised death certificate copy with the HUF seal and signature. For the online process, you can merge this document with the HUF PAN and upload it together. 
+  * Guardians must sign on behalf of minor coparceners. 
+
+
+For assistance, call 080 4680 5727 or [ create a ticket. ](https://support.zerodha.com/contact-us?article=huf-account-opening&category=huf)
+Still need help?
+[Create a ticket](https://support.zerodha.com/contact-us?article=huf-account-opening&category=huf)
+
+===== URL https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/partnership/articles/trading-and-demat-account-in-their-partnership-firm-or-private-trust-s-name
+TITLE: Can a partnership firm or private trust open a trading and demat account in its own name?
+SECTION support cluster 10
+[p0311] # Can a partnership firm or private trust open a trading and demat account in its own name?
+You cannot open both trading and demat accounts entirely in a partnership firm's or private trust's own name. 
+According to CDSL operating guidelines while you can open the trading account in the partnership firm's or private trust's name, the demat account is opened in the names of authorised individuals. For partnership firms, the demat account is opened in the names of a minimum of two authorised partners. For private trusts, the demat account is opened in the names of authorised trustees. 
+Additionally, both the trading and demat accounts are registered with the partnership firm's or trust's PAN rather than the individual partners' or trustees' PAN. 
+Still need help?
+[Create a ticket](https://support.zerodha.com/contact-us?article=trading-and-demat-account-in-their-partnership-firm-or-private-trust-s-name&category=partnership)
+
+===== URL https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/company/articles/can-an-overseas-corporate-body-i-e-ocbs-invest-shares-in-the-indian-market
+TITLE: What is an Overseas Corporate Body (OCB), and can it invest in the Indian markets?
+SECTION support cluster 6
+[p0203] # What is an Overseas Corporate Body (OCB), and can it invest in the Indian markets?
+An Overseas Corporate Body (OCB) is a company, partnership firm, society or any other corporate body owned directly or indirectly by a Non-Resident Indian. It also includes an overseas trust where not less than 60% beneficial interest is held by Non-Resident Indians directly or indirectly. Such ownership interest must be held by them and not in the capacity of a nominee. 
+OCBs cannot invest in the Indian markets as the

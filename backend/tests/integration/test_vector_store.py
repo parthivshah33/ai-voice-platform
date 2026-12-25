@@ -7,7 +7,7 @@ from pathlib import Path
 import numpy as np
 from qdrant_client import QdrantClient, models
 
-from qdrant_store import ensure_collection, tenant_count, tenant_filter
+from voicerag.infra.vector_store import ensure_collection, tenant_count, tenant_filter
 
 
 COLLECTION = "chunks__test_model"

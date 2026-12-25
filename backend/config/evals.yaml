@@ -1,0 +1,14 @@
+# Reference: Voice RAG Agent — Development Plan.md, decisions A13 and A16.
+# DeepEval judge is separate from the answer LLM in generation.yaml.
+
+judge:
+  provider: openrouter
+  model_id: z-ai/glm-5.3:free
+  api_base_url: https://openrouter.ai/api/v1
+
+split: dev
+metrics:
+  - quote_recall
+  - contextual_recall
+  - contextual_precision
+bootstrap_samples: 1000

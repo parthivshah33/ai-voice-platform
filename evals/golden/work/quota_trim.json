@@ -1,0 +1,290 @@
+[
+ {
+  "candidate_id": "c_s074",
+  "reason": "quota_trim"
+ },
+ {
+  "candidate_id": "c_s075",
+  "reason": "quota_trim"
+ },
+ {
+  "candidate_id": "c_s082",
+  "reason": "quota_trim"
+ },
+ {
+  "candidate_id": "c_s113",
+  "reason": "quota_trim"
+ },
+ {
+  "candidate_id": "c_s115",
+  "reason": "quota_trim"
+ },
+ {
+  "candidate_id": "c_s130",
+  "reason": "quota_trim"
+ },
+ {
+  "candidate_id": "c_s140",
+  "reason": "quota_trim"
+ },
+ {
+  "candidate_id": "c_s097",
+  "reason": "quota_trim"
+ },
+ {
+  "candidate_id": "c_s106",
+  "reason": "quota_trim"
+ },
+ {
+  "candidate_id": "c_s103_noisy",
+  "reason": "noisy_quota_trim"
+ },
+ {
+  "candidate_id": "c_s107_noisy",
+  "reason": "noisy_quota_trim"
+ },
+ {
+  "candidate_id": "c_s111_noisy",
+  "reason": "noisy_quota_trim"
+ },
+ {
+  "candidate_id": "c_s115_noisy",
+  "reason": "noisy_quota_trim"
+ },
+ {
+  "candidate_id": "c_s119_noisy",
+  "reason": "noisy_quota_trim"
+ },
+ {
+  "candidate_id": "c_s033_noisy",
+  "reason": "noisy_base_not_kept"
+ },
+ {
+  "candidate_id": "c_s036",
+  "reason": "quota_trim"
+ },
+ {
+  "candidate_id": "c_s081",
+  "reason": "quota_trim"
+ },
+ {
+  "candidate_id": "c_s033_noisy",
+  "reason": "noisy_quota_trim"
+ },
+ {
+  "candidate_id": "c_s125",
+  "reason": "quota_trim"
+ },
+ {
+  "candidate_id": "c_s129",
+  "reason": "quota_trim"
+ },
+ {
+  "candidate_id": "c_s132",
+  "reason": "quota_trim"
+ },
+ {
+  "candidate_id": "c_s131_noisy",
+  "reason": "noisy_quota_trim"
+ },
+ {
+  "candidate_id": "c_s013_noisy",
+  "reason": "noisy_base_not_kept"
+ },
+ {
+  "candidate_id": "c_s027",
+  "reason": "quota_trim"
+ },
+ {
+  "candidate_id": "c_s029",
+  "reason": "quota_trim"
+ },
+ {
+  "candidate_id": "c_s013_noisy",
+  "reason": "noisy_quota_trim"
+ },
+ {
+  "candidate_id": "c_s040_noisy",
+  "reason": "noisy_quota_trim"
+ },
+ {
+  "candidate_id": "c_s055_noisy",
+  "reason": "noisy_quota_trim"
+ },
+ {
+  "candidate_id": "c_s064_noisy",
+  "reason": "noisy_quota_trim"
+ },
+ {
+  "candidate_id": "c_s078_noisy",
+  "reason": "noisy_quota_trim"
+ },
+ {
+  "candidate_id": "c_s091_noisy",
+  "reason": "noisy_quota_trim"
+ },
+ {
+  "candidate_id": "c_s095_noisy",
+  "reason": "noisy_quota_trim"
+ },
+ {
+  "candidate_id": "c_s147_noisy",
+  "reason": "noisy_quota_trim"
+ },
+ {
+  "candidate_id": "c_s153",
+  "reason": "quota_trim"
+ },
+ {
+  "candidate_id": "c_s163",
+  "reason": "quota_trim"
+ },
+ {
+  "candidate_id": "c_s172",
+  "reason": "quota_trim"
+ },
+ {
+  "candidate_id": "c_s183",
+  "reason": "quota_trim"
+ },
+ {
+  "candidate_id": "c_s011",
+  "reason": "quota_trim"
+ },
+ {
+  "candidate_id": "c_s037",
+  "reason": "quota_trim"
+ },
+ {
+  "candidate_id": "c_s041",
+  "reason": "quota_trim"
+ },
+ {
+  "candidate_id": "c_s067",
+  "reason": "quota_trim"
+ },
+ {
+  "candidate_id": "c_s070",
+  "reason": "quota_trim"
+ },
+ {
+  "candidate_id": "c_s070_noisy",
+  "reason": "noisy_base_trimmed"
+ },
+ {
+  "candidate_id": "c_s072",
+  "reason": "quota_trim"
+ },
+ {
+  "candidate_id": "c_s073",
+  "reason": "quota_trim"
+ },
+ {
+  "candidate_id": "c_s083",
+  "reason": "quota_trim"
+ },
+ {
+  "candidate_id": "c_s084",
+  "reason": "quota_trim"
+ },
+ {
+  "candidate_id": "c_s084_noisy",
+  "reason": "noisy_base_trimmed"
+ },
+ {
+  "candidate_id": "c_s085",
+  "reason": "quota_trim"
+ },
+ {
+  "candidate_id": "c_s092",
+  "reason": "quota_trim"
+ },
+ {
+  "candidate_id": "c_s100",
+  "reason": "quota_trim"
+ },
+ {
+  "candidate_id": "c_s104",
+  "reason": "quota_trim"
+ },
+ {
+  "candidate_id": "c_s108",
+  "reason": "quota_trim"
+ },
+ {
+  "candidate_id": "c_s121",
+  "reason": "quota_trim"
+ },
+ {
+  "candidate_id": "c_s123",
+  "reason": "quota_trim"
+ },
+ {
+  "candidate_id": "c_s126",
+  "reason": "quota_trim"
+ },
+ {
+  "candidate_id": "c_s134",
+  "reason": "quota_trim"
+ },
+ {
+  "candidate_id": "c_s137",
+  "reason": "quota_trim"
+ },
+ {
+  "candidate_id": "c_s154",
+  "reason": "quota_trim"
+ },
+ {
+  "candidate_id": "c_s155",
+  "reason": "quota_trim"
+ },
+ {
+  "candidate_id": "c_s156",
+  "reason": "quota_trim"
+ },
+ {
+  "candidate_id": "c_s157",
+  "reason": "quota_trim"
+ },
+ {
+  "candidate_id": "c_s164",
+  "reason": "quota_trim"
+ },
+ {
+  "candidate_id": "c_s165",
+  "reason": "quota_trim"
+ },
+ {
+  "candidate_id": "c_s166",
+  "reason": "quota_trim"
+ },
+ {
+  "candidate_id": "c_s173",
+  "reason": "quota_trim"
+ },
+ {
+  "candidate_id": "c_s174",
+  "reason": "quota_trim"
+ },
+ {
+  "candidate_id": "c_s175",
+  "reason": "quota_trim"
+ },
+ {
+  "candidate_id": "c_s184",
+  "reason": "quota_trim"
+ },
+ {
+  "candidate_id": "c_s185",
+  "reason": "quota_trim"
+ },
+ {
+  "candidate_id": "c_s186",
+  "reason": "quota_trim"
+ },
+ {
+  "candidate_id": "c_s187",
+  "reason": "quota_trim"
+ }
+]

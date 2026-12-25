@@ -1,0 +1,26 @@
+# Reference: notebooks/crawler.ipynb and notebooks/zerodha_chunking.ipynb
+# Also read: backend/config/tenants/zerodha.yaml
+
+crawl:
+  max_depth: 3
+  max_pages_per_seed: 100
+  exclude_external_links: true
+  pruning_threshold: 0.45
+  pruning_threshold_type: dynamic
+  pruning_min_word_threshold: 15
+  excluded_tags: [nav, footer, header, aside, script, style, noscript]
+  tracking_params: [gclid, dclid, fbclid, msclkid, mc_cid, mc_eid]
+
+chunk:
+  markdown_fields: [raw_markdown, markdown, fit_markdown]
+  chunk_tokens: 400
+  chunk_overlap: 50
+  merge_below: 120
+  min_chunk_tokens: 30
+  tokenizer: cl100k_base
+  source_type: website
+
+upsert:
+  batch_size: 128
+  hnsw_m: 16
+  hnsw_ef_construct: 128

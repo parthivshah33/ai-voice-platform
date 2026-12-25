@@ -1,0 +1,324 @@
+##### s127 | troubleshooting | clean_written | active_trader
+== https://support.zerodha.com/category/console/segments/segment-addition/articles/segments-enabled | How to check the active segments in my Zerodha account? | page passages: p0089-p0089
+[p0089] # How to check the active segments in my Zerodha account?
+You can check the active segments in your Zerodha account by following these steps: 
+##  Kite app 
+  1. Tap on the _Client ID._
+  2. Tap on _Profile._
+##  Kite web 
+  1. Click on the _Client ID._
+  2. Click on your name.  _  
+_
+_   
+_
+If you click on any of the active segments, you will be redirected to Console, where you can disable them using the  Kill switch  feature.
+
+##### s128 | troubleshooting | spoken_conversational | long_term_investor_learner
+== https://support.zerodha.com/category/account-opening/nri-account-opening/pis-non-pis/articles/pis-account-mapping-to-zerodha-account | How can a PIS account be mapped with Zerodha? | page passages: p0323-p0331
+[p0323] # How can a PIS account be mapped with Zerodha?
+Need help? 
+The process to map your  Portfolio Investment Scheme (PIS)  account with Zerodha varies by bank. Each bank requires specific documents and follows different procedures for broker mapping. As per the NRIs are allowed to hold only one Portfolio Investment Scheme (PIS) permission with a single bank at any given time. 
+Additionally, only one broker can be mapped to each PIS account. This means if you already have a PIS account mapped to another broker, you cannot directly map the same account to Zerodha. However, if you want to trade with multiple brokers, you can use a PIS extension account with select banks that offer this facility.
+[p0324] ##  What is a PIS extension account? 
+A PIS extension account is a solution for NRIs who want to trade with multiple brokers. Banks create a second PIS account under your name using the same PIS permission. This extension account functions as a separate PIS account, allowing you to map it to a different broker while keeping your original PIS account with your existing broker. 
+Banks that offer PIS extension accounts: 
+  * HDFC Bank 
+  * Axis Bank 
+  * IndusInd Bank 
+  * ICICI Bank 
+Banks that do not offer PIS extension accounts: 
+  * IDFC Bank 
+  * Yes Bank 
+  * Kotak Mahindra Bank 
+With IDFC and Yes Bank, you can only trade with one broker at a time and must switch completely if you want to change brokers.
+
+##### s129 | troubleshooting | clean_written | non_technical_senior_user
+== https://support.zerodha.com/category/account-opening/nri-account-opening/process-nri/articles/what-are-nre-and-nro-accounts-and-is-it-mandatory-to-open-a-nri-account | NRE vs NRO bank account: differences explained | page passages: p0373-p0374
+[p0373] # What is the difference between an NRE and NRO bank account?
+Need help? 
+A Non-Resident Indian (NRI) cannot open a regular savings bank account in their name in India, and can only either open a  Non-Resident External Account (NRE) bank account or a Non-Resident Ordinary Account (NRO) bank account.  Continuing to use the savings account in the home country can attract hefty penalties as per the Foreign Exchange Management Act (FEMA) guidelines under RBI. 
+The differences between an NRE and NRO bank account are as follows:   
+|  **Basis**  |  **NRE bank account**  |  **NRO bank account**  |  
+| --- | --- | --- |  
+|  Uses   |  Park or transfer foreign earnings with complete repatriability back to the foreign country.   |  Manage the income earned in India.   |  
+|  Repatriability   |  Can repatriate both principal and interest.¹   |  Can repatriate the entire interest amount, but the principal amount can be repatriated only within the set limits.²   |  
+|  Joint account   |  Can be opened only if all the account holders are NRIs.   |  Can be opened by an NRI along with an Indian citizen or another NRI.   |  
+|  Deposits and withdrawals   |  Only foreign currency deposits are allowed. Withdrawals are allowed only in Indian currency.   |  Can deposit in foreign as well as Indian currency and withdraw in Indian currency, subject to applicable TDS.   |  
+|  Taxability   |  Interest earned is tax-free.   |  Interest earned is taxed at 30.9% (30% tax rate + education cess and surcharge if any).   |  
+|  Inter transfer   |  Funds cannot be transferred from an NRO account to an NRE account.   |  Funds can be transferred from an NRE account to an NRO account.   |  
+NRIs can invest in India through two routes:  PIS and Non-PIS.  For trading in Futures and Options (F&O), an NRO bank account should be linked to the trading and demat account. An NRE bank account can be used to open an NRE PIS account, and an NRO bank account can be used to open an NRO non-PIS account with Zerodha.
+
+##### s130 | troubleshooting | short_keyword | new_prospect
+== https://support.zerodha.com/category/account-opening/nri-account-opening/process-nri/articles/nri-notarised-documents | When are notarised documents required to open an NRI account? | page passages: p0364-p0366
+[p0364] # When are notarised documents required to open an NRI account?
+Need help? 
+You do not need to notarise your documents if your KYC status is Non-resident, or if your Aadhaar is linked to an active Indian mobile number. If your KYC is not registered as Non-resident and you do not have access to your Aadhaar, your documents must be attested or notarised and submitted  online while opening your NRI account    as per CVL-KRA requirements
+[p0365] ##  Check your KYC status 
+  1. Visit 
+  2. Click on KYC inquiry. 
+  3. Enter your PAN and captcha. 
+  4. Click _Submit_ to fetch your status. 
+Check the KRA and KYC Status column to identify the KYC Registration Agency (KRA) where your KYC is registered. If the KYC status shows validated/registered, your KYC is up to date.
+[p0366] ##  How to notarise your documents 
+###  Online 
+Zerodha has partnered with  Rupeeflo to assist NRIs with attesting or notarising documents  in select countries. 
+###  Offline 
+Visit any of the following authorities with your original PAN card, passport, and Indian and foreign address proof: 
+  * Authorised officials of overseas branches of scheduled commercial banks registered in India 
+  * Public notaries 
+  * Court magistrates 
+  * Judges 
+  * Scheduled commercial banks or multinational banks registered with India (view the list of banks at ) 
+  * Indian embassy or consulate general in your country of residence (visit eoi.gov.in) 
+  * Any Zerodha office, if you are physically present in India 
+The attesting authority should affix a _Verified with the original_ stamp and mention their name, designation, signature, and date on the documents.
+
+##### s131 | troubleshooting | clean_written | existing_client_issue
+== https://support.zerodha.com/category/account-opening/nri-account-opening/process-nri/articles/what-is-the-procedure-for-a-foreign-national-to-open-an-account-at-zerodha | What is the procedure for a foreign national to open a trading account at Zerodha? | page passages: p0383-p0385
+[p0385] ##  Submission process 
+The account opening charge is ₹500 for equity trading and demat accounts. 
+  1. Email soft copies to and for review. 
+  2. Make corrections if requested. 
+  3. Courier documents with ₹500 cheque payable to Zerodha Broking Limited to: 
+Zerodha Customer Support Centre   
+#192A, 4th Floor, Kalyani Vista   
+3rd Main Road, JP Nagar 4th Phase   
+Bengaluru 560076 
+**Processing time:** Up to 72 working hours 
+Foreign nationals living in blacklisted countries, as per the list, cannot open an account with Zerodha. Foreign nationals living in greylisted countries can open an account only after Zerodha's compliance team's approval.
+
+##### s132 | troubleshooting | clean_written | active_trader
+== https://support.zerodha.com/category/account-opening/nri-account-opening/pis-non-pis/articles/hdfc-enet-form-cbx | How to fill the E-Net form (CBX) to update your PIS account balance in Kite? | page passages: p0316-p0316
+[p0316] # How to fill the E-Net form (CBX) to update your PIS account balance in Kite?
+Need help? 
+You need to submit the HDFC E-Net form (CBX) to view your  PIS account  balance and update the available funds in Kite. This enables you to purchase shares on the following day. HDFC Bank issues this form, and Zerodha forwards it to HDFC to process and map your PIS account with Zerodha. 
+Ensure all your details match HDFC Bank's records exactly, including your name (as per your bank account) and signature (as per bank records). HDFC Bank will reject your form if these details don't match. 
+To fill and submit the HDFC E-net form, follow these steps: 
+  1. Fill in the date of application and place.   
+  2. Fill in your PIS account number, account holder name, and branch name.   
+  3. Fill in your name and signature exactly as they appear in HDFC Bank's records.   
+  4.  Create a ticket  with Zerodha and submit your completed form. Include:   
+• Your registered email with Zerodha   
+• Your user ID 
+Zerodha will verify your information and forward your completed form to HDFC Bank. HDFC Bank will approve your CBX form within 3-5 working days after receiving it. 
+Still need help?
+Create a ticket
+
+##### s133 | ambiguous_underspecified | spoken_conversational | long_term_investor_learner
+== https://zerodha.com/marketintel/bulletin/464477/surveillance-measure-on-scrips-december-2026 | Surveillance measure on scrips - December 2026 | page passages: p0201-p0201
+[p0201] Skip to main content
+#  Bulletin 
+  Subscribe 
+18 Dec 2026, 08:30 AM
+# Surveillance measure on scrips - December 2026
+In order to enhance market integrity and safeguard the interest of investors, SEBI and exchanges, have introduced various surveillance measures, such as reduction in price bands, periodic call auctions, and moving securities to the Trade to Trade (T2T) segment from time to time.
+Enhanced Surveillance Measure (ESM) Stage II: Scrips will be under Trade to Trade category with a price band of 2%, and the trading will be permitted on all trading days under Periodic Call Auction. .
+Graded Surveillance Measure (GSM) Stage III: Scrips will be permitted for trading only once a week (Every Monday or the 1st trading day of the week) and an Additional Surveillance Deposit (ASD) of 100% of the trade value to be deposited by the buyer.
+Additional surveillance measure (ASM): Scrips will be undergoing an Insolvency Resolution Process (IRP) as per the Insolvency and Bankruptcy Code (IBC) and the stock will trade only once a week (Every Monday or the 1st trading day of the week).
+For more details, check the support articles here (ESM, GSM, ASM).
+**Note:** The shares held by you will not be visible on Kite on days other than Mondays but you can check them on Console.
+Refer to the table below.  
+| Scrip  | Surveillance stage  | Effective date  |  
+| --- | --- | --- |  
+|   | GSM Stage 3  | 2026-12-07  |  
+|   | non-compliance  | 2026-12-10  |  
+|   | non-compliance  | 2026-12-10  |  
+|   | non-compliance  | 2026-12-10  |  
+|   | non-compliance  | 2026-12-10  |  
+|   | non-compliance  | 2026-12-10  |  
+|   | non-compliance  | 2026-12-10  |  
+|   | GSM Stage 3  | 2026-12-10  |  
+|   | ASM  | 2026-12-15  |  
+|   | GSM Stage 3  | 2026-12-15  |  
+|   | GSM Stage 3  | 2026-12-16  |  
+|   | GSM Stage 3  | 2026-12-16  |  
+|   | GSM Stage 3  | 2026-12-16  |  
+|   | GSM Stage 3  | 2026-12-16  |  
+|   | GSM Stage 3  | 2026-12-16  |  
+|   | GSM Stage 3  | 2026-12-16  |  
+|   | GSM Stage 3  | 2026-12-17  |  
+|   | GSM Stage 3  | 2026-12-18  |
+
+##### s134 | ambiguous_underspecified | clean_written | non_technical_senior_user
+== https://zerodha.com/terms-and-conditions | Terms and Conditions | page passages: p0191-p0199
+[p0193] 7. 7.7Zerodha cannot guarantee the cancellation or modification of an order pursuant to a Client’s request to that effect. The order will be cancelled or modified only if the Client’s request for cancellation or modification is received by the Exchange before it is executed. Market orders are usually subject to immediate execution.
+    8. 7.8The Client shall not presume an order to have been executed, cancelled or modified until a confirmation from Zerodha is received. Sometimes, due to technical or administrative reasons, a confirmation may not be immediately transmitted to or received by a Client. Such delay does not imply that the order has been executed, cancelled or modified, unless Zerodha confirms so to the Client in writing.
+    9. 7.9Zerodha may, from time to time impose or vary limitations on the orders or instructions the Client may place on the Platform. Such limitations include, but are not restricted to exposure limits, turnover limits, limits on the number, value and/or types of securities for which orders may be placed, scrips in respect of which orders can be placed, etc. The Client is aware that Zerodha may need to vary or increase such limitation, or impose new limitations altogether on an urgent basis, based on Zerodha’s assessment of the risk involved and such other factors Zerodha may consider relevant. The Client understands and agrees that Zerodha may at any time, at its sole discretion and without prior notice, prohibit or restrict the Client’s ability to place orders or trade in securities through Zerodha.
+    10. 7.10The Client understands that Zerodha may be unable to inform the Client of any such variations, reductions or impositions in advance. The Client agrees that Zerodha shall not be liable to the Client for any losses resulting from such variations, reductions or impositions, or for the Client’s inability to route any order through the Platform. The Client understands and agrees that Zerodha may at any time, at its sole discretion and without prior notice, prohibit or restrict the Client’s ability to place orders or trade in any securities on the Platform.
+    11. 7.11Zerodha may, at its sole discretion, reject any order on the Platform for any reason whatsoever, including but not limited to the non-availability of funds in the Client’s trading account, non-availability of securities in the Client’s Demat account, insufficient margin amounts, suspension of scrip- specific trading activities by or on an Exchange, and applicability of circuit breakers to a scrip for which orders have been placed. The Client agrees that in the event that an order is not accepted on the Platform for any reason, Zerodha shall have the right to treat such order as having lapsed.
+    12. 7.12The Client understands that if, for any circumstance or for any reason, the markets close before the acceptance by the Exchange of any order, such order may be rejected. The Client further agrees that Zerodha may reject any orders that are being rejected by the Exchange. In case of rejection of an order due to rejection by the Exchange, the Client agrees that the order shall remain declined and shall not be reprocessed in any circumstance.
+    13. 7.13Without prejudice to the provisions above, Zerodha may at its sole discretion permit the execution of any orders, irrespective of the balance amount in the Client’s account. This may subsequently be recovered by Zerodha during settlement.
+    14. 7.14Pending orders shall be handled as per exchange systems and norms after the market closes for the day.
+  8. ### 8. Trading and settlement
+    1. 8.1The Client agrees that all orders placed through the Online Trading System shall be forwarded by the Online Trading System to the Exchange. All orders placed otherwise than through the Online Trading System shall be forwarded by the system to Exchange terminals or any other order execution mechanism at the discretion of Zerodha. In the event that the order is placed during trading hours, it shall be routed to and executed on the market system.
+    2. 8.2Upon execution of any order at the Exchange, Zerodha shall send the Client an electronic contract note as a confirmation via email. This shall be sent within 24 hours of the trade, subject to receipt of files from the Exchange. This shall be deemed to be valid delivery thereof by Zerodha. It is the responsibility of the Client to review immediately upon receipt, all such order confirmations, and to follow up with Zerodha in case such order confirmations are not received within a stipulated time period.
+    3. 8.3The Client shall immediately bring to Zerodha’s notice errors in any reports, statements or contract notes of any executed trades, including but not limited to errors in execution prices, scrips, or quantities of securities. Any such discrepancies shall be notified by the Client to Zerodha in writing by email within 24 hours of receipt of such erroneous reports, statements or contract notes. In all cases, Zerodha shall have the right to accept or reject the Client’s objections.
+    4. 8.4The Client acknowledges that there may be a delay in the receipt of transaction status reports or statements from the respective Exchanges by Zerodha. Accordingly, Zerodha may forward such delayed reports or statements to the Client in respect of such transactions that were previously unreported. The Client shall not hold Zerodha responsible for any losses suffered on account of such delayed reports or statements or for any errors in such reports or statements computed by or received from any Exchange.
+    5. 8.5The Client is aware and acknowledges that the electronic trading systems at the Exchange as well as at the Zerodha offices are vulnerable to temporary disruptions, breakdowns or failures. In the event that such disruptions, breakdowns or failures transpire due to the breakdown of the system or disconnection of a network link, Zerodha may cancel any or all of the Client’s orders or transactions on the Platform. Zerodha may also be unable to cancel orders, and the Client may be unable to place, cancel or modify orders on the Platform. In such an event, Zerodha shall not bear responsibility for any losses that may be incurred by the Client due to such eventualities.
+    6. 8.6Zerodha shall, within 24 hours of execution of any trade or promptly as and when available from any other market participant, issue a contract note as per the terms of the SEBI (Brokers and Sub-Brokers) Rules and Regulations, 1992. The Client agrees that Zerodha shall, in most cases, issue contract notes in digital form, which shall be sent by way of email to the email address provided by the Client.
+
+##### s135 | ambiguous_underspecified | clean_written | new_prospect
+== https://zerodha.com/privacy-policy | Privacy Policy | page passages: p0155-p0164
+[p0157] ### Collection and use of your personal information
+Zerodha may or may not collect your Personal Information to provide services on its web based platform or mobile application. While opening a trading and demat account with Zerodha, you may be asked for certain Sensitive Personal Data or Information (as defined under the Information Technology Act, 2000) to complete your KYC (as per the ‘Know Your Client’ requirements set by SEBI) and as per the Prevention of Money Laundering Act, 2002.
+Zerodha, may or may not, request for sensitive information from You at the time of account opening, which would include but not be limited to, (i) setting a password; (ii) financial information such as Bank account or credit card or debit card or other payment instrument details; (iii) information such as name, contact number, gender, date of birth, residence and employment addresses, father’s/mother’s and spouses names, bank account details, scans/copies of document proofs of address & identity such as Photograph, PAN, passport, drivers license, Aadhaar (voluntarily) etc. (iv) uploading signature proof/photo etc. All such information would be for the purpose of: identity verification and background checking for account opening as per KYC & AML Rules, personalising services offered to you, keeping you updated of our products and services relevant to you, information pertaining to our services you’ve subscribed to, and for any legal and regulatory / audit purposes.
+Under Regulation 5 of the Information Technology (Reasonable Security and Procedures and Sensitive Personal Data or Information) Rules, 2011, Zerodha is obliged to provide every registered user of Zerodha with a readable copy of the personal information you have provided us.
+We would save such information as required by the law, and as directed by the regulators along with such intermediaries regulated by them, for the purpose of offering You our services, and for such further regulatory, audit, and business purposes. We collect Personal Information from you only when you voluntarily use the services provided by Zerodha, and/or enquire to begin an association with Zerodha and/or complete the process of opening an account with Zerodha.
+With regard to security, we respect all information provided to us, and take all reasonable steps towards protection of the same. We have implemented technology and policies, with the objective of protecting your privacy from unauthorized access and improper use, and periodically review the same. We maintain procedural safeguards to protect the confidentiality and security of personally identifiable information transmitted to us.
+
+##### s136 | ambiguous_underspecified | clean_written | existing_client_issue
+== https://zerodha.com/marketintel/disclosures | Zerodha transparency discloures | page passages: p0126-p0126
+[p0126] #  Disclosures 
+  Subscribe 
+  * 06 Jul 2026, 04:51 PM 
+#### Issues with fund addition (NSE, BSE, MCX)
+Duration: 09:21 AM to 09:49 AM Incident: Some of our users experienced intermittent issues while adding funds via UPI intent flow, starting around 9:21 AM. During the issue, certain fund addition tra ... 
+  * 03 Feb 2026, 02:45 PM 
+#### Issues with display margins on the order window, positions page, and fund addition (NSE, BSE, MCX)
+Duration: 09:15 AM to 09:42 AM Incident: On 3rd February, between 09:15 AM and 09:42 AM, there were intermittent issues with fetching margins in the Kite order window, loading the positions page, and ... 
+  * 05 Dec 2025, 03:35 PM 
+#### Issue with order placement (NSE, BSE, MCX)
+Duration: 02:26 PM to 02:42 PM Incident: On 5th December, between 02:26 PM to 02:42 PM, Cloudflare, the leading global network security provider, suffered a significant global outage. During this 16- ... 
+  * 27 Nov 2025, 01:35 PM 
+#### Issue with order placement and order status update (NSE)
+Duration: 11:28 AM to 11:42 AM Incident: Order placement for a small set of users in one of our silos was affected due to temporary network issues. This also caused intermittent delays in updating or ... 
+  * 06 Oct 2025, 12:59 PM 
+#### Issue with order status (NSE, BSE, MCX)
+Duration: 12:41 PM to 12:54 PM Incident: The order status was intermittently delayed between 12:41 PM and 12:54 PM, and the issue was resolved at 12:54 PM. Intimation Report: Reporting Format 6th Oc ... 
+  * 03 Sep 2025, 10:58 AM 
+#### Issue with data feeds (NSE, BSE, MCX)
+Duration: 09:37 AM to 09:50 AM Incident: The data feeds on our mobile trading platform were down due to a network issue between 09:37 AM and 09:50 AM. The issue did not impact order placement, modifi ... 
+  * 11 Mar 2025, 02:09 PM 
+#### Issue with order placement, order modifications, and order cancellations (NSE, BSE)
+Duration: 12:07 PM to 12:20 PM Incident: Order placement, order modifications, and order cancellations on our trading platform were intermittently impacted on NSE and BSE from 12:07 PM to 12:20 PM. ... 
+  * 08 Jul 2024, 06:24 PM 
+#### Issues with display of order statuses (NSE, BSE, MCX)
+Duration: 09:19 AM to 09:40 AM Incident: Intermittent issue with the display of order statuses on our trading platform on NSE, BSE and MCX. Cause: Some of our users faced issues with the statu ... 
+  * 29 Jan 2024, 10:36 AM 
+#### Issues with display of order statuses (NSE, BSE)
+Duration: 09:36 AM to 09:44 AM Incident: Intermittent issue with display of order statuses on our trading platform on NSE and BSE. Cause: There was an intermittent delay with the display of or ... 
+  * 04 Dec 2023, 10:42 AM 
+#### Intermittent issue with login on Kite (NSE, BSE, MCX)
+Duration: 09:18 AM to 09:55 AM Incident: There was an intermittent issue with login to our trading platform on NSE, BSE and MCX exchanges. Additional Info: Due to an intermittent issue, some of ... 
+  * 06 Nov 2023, 10:49 AM 
+#### Issues with display of order and position statuses (NSE, BSE, MCX)
+Time of Incident: 09:15 AM Incident: Intermittent issue with display of order and position statuses on our trading platform on NSE, BSE and MCX exchanges. Cause: There was an intermittent issu ... 
+  * 31 Oct 2023, 10:00 AM 
+#### Issue with positions display (NSE, BSE, MCX)
+Time of Incident: 09:00 AM Incident: Intermittent issue with position display on our trading platform on NSE, BSE and MCX exchanges. Cause: There was an intermittent issue with display of positi ... 
+  * 07 Jul 2023, 03:44 PM 
+#### Issue with order placement, order modifications, and order cancellations (BSE)
+Duration: 02:47 PM to 03:30 PM Incident: Order placement, order modifications, and order cancellations on our trading platform were intermittently impacted on BSE, BFO and BCD segments from 02:47 P ... 
+  * 30 Jun 2023, 04:30 PM 
+#### Issue with order placement, order modifications, and order cancellations (BSE)
+Duration: 03:08 PM to 03:22 PM Incident: Order placement, order modifications, and order cancellations on our trading platform were intermittently impacted on BSE, BFO and BCD segments from 03:08 P ... 
+  * 14 Jun 2023, 01:44 PM 
+#### Issue with data feeds (NSE, BSE, MCX)
+Duration: 12:40 PM to 12:48 PM Incident: There was an issue with data feeds on our trading platform between 12:40 PM to 12:48 PM due to an issue with internet service providers (ISPs). The issue di ... 
+  * 27 Apr 2023, 10:34 AM 
+#### Issue with the order placement, order modification and order cancellation (NSE)
+Duration: 09:36 AM to 09:48 AM Incident: Order placement, order modifications, and order cancellations on our trading platform were intermittently impacted on NSE (NFO segment) from 09:36 AM to 09 ... 
+  * 10 Feb 2023, 01:01 PM 
+#### Issue with the order placement, order modification and order cancellation (BSE)
+Duration: 12:33 PM to 01:01 PM Incident: Order placement, order modifications, and order cancellations on our trading platform were impacted intermittently on BSE from 12:33 PM to 01:01 PM. The imp ... 
+  * 15 Dec 2022, 09:36 PM 
+#### Issue with the order placement and viewing positions (NSE, BSE, MCX)
+Duration: 03:47 PM to 04:13 PM Incident: There was an issue with the order placement temporarily on Kite for some of our users from 03:47 PM to 04:13 PM owing to a certain process failing at the OM ... 
+  * 22 Nov 2022, 12:05 PM 
+#### Issue with the order display and order modification (NSE, BSE, MCX)
+Duration: 09:23 AM to 10:10 AM Incident: There was an intermittent issue with the order display and order modification temporarily on Kite for some of our users due to issue with the RAM on one of ... 
+  * 03 Oct 2022, 11:25 AM 
+#### Issue with the order placement, order modification and order cancellation (NSE)
+Duration: 09:00 AM to 09:31 AM Incident: There was an intermittent issue with the order placement, order modification and order cancellation temporarily on Kite for some of our users from 09:00 AM ... 
+  * 01 Sep 2022, 04:39 PM 
+#### Issue with the order placement, order modification and order cancellation (NSE)
+Duration: 01:51 PM to 02:41 PM Incident: Order placement on our trading platform was impacted intermittently from 01:51 PM to 02:03 PM due to unavailability of disk space required by a certain proc ... 
+  * 21 Jun 2022, 02:45 PM 
+#### Issue with the display of orders, holdings & positions (NSE, BSE, MCX)
+Duration: 12:04 PM to 12:50 PM Incident: Connectivity to our trading platforms (along with many other websites across the globe) was impacted intermittently from 12.04 PM to 12.50 PM on 21-06-2022 ... 
+  * 15 Jun 2022, 06:55 PM 
+#### Issue with the display of orders, holdings & positions (NSE, BSE, MCX)
+Duration: 04:21 PM to 04:59 PM Incident: Internet Connectivity to our trading platform (along with many other websites) was impacted from 04:21 PM to 04:59 PM owing to intermittent connectivity ... 
+  * 24 Dec 2021, 11:55 PM 
+#### Issue with the display of orders, holdings & positions (MCX)
+Duration: 10:39 PM to 11:46 PM Incident: Intermittent issue with the display of orders, holdings & positions temporarily on Kite for some of our users. The incident was limited to the display ...
+
+##### s137 | ambiguous_underspecified | clean_written | active_trader
+== https://zerodha.com/about/philosophy | Product and business philosophies | page passages: p0009-p0016
+[p0016] # But ...
+#### "If it is free, then you are the product"
+Not at Zerodha. We offer equity delivery and a wide range of products for free, charging only a nominal annual maintenance fee. More importantly, the very existence of this webpage describing our practices over 15+ years of operations, is in itself a USP and competitive advantage—an offering to our customers. 
+#### Tracking, profiling, and user "engagement" are standard practices globally
+We don't care.
+
+##### s138 | ambiguous_underspecified | spoken_conversational | long_term_investor_learner
+== https://support.zerodha.com/category/account-opening/nri-account-opening/process-nri/articles/address-change-nri-account | How can I change the address linked to my NRI Zerodha account? | page passages: p0337-p0340
+[p0340] ##  Submission process 
+  1. Email soft copies of forms to for review. 
+  2. Make corrections if requested. 
+  3. Courier documents to: 
+Zerodha Customer Support Centre   
+#192A, 4th Floor, Kalyani Vista   
+3rd Main Road, JP Nagar 4th Phase   
+Bengaluru 560076 
+**Charges:** ₹25 + 18% GST, debited from your Zerodha account. 
+**Time taken:** Zerodha processes the request within 3 working days of receiving the documents and sends a confirmation email once the address change is completed.
+
+##### s139 | ambiguous_underspecified | clean_written | non_technical_senior_user
+== https://support.zerodha.com/category/account-opening/nri-account-opening/process-nri/articles/convert-nri-to-resident-account | Convert NRI account to resident: steps & documents. | page passages: p0343-p0347
+[p0344] ##  Required documents 
+  * Account modification form sample copy 
+  * Annexure B which updates the name in your demat account to match your latest documents, sample copy 
+  * Nominee page (Optional): Addition or modification of nominee details, sample copy 
+  * Annexure 1B (Optional): Removal of nominee details, sample copy   
+  * PAN copy (Self-attested). 
+  * Indian address proof (Self-attested) (any one of the following): Driving licence, passport, voter ID, or  masked Aadhaar. 
+  * Bank account proof to link your bank account with Zerodha, which can be either a personalised cancelled cheque with your name printed on it, or a bank statement or passbook copy showing the account number, MICR, and IFSC code clearly (Self-attested).
+[p0345] ##  Income proof for F&O 
+If you want to trade in Futures and Options (F&O), submit income proof. This can be any of the following: 
+  * Bank statement for the last six months with an average balance above ₹10,000 
+  * Latest salary slip with a gross monthly income above ₹15,000 
+  * Income Tax Return (ITR) acknowledgement with a gross annual income above ₹1,20,000 
+  * Form 16 with a gross annual income above ₹1,20,000 
+  * Net worth certificate above ₹10,00,000 
+  * Latest statement of demat holdings with a current value above ₹10,000 (your holdings must not be pledged) 
+  * Latest Fixed Deposit (FD) receipt with a deposit amount above ₹1,00,000
+
+##### s140 | ambiguous_underspecified | spoken_conversational | new_prospect
+== https://support.zerodha.com/category/account-opening/nri-account-opening/process-nri/articles/immigration-document-for-nri | Why do I need to submit an immigration document while opening an NRI account? | page passages: p0363-p0363
+[p0363] # Why do I need to submit an immigration document while opening an NRI account?
+Need help? 
+You  can  open an   NRI demat account online.  However, if you submit your documents physically in India or get them notarised while visiting India, Zerodha requires proof of your current physical presence in the country. You can verify your presence by submitting a copy of your passport page displaying your latest immigration arrival stamp. 
+If you entered India using the eGates and did not receive a physical stamp on your passport, you can verify your entry by uploading any one of the following documents: 
+  * **FTI-TTP approval:** The official email confirming your Trusted Traveller status. 
+  * **Proof of travel:** A recent boarding pass or air ticket that clearly shows your arrival date. 
+  * **Portal records:** Download your travel details or history by logging into the 
+Still need help?
+Create a ticket
+
+##### s141 | ambiguous_underspecified | clean_written | existing_client_issue
+== https://zerodha.com/open-account/huf | Open a free HUF demat account online with Zerodha | page passages: p0131-p0143
+[p0143] ### What are the tax benefits of having a HUF demat account?
+A HUF is treated as a separate tax entity with its own PAN and gets its own basic exemption limit under the Income Tax Act. This means the income and capital gains from HUF investments are taxed separately from the individual members' income, effectively reducing the family's overall tax liability.
+
+##### s142 | ambiguous_underspecified | spoken_conversational | active_trader
+== https://support.zerodha.com/category/account-opening/nri-account-opening/process-nri/articles/nri-proof-attestation-rupeeflo | How can NRIs attest or notarise their documents online via Rupeeflo? | page passages: p0375-p0378
+[p0375] # How can NRIs attest or notarise their documents online via Rupeeflo?
+You do not need to notarise your documents if your KYC status is Non-resident, or if your Aadhaar is linked to an active Indian mobile number. If your KYC is not registered as Non-resident and you do not have access to your Aadhaar, your documents must be attested or notarised and submitted  online while opening your NRI demat account. 
+Need help? 
+Zerodha has partnered with to assist NRIs with attesting or notarising documents. You can use this service if you are an NRI in the following countries: 
+  * USA 
+  * United Kingdom 
+  * Singapore 
+  * UAE 
+  * Saudi Arabia 
+  * All European countries
+[p0376] ##  If your country is not listed 
+If your country is not part of the above list, you must get your documents notarised by any one of the following authorities: 
+  * Indian embassy 
+  * Authorised officials of overseas branches of scheduled commercial banks registered in India 
+  * Public notaries 
+  * Court magistrates 
+  * Judges 
+  * Indian embassy or consulate general in your country of residence (where the NRI resides). 
+The attesting authority should affix a "verified with original" stamp and mention their name, designation, authority or employee code, signature, and date on the documents.

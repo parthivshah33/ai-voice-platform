@@ -1,0 +1,103 @@
+[
+ {
+  "source_id": "s015",
+  "idx": 3,
+  "before": {
+   "text": "GTT orders are rejected if the segment was disabled using the Kill switch.",
+   "quote": "If you have disabled the segment using the [ Kill Switch ](https://support.zerodha.com/category/trading-and-markets/nudge/killswitch/articles/what-is-the-kill-switchhttps://support.zerodha.com/category/trading-and-markets/nudge/killswitch/articles/what-is-the-kill-switch) feature, the exchange will reject GTT orders triggered for that segment.",
+   "url": "https://support.zerodha.com/category/trading-and-markets/charts-and-orders/gtt/articles/why-was-my-sell-gtt-order-rejected"
+  },
+  "after": {
+   "quote": "feature, the exchange will reject GTT orders triggered for that segment."
+  }
+ },
+ {
+  "source_id": "s052",
+  "idx": 3,
+  "before": {
+   "text": "Zerodha charges zero brokerage on delivery equity.",
+   "quote": "Delivery equity",
+   "url": "https://zerodha.com/brokerage-calculator"
+  },
+  "after": {
+   "quote": "All equity delivery investments (NSE, BSE), are absolutely free — ₹ 0 brokerage.",
+   "url": "https://zerodha.com/charges"
+  }
+ },
+ {
+  "source_id": "s090",
+  "idx": 0,
+  "before": {
+   "text": "The brokerage calculator shows zero brokerage for delivery equity.",
+   "quote": "Brokerage 0",
+   "url": "https://zerodha.com/brokerage-calculator"
+  },
+  "after": {
+   "text": "All equity delivery investments on NSE and BSE are absolutely free, with ₹0 brokerage.",
+   "quote": "All equity delivery investments (NSE, BSE), are absolutely free — ₹ 0 brokerage.",
+   "url": "https://zerodha.com/charges"
+  }
+ },
+ {
+  "source_id": "s137",
+  "idx": 0,
+  "before": {
+   "text": "Zerodha does not engage in tracking, profiling, and user engagement practices.",
+   "quote": "Tracking, profiling, and user \"engagement\" are standard practices globally",
+   "url": "https://zerodha.com/about/philosophy"
+  },
+  "after": {
+   "quote": "There is no direct or indirect tracking or profiling of customer behaviour in any form.",
+   "url": "https://zerodha.com/about/philosophy"
+  }
+ },
+ {
+  "source_id": "s044",
+  "idx": 0,
+  "before": {
+   "text": "Zerodha has partnered with Rupeeflo to assist NRIs with attesting or notarising documents.",
+   "quote": "Zerodha has partnered with to assist NRIs with attesting or notarising documents.",
+   "url": "https://support.zerodha.com/category/account-opening/nri-account-opening/process-nri/articles/nri-proof-attestation-rupeeflo"
+  },
+  "after": {
+   "text": "Zerodha has partnered with a service to assist NRIs with attesting or notarising documents."
+  }
+ },
+ {
+  "source_id": "s044",
+  "idx": 1,
+  "before": {
+   "text": "The Rupeeflo service is available to NRIs in the USA, United Kingdom, Singapore, UAE, Saudi Arabia and all European countries.",
+   "quote": "All European countries",
+   "url": "https://support.zerodha.com/category/account-opening/nri-account-opening/process-nri/articles/nri-proof-attestation-rupeeflo"
+  },
+  "after": {
+   "text": "The online attestation service is available to NRIs in the USA, United Kingdom, Singapore, UAE, Saudi Arabia and all European countries.",
+   "quote": "You can use this service if you are an NRI in the following countries: \n  * USA \n  * United Kingdom \n  * Singapore \n  * UAE \n  * Saudi Arabia \n  * All European countries"
+  }
+ },
+ {
+  "source_id": "s142",
+  "idx": 2,
+  "before": {
+   "text": "Zerodha has partnered with Rupeeflo to assist NRIs with attesting or notarising documents.",
+   "quote": "Zerodha has partnered with to assist NRIs with attesting or notarising documents.",
+   "url": "https://support.zerodha.com/category/account-opening/nri-account-opening/process-nri/articles/nri-proof-attestation-rupeeflo"
+  },
+  "after": {
+   "text": "Zerodha has partnered with a service to assist NRIs with attesting or notarising documents."
+  }
+ },
+ {
+  "source_id": "s142",
+  "idx": 0,
+  "before": {
+   "text": "If the NRI's country is not supported by Rupeeflo, documents must be notarised by an authority such as the Indian embassy or a public notary.",
+   "quote": "you must get your documents notarised by any one of the following authorities:",
+   "url": "https://support.zerodha.com/category/account-opening/nri-account-opening/process-nri/articles/nri-proof-attestation-rupeeflo"
+  },
+  "after": {
+   "text": "If the NRI's country is not in the supported list, documents must be notarised by an authority such as the Indian embassy or a public notary."
+  }
+ }
+]

@@ -1,0 +1,197 @@
+[
+ {
+  "source_id": "s003",
+  "old": "To trade in such instruments, place a  limit order.",
+  "new": "To trade in such instruments, place a [ limit order. ](https://support.zerodha.com/category/trading-and-markets/product-and-order-types/order/articles/what-are-limit-and-market-orders)",
+  "ok": true,
+  "reason": "quote copied from link-stripped view; restored exact raw span"
+ },
+ {
+  "source_id": "s014",
+  "old": "you will be redirected to Console, where you can disable them using the  Kill switch  feature.",
+  "new": "you will be redirected to Console, where you can disable them using the [ Kill switch ](https://support.zerodha.com/category/console/profile/killswitch/articles/what-is-the-kill-switch) feature.",
+  "ok": true,
+  "reason": "quote copied from link-stripped view; restored exact raw span"
+ },
+ {
+  "source_id": "s015",
+  "old": "You need to pre-authorise sell GTT orders using  CDSL TPIN",
+  "new": "You need to pre-authorise sell GTT orders using [ CDSL TPIN ](https://support.zerodha.com/category/trading-and-markets/trading-faqs/articles/tpin-preauthorisation)",
+  "ok": true,
+  "reason": "quote copied from link-stripped view; restored exact raw span"
+ },
+ {
+  "source_id": "s015",
+  "old": "The exchange rejects GTT orders if the shares have undergone a  series change.",
+  "new": "The exchange rejects GTT orders if the shares have undergone a [ series change. ](https://support.zerodha.com/category/trading-and-markets/trading-faqs/trading-categories-and-groups/articles/what-do-the-different-groups-on-nse-and-bse-mean)",
+  "ok": true,
+  "reason": "quote copied from link-stripped view; restored exact raw span"
+ },
+ {
+  "source_id": "s015",
+  "old": "If you have disabled the segment using the  Kill Switch  feature, the exchange will reject GTT orders triggered for that segment.",
+  "new": "If you have disabled the segment using the [ Kill Switch ](https://support.zerodha.com/category/trading-and-markets/nudge/killswitch/articles/what-is-the-kill-switchhttps://support.zerodha.com/category/trading-and-markets/nudge/killswitch/articles/what-is-the-kill-switch) feature, the exchange will reject GTT orders triggered for that segment.",
+  "ok": false,
+  "reason": "quote copied from link-stripped view; restored exact raw span"
+ },
+ {
+  "source_id": "s017",
+  "old": "Zerodha has started an initiative at  fightstocktips.zerodha.com  to help stop this nuisance.",
+  "new": "Zerodha has started an initiative at [ fightstocktips.zerodha.com ](https://fightstocktips.zerodha.com/) to help stop this nuisance.",
+  "ok": true,
+  "reason": "quote copied from link-stripped view; restored exact raw span"
+ },
+ {
+  "source_id": "s020",
+  "old": "Zerodha blocks intraday orders for stocks with narrow  circuit limits",
+  "new": "Zerodha blocks intraday orders for stocks with narrow [ circuit limits ](https://support.zerodha.com/category/trading-and-markets/trading-faqs/articles/what-does-circuit-limits-i-e-price-bands-mean)",
+  "ok": true,
+  "reason": "quote copied from link-stripped view; restored exact raw span"
+ },
+ {
+  "source_id": "s020",
+  "old": "You cannot place intraday orders for stocks in special categories including  Trade-to-Trade (T2T)",
+  "new": "You cannot place intraday orders for stocks in special categories including [ Trade-to-Trade (T2T), ](https://support.zerodha.com/category/trading-and-markets/trading-faqs/general/articles/what-are-trade-to-trade-stocks)",
+  "ok": true,
+  "reason": "quote copied from link-stripped view; restored exact raw span"
+ },
+ {
+  "source_id": "s022",
+  "old": "You can request to disable this nudge by  creating a ticket.",
+  "new": "You can request to disable this nudge by [ creating a ticket. ](https://support.zerodha.com/contact-us?article=disable-order-slicing-nudge&category=kite-alerts)",
+  "ok": true,
+  "reason": "quote copied from link-stripped view; restored exact raw span"
+ },
+ {
+  "source_id": "s023",
+  "old": "Submit the form by  creating a ticket.",
+  "new": "Submit the form by [ creating a ticket. ](https://support.zerodha.com/contact-us?article=how-do-i-deactivate-f-o-on-my-account&category=account-modification)",
+  "ok": true,
+  "reason": "quote copied from link-stripped view; restored exact raw span"
+ },
+ {
+  "source_id": "s024",
+  "old": "Trade Futures & Options (F&O)  directly",
+  "new": "Trade Futures & Options (F&O) ](https://support.zerodha.com/category/console/segments/segment-addition/articles/how-do-i-enable-trading-futures-and-options) directly",
+  "ok": true,
+  "reason": "quote copied from link-stripped view; restored exact raw span"
+ },
+ {
+  "source_id": "s024",
+  "old": "Pledge securities  for margin",
+  "new": "Pledge securities ](https://support.zerodha.com/category/console/portfolio/pledging/articles/how-do-i-pledge-my-shares-to-get-collateral-margin) for margin",
+  "ok": true,
+  "reason": "quote copied from link-stripped view; restored exact raw span"
+ },
+ {
+  "source_id": "s034",
+  "old": "You need to  create a ticket  with Zerodha and submit the following documents",
+  "new": "You need to [ create a ticket ](https://support.zerodha.com/contact-us?article=convert-nro-pis-account-to-nro-non-pis-account&category=pis-non-pis) with Zerodha and submit the following documents",
+  "ok": true,
+  "reason": "quote copied from link-stripped view; restored exact raw span"
+ },
+ {
+  "source_id": "s035",
+  "old": "There is no AMC for  minor accounts at Zerodha.",
+  "new": "There is no AMC for [ minor accounts at Zerodha. ](https://zerodha.com/open-account/minor/)",
+  "ok": true,
+  "reason": "quote copied from link-stripped view; restored exact raw span"
+ },
+ {
+  "source_id": "s043",
+  "old": "You need to submit the HDFC E-Net form (CBX) to view your  PIS account  balance and update the available funds in Kite.",
+  "new": "You need to submit the HDFC E-Net form (CBX) to view your [ PIS account ](https://support.zerodha.com/category/account-opening/nri-account-opening/pis-non-pis/articles/what-is-a-pis-letter-and-how-do-i-get-this-pis-letter) balance and update the available funds in Kite.",
+  "ok": true,
+  "reason": "quote copied from link-stripped view; restored exact raw span"
+ },
+ {
+  "source_id": "s050",
+  "old": "Fund transfer using  IMPS/NEFT/RTGS  is free at Zerodha.",
+  "new": "Fund transfer using [ IMPS/NEFT/RTGS ](https://support.zerodha.com/category/funds/adding-funds/how-to-add-funds/articles/how-do-i-add-money-to-my-trading-account-using-imps-neft-or-rtgs) is free at Zerodha.",
+  "ok": true,
+  "reason": "quote copied from link-stripped view; restored exact raw span"
+ },
+ {
+  "source_id": "s057",
+  "old": "Account opening charges   | \n |  \n  * ₹500",
+  "new": "Account opening charges   | \n  * ₹500",
+  "reason": "table markup; replaced with exact raw cell span"
+ },
+ {
+  "source_id": "s088",
+  "old": "pay your AMC in advance  for 1 to 5 years.",
+  "new": "pay your AMC in advance ](https://support.zerodha.com/category/account-opening/resident-individual/ri-charges/articles/upfront-amc) for 1 to 5 years.",
+  "ok": true,
+  "reason": "quote copied from link-stripped view; restored exact raw span"
+ },
+ {
+  "source_id": "s093",
+  "old": "Enter your  16-digit demat ID  and PAN.",
+  "new": "Enter your [ 16-digit demat ID ](https://support.zerodha.com/category/your-zerodha-account/dp-id-and-bank-details/dp-id-bo-id/articles/dp-name-dp-id-bo-id-and-demat-id) and PAN.",
+  "ok": true,
+  "reason": "quote copied from link-stripped view; restored exact raw span"
+ },
+ {
+  "source_id": "s099",
+  "old": "submit a  Delivery Instruction Slip (DIS)  to your current broker with Zerodha's DP details.",
+  "new": "submit a [ Delivery Instruction Slip (DIS) ](https://support.zerodha.com/category/your-zerodha-account/transfer-of-shares-and-conversion-of-shares/dis/articles/how-do-i-fill-in-a-dis-slip) to your current broker with Zerodha's DP details.",
+  "ok": true,
+  "reason": "quote copied from link-stripped view; restored exact raw span"
+ },
+ {
+  "source_id": "s101",
+  "old": "You need to pre-authorise sell GTT orders using  CDSL TPIN",
+  "new": "You need to pre-authorise sell GTT orders using [ CDSL TPIN ](https://support.zerodha.com/category/trading-and-markets/trading-faqs/articles/tpin-preauthorisation)",
+  "ok": true,
+  "reason": "quote copied from link-stripped view; restored exact raw span"
+ },
+ {
+  "source_id": "s116",
+  "old": "To trade in such instruments, place a  limit order.",
+  "new": "To trade in such instruments, place a [ limit order. ](https://support.zerodha.com/category/trading-and-markets/product-and-order-types/order/articles/what-are-limit-and-market-orders)",
+  "ok": true,
+  "reason": "quote copied from link-stripped view; restored exact raw span"
+ },
+ {
+  "source_id": "s117",
+  "old": "you’ll need to complete the  F&O activation process to activate it again",
+  "new": "you’ll need to complete the [ F&O activation process to activate it again ](https://support.zerodha.com/category/console/segments/segment-addition/articles/how-do-i-enable-trading-futures-and-options)",
+  "ok": true,
+  "reason": "quote copied from link-stripped view; restored exact raw span"
+ },
+ {
+  "source_id": "s118",
+  "old": "If your mobile number is not linked to your Aadhaar, you can follow the  offline account opening process.",
+  "new": "If your mobile number is not linked to your Aadhaar, you can follow the [ offline account opening process. ](https://support.zerodha.com/category/account-opening/resident-individual/ri-offline/articles/how-do-i-open-an-account-offline)",
+  "ok": true,
+  "reason": "quote copied from link-stripped view; restored exact raw span"
+ },
+ {
+  "source_id": "s119",
+  "old": "Visit  console.zerodha.com/account/segment-activation.",
+  "new": "Visit [ console.zerodha.com/account/segment-activation. ](https://console.zerodha.com/account/segment-activation)",
+  "ok": true,
+  "reason": "quote copied from link-stripped view; restored exact raw span"
+ },
+ {
+  "source_id": "s127",
+  "old": "you will be redirected to Console, where you can disable them using the  Kill switch  feature.",
+  "new": "you will be redirected to Console, where you can disable them using the [ Kill switch ](https://support.zerodha.com/category/console/profile/killswitch/articles/what-is-the-kill-switch) feature.",
+  "ok": true,
+  "reason": "quote copied from link-stripped view; restored exact raw span"
+ },
+ {
+  "source_id": "s133",
+  "old": "The shares held by you will not be visible on Kite on days other than Mondays but you can check them on Console.",
+  "new": "The shares held by you will not be visible on Kite on days other than Mondays but you can check them on [Console](https://console.zerodha.com/portfolio/holdings).",
+  "ok": true,
+  "reason": "quote copied from link-stripped view; restored exact raw span"
+ },
+ {
+  "source_id": "s139",
+  "old": "Driving licence, passport, voter ID, or  masked Aadhaar.",
+  "new": "Driving licence, passport, voter ID, or [ masked Aadhaar. ](https://support.zerodha.com/category/account-opening/resident-individual/ri-online/articles/masked-aadhar)",
+  "ok": true,
+  "reason": "quote copied from link-stripped view; restored exact raw span"
+ }
+]

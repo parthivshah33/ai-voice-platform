@@ -1,0 +1,844 @@
+===== URL https://support.zerodha.com/category/trading-and-markets/trading-faqs/trading-categories-and-groups/articles/what-does-suspension-of-trading-in-a-stock-mean
+TITLE: What happens when a stock is suspended?
+SECTION support cluster 13
+[p0107] # What happens when a stock is suspended?
+When exchanges suspend a stock, you cannot trade it and it disappears from your Kite holdings. However, you can still view suspended stocks in Console if you own them. 
+Exchanges suspend stocks for various reasons, including non-compliance with regulations. You can check the list of suspended stocks on the  BSE  and NSE  websites. 
+
+##  Possible outcomes 
+  * **If the company complies with regulations:** The exchange may revoke the suspension, and trading resumes. 
+  * **If the company closes permanently:** You will need to write off your shares as a loss.
+
+===== URL https://support.zerodha.com/category/account-opening/glossary/stock-markets/articles/what-is-a-demat-account
+TITLE: What is a demat account?: Meaning, Benefits & Process
+SECTION support cluster 10
+[p0065] # What is a demat account?
+**  
+**
+A demat account, short for "dematerialised account," is a digital storage space for your investments. Instead of getting physical share certificates that you need to keep safe, everything is stored electronically. It functions like a digital locker for your investments. 
+Think of it like how we've shifted from carrying physical photographs to storing digital images on our phones. Demat accounts do the same thing for your shares and investments.
+
+[p0066] ##  When were demat accounts introduced? 
+Demat accounts were established in India in 1996, initially for National [ Stock Exchange ](https://support.zerodha.com/category/account-opening/glossary/stock-markets/articles/what-is-a-stock-exchange#:~:text=A%20stock%20exchange%20is%20a,ownership%20stakes%20in%20these%20businesses.) (NSE) transactions. The system operates through these main components: 
+  * **Depositories:** These are organisations like NSDL (National Securities Depository Limited, established 1996) and CDSL (Central Depository Services Limited, established 1999) that hold all securities in electronic form. They maintain accurate records, handle account transfers, update corporate actions like dividends and bonus issues, and ensure the overall integrity of the demat system.   
+
+  * **Depository Participants (DPs):** These are your point of contact for demat services, typically including banks, brokers (like Zerodha), and other financial institutions. You interact with DPs to open your demat account, update your information, resolve account issues, process transactions, and handle share transfers. DPs connect you to the [ depositories. ](https://support.zerodha.com/category/account-opening/glossary/stock-markets/articles/depositories-and-dps#:~:text=Depository%20\(NSDL%20or%20CDSL\)%3A,opening%2C%20maintenance%2C%20and%20transactions.)   
+
+  * **Regulatory body:** [ SEBI (Securities and Exchange Board of India) ](https://support.zerodha.com/category/account-opening/glossary/stock-markets/articles/what-is-sebi) ensures proper operation by regulating the Indian securities market to protect investor interests and promote fair trading practices. It oversees various market participants, such as stock exchanges, brokers, and listed companies, ensuring compliance with regulations and guidelines.
+
+[p0067] ##  How do demat accounts work? 
+A demat account works similarly to a bank account, except it holds investments instead of money: 
+  1. When you buy shares, they get added (credited) to your demat account. 
+  2. When you sell shares, they get removed (debited) from your demat account. 
+
+
+Your demat account is linked to your trading account (for buying/selling) and your bank account (for payments).
+
+[p0068] ##  Benefits of a demat account 
+
+###  Digital security and convenience 
+  * **No more paper certificates:** You no longer have to worry about damaged, lost, or stolen physical share certificates. 
+  * **Simple paperwork:** When buying or selling securities, you don't need to fill out transfer forms or stamp papers. 
+  * **Check anytime:** You can view your investments instantly on your phone or computer, 24/7.
+
+[p0069] ###  Investment flexibility 
+  * **Keep everything in one place:** You can store different types of investments (shares, bonds, mutual funds, etc.) in a single account. 
+  * **Quick transactions:** You can buy or sell investments much faster than with physical certificates. 
+  * **Use investments as security:** You can use your shares as security to get loans when needed.
+
+[p0070] ###  Hassle-free payouts 
+  * **Direct deposits:** Your dividends and refunds go straight to your linked bank account. 
+  * **No missed opportunities:** Your company benefits, like bonus shares or splits, are automatically updated. 
+
+
+
+###  Simple ownership transfers 
+  * **Easy transfers:** You can send shares to family members without complicated paperwork. 
+  * **Quick gifting:** You can gift shares to others directly through your demat account.
+
+[p0071] ##  Common questions about demat accounts 
+
+###  Do I need a demat account? 
+Yes, if you want to invest in the stock market. Since March 31, 2019, SEBI has made it mandatory to have a demat account for buying or selling shares on any stock exchange in India.
+
+[p0072] ###  Do I need a lot of money to open a demat account? 
+No. This is a common myth. You don't need any minimum balance to open a demat account. You can start investing with whatever amount you're comfortable with, even if it's small.
+
+[p0073] ###  What is a Basic Services Demat Account (BSDA)? 
+SEBI introduced the Basic Services Demat Account (BSDA) in 2012 to make investing more affordable for retail investors.  Only resident individual and NRI accounts are eligible for [ Basic Services Demat Account (BSDA). ](https://support.zerodha.com/category/account-opening/online-account-opening/online-account-opening-process/articles/how-to-open-a-basic-service-demat-account-at-zerodha) The AMC for a BSDA is charged based on the value of the holdings and is as follows:
+
+[p0074] ###  Resident individual   
+|  Slab   |  Account value   |  AMC   |  
+| --- | --- | --- |  
+|  1   |  Up to ₹4,00,000   |  ₹0   |  
+|  2   |  ₹4,00,001 to ₹10,00,000   |  ₹25 per quarter + 18% GST   |  
+|  3   |  Above ₹10,00,000   |  ₹75 per quarter + 18% GST   |
+
+[p0075] ###  Non-Resident Individual (NRI)   
+|  Slab   |  Account value   |  AMC   |  
+| --- | --- | --- |  
+|  1   |  Up to ₹4,00,000   |  ₹0   |  
+|  2   |  ₹4,00,001 to ₹10,00,000   |  ₹25 per quarter + 18% GST   |  
+|  3   |  Above ₹10,00,000   |  ₹125 per quarter + 18% GST   |  
+Your account will not qualify as BSDA if your holding value exceeds ₹10,00,000.
+
+[p0076] ###  How are demat and trading accounts different from each other? 
+  * **Demat account:** A demat account is where your securities, such as stocks, bonds, mutual funds, and [ ETFS ](https://support.zerodha.com/category/trading-and-markets/trading-faqs/general/articles/what-are-exchange-traded-funds-etf-s#:~:text=An%20Exchange%2DTraded%20Fund%20\(ETF,sell%20them%20during%20market%20hours.) , are held electronically. It acts as a digital locker for your investments after you purchase them. 
+  * **Trading account:** A trading account is used to place buy and sell orders in the stock market. It serves as the interface that enables you to execute transactions, connecting your bank account with your demat account. 
+
+
+You need both accounts, and they work together to complete the investment process. Your trading account lets you place orders in the market, while your demat account holds the securities you've purchased. Both accounts need to be linked to your bank account for fund transfers.
+
+[p0077] ###  Can I only keep shares in my demat account? 
+Your demat account can hold many different types of investments: 
+  * Stocks 
+  * Mutual funds 
+  * Bonds 
+  * Government securities 
+  * Exchange Traded Funds (ETFs) 
+  * Various other investment instruments
+
+[p0078] ##  How to open a demat account 
+Opening a demat account is straightforward. If you're interested in beginning your investment journey, you can [ open a Zerodha demat account ](https://support.zerodha.com/category/account-opening/resident-individual/ri-online/articles/what-documents-do-i-need-to-open-an-account) for free. Visit [ signup.zerodha.com ](https://signup.zerodha.com/) and follow the instructions. You'll need your mobile number linked to your Aadhaar for verification. If your mobile number is not linked to your Aadhaar, you can follow the [ offline account opening process. ](https://support.zerodha.com/category/account-opening/resident-individual/ri-offline/articles/how-do-i-open-an-account-offline)
+Once your account is set up, you can begin investing in the stock market right away.
+
+===== URL https://support.zerodha.com/category/account-opening/offline-account-opening/bsda/articles/how-to-open-a-basic-service-demat-account-at-zerodha
+TITLE: Basic Services Demat Account (BSDA): Explained along with charges
+SECTION support cluster 10
+[p0079] # What is a Basic Services Demat Account (BSDA) and how can you open one at Zerodha?
+AMC is free for the first year for all resident individual accounts opened on or after 1st June 2026. 
+The Basic Services Demat Account (BSDA) was introduced by SEBI in 2012 to encourage retail participation in the stock markets. Only resident individual and NRI accounts are eligible for BSDA. As per SEBI's circular your demat account will automatically be categorised as a BSDA if the following conditions are met: 
+  * You have only 1 demat account registered with your PAN across all brokers. You can [ find out how many demat accounts you have ](https://support.zerodha.com/category/console/portfolio/statement/articles/number-of-demat-accounts) by downloading the Consolidated Account Statement (CAS). 
+  * The value of your holdings in the demat account is less than ₹10,00,000 
+
+
+You can check the BSDA status of your account in your [ Zerodha Client Master Report (CMR), ](https://support.zerodha.com/category/your-zerodha-account/dp-id-and-bank-details/cmr/articles/what-is-the-cmr-copy-and-where-can-i-get-it) where the BSDA flag will be displayed 
+![](https://s3.ap-south-1.amazonaws.com/staticassets.zerodha.net/support-portal/2026/06/11/Article/P72DXOL7_DhKZbxezhzq4uQF91781172090.png)
+
+[p0080] ##  Account Maintenance Charges (AMC) for BSDA 
+The [ Account Maintenance Charge (AMC) ](https://support.zerodha.com/category/account-opening/resident-individual/ri-charges/articles/what-is-the-annual-maintenance-charge) for BSDA is charged based on the value of your holdings. 
+
+###  Resident individual   
+|  Slab   |  Account value   |  AMC   |  
+| --- | --- | --- |  
+|  1   |  Up to ₹4,00,000   |  ₹0   |  
+|  2   |  ₹4,00,001 to ₹10,00,000   |  ₹25 per quarter + 18% GST   |  
+|  3   |  Above ₹10,00,000   |  ₹75 per quarter + 18% GST   |
+
+[p0081] ###  Non-Resident Individual (NRI)   
+|  Slab   |  Account value   |  AMC   |  
+| --- | --- | --- |  
+|  1   |  Up to ₹4,00,000   |  ₹0   |  
+|  2   |  ₹4,00,001 to ₹10,00,000   |  ₹25 per quarter + 18% GST   |  
+|  3   |  Above ₹10,00,000   |  ₹125 per quarter + 18% GST   |  
+You can also [ pay your AMC in advance ](https://support.zerodha.com/category/account-opening/resident-individual/ri-charges/articles/upfront-amc) for 1 to 5 years. 
+AMC is charged quarterly (i.e., every 91 days from your account opening date) and deducted from your Zerodha account. These charges are reflected in your funds statement, which you can access at [ console.zerodha.com/funds/statement. ](http://console.zerodha.com/funds/statement)
+You can [ open a Zerodha account online ](https://support.zerodha.com/category/account-opening/online-account-opening/online-account-opening-process/articles/what-documents-do-i-need-to-open-an-account) for free.
+
+===== URL https://support.zerodha.com/category/trading-and-markets/alerts-and-nudges/kite-error-messages/articles/market-order-rejected-fno
+TITLE: Why is the error "The market order was rejected since there are no trades in this instrument. Try placing a LIMIT order" displayed?
+SECTION support cluster 13
+[p0090] # Why is the error "The market order was rejected since there are no trades in this instrument. Try placing a LIMIT order" displayed?
+This error message is displayed when you place market orders for equity stocks or F&O contracts that have no volume (there are no buyers or sellers for the contract). As per NSE circulars for equity futures and options market orders for equity and F&O contracts (index and stocks) that are not traded during the day are restricted. When you place a market order for such instruments, the exchange displays this error message. ![](https://s3.ap-south-1.amazonaws.com/staticassets.zerodha.net/support-portal/2022/09/14/Article/USBO3Z5Y_future-no-volumes.png)   
+
+![](https://s3.ap-south-1.amazonaws.com/staticassets.zerodha.net/support-portal/2022/09/14/Article/I0220I9A_options-no-volume.png)   
+
+Placing orders for such instruments may lead to a loss, as the execution may occur at a random price, or your order may remain open due to a lack of volume. 
+To trade in such instruments, place a [ limit order. ](https://support.zerodha.com/category/trading-and-markets/product-and-order-types/order/articles/what-are-limit-and-market-orders)
+
+===== URL https://support.zerodha.com/category/your-zerodha-account/transfer-of-shares-and-conversion-of-shares/transfer-securities/articles/refund-of-transfer-charges
+TITLE: How to get a refund on transfer charges when moving holdings to Zerodha?
+SECTION support cluster 0
+[p0113] # How to get a refund on transfer charges when moving holdings to Zerodha?
+You can watch this video in Hindi 
+If you transfer your holdings from another broker to Zerodha, Zerodha refunds the transfer charges your current broker deducts, up to ₹30 per stock, capped at ₹500 in total. This isn't just for new accounts. If you already have a Zerodha account and are moving stocks from another broker, we'll refund those charges too. This is only applicable for resident individual accounts. 
+You are eligible for the refund if: 
+  * Your transfer was initiated on or after 1 June 2026 
+  * You do not have a negative balance in your Zerodha account 
+  * You raise a support ticket within 6 months of the transfer 
+  * You can only claim this refund when transferring between accounts under the exact same name and selecting _Transfer to own accounts,_ which strictly excludes family transfers or moves between your individual and joint accounts.
+
+[p0114] ##  How to claim the refund 
+Once you have transferred your holdings, [ create a ticket ](https://support.zerodha.com/contact-us?article=refund-of-transfer-charges&category=transfer-securities) to claim your refund. Zerodha calculates the refund based on the number of unique stocks transferred and credits the amount directly to your linked primary bank account. 
+You can raise multiple tickets if you transfer stocks in batches. Once your total refund reaches ₹500, further claims are not accepted.
+
+[p0115] ##  How to transfer your holdings to Zerodha 
+You can transfer your holdings online or offline, depending on which depository your current broker uses. 
+
+###  Closure cum transfer 
+You can use the closure cum transfer process if you want to close your account with the other broker after transferring your shares to Zerodha. Regulations mandate that brokers provide closure cum transfer for free. You cannot use this process to transfer shares to an account not in your name. If you are transferring shares from a joint demat account held with another broker to a joint demat account held with Zerodha, ensure that the primary and secondary account holders in both demat accounts are the same. Since there are no transfer charges involved, Zerodha does not refund anything for closure cum transfers.
+
+[p0116] ###  Online via CDSL Easiest 
+If both your current broker and Zerodha are on CDSL (Central Depository Services Limited), you can transfer your holdings online through Once you register, you can submit transfer instructions without any physical paperwork. 
+
+###  Offline via DIS slip 
+If your current broker is on NSDL (National Securities Depository Limited), submit a [ Delivery Instruction Slip (DIS) ](https://support.zerodha.com/category/your-zerodha-account/transfer-of-shares-and-conversion-of-shares/dis/articles/how-do-i-fill-in-a-dis-slip) to your current broker with Zerodha's DP details. The transfer is usually processed within one to two working days. 
+Zerodha's DP details: 
+  * DP Name: Zerodha Broking Ltd 
+  * DP ID: 12081600/12081601/12081602 
+  * Client ID: Your 8-digit Zerodha client ID 
+
+
+For a step-by-step walkthrough, refer to [ How to transfer stocks from another demat account to Zerodha. ](https://support.zerodha.com/category/your-zerodha-account/transfer-of-shares-and-conversion-of-shares/transfer-securities/articles/how-do-i-transfer-shares-from-another-demat-account-to-my-zerodha-demat)
+Still need help?
+[Create a ticket](https://support.zerodha.com/contact-us?article=refund-of-transfer-charges&category=transfer-securities)
+
+===== URL https://support.zerodha.com/category/account-opening/nri-account-opening/pis-non-pis/articles/pis-account-yes-bank-change
+TITLE: How to change PIS account linked with Zerodha?
+SECTION support cluster 7
+[p0333] # How to change PIS account linked with Zerodha?
+Need help? 
+You can change your PIS account linked with Zerodha by following these steps: 
+  1. **Close your existing PIS account:** Initiate the PIS account closure with your existing bank and obtain the No Objection Certificate (NOC). 
+  2. **Open new PIS account with partnered bank:** Submit the NOC to any of the [ Zerodha partnered banks ](https://support.zerodha.com/category/account-opening/nri-account-opening/oq-nri/articles/which-banks-can-nris-link-with-their-zerodha-account) to open a new PIS account. Request the bank to update your holding details in the PIS ledger before you initiate any sell trades. 
+  3. **Submit documents:** Courier the following documents to Zerodha: 
+     * Account modification form 
+     * Self-attested new [ PIS letter ](https://support.zerodha.com/category/account-opening/nri-account-opening/pis-non-pis/articles/what-is-a-pis-letter-and-how-do-i-get-this-pis-letter)
+     * Self-attested NRE or NRO bank details   
+
+
+
+Refer to the sample copy for guidance on completing the forms. Courier these documents to the following Zerodha address: 
+Zerodha Customer Support Centre   
+#192A, 4th Floor, Kalyani Vista   
+3rd Main Road, JP Nagar 4th Phase   
+Bengaluru 560076 
+**Charges:** ₹25 + 18% GST, debited from your Zerodha account.   
+**Time taken:** Zerodha processes the request within 3 working days of receiving the documents and sends a confirmation email once the new PIS account is linked.
+
+===== URL https://support.zerodha.com/category/account-opening/nri-account-opening/process-nri/articles/nri-notarised-documents
+TITLE: When are notarised documents required to open an NRI account?
+SECTION support cluster 7
+[p0364] # When are notarised documents required to open an NRI account?
+Need help? 
+You do not need to notarise your documents if your KYC status is Non-resident, or if your Aadhaar is linked to an active Indian mobile number. If your KYC is not registered as Non-resident and you do not have access to your Aadhaar, your documents must be attested or notarised and submitted [ online while opening your NRI account ](https://support.zerodha.com/category/account-opening/nri-account-opening/process-nri/articles/how-to-open-an-account-as-a-nri) [ ](https://support.zerodha.com/category/account-opening/nri-account-opening/process-nri/articles/how-to-open-an-account-as-a-nri) as per CVL-KRA requirements
+
+[p0365] ##  Check your KYC status 
+  1. Visit 
+  2. Click on KYC inquiry. 
+  3. Enter your PAN and captcha. 
+  4. Click _Submit_ to fetch your status. 
+
+
+![](https://s3.ap-south-1.amazonaws.com/staticassets.zerodha.net/support-portal/2023/08/30/Article/HP1QIT9W_image_39.png)   
+
+Check the KRA and KYC Status column to identify the KYC Registration Agency (KRA) where your KYC is registered. If the KYC status shows validated/registered, your KYC is up to date.
+
+[p0366] ##  How to notarise your documents 
+
+###  Online 
+Zerodha has partnered with [ Rupeeflo to assist NRIs with attesting or notarising documents ](https://support.zerodha.com/category/account-opening/nri-account-opening/process-nri/articles/nri-proof-attestation-rupeeflo) in select countries. 
+
+###  Offline 
+Visit any of the following authorities with your original PAN card, passport, and Indian and foreign address proof: 
+  * Authorised officials of overseas branches of scheduled commercial banks registered in India 
+  * Public notaries 
+  * Court magistrates 
+  * Judges 
+  * Scheduled commercial banks or multinational banks registered with India (view the list of banks at ) 
+  * Indian embassy or consulate general in your country of residence (visit eoi.gov.in) 
+  * Any Zerodha office, if you are physically present in India 
+
+
+The attesting authority should affix a _Verified with the original_ stamp and mention their name, designation, signature, and date on the documents.
+
+===== URL https://support.zerodha.com/category/console/ledger/articles/interest-charges
+TITLE: What does "Delayed payment charges" entry on the funds statement mean?
+SECTION support cluster 0
+[p0082] # What does "Delayed payment charges" entry on the funds statement mean?
+Delayed payment charges appear on your [ funds statement ](https://support.zerodha.com/category/console/ledger/articles/where-can-i-see-a-statement-of-all-my-transactions-with-zerodha) when your Zerodha account is negative or when you exceed margin requirements. Zerodha levies these charges for three main reasons.
+
+[p0083] ##  Negative balance in your Zerodha account 
+You will see delayed payment charges when your account shows a negative balance: 
+  * If your utilised funds exceed your available balance, your account results in a debit balance 
+  * This can also happen when Zerodha debits charges without you having sufficient funds 
+  * Zerodha charges interest at 0.05% per day (₹50 per lakh) or 18% per annum on your debit balance 
+  * GST does not apply to this interest charge
+
+[p0084] ##  Over-utilisation of non-cash equivalent collateral margin 
+For F&O positions, you must maintain 50% of the margin in cash or cash-equivalent collateral, while you can hold the remaining 50% in non-cash collateral: 
+  * If you do not maintain sufficient cash margins, Zerodha funds your shortfall 
+  * Zerodha will levy interest of 0.035% per day (₹35 per lakh) or 12.775% per annum on your shortfall 
+  * An 18% GST is levied on this charge
+
+[p0085] ##  Interest on collateral margin from _Additional securities_   
+
+Beyond the [ approved securities, ](https://zerodha.com/approved-securities/#tab-noncash_equity) Zerodha allows you to pledge additional Group A stocks for collateral margin. While this expands your pledging flexibility, any margin utilised from these securities attracts an interest charge of 0.05% per day. 
+You can identify these securities in the [ Console ](https://support.zerodha.com/category/console/profile/account/articles/what-is-console) pledge window, where they are marked with an asterisk (*).
+
+[p0086] ##  Margin shortfall 
+SEBI requires brokers to collect margins from you before executing orders to cover potential losses. A [ margin shortfall ](https://support.zerodha.com/category/trading-and-markets/margins/margin-reporting-and-margin-penalty/articles/margin-shortfall-instances) occurs when your available margin (funds or collateral) is less than the required margin set by SEBI. 
+Factors affecting your required margins include: 
+  * Liquidity 
+  * Volatility 
+  * Time to expiry for futures and options contracts 
+  * Other positions in your portfolio 
+
+
+Zerodha charges interest at 0.05% per day (₹50 per lakh) or 18% per annum on your debit balance
+
+[p0087] ##  How charges appear on your funds statement 
+To comply with GST regulations, Zerodha splits the charges as follows: 
+  * **Debit balance interest:** Appears as 'Delayed payment charges' and GST does not apply. 
+  * **Excess collateral utilisation and margin shortfall interest:** Appear as a separate entry on your funds statement as _Charge for excess collateral utilisation and margin shortfall'_ and attracts 18% GST.
+
+[p0088] ##  When charges do not apply 
+Zerodha does not levy delayed payment charges when your margins increase during the day due to factors such as volatility or market events. However, if your margins increase because of a hedge break, which involves the expiry or exiting of one leg of your hedged position, delayed payment charges will apply if you do not maintain sufficient funds. 
+
+##  How to avoid these charges 
+To avoid delayed payment charges, ensure you maintain sufficient funds in your Zerodha account. You can also check the interest levied on your debit balance on the [ interest statement ](https://support.zerodha.com/category/console/reports/other-queries/articles/interest-statement) on Console.
+
+===== URL https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/partnership/articles/documents-required-to-open-an-association-of-persons-aop-account
+TITLE: What are the documents required to open an Association of Persons (AOP) account?
+SECTION support cluster 8
+[p0296] # What are the documents required to open an Association of Persons (AOP) account?
+You can only open an Association of Persons (AOP) account offline, unlike resident individual accounts that you can open online. AOP is the integration of persons for a mutual benefit or common purpose. The documents required depend on the [ KYC status ](https://support.zerodha.com/category/your-zerodha-account/your-profile/kyc-re-activation/articles/what-is-know-your-customer-kyc-how-can-i-check-my-kyc-status) of the AOP and members. All documents must be within their [ validity periods ](https://support.zerodha.com/category/account-opening/nri-account-opening/process-nri/articles/validity-of-nri-and-non-individual-account-opening-documents) when submitting your application. If any expire before you complete the account opening process, you'll need to obtain new copies. 
+To enable the Currency Derivative Segment (CDS), you need to submit the RBI declaration form along with your account opening documents.
+
+[p0297] ##  If the AOP and the directors' KYC are NOT registered 
+
+###  Application form 
+Equity application 
+[ Demat Debit and Pledge Instruction (DDPI) ](https://support.zerodha.com/category/account-opening/offline-account-opening/oq-offline-accounts/articles/demat-debit-and-pledge-instruction) attached to the demat application form is a document that allows a broker to debit the securities from the client’s demat account and deliver them to the exchange. The client does not have to enter the CDSL T-PIN and OTP to sell shares once the DDPI is submitted. However, DDPI is optional. If clients do not wish to submit the DDPI, CDSL T-PIN can be used for authorisation.
+
+[p0298] ###  FATCA Declaration 
+Foreign Account Tax Compliance Act (FATCA)  declaration 
+
+###  Account opening annexures 
+The annexures should be on the AOP letterhead. 
+The Authority  letter, Annexure 4 and Annexure A - List of members 
+
+###  Supporting documents 
+  * A PAN copy of the AOP with the authorised member or signatory seal and signature. 
+  * Address proof in the AOP name with the authorised member or signatory seal and signature. Address proof can be any one of the following: The latest month's transaction copy of bank statement, utility bill, lease, rental agreement or registration certificate. 
+  * Self-attested individual PAN copies of all the members or signatories. 
+  * Self-attested individual address proof of all the authorised members or signatories. 
+  * Individual KYC form  filled and signed by authorised members or signatories. The members have to sign without the stamp on individual KYCs and supporting docs. 
+  * Additional copy of the PAN and address proof of the authorised members with the firm seal and signature. 
+  * A copy of the AOP deed with the investment clause included and attested by a public notary. The first three pages of the AOP deed (on all pages if lesser) should have the seal and signature of the authorised signatory. 
+  * The object of the association. 
+  * Powers of the Managing Committee. 
+  * Copy of the Bye-Laws. 
+  * A copy of the certificate of registration if the AOP is registered. 
+  * A copy of the balance sheet of the latest two financial years with the seal and signature of the authorised signatory or member. The balance sheet must also be attested by a Chartered Accountant (CA) and have the CA's name, CA company name, member registration number (M. NO), UDIN, date and city. Refer to the sample balance sheet 
+  * If the AOP is newly incorporated, a net-worth certificate from a CA with the UDIN number specified and an income tax declaration  on the AOP letterhead with authorised members or signatories' seal and signature. 
+  * A bank account proof of the AOP to link with the Zerodha account. The bank proof can be one of the following: Personalised cancelled cheque with the AOP name printed on it, bank statement or bank passbook copy with the bank account number, MICR, and IFSC code clearly visible. 
+  * Any one of the following income proof to activate the F&O and Commodity segment. 
+    * Latest six months' Bank statement or passbook of the AOP account. 
+    * Latest year audited Profit and Loss statements. 
+    * Latest year ITR (Income tax return) Acknowledgement. 
+    * Net-worth Certificate from the Chartered Accountant with UDIN- Number specified. 
+  * DP holding statement of the entity.
+
+[p0299] ###  Ultimate Beneficial Owner (UBO) 
+An individual is identified as an ultimate beneficiary if they have shareholding, capital or profits of 10% or more in the company. They are required to submit the UBO annexure 
+In case no individual is identified, the senior managing official may be considered as the UBO, and the following documents are to be submitted: 
+  * A copy of the  UBO annexure  with the UBO signature and the authorised person's seal and signature on the 3rd page if an individual holds 10% or more. 
+  * A self-attested copy of the PAN and address proof of those holding 10% or more.
+
+[p0300] ###  Sample copy and signature guidelines 
+Check the filled sample equity form  sample FATCA form  sample UBO annexure and sample annexures  for reference. 
+Refer to the signature guidelines  to learn how to sign all the forms. 
+
+###  In-person Verification (IPV) 
+As part of the mandatory IPV requirement for all brokers, the authorised person must complete the verification. [ In-Person Verification (IPV) can be done online ](https://support.zerodha.com/category/account-opening/online-account-opening/articles/what-is-in-person-verification-and-why-is-it-needed) or offline. To do it offline, the authorised person must visit a Zerodha branch office, or a representative of Zerodha would be required to visit the client's offices or residences to complete the IPV procedure.
+
+[p0301] ##  If the AOP and the members' KYC are registered 
+  * A copy of the balance sheet of the latest two financial years with the seal and signature of the authorised signatory or members. The balance sheet must also be attested by a Chartered Accountant (CA) and have the CA's name, CA company name, member registration number (M. NO), UDIN, date and city. Refer to the sample balance sheet 
+  * If the AOP is newly incorporated, then a net-worth certificate from the chartered accountant with UDIN number specified and income tax declaration  on the AOP letterhead with authorised signatory or member seal and signature. 
+  * A bank account proof of the company for linking with Zerodha. The proof can be any one of the following: Personalised cancelled cheque with the AOP name printed on it, bank statement, bank passbook copy with the bank account number, MICR, and IFSC code clearly visible. 
+  * Any one of the following income proof to activate the F&O and commodity segment. 
+    * Latest six months' bank statement or passbook of the AOP account. 
+    * Latest year audited profit and loss statement. 
+    * Latest year Income Tax Return (ITR) acknowledgement. 
+    * Net-worth certificate from the chartered accountant with UDIN number specified. 
+    * DP holding statement of the entity. 
+  * Authority letter 
+  * Annexure 4
+
+[p0302] ##  Submission process 
+  1. Email soft copies to for review. 
+  2. Make corrections if requested. 
+  3. Courier documents with ₹500 cheque payable to Zerodha Broking Limited to: 
+
+
+Zerodha Customer Support Centre   
+#192A, 4th Floor, Kalyani Vista   
+3rd Main Road, JP Nagar 4th Phase   
+Bengaluru 560076 
+**Time taken:** Zerodha processes the request within 3 working days of receiving the documents 
+To learn the charges applicable to an  AOP  account, see [ What are the account opening, brokerage and other transactional charges applicable to a Partnership account at Zerodha? ](https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/partnership/articles/what-is-the-brokerage-and-charges-to-open-a-partnership-account-at-zerodha)
+**Did you know?** As per the CDSL guidelines the nomination facility is available only for individual demat accounts. Therefore, non-individual account holders cannot add a nominee. 
+**Need help?** Call 080 4680 5727 or [ create a ticket. ](https://support.zerodha.com/contact-us?article=documents-required-to-open-an-association-of-persons-aop-account&category=partnership)
+Still need help?
+[Create a ticket](https://support.zerodha.com/contact-us?article=documents-required-to-open-an-association-of-persons-aop-account&category=partnership)
+
+===== URL https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/llp/articles/documents-for-llp
+TITLE: What documents are required to open an account for Limited Liability Partnership (LLP) at Zerodha?
+SECTION support cluster 8
+[p0288] # What documents are required to open an account for Limited Liability Partnership (LLP) at Zerodha?
+You can only open an LLP account offline at Zerodha, unlike resident individual accounts that you can open online. You must submit all documents within their [ validity periods. ](https://support.zerodha.com/category/account-opening/nri-account-opening/process-nri/articles/validity-of-nri-and-non-individual-account-opening-documents) If any documents expire before you complete the account opening process, you need to obtain new copies. 
+The LLP account opening charge is ₹500. All other LLP account charges are listed in the [ LLP charges guide. ](https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/llp/articles/charges-llp) To enable the Currency Derivative Segment (CDS), you need to submit the RBI declaration form along with your account opening documents. 
+The documents required to open an LLP account depend on the LLP's and the partners' [ KYC status. ](https://support.zerodha.com/category/your-zerodha-account/your-profile/kyc-re-activation/articles/what-is-know-your-customer-kyc-how-can-i-check-my-kyc-status) If any partners in the LLP are Non-Resident Indians (NRIs), each NRI partner must additionally submit a self-attested copy of their PAN, overseas address proof, Indian address proof, and a FATCA declaration
+
+[p0289] ##  Table of contents 
+  * [ KYC of the LLP and the partners are not registered. ](https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/llp/articles/documents-for-llp#H1)
+  * [ KYC of the LLP and the partners are registered. ](https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/llp/articles/documents-for-llp#H2)
+  * [ One partner in the LLP is a company. ](https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/llp/articles/documents-for-llp#H3)
+  * [ Ultimate Beneficial Owner (UBO). ](https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/llp/articles/documents-for-llp#H4)
+  * [ In-Person Verification (IPV). ](https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/llp/articles/documents-for-llp#H5)
+
+[p0290] ##  KYC of the LLP and the partners are not registered 
+The table below shows the documents required if the KYC of the LLP and the partners are not registered:   
+|  **Type of document**  |  **Requirements**  |  
+| --- | --- |  
+|  Application forms   
+ | 
+  * Equity application form Sample equity form 
+  * Refer to the signature guidelines to learn how to sign all the forms. 
+
+ |  
+|  Foreign Account Tax Compliance Act (FATCA) declaration   | 
+  * FATCA declaration Sample FATCA form 
+
+ |  
+|  Account opening annexures   | 
+  * Board resolution on the LLP letterhead 
+  * Latest shareholding pattern 
+  * Annexure A on the LLP letterhead 
+  * Sample annexures 
+
+ |  
+|  PAN   | 
+  * A PAN copy of the LLP with the seal and signature of the authorised signatory or partner. 
+  * Self-attested individual PAN copies of all the authorised signatories or partners. 
+  * Additional PAN copy of the authorised signatories with LLP seal and signature. 
+
+ |  
+|  Address proof   | 
+  * Address proof in the LLP's name with the seal and signature of the authorised signatory or partner. The proof can be any of the following: certificate of incorporation, the latest month's transaction copy of bank statement, utility bill, Ministry of Corporate Affairs (MCA) copy, or lease or rent agreement. 
+  * Self-attested individual address proof of all the authorised signatories or partners. If an Aadhaar is being submitted as proof, ensure that a [ masked Aadhaar ](https://support.zerodha.com/category/account-opening/online-account-opening/aadhaar-queries/articles/masked-aadhar) is submitted. 
+  * Additional address proof copy of the authorised signatories with LLP seal and signature. 
+
+ |  
+|  Individual KYC form   | 
+  * Each authorised signatory or partner must sign an individual KYC form The partner must sign without the stamp on individual KYCs and supporting documents. 
+
+ |  
+|  Certificate of incorporation   | 
+  * A copy of the certificate of incorporation with seal and signature of an authorised signatory or director. 
+
+ |  
+|  Balance sheet   | 
+  * The latest two financial years' balance sheet copy with the seal and signature of the authorised signatory or partner. The balance sheet must be attested by a Chartered Accountant (CA) and have the CA's name, CA company name, member registration number (M.NO), UDIN, date and city. The balance sheet has to be submitted every financial year after the account is opened. Sample balance sheet 
+
+ |  
+|  Net-worth certificate   | 
+  * If the company is newly incorporated, a net-worth certificate from a chartered accountant (CA) must be provided. It must also have the UDIN number. An income tax declaration on company letterhead with an authorised signatory or director's seal and signature. 
+
+ |  
+|  LLP agreement   | 
+  * A copy of the LLP agreement with the investment clause included and attested by a notary public. The first three pages of the LLP agreement (on all pages if lesser) should have the seal and signature of the authorised partners or signatories. 
+
+ |  
+|  Bank account proof   | 
+  * A bank account proof of the LLP for linking with Zerodha. The proof can be any one of the following: 
+    * Personalised cancelled cheque with the company name printed on it. 
+    * A bank statement or bank passbook copy with the bank account number, MICR, and IFSC code clearly visible. 
+
+ |  
+|  Income proof   | 
+  * Any of the following income proof to activate the F&O and commodity segment: 
+    * The latest six months' bank statement or passbook of the company account. 
+    * Latest year audited profit and loss statement. 
+    * Latest year Income Tax Return (ITR) acknowledgement.   
+
+    * Net-worth certificate from the chartered accountant with the UDIN number specified. 
+    * DP holding statement of the entity. 
+
+ |
+
+[p0291] ##  KYC of the LLP and the partners are registered 
+The table below shows the documents required if the KYC of the LLP and the partners are registered:   
+|  **Type of document**  |  **Requirements**  |  
+| --- | --- |  
+|  Application forms   | 
+  * Equity application form Sample equity form   
+
+  * Refer to the signature guidelines to learn how to sign all the forms. 
+
+ |  
+|  Foreign Account Tax Compliance Act (FATCA) declaration   | 
+  * FATCA declaration Sample FATCA form 
+
+ |  
+|  Account opening annexures   | 
+  * Board resolution on the LLP letterhead Sample annexures 
+
+ |  
+|  Balance sheet   | 
+  * The latest two financial years' balance sheet copy with the seal and signature of the authorised signatory or partner. The balance sheet must be attested by a Chartered Accountant (CA) and have the CA's name, CA company name, member registration number (M.NO), UDIN, date and city. The balance sheet has to be submitted every financial year after the account is opened. Sample balance sheet 
+
+ |  
+|  Net-worth certificate   | 
+  * If the company is newly incorporated, a net-worth certificate from a chartered accountant (CA) must be provided. It must also have the UDIN number. An income tax declaration on company letterhead with an authorised signatory or director's seal and signature. 
+
+ |  
+|  Bank account proof   | 
+  * A bank account proof of the LLP for linking with Zerodha. The proof can be any one of the following: 
+    * Personalised cancelled cheque with the company name printed on it. 
+    * A bank statement or bank passbook copy with the bank account number, MICR, and IFSC code clearly visible. 
+
+ |  
+|  Income proof   | 
+  * Any of the following income proof to activate the F&O and commodity segment: 
+    * The latest six months' bank statement or passbook of the company account. 
+    * Latest year audited profit and loss statement. 
+    * Latest year Income Tax Return (ITR) acknowledgement. 
+    * Net-worth certificate from the chartered accountant with the UDIN number specified. 
+    * DP holding statement of the entity. 
+
+ |
+
+[p0292] ##  One partner in the LLP is a company 
+The additional documents required if one partner in the LLP is a company depend on the KYC status of the company. 
+
+###  KYC of the company is not registered 
+The table below shows the documents required if the KYC of the company is not registered:   
+|  **Type of document**  |  **Requirements**  |  
+| --- | --- |  
+|  KYC   | 
+  * KYC of the company with the company seal and signature of the authorised signatories or directors 
+  * KYC of the promoters or directors of the company with the company seal and signature of the authorised signatories or directors. 
+
+ |  
+|  Account opening annexures   | 
+  * Board resolution on the company letterhead 
+  * List of directors 
+  * Latest shareholding pattern 
+  * Annexure A on the company letterhead 
+  * Sample annexures 
+
+ |  
+|  PAN   | 
+  * A PAN copy of the company with the seal and signature of the authorised signatory or director. 
+  * Self-attested individual PAN copies of all the authorised signatories or directors. 
+
+ |  
+|  Address proof   
+ | 
+  * Address proof in the company's name with the seal and signature of the authorised signatory or director. The proof can be any of the following: certificate of incorporation, the latest month's transaction copy of bank statement, utility bill, Ministry of Corporate Affairs (MCA) copy, or lease or rent agreement. 
+  * Self-attested individual address proof of all the authorised signatories or directors. If an Aadhaar is being submitted as proof, ensure that a [ masked Aadhaar ](https://support.zerodha.com/category/account-opening/online-account-opening/aadhaar-queries/articles/masked-aadhar) is submitted. 
+
+ |  
+|  Certificate of incorporation   | 
+  * A copy of the certificate of incorporation with seal and signature of authorised signatory or director. 
+
+ |  
+|  Memorandum of Association (MOA)   | 
+  * The company's Memorandum Of Association (MOA) The company's MOA should authorise the company to be a partner in the LLP and must have the seal and signature of the authorised director or signatories. 
+
+ |  
+|  Articles of Association (AOA)   | 
+  * The Articles of Association (AOA) of the company, with authorised signatory or director seal and signature on the first 4 pages. If the director details are missing, an additional FORM-32 or DIR-12 copy must be submitted. 
+
+ |  
+|  Balance sheet   | 
+  * The latest two financial years' balance sheet copy with the seal and signature of the authorised signatory or director. The balance sheet must be attested by a Chartered Accountant (CA) and have the CA's name, CA company name, member registration number (M.NO), UDIN, date and city. The balance sheet has to be submitted every financial year after the account is opened. Sample balance sheet 
+
+ |  
+|  Net-worth certificate   | 
+  * If the company is newly incorporated, a net-worth certificate from a chartered accountant (CA) must be provided. It must also have the UDIN number. An income tax declaration on company letterhead with an authorised signatory or director's seal and signature. 
+
+ |
+
+[p0293] ###  KYC of the company is registered 
+The table below shows the documents required if the KYC of the company is registered:   
+|  **Type of document**  |  **Requirements**  |  
+| --- | --- |  
+|  Account opening annexures   | 
+  * Board resolution on the company letterhead 
+
+ |
+
+[p0294] ##  Ultimate Beneficial Owner (UBO) 
+An individual is identified as an ultimate beneficiary if they have shareholding, capital or profits of 10% or more in the LLP. They are required to submit the UBO annexure 
+In case no individual is identified, the senior managing official may be considered as the UBO, and the following documents are to be submitted: 
+  * If an individual holds 10% or more, a copy of the UBO annexure with the UBO signature and the authorised person's seal and signature on the third page is required. 
+  * A self-attested copy of the PAN and address proof of those holding 10% or more. 
+
+
+If an entity has more than 10% of the shareholding, capital or profits in the LLP. The entity should identify as an ultimate beneficiary and is required to submit the following documents: 
+  * A copy of the UBO annexure with the authorised person's seal and signature and signature of all the shareholders of such an entity holding 10% or more on the 3rd page. 
+  * A copy of the PAN and address proof with self-attestation of all the shareholders of such an entity holding 10% or more. 
+  * The latest shareholding pattern (on the LLP letterhead) of such an entity holding 10% or more, with the whole-time director's or individual promoters' signature.
+
+[p0295] ##  In-Person Verification (IPV) 
+In-Person verification (IPV) is the process of verifying that the person opening the account and the documents submitted are of the same person. As part of the mandatory IPV requirement for all brokers, the authorised person must complete the verification. 
+To complete the IPV online, visit [ signup.zerodha.com/ipv. ](https://signup.zerodha.com/ipv) A 4-digit OTP is generated and shown on the screen. Clients are required to [ enable the camera ](https://support.zerodha.com/category/account-opening/online-account-opening/online-account-opening-process/articles/how-to-enable-camera-during-an-in-person-verification-ipv) and show the OTP while being clearly visible. 
+To complete the IPV offline, the authorised person must visit a Zerodha branch office or a representative of Zerodha would be required to visit the offices or residences of the client to complete the IPV procedure. 
+Once all documents are prepared, email soft copies of the forms to The forms will undergo review for any necessary corrections. Upon completing the review process, courier the documents and a cheque of ₹500 in favour of Zerodha Broking Limited to: 
+Zerodha Customer Support Centre   
+#192A, 4th Floor, Kalyani Vista   
+3rd Main Road, JP Nagar 4th Phase   
+Bengaluru 560076 
+Your account will be opened within 3 working days. For further assistance, call 080 4680 5727 or [ create a ticket. ](https://support.zerodha.com/contact-us?article=documents-for-llp&category=llp)
+**Did you know?** As per the CDSL guidelines the nomination facility is available only for individual demat accounts. Therefore, non-individual account holders cannot add a nominee.
+
+===== URL https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/huf/articles/what-is-the-procedure-to-change-the-address-for-a-huf-account
+TITLE: How to change the address for a Zerodha HUF account?
+SECTION support cluster 9
+[p0286] # How to change the address for a Zerodha HUF account?
+Need help? 
+To change the address for your HUF account, you need to submit the following documents: 
+  * Account modification form  with the HUF seal and signature only on Column _F_
+  * Non-individual KYC form  with the seal and signature of the HUF and the photos of the Karta and co-parceners 
+  * Updated HUF address proof with the seal and signature (e.g., the latest transaction copy of the HUF bank statement or passbook with the HUF seal and signature) 
+  * HUF PAN card copy with seal and signature 
+  * Self-attested PAN and address proof of the Karta with the HUF's seal and signature 
+
+
+Sample account modification form and KYC forms 
+Courier all the documents to the following address: 
+Zerodha Customer Support Centre   
+#192A, 4th Floor, Kalyani Vista   
+3rd Main Road, JP Nagar 4th Phase   
+Bengaluru 560076 
+**Charges:** ₹25 + 18% GST, debited from your Zerodha account.   
+**Time taken:** Zerodha processes the request within 3 working days of receiving the documents and sends a confirmation email once the address is updated.
+
+===== URL https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/huf/articles/add-a-co-parcener
+TITLE: Documents required to add a co-parcener to a Zerodha HUF account
+SECTION support cluster 9
+[p0247] # What documents are required to add a co-parcener to the HUF Zerodha account?
+Need help? 
+You need to submit the following documents to add a co-parcener to your HUF Zerodha account:   
+
+
+##  Documents required   
+|  **Type of document**  |  **Requirements**  |  
+| --- | --- |  
+|  Account modification form   | 
+  * Account modification form with the HUF seal and signature.   
+Sample copy 
+
+ |  
+|  Non-individual KYC form   | 
+  * Non-individual KYC form   
+Sample copy 
+
+ |  
+|  Demat Debit and Pledge Instruction (DDPI)   | 
+  * DDPI with the HUF seal and signatures of the Karta and the major co-parceners.   
+Sample copy 
+
+ |  
+|  HUF declaration   | 
+  * HUF declaration   
+Sample copy 
+
+ |  
+|  PAN   | 
+  * PAN copy of the HUF with the HUF seal and signature. 
+  * PAN copy of the Karta with the HUF seal and signature. 
+  * Self-attested PAN copy of the co-parcener. 
+
+ |  
+|  Address proof   | 
+  * The address proof of the HUF with seal and signature. The address proof can be the latest transaction copy of the HUF bank statement or passbook. 
+  * Address proof of the Karta with HUF seal and signature. 
+
+ |
+
+[p0248] ##  Submission process 
+  1. Email soft copies of all forms to for review. 
+  2. Make corrections if requested by Zerodha. 
+  3. Courier documents to: 
+
+
+Zerodha Customer Support Centre   
+#192A, 4th Floor, Kalyani Vista   
+3rd Main Road, JP Nagar 4th Phase   
+Bengaluru 560076 
+**Processing time:** The co-parcener will be added within 7 working days
+
+===== URL https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/company/articles/what-will-be-the-leverage-given-to-a-company-account
+TITLE: Will Zerodha offer higher leverage if a corporate account is held with Zerodha?
+SECTION support cluster 17
+[p0246] # Will Zerodha offer higher leverage if a corporate account is held with Zerodha?
+No, Zerodha will not offer you higher leverage for corporate accounts. Zerodha does not distinguish between clients and has always maintained a standard leverage system. You can see the [ margin required ](https://support.zerodha.com/category/console/portfolio/holdings/articles/margins-on-kite-order-window) before taking a trade on the order window on Kite. 
+[ Peak margin regulation ](https://zerodha.com/z-connect/zerodha/bulletin-latest-at-zerodha/peak-margin-intraday-leverages-2nd-order-effects-dec-1st-2020) was introduced in 2020 to ensure that brokers do not take large risks by providing high leverage to customers. All brokerage firms in India offer the same maximum intraday leverage.
+
+===== URL https://zerodha.com/
+TITLE: Zerodha: Online brokerage platform for stock trading & investing
+SECTION main cluster 17
+[p0000] [Skip to main content](https://zerodha.com/#content)
+![Online stock brokerage platform for trading and investing in stocks, futures, options, commodities, currency, ETFs, mutual funds, and bonds.](https://zerodha.com/static/images/landing.svg)
+
+# Invest in everything
+Online platform to invest in stocks, IPOs, derivatives, mutual funds, ETFs, bonds, and more. 
+[Sign up for free](https://zerodha.com/open-account/)
+
+## Trust with confidence
+
+###  Customer-first always 
+That's why 1.8+ crore customers trust Zerodha with ~ ₹9 lakh crores of equity investments, making us India’s largest broker; contributing to 15% of daily retail exchange volumes in India.
+
+[p0001] ### No spam or gimmicks
+No gimmicks, spam, "gamification", or annoying push notifications. High quality apps that you use at your pace, the way you like. [Our philosophies.](https://zerodha.com/about/philosophy)
+
+### The Zerodha universe
+Not just an app, but a whole ecosystem. Our investments in 30+ fintech startups offer you tailored services specific to your needs.
+
+[p0002] ### Do better with money
+With initiatives like [Nudge](https://support.zerodha.com/category/trading-and-markets/kite-features/nudges/articles/what-is-nudge) and [Kill Switch](https://support.zerodha.com/category/console/profile/killswitch/articles/what-is-the-kill-switch), we don't just facilitate transactions, but actively help you do better with your money. 
+[![The Zerodha universe: Kite for investing, Console for backoffice, Coin for mutual funds, Sensibull for options, Ditto for insurance, along with Streak, smallcase and Tijori](https://zerodha.com/static/images/ecosystem.png)](https://zerodha.com/products)
+  * [Explore our products](https://zerodha.com/products)
+  * [Try Kite demo ](https://kite-demo.zerodha.com)
+
+
+![kite connect logo](https://zerodha.com/static/images/kc-logo-landing.svg) Need more? Build your own trading and investing experience with Kite Connect, simple HTTP APIs to place orders, stream market data, manage your account, and more. [Explore ](https://zerodha.com/products/api) ![](https://zerodha.com/static/images/kc-banner-image.svg)
+
+[p0003] ## Unbeatable pricing
+We pioneered the concept of discount broking and price transparency in India. Flat fees and no hidden charges. 
+![₹0](https://zerodha.com/static/images/pricing-eq.svg)
+Free account  
+opening
+![₹0](https://zerodha.com/static/images/pricing-eq.svg)
+Free equity delivery  
+and direct mutual funds
+![₹20](https://zerodha.com/static/images/other-trades.svg)
+Intraday and  
+F&O
+[See pricing ](https://zerodha.com/charges/)
+[![Varsity](https://zerodha.com/static/images/index-education.svg)](https://zerodha.com/varsity/)
+
+## Free and open market education
+Varsity, the largest online stock market education book in the world covering everything from the basics to advanced trading. 
+[Varsity ](https://zerodha.com/varsity)
+TradingQ&A, the most active trading and investment community in India for all your market related queries. 
+
+## Open a Zerodha account
+Modern platforms and apps, ₹0 investments, and flat ₹20 intraday and F&O trades. 
+[Sign up for free](https://zerodha.com/open-account/)
+
+===== URL https://support.zerodha.com/category/console/segments/segment-addition/articles/segments-enabled
+TITLE: How to check the active segments in my Zerodha account?
+SECTION support cluster 14
+[p0089] # How to check the active segments in my Zerodha account?
+You can check the active segments in your Zerodha account by following these steps: 
+
+##  Kite app 
+  1. Tap on the _Client ID._
+  2. Tap on _Profile._
+
+
+![](https://s3.ap-south-1.amazonaws.com/staticassets.zerodha.net/support-portal/2023/06/19/Article/ME8KENF7_segmentkiteapp.gif)
+
+##  Kite web 
+  1. Click on the _Client ID._
+  2. Click on your name.  _  
+_
+
+
+_![](https://s3.ap-south-1.amazonaws.com/staticassets.zerodha.net/support-portal/2024/08/13/Article/IDGJ73P4_active_segments.gif)   
+_
+If you click on any of the active segments, you will be redirected to Console, where you can disable them using the [ Kill switch ](https://support.zerodha.com/category/console/profile/killswitch/articles/what-is-the-kill-switch) feature.
+
+===== URL https://support.zerodha.com/category/trading-and-markets/charts-and-orders/gtt/articles/why-was-my-sell-gtt-order-rejected
+TITLE: Why was the sell Good Till Triggered (GTT) order rejected?
+SECTION support cluster 14
+[p0094] # Why was the sell Good Till Triggered (GTT) order rejected?
+Your GTT order can be rejected for various reasons: 
+  * **Holdings not authorised using CDSL TPIN for sell GTT orders:** You need to pre-authorise sell GTT orders using [ CDSL TPIN ](https://support.zerodha.com/category/trading-and-markets/trading-faqs/articles/tpin-preauthorisation) if you opened your trading account without submitting the physical POA or [ DDPI. ](https://support.zerodha.com/category/your-zerodha-account/your-profile/ddpi/articles/activate-ddpi) The authorisations are valid for only one day, and you must make a fresh authorisation every trading day after 7 AM, as Kite updates the holdings by that time. 
+  * **Insufficient holdings in the demat account:** When the GTT is triggered, a limit or a market order is placed on the exchange. If you do not have enough holdings of the specific stock in your demat account, the exchange will reject your GTT order. 
+  * **Series change or suspension of the share:** The exchange rejects GTT orders if the shares have undergone a [ series change. ](https://support.zerodha.com/category/trading-and-markets/trading-faqs/trading-categories-and-groups/articles/what-do-the-different-groups-on-nse-and-bse-mean)
+  * **Segment disabled using Kill switch:** If you have disabled the segment using the [ Kill Switch ](https://support.zerodha.com/category/trading-and-markets/nudge/killswitch/articles/what-is-the-kill-switchhttps://support.zerodha.com/category/trading-and-markets/nudge/killswitch/articles/what-is-the-kill-switch) feature, the exchange will reject GTT orders triggered for that segment. [ ](https://support.zerodha.com/category/trading-and-markets/nudge/killswitch/articles/what-is-the-kill-switchhttps://support.zerodha.com/category/trading-and-markets/nudge/killswitch/articles/what-is-the-kill-switch)
+
+[p0095] ##  Things to keep in mind 
+  * A GTT (Good Till Triggered) for the equity segment is valid for one year from the placement date. After one year, the exchange automatically cancels the GTT, but you can recreate it if necessary. 
+  * You can have a maximum of 500 active GTTs in your account. 
+  * You receive an email notification whenever the exchange triggers a GTT and places an order on the exchange. Before placing a GTT, review the terms and conditions by visiting [ zerodha.com/tos/gtt. ](https://zerodha.com/tos/gtt) [ ](https://zerodha.com/tos/gtt)
+
+===== URL https://support.zerodha.com/category/trading-and-markets/margins/margin-trading-facility/articles/selling-holdings-with-open-buy-mtf-position
+TITLE: Why is a nudge displayed mentioning: "Selling this stock will affect your MTF position since you have existing holdings. If you wish to hold that MTF position, avoid selling this stock"?
+SECTION support cluster 18
+[p0101] # Why is a nudge displayed mentioning: "Selling this stock will affect your MTF position since you have existing holdings. If you wish to hold that MTF position, avoid selling this stock"?
+This nudge appears to warn you about transaction netting. When you sell shares from regular holdings whilst having an open MTF buy position in the same stock (taken on the same day), the system nets off these transactions at the end of the trading day. This results in no or a reduced MTF position being created. 
+The CNC sell order offsets your MTF buy position in the same stock. The shares you bought under MTF and the shares you sold from regular holdings cancel each other out. You should avoid such trades to ensure your MTF position remains unaffected.
+
+[p0102] ##  How transaction netting affects your MTF position 
+Here's how the netting process works: 
+
+###  Example scenario 
+  1. You take an MTF buy position for 100 shares of ABC Ltd at ₹500 each during the day. 
+  2. Later that day, you place a CNC sell order for 100 shares of ABC Ltd from your regular holdings. 
+  3. At the end of the trading day, the system nets off these two transactions. 
+
+
+Your MTF buy position for 100 shares gets offset by the CNC sell order, and no MTF position is created because the buy and sell orders cancel each other out.
+
+[p0103] ##  How to maintain your MTF position 
+Avoid selling shares from regular holdings on the same day as an MTF buy to prevent these adjustments and keep your MTF position unaffected. 
+For more information about MTF, see [ Margin Trading Facility (MTF) FAQs. ](https://support.zerodha.com/category/trading-and-markets/margins/margin-trading-facility/articles/margin-trading-facility-mtf-faqs) [ ](https://support.zerodha.com/category/trading-and-markets/margins/margin-trading-facility/articles/margin-trading-facility-mtf-faqs)
+Still need help?
+[Create a ticket](https://support.zerodha.com/contact-us?article=selling-holdings-with-open-buy-mtf-position&category=margin-trading-facility)
+
+===== URL https://support.zerodha.com/category/your-zerodha-account/your-profile/general-profile-questions/articles/i-am-getting-a-lot-of-unsolicited-stocks-tips-sms-messages-ever-since-i-opened-a-trading-account-how
+TITLE: How can unsolicited stock tips SMS be stopped?
+SECTION support cluster 18
+[p0117] #  How can unsolicited stock tips SMS be stopped?
+You can stop unsolicited stock tips SMS by reporting them to The Telecom Regulatory Authority of India (TRAI) and the stock exchanges. Report via SMS to 1909 or use the TRAI DND 3.0 mobile app for one-click reporting from your call log.
+
+[p0118] ##  How to report via SMS 
+Send an SMS to 1909 in the following format: 
+Message, phone number SMS/call came from, and the date on which you received this 
+Example: Unsolicited SMS asking for investments in some random business, 8553168150, 12/06/2017
+
+[p0119] ##  How to report via TRAI DND 3.0 app 
+Download the TRAI DND 3.0 mobile app from The app allows you to report unsolicited calls and SMS with a simple one-click process from your call log. 
+
+##  Report to stock exchanges 
+The stock exchanges have also taken an interest in fixing the problem of unsolicited messages. You can report them on the on the exchange website.
+
+[p0120] ##  Zerodha's initiative 
+Zerodha has started an initiative at [ fightstocktips.zerodha.com ](https://fightstocktips.zerodha.com/) to help stop this nuisance. Zerodha also warns you if a penny stock is potentially being used for a pump-and-dump scheme, as SMS is a common method for executing these scams. See [ Beware of the Phishing Scam ](https://zerodha.com/z-connect/tradezerodha/beware-of-the-phishing-scam) for more information.
+
+===== URL https://support.zerodha.com/category/console/profile/killswitch/articles/what-is-the-kill-switch
+TITLE: What is Kill switch?
+SECTION support cluster 14
+[p0004] # What is Kill switch?
+You can use the Kill switch feature to disable a specific trading segment or take a break from trading. This feature is part of the nudge initiative, which aims to prevent you from experiencing burnout due to excessive trading.
+
+[p0005] ##  How to disable a segment 
+  1. Visit [ _account.zerodha.com._ ](https://account.zerodha.com/account/)
+  2. Click on _Kill switch._
+  3. Click on the _Toggle switch_ for the particular segment and then click on _Apply changes._
+  4. Click on _Confirm._
+
+
+Once you disable a segment, you can re-enable it only after 12 hours. To enable, you can follow the same steps mentioned above. Use the _Toggle switch to enable._ Once you enable the segment, you can start trading instantly.
+
+[p0006] ##  How to disable a segment on the Kite app 
+  1. Tap on your _user ID._
+  2. Tap on _Profile._
+  3. Tap on _Segments._
+  4. Tap on the toggle button for the particular segment and then on _Continue._
+
+
+_![](https://s3.ap-south-1.amazonaws.com/staticassets.zerodha.net/support-portal/2024/09/27/Article/LPMHHK0L_kill_switch_from_kite_app.gif)   
+_
+Your segment will be deactivated within 5 minutes. Before you disable a segment, ensure you have no open orders or positions. The time displayed for re-enabling the segment is displayed using the 24-hour clock.
+
+[p0007] ##  How to enable a segment 
+  1. Visit [ console.zerodha.com/account/segment-activation. ](https://console.zerodha.com/account/segment-activation)
+  2. Click on the toggle switch for the particular segment and then _Continue._
+  3. Select _E-mail or Mobile_ to receive the OTP to your registered e-mail ID or mobile number and click on _Continue._
+  4. Enter the OTP you received and click on _Verify._
+
+
+_![](https://s3.ap-south-1.amazonaws.com/staticassets.zerodha.net/support-portal/2022/08/19/Article/DTCTW2NK_Kill_switch_OTP.gif) _
+
+[p0008] ##  Things to keep in mind 
+  * Once the [ GTT ](https://support.zerodha.com/category/trading-and-markets/trading-faqs/general/articles/generate-cdsl-tpin) triggers, if you have disabled the segment, your orders will be rejected. The same applies to basket orders and SIPs that get triggered. 
+  * Even if you disable the segment, your [ demat account ](https://support.zerodha.com/category/account-opening/glossary/stock-markets/articles/what-is-a-demat-account#:~:text=Demat%20account%3A%20A%20demat%20account,investments%20after%20you%20purchase%20them.) [ ](https://support.zerodha.com/category/account-opening/glossary/stock-markets/articles/what-is-a-demat-account#:~:text=Demat%20account%3A%20A%20demat%20account,investments%20after%20you%20purchase%20them.) remains open with Zerodha. Hence, you will still be charged the [ ](https://support.zerodha.com/category/account-opening/charges-at-zerodha/articles/what-is-the-annual-maintenance-charge) [ Account Maintenance Charge (AMC) ](https://support.zerodha.com/category/account-opening/charges-at-zerodha/articles/what-is-the-annual-maintenance-charge)

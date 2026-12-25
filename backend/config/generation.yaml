@@ -1,0 +1,6 @@
+# Reference: none yet. Answer LLM is OPEN (plan A11). Fill after the owner chooses a model.
+
+model_id: null
+temperature: 0.2
+max_tokens: 256
+history_turns: 4

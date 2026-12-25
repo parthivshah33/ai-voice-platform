@@ -1,0 +1,24 @@
+# Reference: notebooks/zerodha_embeddings_qdrant.ipynb (huggingface)
+# Production OpenAI defaults: Voice RAG Agent — Development Plan.md, decision A5.
+# Never mix providers in one Qdrant collection. Collection name and vector size follow the active provider.
+
+huggingface:
+  model_id: BAAI/bge-base-en-v1.5
+  dimensions: 768
+  distance: cosine
+  batch_size: 8
+  max_seq_length: 512
+  device: cuda
+  normalize: true
+  query_prefix: "Represent this sentence for searching relevant passages: "
+  document_prefix: ""
+  collection_name: chunks__baai_bge_base_en_v1_5
+
+openai:
+  model_id: text-embedding-3-small
+  dimensions: 1536
+  distance: cosine
+  batch_size: 64
+  query_prefix: ""
+  document_prefix: ""
+  collection_name: chunks__text_embedding_3_small

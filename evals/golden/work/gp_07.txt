@@ -1,0 +1,439 @@
+===== URL https://zerodha.com/about/philosophy
+TITLE: Product and business philosophies
+SECTION main cluster 19
+[p0009] [Skip to main content](https://zerodha.com/about/philosophy#content)
+
+#  Our philosophies 
+Our principles—customer interest over growth, transparency, and our product development philosophies—are the reasons why millions of customers have come to trust us over the years. Today, 1.8+ crore customers trust Zerodha with ~ ₹9 lakh crores of equity investments and contribute to 15% of daily retail exchange volumes in India. 
+Central to our philosophies are: not advertising, spamming, pushing, or inducing customers to take actions that are not in their interest. 
+As a for-profit company, we have no external investor pressure, thanks to us being bootstrapped and profitable from our early days. Inside Zerodha, employees do not have perverse incentives as we do not impose any metric-based growth targets; be it accounts opened, app install counts, orders placed, or revenue generated. 
+Our drive, thus has been an unwavering focus on depth and quality. From an unknown upstart in 2010 to serving crores of customers, word-of-mouth referrals are what have driven our growth.
+
+[p0010] # Practices
+  
+  
+
+![No invasive app permissions](https://zerodha.com/static/images/no-permission.svg)
+
+##  No invasive app permissions 
+Our mobile apps only seek permissions that are necessary for their functioning. There is no direct or indirect tracking or profiling of customer behaviour in any form. 
+_Want to check what permissions your apps have?_  
+  
+| Permission  | Kite (trading)  | Coin (mutual funds)  |  
+| --- | --- | --- |  
+| Storage  | (Optional) For profile picture selection.  | (Optional) For downloading reports.  |  
+| SMS  | –  | (Optional) For UPI registration.  |  
+| Telephone  | –  | (Optional) For UPI registration.  |  
+| Camera  | (Optional) For profile picture selection.  | (Optional) For UPI QR scanning.  |  
+| Network access  | Elementary  | Elementary  |  
+| View network connections  | To check network status  | To check network status  |  
+| Use biometric hardware  | For biometric 2Factor authentication.  | For biometric 2Factor authentication.  |  
+| Show notifications  | To receive and show FCM notifications  | To receive and show FCM notifications  |  
+| Ask to ignore battery optimisations  | (Optional) To stream live market data in the background  | –  |  
+| Prevent phone from sleeping  | To keep the phone from sleeping when live charts are being viewed  | –  |  
+|   | *We use Firebase for crash reporting, which is in the process of being replaced with a self-hosted solution.  |  
+![No 3rd party trackers](https://zerodha.com/static/images/no-tracking.svg)
+
+[p0011] ##  No third party trackers 
+We don’t use third-party marketing "pixels" or trackers that are usually used for behavioural tracking and profiling. On our websites, we use on-premise self-hosted tools for basic anonymised statistics. We don’t follow our customers around the internet via third-party trackers. 
+![No profiling, data-mining, or marketing](https://zerodha.com/static/images/privacy.svg)
+
+[p0012] ##  No annoying user "engagement" spam 
+We do not subject our customers to incessant push notifications, UI dark patterns, and gimmicks designed to "engage" them. In fact, we fundamentally do not believe in the idea of user "engagement" and instead practice what we call . Apart from important operational and regulatory announcements, we have a rule of thumb of sending a maximum of 4 push notifications a month for product and business updates. 
+![No unnecessary cross-selling](https://zerodha.com/static/images/no-crossselling.svg)
+
+[p0013] ##  No unnecessary cross-selling 
+We don't cross-sell personal loans, aggressively push leveraged products, or hawk unrelated financial or other offerings that are not meaningful to customers' trading and investing experience. We are not in the business of monetizing user attention. 
+![High-quality, free, open, education](https://zerodha.com/static/images/philosophy-varsity.svg)
+
+[p0014] ## No gate-keeping
+[Varsity](https://zerodha.com/varsity) is one of the largest open financial courseware in the world today. Since its launch in 2014, it has been freely accessible and open to all. Be it books, or animated series for children, or the classic [Innerworth](https://zerodha.com/varsity/module/innerworth/) newsletters, all our high-quality, free, educational material has been easily accessible. No forced sign-up, no dark patterns, and no push to open a Zerodha account. 
+![High-quality, free, open, education](https://zerodha.com/static/images/transparency.svg)
+
+[p0015] ## Transparency
+When we first introduced our [brokerage calculator](https://zerodha.com/brokerage-calculator#tab-equities) in 2011, it was a radical step in price transparency in an otherwise opaque industry. Today, it is a standard offering. From that, to the first mainstream commission-free direct mutual platform in 2017, to full public [disclosure](https://zerodha.com/marketintel/disclosures/) of the regulatory filings on technical glitches, we have always had transparency at the heart of the business.
+
+[p0016] # But ...
+  
+  
+
+#### "If it is free, then you are the product"
+Not at Zerodha. We offer equity delivery and a wide range of products for free, charging only a nominal annual maintenance fee. More importantly, the very existence of this webpage describing our practices over 15+ years of operations, is in itself a USP and competitive advantage—an offering to our customers. 
+  
+
+#### Tracking, profiling, and user "engagement" are standard practices globally
+We don't care.
+
+===== URL https://support.zerodha.com/category/account-opening/nri-account-opening/process-nri/articles/convert-nri-to-resident-account
+TITLE: Convert NRI account to resident: steps & documents.
+SECTION support cluster 7
+[p0343] # How to convert an NRI demat account to a resident demat account?
+Need help? 
+You can convert your Non-Resident Indian (NRI) demat account to a resident demat account by couriering the account modification forms, identity documents, address and bank proof, and a ₹500 account opening fee (by cheque) to Zerodha. If you hold both an [ NRE and an NRO ](https://support.zerodha.com/category/account-opening/nri-account-opening/process-nri/articles/what-are-nre-and-nro-accounts-and-is-it-mandatory-to-open-a-nri-account) account, you can only convert one of them to a resident demat account. Choose which account you want to convert, and close the other through the [ standard closure process. ](https://support.zerodha.com/category/your-zerodha-account/your-profile/general-profile-questions/articles/how-do-i-close-my-zerodha-account) Your holdings from the closed account will be transferred accordingly. 
+Your login credentials stay the same. The conversion takes up to 7 working days, during which you cannot access Kite but can view your holdings through [ CDSL Easi. ](https://support.zerodha.com/category/your-zerodha-account/transfer-of-shares-and-conversion-of-shares/cdsl-easi-easiest/articles/what-is-cdsl-easi-and-how-do-i-register)
+
+[p0344] ##  Required documents 
+  * Account modification form sample copy 
+  * Annexure B which updates the name in your demat account to match your latest documents, sample copy 
+  * Nominee page (Optional): Addition or modification of nominee details, sample copy 
+  * Annexure 1B (Optional): Removal of nominee details, sample copy   
+
+  * PAN copy (Self-attested). 
+  * Indian address proof (Self-attested) (any one of the following): Driving licence, passport, voter ID, or [ masked Aadhaar. ](https://support.zerodha.com/category/account-opening/resident-individual/ri-online/articles/masked-aadhar)
+  * Bank account proof to link your bank account with Zerodha, which can be either a personalised cancelled cheque with your name printed on it, or a bank statement or passbook copy showing the account number, MICR, and IFSC code clearly (Self-attested).
+
+[p0345] ##  Income proof for F&O 
+If you want to trade in Futures and Options (F&O), submit income proof. This can be any of the following: 
+  * Bank statement for the last six months with an average balance above ₹10,000 
+  * Latest salary slip with a gross monthly income above ₹15,000 
+  * Income Tax Return (ITR) acknowledgement with a gross annual income above ₹1,20,000 
+  * Form 16 with a gross annual income above ₹1,20,000 
+  * Net worth certificate above ₹10,00,000 
+  * Latest statement of demat holdings with a current value above ₹10,000 (your holdings must not be pledged) 
+  * Latest Fixed Deposit (FD) receipt with a deposit amount above ₹1,00,000
+
+[p0346] ##  Name or signature mismatch 
+For a minor name mismatch between your documents and your account, submit a self-declaration For a major name mismatch, [ modify the name ](https://support.zerodha.com/category/your-zerodha-account/your-profile/general-profile-questions/articles/why-is-the-name-on-my-zerodha-account-different-than-on-the-documents-i-ve-submitted) in your existing account. For a signature mismatch, [ modify the signature ](https://support.zerodha.com/category/your-zerodha-account/account-modification-and-segment-addition/account-modification/articles/signature-modification) in your existing account. If your current signature does not match your previous KYC records, provide a Banker's signature letter from your bank (Indian or overseas).
+
+[p0347] ##  Steps to convert your account 
+Once you have prepared the documents above, follow these steps. 
+  1. Ensure all signatures match your existing signature proof. To find it, visit [ console.zerodha.com/account/documents, ](http://console.zerodha.com/account/documents) _select Signature proof_ in the drop-down menu, and click on _E-mail to me._
+  2. Email your completed documents to and make any corrections Zerodha requests. 
+  3. Complete In-Person Verification (IPV): 
+     * Visit [ signup.zerodha.com/ipv. ](https://signup.zerodha.com/ipv)
+     * Note the 4-digit one-time password (OTP) on the screen, enable your camera, and show the OTP while you are clearly visible. 
+  4. Courier the documents and a ₹500 cheque (payable to Zerodha Broking Limited) for the account opening fee to: 
+
+
+Zerodha Customer Support Centre   
+#192A, 4th Floor, Kalyani Vista   
+3rd Main Road, JP Nagar 4th Phase   
+Bengaluru 560076 
+If you have no holdings in your existing demat account, you can [ close it through Console ](https://support.zerodha.com/category/your-zerodha-account/your-profile/general-profile-questions/articles/how-do-i-close-my-zerodha-account) and [ open a resident account online ](https://support.zerodha.com/category/account-opening/resident-individual/ri-online/articles/what-documents-do-i-need-to-open-an-account) instead. 
+Still need help?
+[Create a ticket](https://support.zerodha.com/contact-us?article=convert-nri-to-resident-account&category=process-nri)
+
+===== URL https://support.zerodha.com/category/account-opening/nri-account-opening/process-nri/articles/validity-of-nri-and-non-individual-account-opening-documents
+TITLE: What is the validity period for documents required to open NRI and non-individual accounts?
+SECTION support cluster 7
+[p0367] # What is the validity period for documents required to open NRI and non-individual accounts?
+Need help? 
+You must submit your NRI or Non-individual account opening form and supporting documents within their validity periods. Here are the specific validity periods for each document type:
+
+[p0368] ##  Address proof documents 
+  * **Utility bill:** Valid for 60 days from the bill date or invoice date 
+  * **Bank statement:** Valid for 60 days from the last transaction date 
+  * **Banker letter:** Valid for 60 days from the date of issue 
+  * **Driving licence:** Valid as per the licence expiry date 
+  * **Passport:** Valid as per passport expiry date 
+  * **Rental/lease agreement:** Valid as per the agreement period 
+  * **Mariner's declaration or certified copy of Continuous Discharge Certificate (CDC):** Valid for merchant navy NRIs as per certificate validity 
+  * **Resident permit card:** Valid as per the card expiry date 
+  * **Sale deed:** No expiry 
+  * **Overseas Citizen of India (OCI) card:** No expiry 
+  * **Certificate of incorporation:** No expiry 
+  * **Ministry of Corporate Affairs (MCA) copy:** No expiry. However, the latest version must be submitted.
+
+[p0369] ##  Income proof documents 
+  * **Payslip:** Valid for 60 days from the payslip date. You must provide your latest month's payslip, and it should not be older than one month 
+  * **Bank statement (latest 6 months):** Valid for 30 days from the statement date. Your statement period should not be older than one month 
+  * **DP holdings statement:** Valid for 90 days from the date of issue 
+  * **Net-worth certificate:** Valid for 90 days from the date of issue 
+  * **ITR acknowledgement copy:** You must submit the previous year's ITR acknowledgement copy, which remains valid until the next financial year
+
+[p0370] ##  Bank proof documents 
+  * **Cancelled cheque or bank statement:** You do not need to worry about validity periods for bank proof. You must submit proof of an active bank account 
+
+
+
+##  Verification requirements 
+  * **In-person verification (IPV):** You must complete your IPV within 30 days from the date of final approval of your application form 
+  * **Passport immigration copy:** Valid for 180 days from the immigration stamp date
+
+[p0371] ##  Notary/Competent authority attestation 
+  * **Attestations:** Attestations from a Notary or competent authority shall remain valid up to the licence expiry date. If no expiry date is applicable, the attestation will be considered valid for 180 days from the date of issue.
+
+[p0372] ##  Application form validity 
+  * **Account opening form and supporting documents:** Your account opening application form and all supporting documents remain valid for 90 days from the date you submit them 
+
+
+When submitting your application, make sure all your documents are within their validity periods. If any expire before you complete the account opening process, you'll need to obtain new copies.
+Still need help?
+[Create a ticket](https://support.zerodha.com/contact-us?article=validity-of-nri-and-non-individual-account-opening-documents&category=process-nri)
+
+===== URL https://support.zerodha.com/category/account-opening/nri-account-opening/process-nri/articles/can-nris-open-a-joint-demat-account
+TITLE: Can NRIs open a joint demat account?
+SECTION support cluster 7
+[p0348] # Can NRIs open a joint demat account?
+Need help? 
+Yes, [ NRIs can open a joint demat account ](https://support.zerodha.com/category/account-opening/nri-account-opening/process-nri/articles/how-to-open-an-account-as-a-nri) if the NRI is the primary holder of the PIS or Non-PIS account and the Zerodha account. A resident individual can only be a joint account holder in an NRI joint account. 
+If the second holder is an NRI, the documents required will vary based on the KYC status. If the KYC status of the NRI is not known,  [ create a ticket  ](https://support.zerodha.com/contact-us?article=can-nris-open-a-joint-demat-account&category=process-nri) by mentioning the PAN and date of birth of the NRI to know the KYC status.
+
+[p0349] ##  If the KYC status of the NRI second holder is registered as Non-resident 
+You need to submit the following documents: 
+**Application form** **  
+**
+KYC application form 
+**FATCA Declaration**
+Foreign Account Tax Compliance Act (FATCA) declaration  Tax Identification Number (TIN) must be filled in the FATCA declaration. The common TINs are as follows: 
+  * USA: SSN, EIN or ITIN 
+  * Canada: SIN 
+  * UK: UTR or NINO 
+  * Singapore: NRIC or FIN 
+  * Australia: TFN 
+
+
+TINs for other countries can be found by visiting 
+**P.O. Box Declaration**
+Declaration of P.O. box of your country of residence 
+**FEMA Declaration**
+Foreign Exchange Management Act (FEMA) declaration form 
+**Supporting Documents**
+  * Passport-size photographs to affix on the KYC application form. 
+  * Self-attested and notarised copy of the passport: 
+    * In case of an Indian passport, a copy of the valid passport with the place of birth as India and a copy of the valid visa. 
+    * In case of a foreign passport, a copy of the valid passport and a copy of the PIO or OCI card. 
+  * Self-attested copy of the PAN card. 
+  * Self-attested and notarised copy of the overseas address proof. The address proof can be any one of the following: Driving licence, Foreign passport, Utility bills, Banker letter attested by the bank Rental agreement or lease or sale deed. Mariner’s declaration or certified copy of Continuous Discharge Certificate (CDC) in case of Merchant Navy NRIs.
+
+[p0350] ##  If the KYC status of the NRI second holder is " Not-registered" or registered as "Resident" 
+You need to complete a new KYC and [ notarise all the above-mentioned documents. ](https://support.zerodha.com/category/account-opening/nri-account-opening/process-nri/articles/nri-proof-attestation-rupeeflo) The attesting authority should affix a _verified with original_ stamp, name, designation, authority or employee code, signature and date on the documents. 
+The documents can be notarised by the Indian embassy or any other competent authority, such as authorised officials of overseas branches of scheduled commercial banks registered in India  public notaries, court magistrates, judges, or the Indian embassy  or consulate general in the country where the NRI resides.
+
+[p0351] ###  In-Person Verification (IPV) 
+As part of the mandatory [ In-Person Verification (IPV) ](https://support.zerodha.com/category/account-opening/online-account-opening/articles/what-is-in-person-verification-and-why-is-it-needed) requirement for all brokers, a webcam or physical verification is required for NRI joint accounts, the joint account holders should complete the IPV. 
+
+##  Submission process 
+  * Email the soft copy of all forms to for review 
+  * After review, courier the documents along with a cheque in favour of Zerodha Broking Limited for ₹500 towards equity trading account opening charges 
+  * Courier all documents to: 
+
+
+Zerodha Customer Support Centre   
+#192A, 4th Floor, Kalyani Vista   
+3rd Main Road, JP Nagar 4th Phase   
+Bengaluru 560076 
+Your account will be opened within 3 working days once Zerodha receives your documents. 
+NRI clients living in blacklisted countries as per the cannot open an account with Zerodha. NRI clients living in greylisted countries can open an account only after Zerodha's compliance team approval. 
+**Need help ? Call on 080 4680 5727 or  [ create a ticket.  ](https://support.zerodha.com/contact-us?article=how-to-open-an-account-as-a-nri&category=process-nri) **
+
+===== URL https://zerodha.com/privacy-policy
+TITLE: Privacy Policy
+SECTION main cluster 1
+[p0155] [Skip to main content](https://zerodha.com/privacy-policy#content)
+
+# Privacy policy
+
+### Zerodha
+In the course of using this website or any of the websites under the ‘Zerodha’ domain or availing the products and services vide the online application forms and questionnaires, online consents and such other details required from time to time on any of Zerodha’s (and/or its affiliates) web platforms or mobile applications, Zerodha and/or its affiliates may become privy to some of Your personal information, including which may or may not be of confidential nature. Zerodha is strongly committed to protecting the privacy of its users/clients and has taken all necessary and reasonable measures to protect the confidentiality of any customer information.
+For the purpose of these Privacy Policy, wherever the context so mentions “Covered Persons”, "Client","You" or "Your”, it shall mean any natural or legal person who has visited this website/platform and/or has agreed to or has enquired open an account and/or initiated the process of opening an account with Zerodha (also defined as “Covered Persons”).
+Zerodha allows any person to use/visit/browse the website without registering on the website. The term "We", "Us" , "Our" and "Team Zerodha" shall mean Zerodha Broking Limited. Zerodha Broking Limited and/or Zerodha Commodities Pvt. Ltd. (hereinafter shall be referred together as ‘Zerodha’). Zerodha Broking Limited is a Trading Member of NSE and BSE, registered with Securities & Exchange Board of India ("SEBI") and having Registration No. INZ000031633. This website is owned, operated and maintained by Zerodha Broking Limited, a Company incorporated under the Companies Act, 2013 having CIN: U65929KA2018PLC116815, and having its Registered Office at #153/154, 4th Cross, Dollars Colony, JP Nagar 4th Phase, Bangalore - 560078. Access to Your Zerodha account and the usage of Your account is subject to Your compliance with all the terms and conditions set forth herein, read along with all documents, including but not limited to; applications forms and undertakings, signed by you during account opening, and any terms/consents/policies included on Zerodha’s website/domain, i.e. <https://zerodha.com/>, including its [“Terms and Conditions”](https://zerodha.com/terms-and-conditions), [“Policies & Procedures”](https://zerodha.com/policies-and-procedures), and [“Disclosure”](https://zerodha.com/disclosure).
+
+[p0156] ### Scope of this Policy
+Any natural or legal person who has visited the Zerodha website/platform and/or the mobile application, and/or who may or may not have further agreed to initiate the process of opening an account with Zerodha shall come under the purview of the scope of this Privacy Policy. Zerodha shall at all times follow all such rules prescribed under the Information Technology Act, 2000, Aadhaar Act, DPDP Act, and rules & procedural guidelines set by the Securities Exchange Board of India (“SEBI”) and/or any of its regulated entities/intermediaries that Zerodha is a member of.
+
+[p0157] ### Collection and use of your personal information
+Zerodha may or may not collect your Personal Information to provide services on its web based platform or mobile application. While opening a trading and demat account with Zerodha, you may be asked for certain Sensitive Personal Data or Information (as defined under the Information Technology Act, 2000) to complete your KYC (as per the ‘Know Your Client’ requirements set by SEBI) and as per the Prevention of Money Laundering Act, 2002.
+Zerodha, may or may not, request for sensitive information from You at the time of account opening, which would include but not be limited to, (i) setting a password; (ii) financial information such as Bank account or credit card or debit card or other payment instrument details; (iii) information such as name, contact number, gender, date of birth, residence and employment addresses, father’s/mother’s and spouses names, bank account details, scans/copies of document proofs of address & identity such as Photograph, PAN, passport, drivers license, Aadhaar (voluntarily) etc. (iv) uploading signature proof/photo etc. All such information would be for the purpose of: identity verification and background checking for account opening as per KYC & AML Rules, personalising services offered to you, keeping you updated of our products and services relevant to you, information pertaining to our services you’ve subscribed to, and for any legal and regulatory / audit purposes.
+Under Regulation 5 of the Information Technology (Reasonable Security and Procedures and Sensitive Personal Data or Information) Rules, 2011, Zerodha is obliged to provide every registered user of Zerodha with a readable copy of the personal information you have provided us.
+We would save such information as required by the law, and as directed by the regulators along with such intermediaries regulated by them, for the purpose of offering You our services, and for such further regulatory, audit, and business purposes. We collect Personal Information from you only when you voluntarily use the services provided by Zerodha, and/or enquire to begin an association with Zerodha and/or complete the process of opening an account with Zerodha.
+With regard to security, we respect all information provided to us, and take all reasonable steps towards protection of the same. We have implemented technology and policies, with the objective of protecting your privacy from unauthorized access and improper use, and periodically review the same. We maintain procedural safeguards to protect the confidentiality and security of personally identifiable information transmitted to us.
+
+[p0158] ### Aadhaar user consent policy
+#### Voluntary Act
+The act of providing your Aadhaar is voluntary in nature, which will only be required for completing your account opening procedure online and for digitally signing the Zerodha account opening form. Your Aadhaar may also be used as a proof of address as an alternative choice to drivers license or Passport copy, which is a voluntary decision to be made by You. 
+You may alternatively choose to go through the offline route of account opening by physically signing all such account opening documents, which does not require you to share your Aadhaar information at all. 
+#### Zerodha does not store any Aadhaar information
+During your online account opening process, you do not input any Aadhaar details on the Zerodha platform. You would be issuing your Digital Aadhaar to Digilocker, from where Zerodha (Zerodha is registered as a Requester on the Digilocker platform) would receive information, based on your consent to allow Digilocker to share such information with Zerodha, limited to: (1) The last four digits of your Aadhaar / VID (Virtual ID created on the UIDAI website), (2) Full Name, (3) Date of Birth, (4) Gender, (5) Address, and (6) Your Photo. 
+Digilocker is a part of the National eGovernance Division under the Ministry of Electronics & Information Technology (MeitY), Government of India. The Digital Aadhaar issued within DigiLocker is the same as the eAadhaar issued by UIDAI (https://eaadhaar.uidai.gov.in). DigiLocker has partnered with UIDAI to make it available automatically to its users when they link their DigiLocker account with Aadhaar. This act of issuing an eAadhaar within Digilocker and subsequently Digilocker sharing the information limited to the above points, leads to behaving as a physical KYC. Zerodha only receives information limited to the above points for the purposes of completing KYC of clients online. 
+All clients may alternatively follow the offline route of account opening, which does not require sharing any Aadhaar related information.
+During your online account opening process, you would also be sharing your Aadhaar with Digiotech Solutions Pvt. Ltd. for the purpose of digitally signing the Zerodha account opening form. Digiotech Solutions Pvt. Ltd. does not share your Aadhaar with Zerodha. After the account opening form has been digitally signed by you, a copy of the digitally signed form would be emailed to you and to Zerodha for reference/audit purposes. Digiotech Solutions Pvt. Ltd. is a licensed e-Sign ASP (Application Services Provider) with CDAC, compliant with the guidelines laid down by the Controller of Certifying Authorities (CCA), India and UIDAI, to enable you to eSign the account opening forms online.
+
+[p0159] ### Collection and use of your non-personal information
+Zerodha may from time to time collect information, i.e. Non-personal information which cannot be used to identify you personally, while You are using the website or mobile application. Zerodha may from time to time collect information such as Non-personal information such as IP (internet protocol) addresses, browser types, the name of your ISP (internet service provider), information about a third party link/URL from where You arrive to our website/mobile application, which pages/URLs do You click on the Zerodha website / mobile application, and the amount of time spent on each. 
+Zerodha uses Google Analytics, a web analytics service provided by Google, Inc. Google Analytics uses first-party cookies to report on user interactions with our web-based services. These cookies store non-personally identifiable information.
+##### Usage of Cookies
+Zerodha may from time to time use cookies. Cookies are small data files that a website stores on Your computer. Zerodha may use persistent cookies which are permanently placed on your computer to store non-personal (Browser, ISP, OS, Clickstream information etc) and profiling information (age, gender, income etc). While cookies have unique identification nos, personal information (name, a/c no, contact nos etc) shall not be stored on the cookies. We will use the information stored in the cookies to improve Your browsing experience on our website, by throwing up relevant content where possible. We will also use the cookies to store visitor preferences to ease visitor navigation on the site.
+
+[p0160] ### Disclosure and transfer of collected information
+Zerodha does not share any of your information with third parties except: (i) with respect to providing the information or services that you have requested earlier, (ii) or with your express permission for sharing such information, or (iii) with intermediaries/applications who require such information as per regulatory requirements and procedure laid down by SEBI/Exchanges.
+Under no circumstances will we sell or rent your personal information to anyone, for any reason, at any time. Zerodha has taken best and reasonable steps to ensure prevention of any unauthorised disclosure of your sensitive personal information. 
+Disclosure for regulatory compliances: Zerodha will share your information with judicial, administrative and regulatory entities to comply with any legal and regulatory requirements.
+Disclosures with your prior consent: If, at any time, you choose to utilise the integrated services of third party service partners through us, we will share your information with these third party service partners with your prior consent. 
+Disclosure for provision of services: Zerodha will share your information with third party vendors of Zerodha as necessary for the provision of services. Authorized third party vendors are bound by the same standards of data security practices and procedures as we are under law and contract. They are subject to the same penalties as we are for the unauthorised disclosure of your personal information.
+
+[p0161] ### Privacy Statement as per EU-GDPR
+Zerodha shall implement and fulfil all its obligations under the EU General Data Protection Regulation 2016/679 (“GDPR”). Zerodha shall process any personal data we collect from you in accordance with Data Protection Legislation and the provisions of this Policy. 
+In case You are subjected to the above stated Regulation, You would have the below stated rights: 
+  * You may request your data be deleted or corrected; 
+  * You may request for access of any data that has been stored by Zerodha for providing You services;
+  * You may request storable & readable data to be transferred to another party, this shall be done by Zerodha to the maximum extent possible; 
+  * As and where any data is requested, it would be taken only post your prior consent.
+
+
+We are permitted to process your personal data in compliance with Data Protection Legislation by relying on one or more of the following lawful grounds: 
+  * You have explicitly agreed to us processing such information for a specific reason.
+  * The processing is necessary to perform the agreement we have with you or to take steps to enter into an agreement with you. 
+  * The processing is necessary for compliance with a legal obligation we have.
+  * The processing is necessary for the purposes of a legitimate interest pursued by us, which might be: to provide services to you; to ensure that Your trading & demat account products/services are running smoothly;
+  * To prevent, detect, investigate and prosecute fraud and alleged fraud, money laundering and other crimes and to verify your identity in order to protect our business and to comply with laws that apply to us and/or where such processing is a contractual requirement of the services you have requested; 
+  * to ensure that complaints are investigated;
+  * to evaluate, develop or improve our services; or
+  * to keep our customers informed about relevant services, unless you have indicated at any time that you do not wish us to do so.
+
+
+You may refuse to accept cookies by activating the setting on your browser which allows you to refuse the setting of cookies. However, if you select this setting you may be unable to access certain parts of our website. Unless you have adjusted your browser setting so that it will refuse cookies, our system will issue cookies when you log on to our site.
+After giving a written notice, a user, who is subject to GDPR, shall have the right to receive Personal Information and Non-Personal Information, which is provided to Zerodha during the usage of Zerodha’s services, such that, this information may be used by another entity which is technically feasible by all parties to the maximum extent possible. For sending across any notice pertaining to removal or requesting to receive all such Personal Information and Non Personal Information, such that, this information may be transferred to another entity/controller of such data as per the GDPR, all subject users are required to write to “legal[@]zerodha[.]com”. The designated Data Protection Officer for the purposes of this GDPR shall be Mr Somnath Mukherjee.
+
+[p0162] ### Security
+Our hosting services and servers maintain its systems in accordance with industry standards and best practices to reasonably secure the information of its customers, such as using SSL encryption in certain places to prevent eavesdropping, and employing up-to-date software on the server. However, no data transmission over the Internet can be guaranteed to be 100% secure. “Perfect security” does not exist on the Internet, and therefore You use the website and mobile application at your own risk.
+Your data is transmitted between your device and our servers using HTTPS protocol for encryption. HTTPS is the technology used to create secure connections for your web browser, and is indicated by a padlock icon in your browser.
+Zerodha follows industry best practices, using open and known principles when transferring and storing your data. We believe the biggest threat to the security and privacy of your data is if someone gains access to any of your devices. Remember to keep your password safe and secret to prevent unauthorised access to your Zerodha account. If you think that the security of your Zerodha account has been compromised, change your password and contact us immediately for further assistance.
+
+[p0163] ### Correction/Updating or Access to Personal Information
+In case of any changes with respect to any of your information, especially Personal Information has been changed or in case you would not like to continue the services of Zerodha, then you would be required to either update your Personal Information or unsubscribe from any updates / information with respect to notifications on the products/services that you had earlier utilised or enquired upon at Zerodha. In case you would like to modify / delete any details with respect to your Personal / Non-personal information, or to access your information in readable format, you would have to write to: (i) “india[@]zerodha[.]com”; and (ii) “legal[@]zerodha[.]com” or to the address: Zerodha, #153/154, 4th Cross, Dollars Colony, Opp. Clarence Public School, J.P Nagar 4th Phase, Bangalore - 560078.
+
+[p0164] ### Subject to Change
+This Privacy Policy is subject to change and may be updated or revised from time to time, without any prior notification to the User, at the sole discretion of Zerodha. It is the responsibility of the User to periodically review the Privacy Policy to determine whether there have been any revisions or updates. The last updated date of the Policy has been mentioned above for the reference of the User. 
+If you do not agree with the terms of this Privacy Policy or any changes made to this Policy, please stop using all products and services provided by Zerodha immediately and write to us at email ID stated above.
+
+===== URL https://zerodha.com/marketintel/disclosures
+TITLE: Zerodha transparency discloures
+SECTION main cluster 13
+[p0126] #  Disclosures 
+[ ![Subscribe to RSS feed](https://zerodha.com/static/images/rss-icon.svg) Subscribe ](https://zerodha.com/marketintel/disclosures/?format=xml "Subscribe to RSS feed")
+  * 06 Jul 2026, 04:51 PM 
+#### [Issues with fund addition (NSE, BSE, MCX)](https://zerodha.com/marketintel/disclosures/452143/issues-with-fund-addition-nse-bse-mcx)
+Duration: 09:21 AM to 09:49 AM Incident: Some of our users experienced intermittent issues while adding funds via UPI intent flow, starting around 9:21 AM. During the issue, certain fund addition tra ... 
+  * 03 Feb 2026, 02:45 PM 
+#### [Issues with display margins on the order window, positions page, and fund addition (NSE, BSE, MCX)](https://zerodha.com/marketintel/disclosures/441367/issue-with-display-of-margins-on-the-order-window-funds-addition-and-display-of-positions)
+Duration: 09:15 AM to 09:42 AM Incident: On 3rd February, between 09:15 AM and 09:42 AM, there were intermittent issues with fetching margins in the Kite order window, loading the positions page, and ... 
+  * 05 Dec 2025, 03:35 PM 
+#### [Issue with order placement (NSE, BSE, MCX)](https://zerodha.com/marketintel/disclosures/437157/issue-with-order-placement-nse-bse-mcx)
+Duration: 02:26 PM to 02:42 PM Incident: On 5th December, between 02:26 PM to 02:42 PM, Cloudflare, the leading global network security provider, suffered a significant global outage. During this 16- ... 
+  * 27 Nov 2025, 01:35 PM 
+#### [Issue with order placement and order status update (NSE)](https://zerodha.com/marketintel/disclosures/435130/issue-with-order-placement-and-order-status-update-nse)
+Duration: 11:28 AM to 11:42 AM Incident: Order placement for a small set of users in one of our silos was affected due to temporary network issues. This also caused intermittent delays in updating or ... 
+  * 06 Oct 2025, 12:59 PM 
+#### [Issue with order status (NSE, BSE, MCX)](https://zerodha.com/marketintel/disclosures/429826/issue-with-order-placement-nse)
+Duration: 12:41 PM to 12:54 PM Incident: The order status was intermittently delayed between 12:41 PM and 12:54 PM, and the issue was resolved at 12:54 PM. Intimation Report: Reporting Format 6th Oc ... 
+  * 03 Sep 2025, 10:58 AM 
+#### [Issue with data feeds (NSE, BSE, MCX)](https://zerodha.com/marketintel/disclosures/426039/issue-with-data-feeds-nse-bse-mcx-2)
+Duration: 09:37 AM to 09:50 AM Incident: The data feeds on our mobile trading platform were down due to a network issue between 09:37 AM and 09:50 AM. The issue did not impact order placement, modifi ... 
+  * 11 Mar 2025, 02:09 PM 
+#### [Issue with order placement, order modifications, and order cancellations (NSE, BSE)](https://zerodha.com/marketintel/disclosures/408016/issue-with-order-placement-order-modifications-and-order-cancellations-nse-bse)
+Duration: 12:07 PM to 12:20 PM Incident: Order placement, order modifications, and order cancellations on our trading platform were intermittently impacted on NSE and BSE from 12:07 PM to 12:20 PM. ... 
+  * 08 Jul 2024, 06:24 PM 
+#### [Issues with display of order statuses (NSE, BSE, MCX)](https://zerodha.com/marketintel/disclosures/383047/issues-with-display-of-order-statuses-nse-bse-mcx)
+Duration: 09:19 AM to 09:40 AM Incident: Intermittent issue with the display of order statuses on our trading platform on NSE, BSE and MCX. Cause: Some of our users faced issues with the statu ... 
+  * 29 Jan 2024, 10:36 AM 
+#### [Issues with display of order statuses (NSE, BSE)](https://zerodha.com/marketintel/disclosures/369725/issues-with-display-of-order-statuses-nse-bse)
+Duration: 09:36 AM to 09:44 AM Incident: Intermittent issue with display of order statuses on our trading platform on NSE and BSE. Cause: There was an intermittent delay with the display of or ... 
+  * 04 Dec 2023, 10:42 AM 
+#### [Intermittent issue with login on Kite (NSE, BSE, MCX)](https://zerodha.com/marketintel/disclosures/365739/intermittent-issue-with-login-on-kite-nse-bse-mcx)
+Duration: 09:18 AM to 09:55 AM Incident: There was an intermittent issue with login to our trading platform on NSE, BSE and MCX exchanges. Additional Info: Due to an intermittent issue, some of ... 
+  * 06 Nov 2023, 10:49 AM 
+#### [Issues with display of order and position statuses (NSE, BSE, MCX)](https://zerodha.com/marketintel/disclosures/363898/issues-with-display-of-order-and-position-statuses-nse-bse-mcx)
+Time of Incident: 09:15 AM Incident: Intermittent issue with display of order and position statuses on our trading platform on NSE, BSE and MCX exchanges. Cause: There was an intermittent issu ... 
+  * 31 Oct 2023, 10:00 AM 
+#### [Issue with positions display (NSE, BSE, MCX)](https://zerodha.com/marketintel/disclosures/363418/issue-with-positions-display-nse-bse-mcx)
+Time of Incident: 09:00 AM Incident: Intermittent issue with position display on our trading platform on NSE, BSE and MCX exchanges. Cause: There was an intermittent issue with display of positi ... 
+  * 07 Jul 2023, 03:44 PM 
+#### [Issue with order placement, order modifications, and order cancellations (BSE)](https://zerodha.com/marketintel/disclosures/354764/issue-with-order-placement-order-modifications-and-order-cancellations-bse-2)
+Duration: 02:47 PM to 03:30 PM Incident: Order placement, order modifications, and order cancellations on our trading platform were intermittently impacted on BSE, BFO and BCD segments from 02:47 P ... 
+  * 30 Jun 2023, 04:30 PM 
+#### [Issue with order placement, order modifications, and order cancellations (BSE)](https://zerodha.com/marketintel/disclosures/354278/issue-with-order-placement-order-modifications-and-order-cancellations-bse)
+Duration: 03:08 PM to 03:22 PM Incident: Order placement, order modifications, and order cancellations on our trading platform were intermittently impacted on BSE, BFO and BCD segments from 03:08 P ... 
+  * 14 Jun 2023, 01:44 PM 
+#### [Issue with data feeds (NSE, BSE, MCX)](https://zerodha.com/marketintel/disclosures/352875/issue-with-data-feeds-nse-bse-mcx)
+Duration: 12:40 PM to 12:48 PM Incident: There was an issue with data feeds on our trading platform between 12:40 PM to 12:48 PM due to an issue with internet service providers (ISPs). The issue di ... 
+  * 27 Apr 2023, 10:34 AM 
+#### [Issue with the order placement, order modification and order cancellation (NSE)](https://zerodha.com/marketintel/disclosures/349528/issue-with-the-order-placement-order-modification-and-order-cancellation-nse)
+Duration: 09:36 AM to 09:48 AM Incident: Order placement, order modifications, and order cancellations on our trading platform were intermittently impacted on NSE (NFO segment) from 09:36 AM to 09 ... 
+  * 10 Feb 2023, 01:01 PM 
+#### [Issue with the order placement, order modification and order cancellation (BSE)](https://zerodha.com/marketintel/disclosures/343858/issue-with-the-order-placement-order-modification-and-order-cancellation-bse)
+Duration: 12:33 PM to 01:01 PM Incident: Order placement, order modifications, and order cancellations on our trading platform were impacted intermittently on BSE from 12:33 PM to 01:01 PM. The imp ... 
+  * 15 Dec 2022, 09:36 PM 
+#### [Issue with the order placement and viewing positions (NSE, BSE, MCX)](https://zerodha.com/marketintel/disclosures/339498/issue-with-the-order-placement-and-viewing-positions-nse-bse-mcx)
+Duration: 03:47 PM to 04:13 PM Incident: There was an issue with the order placement temporarily on Kite for some of our users from 03:47 PM to 04:13 PM owing to a certain process failing at the OM ... 
+  * 22 Nov 2022, 12:05 PM 
+#### [Issue with the order display and order modification (NSE, BSE, MCX)](https://zerodha.com/marketintel/disclosures/337696/intermittent-issue-with-the-orders-display-and-order-modification)
+Duration: 09:23 AM to 10:10 AM Incident: There was an intermittent issue with the order display and order modification temporarily on Kite for some of our users due to issue with the RAM on one of ... 
+  * 03 Oct 2022, 11:25 AM 
+#### [Issue with the order placement, order modification and order cancellation (NSE)](https://zerodha.com/marketintel/disclosures/337691/intermittent-issue-with-the-orders-placement-order-modification-and-order-cancellation-2)
+Duration: 09:00 AM to 09:31 AM Incident: There was an intermittent issue with the order placement, order modification and order cancellation temporarily on Kite for some of our users from 09:00 AM ... 
+  * 01 Sep 2022, 04:39 PM 
+#### [Issue with the order placement, order modification and order cancellation (NSE)](https://zerodha.com/marketintel/disclosures/337682/intermittent-issue-with-the-orders-placement-order-modification-and-order-cancellation)
+Duration: 01:51 PM to 02:41 PM Incident: Order placement on our trading platform was impacted intermittently from 01:51 PM to 02:03 PM due to unavailability of disk space required by a certain proc ... 
+  * 21 Jun 2022, 02:45 PM 
+#### [Issue with the display of orders, holdings & positions (NSE, BSE, MCX)](https://zerodha.com/marketintel/disclosures/337661/intermittent-issue-with-the-display-of-orders-holdings-positions-3)
+Duration: 12:04 PM to 12:50 PM Incident: Connectivity to our trading platforms (along with many other websites across the globe) was impacted intermittently from 12.04 PM to 12.50 PM on 21-06-2022 ... 
+  * 15 Jun 2022, 06:55 PM 
+#### [Issue with the display of orders, holdings & positions (NSE, BSE, MCX)](https://zerodha.com/marketintel/disclosures/337616/intermittent-issue-with-the-display-of-orders-holdings-positions-2)
+Duration: 04:21 PM to 04:59 PM Incident: Internet Connectivity to our trading platform (along with many other websites) was impacted from 04:21 PM to 04:59 PM owing to intermittent connectivity ... 
+  * 24 Dec 2021, 11:55 PM 
+#### [Issue with the display of orders, holdings & positions (MCX)](https://zerodha.com/marketintel/disclosures/337545/intermittent-issue-with-the-display-of-orders-holdings-positions)
+Duration: 10:39 PM to 11:46 PM Incident: Intermittent issue with the display of orders, holdings & positions temporarily on Kite for some of our users. The incident was limited to the display ...
+
+===== URL https://zerodha.com/varsity/chapter/commonly-used-jargons
+TITLE: Stock Market Jargons explained: Key terms for beginners
+SECTION varsity cluster 5
+[p0398] [![Ch-8-title](http://zerodha.com/varsity/wp-content/uploads/2014/08/Ch-8-title.jpg)](http://zerodha.com/varsity/wp-content/uploads/2014/08/Ch-8-title.jpg)
+This chapter aims to help you familiarize yourself with a few commonly used market terminologies and their concepts.
+Let’s get started.
+**_[![glossary](http://zerodha.com/varsity/wp-content/uploads/2014/08/glossary.png)](http://zerodha.com/varsity/wp-content/uploads/2014/08/glossary.png)_** Bull Market (Bullish)_–_ If you expect the stock prices to go up, you are bullish on the stock price. From a broader perspective, if the stock market index is going up during a particular period, it is referred to as a bull market. Example – The market was bullish from mid-2020 to early 2022. **_  
+_**
+**_**_[![glossary](http://zerodha.com/varsity/wp-content/uploads/2014/08/glossary.png)](http://zerodha.com/varsity/wp-content/uploads/2014/08/glossary.png)_**_** Bear Market (Bearish)_–_ If you expect the stock prices to go down, you are bearish on the stock price. From a broader perspective, if the stock market index goes down during a particular period, it is referred to as a bear market. Example – The market was bearish from early 2008 to late 2009.
+**_**_[![glossary](http://zerodha.com/varsity/wp-content/uploads/2014/08/glossary.png)](http://zerodha.com/varsity/wp-content/uploads/2014/08/glossary.png)_**_** Trend _–_ The term ‘trend’ usually refers to the general market direction and its associated momentum in the market. For example, if the market is declining fast, the trend is said to be bearish. If the market is trading flat with no movement, then the trend is said to be sideways.
+**_**_[![glossary](http://zerodha.com/varsity/wp-content/uploads/2014/08/glossary.png)](http://zerodha.com/varsity/wp-content/uploads/2014/08/glossary.png)_**_** Face value of a stock – The face value (FV) or par value indicates the nominal value of a share. The face value is important from a corporate action perspective. We will discuss corporate action in a separate chapter. Usually, when dividends, stock splits, or bonuses are announced, they are issued, keeping the face value in perspective. For example, the FV of Infosys is 5, and if they announce an annual dividend of Rs.63/-, the dividend paid is 1260%s (63 divided by 5).
+**_**_[![glossary](http://zerodha.com/varsity/wp-content/uploads/2014/08/glossary.png)](http://zerodha.com/varsity/wp-content/uploads/2014/08/glossary.png)_**_** 52-week high/low – 52-week high is the highest price point at which a stock has traded during the last 52 weeks (which also marks a full calendar year); likewise, a 52-week low marks the lowest price point at which the stock has traded during the last 52 weeks. The 52-week high and low gives a sense of the range within which the stock trades during the year. Many traders believe that if a stock price reaches 52 weeks high, it indicates a bullish trend for the foreseeable future. Similarly, if a stock hits 52 week low, some traders believe it indicates a bearish trend for the foreseeable future.
+**_**_[![glossary](http://zerodha.com/varsity/wp-content/uploads/2014/08/glossary.png)](http://zerodha.com/varsity/wp-content/uploads/2014/08/glossary.png)_**_** All-time high/low – This is similar to the 52 weeks high and low, with the only difference being that the all-time high price is the highest price the stock had ever traded from when it was listed. Similarly, the all-time low price is the lowest price the stock had ever traded from when it was listed.
+**_[![glossary](http://zerodha.com/varsity/wp-content/uploads/2014/08/glossary.png)](http://zerodha.com/varsity/wp-content/uploads/2014/08/glossary.png)_**Upper and Lower Circuit – The exchange sets up a price band within which the stock can be traded on a given trading day. The highest price the stock can reach on the day is the upper circuit limit, and the lowest price is the lower circuit limit. The limit for a stock is set to 2%, 5%, 10%, or 20% based on the exchange’s selection criteria. The exchange places these restrictions to control excessive volatility when a stock reacts to certain news related to the company. The criteria (in terms of exchange restriction) changes for derivatives stocks (and index); more on that later.
+**_**_[![glossary](http://zerodha.com/varsity/wp-content/uploads/2014/08/glossary.png)](http://zerodha.com/varsity/wp-content/uploads/2014/08/glossary.png)_**_** Long Position – Long position or going long is a reference to the direction of your trade. For example, if you have bought or intend to buy Biocon shares, you are long on Biocon or planning to go long on Biocon, respectively. If you have bought the Nifty Index with an expectation that the index will trade higher, you have a long position on Nifty. You are considered bullish if you are long on a stock or an index.
+**_**_[![glossary](http://zerodha.com/varsity/wp-content/uploads/2014/08/glossary.png)](http://zerodha.com/varsity/wp-content/uploads/2014/08/glossary.png)_**_** Short Position – Going short or ‘shorting’ is a term used to describe a transaction carried out in a particular order. This is a slightly tricky concept. To help you understand the concept of shorting, I’d like to narrate an old incident at work; this happened around mid-2014, if I remember right.
+If you are a gadget enthusiast like me, you would probably recollect that Xiaomi (a Chinese manufacturer of smartphones) entered into an exclusive partnership with Flipkart to sell their flagship smartphone model called Mi3 in India. The price of Mi3 was speculated to be around Rs.14,000/-. If one wished to buy Mi3, he/she had to be a registered Flipkart user as the phone was not available for a non-registered user, and the registration was open only for a short time. I had promptly registered to buy the phone, but my colleague Rajesh had not. Though he wanted to buy the phone, he could not because he had not registered on time.
+Out of sheer desperation, Rajesh walked up to me and made an offer. He said he would buy the phone from me at Rs. 16,500/-. As a trader at heart, I readily agreed to sell him the phone! I even demanded he pays me the money right away.
+After I pocketed the money, I thought to myself, what have I done?? Look at the situation I’ve put myself into. I’ve sold a phone to Rajesh, which I don’t own yet!!
+But then, it was not a bad deal after all. I agree I had sold a phone that I didn’t own. However, I could always buy the phone on Flipkart and pass the new, unopened box to Rajesh. My only fear in this transaction was, what if the phone price is above Rs.16,500?? In that case, I’d make a loss and regret entering into this transaction with Rajesh. For example, if the phone were priced at Rs.18,000, my loss would be Rs.1,500 (18,000 – 16,500).
+However, to my luck, as expected, the phone was priced at Rs.14,000/-, I promptly bought it on Flipkart, and upon delivery, I handed over the phone to Rajesh, and in the whole process, I made a clean profit of Rs.2,500/- (16500 – 14000)!
+If you look at the transaction sequence, I first sold the phone (that I didn’t own) to Rajesh, then bought it later on Flipkart and delivered it to Rajesh. I sold it first and bought it later!
+This type of transaction is called a ‘Short Trade.’
+The concept of shorting is very counter-intuitive to normal humans because we are not used to ‘shorting’ in our day-to-day activity unless we have a trader mentality 🙂
+Going back to stock markets, think about this straightforward transaction – on day 1, you buy Wipro shares at Rs.405, two days later (day 3), the stock moves, and you sell your shares at Rs.425. You made a profit of Rs.20/- on this transaction.
+
+[p0399] In this transaction, your first leg was to buy Wipro at Rs.405, the second leg was to sell Wipro at Rs.425, and you were bullish on the stock.
+On day 4, the stock is trading at Rs.425, and you are now bearish. You are convinced that the stock will go back to Rs.405. Is there a way you can profit from your bearish expectation? You could, and it can be done by shorting the stock.
+You sell the stock at Rs.425, and 2 days later, assuming the stock trades at Rs.405, you repurchase it.
+If you realize the trade’s first leg was to sell at Rs.425, and the second leg was to buy the stock at Rs.405. This is always the case with shorting – you first sell at a price you perceive as high to buy it back at a lower price later.
+You have executed the same trade as buying at Rs.405 and selling at Rs.425 but in reverse order.
+An obvious question you may have is – How can one sell Wipro shares without owning them? You can do so, just like I sold a phone I did not own. So shorting is possible in the stock markets. The important point to remember is that when you short a stock, you must ensure that you buy back the stock the same day before the market closes. Of course, you can short a stock in the derivatives segment and carry forward the position for a few days. But at this point, ignore the derivatives bit and understand that all short positions in stocks (also called cash segment) have to be closed before the market closes. In other words, a short position in the cash market works only on an intraday basis.
+To sum it all up…
+  1.     1. When you short, you have a bearish view of the stock. You profit if the stock price goes down. After you short, if the stock price goes up, you will end up making a loss.
+    2. When you short a stock, ensure you buy the stock back the same day before the market closes unless you use derivatives to short.
+    3. Shorting a stock is easy – you select the stock you wish to short and click on sell.
+
+[p0400] To summarize long and short positions…  
+| Position  | 1st Leg  | 2nd Leg  | Expectation  | Make money when  | You will lose money if  |  
+| --- | --- | --- | --- | --- | --- |  
+| Long  | Buy  | Sell  | Bullish  | Stock goes up  | Stock price drops  |  
+| Short  | Sell  | Buy  | Bearish  | Stock goes down  | Stock price goes up  |  
+Alright, let’s continue our discussion on commonly used stock market jargon.
+**_**_[![glossary](http://zerodha.com/varsity/wp-content/uploads/2014/08/glossary.png)](http://zerodha.com/varsity/wp-content/uploads/2014/08/glossary.png)_**_** Square off ­– Square off is a term used to indicate that you intend to close an existing position. If you are long on a stock squaring off the position means selling the stock. Note when you close a long position, you have to sell the stock, and this sale is not considered a short position. Here you are merely closing an existing long position!
+Squaring off a position means repurchasing the stock when you are short on the stock. Remember, when you repurchase it, you are just closing an existing position, and you are not going long!  
+| When you are  | Square off position is  |  
+| --- | --- |  
+| Long  | Sell the stock  |  
+| Short  | Buy the stock  |  
+**_**_[![glossary](http://zerodha.com/varsity/wp-content/uploads/2014/08/glossary.png)](http://zerodha.com/varsity/wp-content/uploads/2014/08/glossary.png)_**_** Intraday position** _–_** This is a trading position you initiate with an expectation to square off the position within the same day. For example, all short positions in stocks are intraday positions.
+**_**_[![glossary](http://zerodha.com/varsity/wp-content/uploads/2014/08/glossary.png)](http://zerodha.com/varsity/wp-content/uploads/2014/08/glossary.png)_**_** OHLC ­– OHLC in stock prices refers to open, high, low, and close. We will understand more about this in the technical analysis module. For now, open is the price at which the stock opens for the day, high is the highest price at which the stock trade during the day, low is the lowest price at which the stock trades during the day, and close is the closing price of the stock. For example, the OHLC of ACC on 17th June was 1486, 1511, 1467, and 1499.
+**_**_[![glossary](http://zerodha.com/varsity/wp-content/uploads/2014/08/glossary.png)](http://zerodha.com/varsity/wp-content/uploads/2014/08/glossary.png)_**_** Volume – Volumes and their impact on stock prices are important concepts that we will explore in greater detail in the technical analysis module. Volumes represent the total transactions (buy and sell put together) for a particular stock on a particular day. For example, on 17th June, the volume on ACC was 5, 33,819 shares.
+**_**_[![glossary](http://zerodha.com/varsity/wp-content/uploads/2014/08/glossary.png)](http://zerodha.com/varsity/wp-content/uploads/2014/08/glossary.png)_**_** Market Segment – A market segment is a division within which a certain type of financial instrument is traded. Each financial instrument is characterized by its risk and reward parameters. The exchange operates in three main segments.
+  1.     1. Capital Market (CM) – Capital market segments offer tradable securities, such as stocks and exchange-traded funds (ETFs). So if you were to buy or sell shares of a company, you are essentially operating in the capital market segment. Shorting stocks, too, comes under the capital market segment. The cash market is sometimes referred to as the spot market.
+    2. Futures and Options (FO) – Futures and Options, generally referred to as the equity derivative segment, are where leveraged products are traded. We will explore the derivative markets in greater depth in the derivatives module (Futures modules and Options Module)
+    3. Currency Derivatives (CDS) – The CDS segment is where currency pairs like USD INR, EUR INR, JPY INR are traded. The trading is via futures and options; hence it’s called the currency derivative market.
+    4. Wholesale Debt Market (WDM) – The wholesale debt market deals with fixed-income securities. Debt instruments include government securities, treasury bills, bonds issued by a public sector undertaking, corporate bonds, corporate debentures, etc.
+
+These are some of the commonly used jargon. If you can think of any other, please comment below, and I’d be happy to decode that for you.
+
+[← Previous](https://zerodha.com/varsity/chapter/the-stock-markets-index/) [Chapters](https://zerodha.com/varsity/module/introduction-to-stock-markets/) [Next →](https://zerodha.com/varsity/chapter/the-trading-terminal/)
+* * *

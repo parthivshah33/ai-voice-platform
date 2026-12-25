@@ -1,0 +1,6 @@
+# Reference: none yet. STT and TTS ids are OPEN until Phase 4.
+
+stt_model_id: null
+tts_model_id: null
+vad_enabled: true
+interrupt_delay_seconds: 0.5

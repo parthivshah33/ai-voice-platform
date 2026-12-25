@@ -2,13 +2,16 @@
 from pathlib import Path
 
 from qdrant_client import QdrantClient
-from qdrant_store import ensure_collection, tenant_count
+
+from voicerag.infra.vector_store import ensure_collection, tenant_count
 
 COLLECTION = "chunks__baai_bge_base_en_v1_5"
 TENANT_ID = "zerodha"
 
+
 if __name__ == "__main__":
-    directory = Path(__file__).resolve().parent
+    repo_root = Path(__file__).resolve().parents[2]
+    directory = repo_root / "notebooks"
     client = QdrantClient(url="http://localhost:6333", timeout=60)
     try:
         ensure_collection(

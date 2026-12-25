@@ -1,0 +1,355 @@
+##### s053 | multi_fact | clean_written | long_term_investor_learner
+== https://zerodha.com/varsity/chapter/nifty-futures | Nifty Futures Trading: Benefits, Liquidity & Impact Cost | page passages: p0418-p0421
+[p0419] ## **9.2 – Impact Cost**
+**Updated 24th August 2021** – As per the NSE’s definition, Impact Cost is defined as the cost that a buyer or a seller needs to bear when executing a transaction in a given security. It is a measure to gauge the market liquidity and provides a much more accurate picture of the cost traders bear when executing a trade in comparison to the bid-ask spread. It is measured separately for the buy-side & the sell-side and varies according to the size of the transaction. The Impact cost is dynamic in nature and keeps changing based on the order book. For stocks that are to be included in indices (like Nifty 50, Nifty 500), one of the criteria for eligibility is the impact cost being below a certain threshold (For more details about this, refer to the ).
+The for calculating the impact cost is as follows –
+Ideal Price = (Best Buy Price in Orderbook + Best Sell Price in Orderbook) / 2
+Actual Buy Price = Sum of (Quantity * Execution Price) / Total Quantity
+Impact Cost (for that particular quantity) = (Actual Buy Price – Ideal Price) / Ideal Price * 100
+To explain this using an example, let us consider Infosys –
+Let’s suppose a person wants to buy **1000 quantities of Infosys**. Now let us calculate the impact cost for this transaction –
+Ideal Price = (1316.10 + 1316.30) / 2 = 1316.20
+Actual Buy Price = (468 * 1316.30) + (532 * 1316.50) / 1000 = 1316.4064 ~ 1316.41
+Impact Cost for buying 1000 shares = ((1316.41 – 1316.20) / 1316.20) * 100 = **0.016%**
+The few key messages that I want you to take away from this discussion are these –
+  1. Impact cost gives a sense of liquidity.
+  2. The higher the liquidity in a stock, the lower is the impact cost.
+  3. The spread between the buying and selling price is also an indicator of liquidity. 
+    1. Higher the spread, higher the impact cost
+    2. Lower the spread, lower the impact cost
+  4. Higher the liquidity, lesser the volatility
+  5. If the stock is not liquid, placing market orders is not a great idea
+== https://zerodha.com/varsity/chapter/hedging-futures | What is Hedging in Stock Market? Hedging with Futures | page passages: p0401-p0409
+[p0404] ## **11.4 – Hedging a single stock position**
+We will first talk about hedging a single stock future as it is relatively simple and straight forward to implement. We will also understand its limitation and then proceed to understand how to hedge a portfolio of stocks.
+Imagine you have bought **400 shares of Infosys at Rs.1,320/- per share**. This works out to an investment of **Rs.528,000/-**. Clearly you are ‘**Long** ’ on Infosys in the spot market. After you initiated this position, you realize the quarterly results are expected soon. You are worried Infosys may announce a not so favorable set of numbers, as a result of which the stock price may decline considerably. To avoid making a loss in the spot market you decide to hedge the position.
+In order to hedge the position in spot, we simply have to enter a counter position in the futures market. Since the position in the spot is ‘**long** ’, we have to ‘**short** ’ in the futures market.
+Here are the short futures trade details –
+Short Futures @ **1322/-**
+Lot size = **400**
+Contract Value = **Rs.528,800/-**
+Now on one hand you are long on Infosys (in spot market) and on the other hand we are short on Infosys (in futures market), although at different prices. However the variation in price is not of concern as directionally we are ‘**neutral** ’. You will shortly understand what this means.
+After initiating this trade, let us arbitrarily imagine different price points for Infosys and see what will be the overall impact on the positions.  
+| Arbitrary Price  | Long Spot P&L  | Short Futures P&L  | Net P&L  |  
+| --- | --- | --- | --- |  
+| 1250  | 1250 – 1320 = –70  | 1322 – 1250 = +72  | -70 + 72 = +2  |  
+| 1325  | 1325 – 1320 = +5  | 1322 – 1325 = -3  | +5 – 3 = +2  |  
+| 1450  | 1450 – 1320 = +130  | 1322 – 1450 = -128  | +130 – 128 = +2  |  
+The point to note here is – irrespective of where the price is headed (whether it increases or decreases) the position will neither make money nor lose money. It is as if the overall position is frozen. In fact the position becomes indifferent to the market, which is why we say when a position is hedged it stays ‘neutral’ to the overall market condition. As I had mentioned earlier, hedging single stock positions is very straight forward with no complications. We can use the stock’s futures contract to hedge the position. But to use the stock’s futures position one must have the same number of shares as that of the lot size. If they vary, the P&L will vary and the position will no longer be perfectly hedged. This leads to a few important questions –
+  1. What if I have a position in a stock that does not have a futures contract? For example, not all listed stocks have a futures contract. Does that mean I cannot hedge a spot position in such a stock?
+  2. The example considered the spot position value was Rs.528,000/-, but what if I have relatively small positions – say Rs.50,000/- or Rs.100,000/-? Is it possible to hedge such positions?
+In fact the answer to both these questions is not really straight forward. We will understand how and why shortly. For now we will proceed to understand how we can hedge multiple spot positions (usually a portfolio). In order to do so, we first need to understand something called as “**Beta** ” of a stock.
+== https://zerodha.com/varsity/chapter/clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets | page passages: p0413-p0417
+[p0416] ## 10.4 – What is earmarking?
+Earlier, for the settlement of a sell trade, the broker would be required to debit shares from a selling client, hold the securities in the broker’s pool account, and transfer the securities to the clearing corporation (CC) on T+2. Upon transfer, the client would receive a credit of funds against the sale, and the transaction would have been said to be settled. It was usual practice for brokers to debit shares on T day or T+1 day and transfer it to CC on T+2 (since the settlement was on T+2).
+From the time the shares were debited until they were settled, the client shares lie in the broker’s pool account, possibly allowing a broker to misuse these securities. SEBI identified this as a potential risk and introduced “earmarking” for settlement. In this new earmarking system, shares are no longer debited from the client’s account; they are only earmarked for settlement. Think of earmarking as a temporary hold on the securities towards an upcoming settlement for the sale transaction initiated by the client.
+On settlement day, the shares are debited from the investor’s account and credited to the clearing corporation. This new process eliminates the need for brokers to hold client shares in their pool account, thereby eliminating the risk that comes along. The new earmarking process has been made mandatory from November 2022.
+* * *
+
+##### s054 | multi_fact | clean_written | non_technical_senior_user
+== https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/huf/articles/coparcener-signature-change | What is the procedure for changing the co-parcener’s signature in a HUF account at Zerodha? | page passages: p0255-p0256
+[p0256] ##  Submission process 
+  1. Prepare all documents listed above. 
+  2. Send the soft copies of the forms by  creating a ticket. 
+  3. Wait for the review process to complete and any necessary corrections to be identified. 
+  4. Courier the documents to: 
+Zerodha Customer Support Centre   
+#192A, 4th Floor, Kalyani Vista   
+3rd Main Road, JP Nagar 4th Phase   
+Bengaluru 560076 
+**Charges:** ₹25 + 18% GST, debited from your Zerodha account.   
+**Time taken:** Zerodha processes the request within 3 working days of receiving the documents. 
+Still need help?
+Create a ticket
+== https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/partnership/articles/how-to-open-a-partnership-account | What are the documents required to open a partnership account? | page passages: p0303-p0310
+[p0307] ###  Ultimate Beneficial Owner (UBO) 
+An individual is identified as an ultimate beneficiary if they have shareholding, capital or profits of 10% or more in the company. They are required to submit the UBO annexure 
+In case no individual is identified, the senior managing official may be considered as the UBO, and the following documents are to be submitted: 
+  * A copy of the UBO annexure  with the UBO signature and the authorised person's seal and signature on the 3rd page if an individual holds 10% or more. 
+  * A copy of the PAN and address proof with self-attestation of those holding 10% or more. 
+If an entity has more than 10% of the shareholding, capital or profits in the firm. In that case, the entity should identify as an ultimate beneficiary,  and the following documents are to be submitted: 
+  * A copy of the UBO annexure  with the authorised person's seal and signature and signature of all the shareholders of such an entity holding 10% or more on the 3rd page. 
+  * A copy of the PAN and address proof with self-attestation of all the shareholders of such an entity holding 10% or more. 
+Latest shareholding pattern  of an entity holding 10% or more, with the signature of the whole-time director or individual promoters. 
+**Additional documents are to be provided for opening a partnership account in case another private limited or public limited company is a partner in this firm:**
+In case the company is KYC registered, a board resolution is required to verify the authorised signatories. 
+In case the company is not KYC registered, the following documents and annexures should be signed by the authorised directors with the company's stamp: 
+  * KYC  of the company and the promoters or directors of the company. 
+  * PAN copy and address proof of the company with seal and signature of the authorised signatory or director. 
+  * PAN copy and address proof of the directors with self-attested without the company seal. 
+  * Memorandum Of Association (MOA) and Articles Of Association (AOA) of the company. The company's MOA should authorise the company to be a partner in the partnership firm and have the seal and signature of the authorised signatory or director. 
+  * A copy of the balance sheet of the latest two financial years with the seal and signature of the authorised signatory or director. The balance sheet must be attested by a Chartered Accountant (CA) and have the CA's name, CA company name, member registration number (M. NO), UDIN, date and city. Refer to the sample balance sheet  The balance sheet has to be submitted every financial year after the account is opened. 
+  * If the company is newly incorporated, then a net worth certificate from CA and the ITR Declaration annexure  is required. 
+  * Board Resolution, the latest shareholding pattern  list of directors Annexure  Annexure-A  with specimen signature and photograph. These annexures and board resolutions must be provided on the company letterhead. 
+  * Certificate of incorporation with authorised signatory or director seal and signature.
+
+##### s055 | multi_fact | short_keyword | new_prospect
+== https://zerodha.com/charges | Zerodha brokerage charges, fees & taxes on trading and investing | page passages: p0018-p0027
+[p0020] ### F&O  
+|   | F&O - Futures  | F&O - Options  |  
+| --- | --- | --- |  
+| Brokerage  | 0.03% or Rs. 20/executed order whichever is lower  | Flat Rs. 20 per executed order  |  
+| STT/CTT  | 0.05% on the sell side  | 
+  * 0.15% of the intrinsic value on options that are bought and exercised 
+  * 0.15% on sell side (on premium) 
+ |  
+| Transaction charges  | NSE: 0.00183%  
+BSE: 0  | NSE: 0.03553% (on premium)  
+BSE: 0.0325% (on premium)  |  
+| GST  | 18% on (brokerage + SEBI charges + transaction charges)  | 18% on (brokerage + SEBI charges + transaction charges)  |  
+| SEBI charges  | ₹10 / crore  | ₹10 / crore  |  
+| Stamp charges  | 0.002% or ₹200 / crore on buy side  | 0.003% or ₹300 / crore on buy side  |
+== https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/huf/articles/what-is-the-brokerage-and-charges-to-open-huf-accounts-at-zerodha | Charges for a Hindu Undivided Family (HUF) account at Zerodha | page passages: p0285-p0285
+[p0285] # What are the account opening, brokerage, and other transactional charges applicable to a Hindu Undivided Family (HUF) account at Zerodha?
+Need help? 
+The charges applicable for the HUF account are as follows: 
+##  Charges structure   
+|  **Type of charge**  |  **Amount**  |  
+| --- | --- |  
+|  Account opening charges   | 
+  *  Online:  Free 
+  *  Offline:  ₹500 
+ |  
+|  Account Maintenance Charge (AMC)   | 
+  * ₹75 + 18% GST every three months starting from the account opening date. 
+ |  
+|  Brokerage   | 
+  * Equity delivery: ₹20 per executed order or 0.1% of turnover, whichever is lower. 
+  * Equity intraday: ₹20 per executed order or 0.03% of turnover, whichever is lower. 
+  * Futures: ₹20 per executed order or 0.03% of turnover, whichever is lower. 
+  * Options: ₹20 per executed order. 
+ |  
+|  Depository Participant (DP) charge   | 
+  * ₹13 (₹9.50 Zerodha charges + ₹3.50 CDSL charges) + 18% GST. 
+ |  
+|  Account with a debit balance   | 
+  * If the Zerodha account has a negative balance, or if the collateral margin cash shortfall exceeds ₹5 lakhs,  a brokerage of ₹40 per executed order will be charged instead of ₹20  when placing an F&O order. Regulations require at least 50% of F&O margin to be in cash or cash equivalents, with the remaining 50% from pledged securities. 
+ |  
+|  Call and Trade services   | 
+  * ₹50 + 18% GST per order placed by the dealer at Zerodha. 
+ |  
+**Did you know?** Except for the equity delivery charge, the brokerage for an HUF account is the same as that for an individual account. However, account opening charges are higher due to higher compliance costs. To know more about applicable charges, visit  List of all fees, charges, and taxes on trading and investing – Zerodha.
+
+##### s056 | multi_fact | short_keyword | existing_client_issue
+== https://zerodha.com/varsity/chapter/futures-pricing | Futures Pricing Formula: Spot-Future Parity & Arbitrage | page passages: p0410-p0412
+[p0411] Not always does the futures trade richer than the spot. There could be instances – mainly owing to short term demand and supply imbalances, dividends, funding costs, or positioning – where the futures would trade cheaper than its corresponding spot. This situation is when the futures is said to be trading at a discount to the spot. In the commodities world, the same situation is referred to as **“backwardation”**.
+[p0412] ## **10.2 – Practical Application**
+Before we conclude this chapter, let us put the futures pricing formula to some practical use. Like I had mentioned earlier, futures pricing formula comes very handy when you aspire to trade employing quantitative trading techniques. Please note, the following discussion is only a preview window into the world of trading strategies. We will discuss all these things plus more in greater detail when we take up the module on “Trading Strategies”. Consider this situation –
+Wipro Spot = 204.30
+Rf – 5.2097%
+x = 30
+d = 0
+Given this, the futures should be trading at –
+Futures Price = 204.30 × [1 + 5.2097% (30/365)] – 0
+= 205.17 (approx)
+Accommodate for market charges, the futures should be trading in and around 205.20. Now what if instead the futures contract is trading at a drastically different price? Let’s say 212.00? Clearly there is a trade here. The difference between the spot and futures should ideally be about 0.90 points, but due to market imbalances the difference has shot up to 7.70 points. This is a spread that we can capture by deploying a trade.
+Here is how one can do this – since the futures contract is trading above its fair value, we term the futures market price as expensive relative to its fair value. Alternatively we can say, the spot is trading cheaper with respect to the futures.
+The thumb rule in any sort of ‘spread trade’ is to buy the cheaper asset and sell the expensive one. Hence going by this, we can sell Wipro Futures on one hand and simultaneously buy Wipro in the spot market. Let us plug in the numbers and see how this goes –
+Buy Wipro in Spot @ 204.30
+Sell Wipro in Futures @ 212.00
+Now we know that on the expiry day, both the spot and the futures converge into one single price. Let us assume a few random values at which the futures and the spot converge – 208, 198, 220 and identify what happens to the trade –  
+| Expiry Value  | Spot Trade P&L (Long)  | Futures Trade P&L (Short)  | Net P&L  |  
+| --- | --- | --- | --- |  
+| 208  | 208 – 204.30 = +3.70  | 212 – 208 = +4.00  | +7.70  |  
+| 198  | 198 – 204.30 = -6.30  | 212 – 198 = +14.00  | +7.70  |  
+| 220  | 220 – 204.30 = +15.70  | 212 – 220 = -8.00  | +7.70  |  
+As you can notice, once you have executed the trade at the expected price you have essentially locked in the spread. So irrespective of where the market goes by expiry, the spread remains captured, subject to execution costs and charges. Of course, it goes without saying that it makes sense to square off the positions just before the expiry of the futures contract. This would require you to sell Wipro in spot market and buy back Wipro in Futures market.
+This kind of trade between the futures and the spot to extract and profit from the spread is also called the **‘Cash & Carry Arbitrage’**.
+**10.3 – Calendar Spreads**
+The calendar spread is a simple extension of the cash & carry arbitrage. In a calendar spread, we attempt to extract and profit from the spread created between two futures contracts of the same underlying but with different expiries. Let us continue with the Wipro example and understand this better –
+Wipro Spot is trading at = 204.30
+Current month futures fair value (30 days to expiry) = 205.20
+Actual market value of current month futures = 212.00
+Mid month futures fair value (65 days to expiry) = 206.20
+Actual market value of mid month futures = 206.50
+From the above example, clearly the current month futures contract is trading way above its expected theoretical fair value. However the mid month contract is trading close to its actual fair value estimate. With these observations, I will make an assumption that the current month contract’s basis will eventually narrow down and the mid month contract will continue to trade close to its fair value.
+Now with respect to the mid month contract, the current month contract appears to be expensive. Hence we sell the expensive contract and buy the relatively cheaper one. Therefore the trade set up would require me to buy the mid month futures contract @ 206.50 and sell the current month contract @ 212.00.
+What do you think is the spread here? Well, the spread is the difference between the two future contracts i.e 212.00 – 206.50 = 5.50 points.
+The trade set up to capture the spread goes like this –
+Sell the current month futures @ 212.00
+Buy the mid month futures @ 206.50
+Do note – because you are buying and selling the same underlying futures of different expiries, the margins are greatly reduced as this is a hedged position.
+Now after initiating the trade, one has to wait for the current month’s futures to expire. Upon expiry, we know the current month futures and the spot will converge to a single price. Of course on a more practical note, it makes sense to unwind the trade just before the expiry.
+Let us arbitrarily take a few scenarios as below and see how the P&L pans out –  
+| Expiry Value  | Current month P&L (Short)  | Mid Month P&L (Long)  | Net P&L  |  
+| --- | --- | --- | --- |  
+| 204.00  | 212.00 – 204.00 = +8.00  | 204.00 – 206.50 = -2.50  | +5.50  |  
+| 210.00  | 212.00 – 210.00 = +2.00  | 210.00 – 206.50 = +3.50  | +5.50  |  
+| 218.00  | 212.00 – 218.00 = -6.00  | 218.00 – 206.50 = +11.50  | +5.50  |  
+Of course, do recall the critical assumption we have made here is that i.e. the mid month contract will stick close to its fair value. From my trading experience this happens most of the times.
+Most importantly please do bear in mind the discussion with respect to spreads in this chapter is just a sneak peek into the world of trading strategies. We will discuss these strategies in a separate module which would give you an in depth analysis on how one can professionally deploy these strategies.
+* * *
+Key takeaways from this chapter
+  1. The futures pricing formula states that: 
+Futures Price = Spot Price × [1 + Rf (x/365)] – d
+  2. The difference between futures and spot is called the basis or simply the spread.
+  3. The futures price as estimated by the pricing formula is called the “Theoretical fair value”.
+  4. The price at which the futures trade in the market is called the “market price”.
+  5. The theoretical fair value of futures and market value by and large should be around the same value. However there could be slight variance mainly due to the associated costs
+  6. If the futures is rich to spot then the futures is said to be at premium, else it is said to be at a discount.
+  7. In commodity parlance: 
+Premium = Contango
+Discount = Backwardation
+  8. Cash and carry is a spread where one can buy in the spot and sell in the futures.
+  9. Calendar spread is an extension of cash and carry where one buys a contract and simultaneously sells another contract (with a different expiry) but of the same underlying.
+== https://zerodha.com/varsity/chapter/the-trading-terminal | Trading Terminal Guide: Market Watch, Orders & Bid | page passages: p0429-p0437
+[p0434] ## **9.5 – The order book and Trade book**
+Think of the order book and trade book as online registers within the trading terminal. The order book keeps track of all the orders you have sent to the exchange, and the trade book tracks all the trades. Think of it this way – when you order goods on Amazon, you first add items to the cart. The cart is the order book. You can add items, delete, or modify the order from the cart (order book). But when you press the buy button on Amazon, the order gets placed, and a receipt is generated. The trade book is that receipt. You also get a detailed receipt emailed to you called a ‘Contract Note’; we will discuss that later; for now think about the trade book as a general receipt for all the trades you carry out on the terminal.
+So the order book has all the details regarding your order. You can navigate to the order book by clicking the Orders tab.
+The order book provides the details of the orders you have placed. You should access the order book to:
+  *     * Double-check the order details – quantity, price, order type, product type
+    * Modify the orders – For example, if you want to modify the buy order, say from 261 to 259.
+    * Check Status – After placing the order, you can check the status. The status would state open if the order is completed partially, it would state completed if the order has been completed, and it would state rejected if your order has been rejected. You can also see the details of the rejection in the order book.
+If you notice, there is an open order to buy one share of ITC at Rs.261.
+If you hover over the pending orders, you can find the option to modify or cancel the order.
+By clicking ‘modify,’ the order form will be invoked, and you can make the desired changes to the order.
+Once the order is processed, and the trade has been executed, the trade details will be available in the trade book. You can find the trade book just below the order book.
+Here is a snapshot of the trade book:
+The trade book confirms that the user ordered to buy one share of ITC at Rs 262.2. Also, notice a unique exchange order number is generated for the trade.
+So with this, our first task is complete!
+We now officially own one share of ITC. This share will reside in our DEMAT account until you decide to sell it.
+The next task is to track the price of Infosys. The first step would be to add Infosys to the market watch. We can do this by searching for Infosys in the search box.
+Once we select Infy, we press add to add it to the market watch.
+Notice we have two stocks on the watchlist now – Infy and ITC. We can now track live price information on Infosys. The last trade price is Rs.1014.75; the stock is down -0.11% from its previous day’s close of Rs.1015.85. Infosys opened the day at Rs.1014.80, making a low of Rs.998.40 and a high of Rs.1028.95. The volumes were 3.6 million shares.
+Please note while the open price will be fixed at Rs. 1014.80, the high and low prices change as and when the price of Infosys changes. For example, if Infosys moves from Rs.1014.2 to Rs.1050, the high price will reflect Rs. 1050 as the new high.
+Notice below that the LTP of Infosys is in green, and ITC is in red. The cell is highlighted in green if the current LTP is higher than the previous close, and red otherwise.
+Have a look at the snapshot below:
+While writing this chapter, the price of Infosys moved from 1014.20 to 1020.80, and the color changed to red from blue.
+Besides the basic information about the LTP, OHLC, and volume, we can also dig deeper to understand real-time market participation, which is available in market depth. I want to draw your attention to the blue and red numbers called the Bid and Offer prices.
+== https://zerodha.com/varsity/chapter/who-can-raise-funds-on-sse | SSE Eligibility Criteria: Who Can Raise Funds on Social Exchange | page passages: p0438-p0441
+[p0438] ## **2.1 – Introduction**
+Now that you’ve understood what a social stock exchange is from the first chapter let’s dive into what kind of entities can get on the platform.
+The concept of allowing social entities to raise funds through a stock exchange is a game-changer. Not only does it offer entities access to a wider pool of potential donors, it also gives investors an assurance that their money is being put to good use.
+Getting access to public markets means taking up some grown-up responsibilities. With increased transparency and disclosure requirements, the entities will now be accountable to investors for the ultimate usage of funds.
+As per Sebi, two types of entities – non-profit organizations (NPOs) and for-profit social enterprises (FPEs) – can list on the social stock exchange. For your reference, you may check the NPOs listed on NSE .
+Unlike some other countries, where they keep NPOs and FPEs separate, India offers both these entities a shared platform.
+Now, you might be thinking, “Hold up, why are we letting those profit-making entities (FPEs) join the social stock exchange?” Well, that’s the same question Nithin Kamath from Zerodha asked Hemant Gupta, head of BSE Social Stock Exchange.
+Gupta said that FPSEs are becoming an integral part of the social development in India and excluding them would make the social stock exchange incomplete. “Further, when non-profit and for-profit organizations come together, they can deliver far more impact than either one of them can do individually,” he replied.
+
+##### s057 | multi_fact | spoken_conversational | active_trader
+== https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/company/articles/charges-trust-account | What are the account opening, brokerage and other transactional charges applicable to a trust account at Zerodha? | page passages: p0205-p0205
+[p0205] # What are the account opening, brokerage and other transactional charges applicable to a trust account at Zerodha?
+The charges applicable for a trust account are as follows: 
+##  Charges structure   
+|  **Type of charge**  |  **Amount**  |  
+| --- | --- |  
+|  Account opening charges   | 
+  * ₹500 
+ |  
+|  Account Maintenance Charge (AMC)   | 
+  * ₹75 + 18% GST every three months starting from the account opening date. 
+ |  
+|  Brokerage   | 
+  * Equity delivery: ₹20 per executed order or 0.1% of turnover, whichever is lower. 
+  * Equity intraday: ₹20 per executed order or 0.03% of turnover, whichever is lower. 
+  * Futures: ₹20 per executed order or 0.03% of turnover, whichever is lower. 
+  * Options: ₹20 per executed order. 
+ |  
+|  Depository Participant (DP) charge   | 
+  * ₹13 (₹9.50 Zerodha charges + ₹3.50 CDSL charges) + 18% GST. 
+ |  
+|  Account with a debit balance   | 
+  * If the Zerodha account has a negative balance, or if the collateral margin cash shortfall exceeds ₹5 lakhs,  a brokerage of ₹40 per executed order will be charged instead of ₹20  when placing an F&O order. Regulations require at least 50% of F&O margin to be in cash or cash equivalents, with the remaining 50% from pledged securities. 
+ |  
+|  Call and Trade services   | 
+  * ₹50 per order placed by the dealer at Zerodha. 
+ |  
+**Did you know?** Except for the equity delivery charge, the brokerage for an HUF account is the same as that for an individual account. However, account opening charges are higher due to higher compliance costs. To know more about applicable charges, visit  List of all fees, charges, and taxes on trading and investing – Zerodha. 
+Still need help?
+Create a ticket
+== https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/huf/articles/change-karta-or-coparcener-s-name-in-huf | How to change the Karta's or coparcener's name in a HUF Zerodha account? | page passages: p0251-p0254
+[p0252] ##  Required documents 
+All documents must carry a wet signature from the relevant client, followed by the HUF seal. 
+To update the name, you need to submit the following: 
+  * Account modification form and KYC   
+  * HUF Declaration and Annexure   
+  * Annexure B with the Karta's signature in the Applicant signature box, followed by the HUF seal   
+  * Copy of the Karta's or coparcener's updated PAN card with the Karta's signature, followed by the HUF seal   
+  * Copy of the Karta's or coparcener's updated address proof with the Karta's signature, followed by the HUF seal   
+  * Copy of the updated HUF PAN with the Karta's signature in the Applicant signature box, followed by the HUF seal   
+  * Copy of the updated HUF address proof with the Karta's signature, followed by the HUF seal 
+If you submit Aadhaar as address proof, ensure you submit a  masked Aadhaar.
+
+##### s058 | multi_fact | spoken_conversational | long_term_investor_learner
+== https://zerodha.com/marketintel/bulletin/464477/surveillance-measure-on-scrips-december-2026 | Surveillance measure on scrips - December 2026 | page passages: p0201-p0201
+[p0201] Skip to main content
+#  Bulletin 
+  Subscribe 
+18 Dec 2026, 08:30 AM
+# Surveillance measure on scrips - December 2026
+In order to enhance market integrity and safeguard the interest of investors, SEBI and exchanges, have introduced various surveillance measures, such as reduction in price bands, periodic call auctions, and moving securities to the Trade to Trade (T2T) segment from time to time.
+Enhanced Surveillance Measure (ESM) Stage II: Scrips will be under Trade to Trade category with a price band of 2%, and the trading will be permitted on all trading days under Periodic Call Auction. .
+Graded Surveillance Measure (GSM) Stage III: Scrips will be permitted for trading only once a week (Every Monday or the 1st trading day of the week) and an Additional Surveillance Deposit (ASD) of 100% of the trade value to be deposited by the buyer.
+Additional surveillance measure (ASM): Scrips will be undergoing an Insolvency Resolution Process (IRP) as per the Insolvency and Bankruptcy Code (IBC) and the stock will trade only once a week (Every Monday or the 1st trading day of the week).
+For more details, check the support articles here (ESM, GSM, ASM).
+**Note:** The shares held by you will not be visible on Kite on days other than Mondays but you can check them on Console.
+Refer to the table below.  
+| Scrip  | Surveillance stage  | Effective date  |  
+| --- | --- | --- |  
+|   | GSM Stage 3  | 2026-12-07  |  
+|   | non-compliance  | 2026-12-10  |  
+|   | non-compliance  | 2026-12-10  |  
+|   | non-compliance  | 2026-12-10  |  
+|   | non-compliance  | 2026-12-10  |  
+|   | non-compliance  | 2026-12-10  |  
+|   | non-compliance  | 2026-12-10  |  
+|   | GSM Stage 3  | 2026-12-10  |  
+|   | ASM  | 2026-12-15  |  
+|   | GSM Stage 3  | 2026-12-15  |  
+|   | GSM Stage 3  | 2026-12-16  |  
+|   | GSM Stage 3  | 2026-12-16  |  
+|   | GSM Stage 3  | 2026-12-16  |  
+|   | GSM Stage 3  | 2026-12-16  |  
+|   | GSM Stage 3  | 2026-12-16  |  
+|   | GSM Stage 3  | 2026-12-16  |  
+|   | GSM Stage 3  | 2026-12-17  |  
+|   | GSM Stage 3  | 2026-12-18  |
+== https://zerodha.com/z-connect/tradezerodha/kite/two-factor-authentication-2fa | Two factor authentication (2FA) – Z-Connect by Zerodha | page passages: p0442-p0446
+[p0443] ### The new Kite App Code
+When you login to Kite web:  
+1FA – You are prompted for your username and password (what you know).  
+2FA – You are prompted to enter the App Code that pops up on your logged in session on the Kite App on your mobile device. The Kite mobile app has a mandatory biometric device lock, so in fact, it also acts as 3FA (What you have; your phone with the cryptographically authenticated Kite session. What you are; biometric). Again, it is imperative that biometric device lock here is enabled to enforce true 2FA.
+The Kite mobile App Code internally uses the cryptographic . For ease of use, this is integrated directly into the Kite app. When you login to Kite web and enter your password, the 2FA App Code, which is only valid for a few seconds, pops up on your authenticated Kite mobile app on your phone. The significant majority (~99%) of our users who use Kite web also use Kite mobile, so this is a seamless experience.
+The first login to Kite mobile requires a username and password (1FA) and an SMS OTP (2FA), after which, the biometric device lock kicks in for subsequent 2FA.
+
+##### s059 | multi_fact | spoken_conversational | non_technical_senior_user
+== https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/company/articles/documents-required-for-society-account | What are the documents required to open a society account? | page passages: p0211-p0219
+[p0215] ###  Ultimate Beneficial Owner (UBO) 
+An individual is identified as an ultimate beneficiary if they have shareholding, capital or profits of 10% or more in the society. They are required to submit the UBO annexure 
+In case no individual is identified, the senior managing official may be considered as the UBO, and the following documents are to be submitted: 
+  * A copy of the UBO annexure with the UBO signature and the authorised person's seal and signature on the 3rd page if an individual holds 10% or more. 
+  * A copy of the PAN and address proof with self-attestation of those holding 10% or more. 
+If an entity has more than 10% of the shareholding, capital or profits in the firm. In that case, the entity should identify as an ultimate beneficiary, and the following documents are to be submitted: 
+  * A copy of the UBO annexure with the authorised person's seal and signature and signature of all the shareholders of such an entity holding 10% or more on the 3rd page. 
+  * A copy of the PAN and address proof with self-attestation of all the shareholders of such an entity holding 10% or more. 
+The latest shareholding pattern of an entity holding 10% or more, with the signature of the whole-time director or individual promoters.
+== https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/company/articles/charges-society-account | What are the account opening, brokerage and other transactional charges applicable to a society account at Zerodha? | page passages: p0204-p0204
+[p0204] # What are the account opening, brokerage and other transactional charges applicable to a society account at Zerodha?
+The charges applicable for a society account are as follows: 
+##  Charges structure   
+|  **Type of charge**  |  **Amount**  |  
+| --- | --- |  
+|  Account opening charges   | 
+  * ₹500 
+ |  
+|  Account Maintenance Charge (AMC)   | 
+  * ₹75 + 18% GST every three months starting from the account opening date. 
+ |  
+|  Brokerage   | 
+  * Equity delivery: ₹20 per executed order or 0.1% of turnover, whichever is lower. 
+  * Equity intraday: ₹20 per executed order or 0.03% of turnover, whichever is lower. 
+  * Futures: ₹20 per executed order or 0.03% of turnover, whichever is lower. 
+  * Options: ₹20 per executed order. 
+ |  
+|  Depository Participant (DP) charge   | 
+  * ₹13 (₹9.50 Zerodha charges + ₹3.50 CDSL charges) + 18% GST. 
+ |  
+|  Account with a debit balance   | 
+  * If the Zerodha account has a negative balance, or if the collateral margin cash shortfall exceeds ₹5 lakhs,  a brokerage of ₹40 per executed order will be charged instead of ₹20  when placing an F&O order. Regulations require at least 50% of F&O margin to be in cash or cash equivalents, with the remaining 50% from pledged securities. 
+ |  
+|  Call and Trade services   | 
+  * ₹50 per order placed by the dealer at Zerodha. 
+ |  
+**Did you know?** Except for the equity delivery charge, the brokerage for an HUF account is the same as that for an individual account. However, account opening charges are higher due to higher compliance costs. To know more about applicable charges, visit  List of all fees, charges, and taxes on trading and investing – Zerodha. 
+Still need help?
+Create a ticket

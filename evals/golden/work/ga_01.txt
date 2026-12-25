@@ -1,0 +1,612 @@
+##### s032 | factual_lookup | spoken_conversational | active_trader
+== https://support.zerodha.com/category/trading-and-markets/corporate-actions/general/articles/what-are-trade-to-trade-stocks | What are Trade to Trade or T2T stocks? | page passages: p0098-p0100
+[p0098] # What are Trade to Trade or T2T stocks?
+Trade to Trade (T2T) stocks are highly speculative stocks or those suspected of price manipulation that exchanges move to a special segment. You cannot trade these stocks intraday, as all buy and sell transactions require compulsory delivery.
+[p0099] ##  Key restrictions for T2T stocks 
+  * **No intraday trading allowed:** You must take delivery of all T2T stock purchases and cannot square off positions on the same day. When you sell and buy T2T stock on the same day, the  new buy average will be the price of your latest purchase. 
+  * **T+1 selling rule:** If you buy a T2T stock, you cannot sell it on the same day. You can only sell your T2T stocks on the next trading day (T+1 day).
+
+##### s033 | factual_lookup | clean_written | long_term_investor_learner
+== https://smallcase.zerodha.com/ | smallcase - Invest in ideas | page passages: p0052-p0064
+[p0061] ## Join a new wave of investors
+@smallcaseHQ has done a better job in declaring/ showing returns, fees more conspicuously!
+Harish N
+Take a bow! 🙏🏻 The ease at which you make equity investing happen - such a breath of fresh air!
+Aadil Bandukwala
+Dividend tracker in smallcases! It keeps getting better :)
+Aamna Khan
+Fallen in love with @smallcaseHQ - what a smooth, smooth product. Anybody else here using it?
+Tanmay Bhat
+@smallcaseHQ has done a better job in declaring/ showing returns, fees more conspicuously!
+Harish N
+I have been using @smallcaseHQ for last 2 months. And that's really something. I will recommend my other friends to use this. Thanks @smallcaseHQ. Doing a great job #investing
+Rahul Mondal
+Take a bow! 🙏🏻 The ease at which you make equity investing happen - such a breath of fresh air!
+Aadil Bandukwala
+Dividend tracker in smallcases! It keeps getting better :)
+Aamna Khan
+
+##### s034 | factual_lookup | clean_written | non_technical_senior_user
+== https://support.zerodha.com/category/account-opening/nri-account-opening/pis-non-pis/articles/convert-nro-pis-account-to-nro-non-pis-account | What documents are required to convert an NRO PIS account to an NRO Non-PIS account? | page passages: p0313-p0315
+[p0313] # What documents are required to convert an NRO PIS account to an NRO Non-PIS account?
+Need help? 
+You need to  create a ticket  with Zerodha and submit the following documents to convert your NRO PIS account to an NRO Non-PIS account.
+[p0314] ##  Required documents 
+###  Account modification form 
+  * Download and fill the account modification form 
+  * Mention your NRO PIS details under Existing details 
+  * Mention your NRO Non-PIS details under New details 
+  * Sign in the First/Sole Holder or Guardian (in case of minor) box 
+Refer to the sample copy for guidance on completing the form
+[p0315] ###  Tariff sheet 
+  * Download and fill the tariff sheet 
+  * Sign in the _Client Signature box_
+Refer to the sample copy for guidance on completing the form 
+##  Important instructions 
+  * Do not initiate any transactions until you receive the confirmation email 
+  * You can close your PIS account after Zerodha maps your NRO Non-PIS account 
+  * If you notice discrepancies in buy averages, you can  update them manually. 
+Zerodha will update your new account details within 3 working days. Once the conversion is complete, you will receive a confirmation email at your registered email address.
+
+##### s035 | factual_lookup | clean_written | new_prospect
+== https://support.zerodha.com/category/account-opening/charges-at-zerodha/articles/what-is-the-annual-maintenance-charge | Account Maintenance Charge (AMC): Explanation and slabs of charges | page passages: p0046-p0051
+[p0050] ##  AMC charges for non-BSDA accounts   
+|  **Type of account**  |  **Annual charges**  |  **Quarterly charges**  |  
+| --- | --- | --- |  
+|  Individual, HUF, and partnership firms   |  ₹300 + 18% GST   |  ₹75 + 18% GST   |  
+|  NRI   |  ₹500 + 18% GST   |  ₹125 + 18% GST   |  
+|  Corporates, i.e. LLPs and private & public companies   |  ₹1,000 + 18% GST   |  ₹250 + 18% GST   |  
+|  IL&FS demat (accounts opened before 15th Sep 2015)   |  ₹400 + 18% GST   |  ₹100 + 18% GST   |
+[p0051] ##  AMC charges for a secondary demat account 
+If you have a  secondary demat account  with Zerodha, you will be charged ₹300 + 18% GST annually (₹75 + 18% GST quarterly) for each account separately: 
+  * ₹300 + 18% GST for your primary account 
+  * ₹300 + 18% GST for your secondary account 
+Your accounts will not qualify as BSDA accounts when you have multiple demat accounts. BSDA criteria require you to have only one demat account. Even if your primary account has holdings worth ₹20,000 and your secondary account has holdings worth ₹40,000 (both under the ₹4 lakh BSDA limit individually), you will still pay regular AMC charges for both accounts instead of the reduced BSDA charges. 
+**Did you know?**
+  * There is no AMC for  minor accounts at Zerodha. 
+  * You can  refer friends and family  to open a Zerodha account and earn referral points, which can be used to pay AMC. The waiver for one year of AMC requires 900 reward points. 
+Still need help?
+Create a ticket
+
+##### s036 | factual_lookup | spoken_conversational | existing_client_issue
+== https://zerodha.com/products | Zerodha's Products: Our technology, trading and investment platforms | page passages: p0042-p0044
+[p0042] Skip to main content
+# Zerodha Products
+Sleek, modern, and intuitive trading platforms 
+Check out our investment offerings →
+## Kite
+Our ultra-fast flagship trading platform with streaming market data, advanced charts, an elegant UI, and more. Enjoy the Kite experience seamlessly on your Android and iOS devices. 
+Try demo 
+Learn more
+[p0043] ## Console
+The central dashboard for your Zerodha account. Gain insights into your trades and investments with in-depth reports and visualisations. 
+Learn more 
+## Coin
+Buy direct mutual funds online, commission-free, delivered directly to your Demat account. Enjoy the investment experience on your Android and iOS devices. 
+Coin
+[p0044] ## Kite Connect API
+Build powerful trading platforms and experiences with our super simple HTTP/JSON APIs. If you are a startup, build your investment app and showcase it to our clientbase. 
+Kite Connect 
+## Varsity mobile
+An easy to grasp, collection of stock market lessons with in-depth coverage and illustrations. Content is broken down into bite-size cards to help you learn on the go. 
+Want to know more about our technology stack? Check out the blog.
+## The Zerodha Universe
+Extend your trading and investment experience even further with our partner platforms 
+Thematic investing platform   
+that helps you invest in diversified   
+baskets of stocks on ETFs. 
+Sign up for free
+
+##### s037 | factual_lookup | spoken_conversational | active_trader
+== https://support.zerodha.com/category/account-opening/nri-account-opening/pis-non-pis/articles/what-is-a-pis-letter-and-how-do-i-get-this-pis-letter | What is PIS? How NRIs Can Get a PIS Permission Letter | page passages: p0334-p0336
+[p0336] ##  Why is PIS required 
+The Reserve Bank of India (RBI) mandates PIS to ensure foreign investment in Indian companies stays within government-set limits. These limits exist for several reasons: 
+  * **Individual investment limits:** You cannot invest more than 5% in any single Indian company. This prevents any one foreign investor from gaining excessive control over Indian companies. 
+  * **Company-wise investment limits:** All NRIs combined cannot exceed certain investment percentages (10%, 24%, 30%, 40%, or 49%) in any company, depending on the company and business sector. This protects Indian companies from excessive foreign ownership. 
+  * **Sector-wise investment limits:** Different business sectors have varying foreign investment rules. For example, in defence companies, all foreign investors (including NRIs) cannot own more than 24% of the company together.
+
+##### s038 | factual_lookup | clean_written | long_term_investor_learner
+== https://support.zerodha.com/category/trading-and-markets/corporate-actions/general/articles/irp-stage-insolvency-resolution-process-ibc | What does IRP (Insolvency Resolution Process) mean? | page passages: p0096-p0097
+[p0096] # What does IRP (Insolvency Resolution Process) mean?
+As per Zerodha's policy, fresh buying is blocked in stocks under IRP stage 1 and above 
+IRP, or Corporate Insolvency Resolution Process, is a procedure established under the Insolvency and Bankruptcy Code, 2016. The IBC serves as India's bankruptcy legislation. 
+Financial creditors can initiate the insolvency resolution process when a corporate debtor defaults on repayment of creditors' dues. The creditor must file an application with the National Company Law Tribunal (NCLT) to start the resolution process. 
+Once the NCLT admits the application, the company's assets freeze for six months. During this period, the NCLT reviews revival options and decides the future course of action through debt resolution, corporate restructuring, or liquidation. This process happens in stages.
+
+##### s039 | factual_lookup | spoken_conversational | non_technical_senior_user
+== https://zerodha.com/investments | Stock market investments instruments and financial products - mutual funds, bonds and more | page passages: p0127-p0130
+[p0127] Skip to main content
+# Investments
+#####  Everything from equities and derivatives to mutual funds and fixed income 
+Check out our technology offerings →
+## Stocks
+Trade stocks for delivery or intraday on over 5000 stocks listed on National Stock Exchange (NSE) and Bombay Stock exchange (BSE). 
+Available on
+Kite→  
+Console→  
+Smallcase→
+StockReports+→  
+Market overview→
+[p0128] ## Direct mutual funds
+Invest in over 2000 direct mutual funds directly without a distributor. Save up to 1.5% in commissions every year. 
+Available on Coin→
+## Futures & Options
+Trade metals, oil, and agri commodities on MCX and stock and index futures and options on NSE. 
+Available on
+Kite→  
+Margin calculator→
+
+##### s040 | factual_lookup | spoken_conversational | new_prospect
+== https://zerodha.com/products/api | Kite Connect APIs: Trading and investment HTTP APIs | page passages: p0038-p0041
+[p0038] Skip to main content
+#  
+#####  Simple HTTP APIs for traders, developers, and platforms. Execute orders, manage portfolios, stream live market data and a lot more. 
+  * **Traders** — manage and automate trading strategies, analyse markets.
+  * **Platforms** — build full fledged capital markets apps and products for millions of users.
+Sign-up and get your API key instantly.
+[p0039] ##  Robust, Battle-tested, Pioneering 
+#####  Battle-tested in production for 10+ years, Kite Connect pioneered developer-centric APIs in the Indian markets. Trusted by tens of thousands of traders and dozens of companies. 
+##### Orders processed daily
+##### API requests per day
+##### Live market ticks per second
+* * *
+[p0040] # Developer-first APIs
+#####  SDKs and API clients 
+* * *
+## Pricing
+#####  Start for free, scale as you grow. 
+### Personal (Free)
+  * Full fledged order, GTT, alerts management.
+  * Margin computation, portfolio management etc.
+### Connect
+Full suite of APIs with realtime WebSocket streaming and historical candle data for ₹ 500 / month 
+* * *
+
+##### s041 | factual_lookup | clean_written | existing_client_issue
+== https://support.zerodha.com/category/account-opening/nri-account-opening/process-nri/articles/what-is-the-procedure-for-a-foreign-national-to-open-an-account-at-zerodha | What is the procedure for a foreign national to open a trading account at Zerodha? | page passages: p0383-p0385
+[p0385] ##  Submission process 
+The account opening charge is ₹500 for equity trading and demat accounts. 
+  1. Email soft copies to and for review. 
+  2. Make corrections if requested. 
+  3. Courier documents with ₹500 cheque payable to Zerodha Broking Limited to: 
+Zerodha Customer Support Centre   
+#192A, 4th Floor, Kalyani Vista   
+3rd Main Road, JP Nagar 4th Phase   
+Bengaluru 560076 
+**Processing time:** Up to 72 working hours 
+Foreign nationals living in blacklisted countries, as per the list, cannot open an account with Zerodha. Foreign nationals living in greylisted countries can open an account only after Zerodha's compliance team's approval.
+
+##### s042 | factual_lookup | spoken_conversational | active_trader
+== https://zerodha.com/products/kite | Kite: Zerodha's premier trading platform for all devices | page passages: p0184-p0190
+[p0189] ## Apply for IPOs using UPI
+Now apply online and invest in companies listing on the Indian exchanges with an IPO (Initial Public Offering) with your BHIM UPI app. Read more.
+## True P&L
+Console crunches tens of billions of rows of historical trade breakdowns to keep track of corporate actions, splits, transfers, and more to compute the most accurate profit and loss statements (P&L) for your portfolio.
+[p0190] ## Kite mobile
+A clean, light, and fast app with an intuitive UI for all your investment and trading needs. 
+## Unlimited extensibility
+Kite is not just an app, but a complete ecosystem. Discover innovative investment apps that integrate seamlessly into your trading experience on Kite. Not enough? Build your own applications with Kite Connect APIs. 
+## Open a Zerodha account
+Modern platforms and apps, ₹0 investments, and flat ₹20 intraday and F&O trades. 
+Sign up for free
+
+##### s043 | factual_lookup | spoken_conversational | long_term_investor_learner
+== https://support.zerodha.com/category/account-opening/nri-account-opening/pis-non-pis/articles/hdfc-enet-form-cbx | How to fill the E-Net form (CBX) to update your PIS account balance in Kite? | page passages: p0316-p0316
+[p0316] # How to fill the E-Net form (CBX) to update your PIS account balance in Kite?
+Need help? 
+You need to submit the HDFC E-Net form (CBX) to view your  PIS account  balance and update the available funds in Kite. This enables you to purchase shares on the following day. HDFC Bank issues this form, and Zerodha forwards it to HDFC to process and map your PIS account with Zerodha. 
+Ensure all your details match HDFC Bank's records exactly, including your name (as per your bank account) and signature (as per bank records). HDFC Bank will reject your form if these details don't match. 
+To fill and submit the HDFC E-net form, follow these steps: 
+  1. Fill in the date of application and place.   
+  2. Fill in your PIS account number, account holder name, and branch name.   
+  3. Fill in your name and signature exactly as they appear in HDFC Bank's records.   
+  4.  Create a ticket  with Zerodha and submit your completed form. Include:   
+• Your registered email with Zerodha   
+• Your user ID 
+Zerodha will verify your information and forward your completed form to HDFC Bank. HDFC Bank will approve your CBX form within 3-5 working days after receiving it. 
+Still need help?
+Create a ticket
+
+##### s044 | factual_lookup | short_keyword | non_technical_senior_user
+== https://support.zerodha.com/category/account-opening/nri-account-opening/process-nri/articles/nri-proof-attestation-rupeeflo | How can NRIs attest or notarise their documents online via Rupeeflo? | page passages: p0375-p0378
+[p0375] # How can NRIs attest or notarise their documents online via Rupeeflo?
+You do not need to notarise your documents if your KYC status is Non-resident, or if your Aadhaar is linked to an active Indian mobile number. If your KYC is not registered as Non-resident and you do not have access to your Aadhaar, your documents must be attested or notarised and submitted  online while opening your NRI demat account. 
+Need help? 
+Zerodha has partnered with to assist NRIs with attesting or notarising documents. You can use this service if you are an NRI in the following countries: 
+  * USA 
+  * United Kingdom 
+  * Singapore 
+  * UAE 
+  * Saudi Arabia 
+  * All European countries
+[p0376] ##  If your country is not listed 
+If your country is not part of the above list, you must get your documents notarised by any one of the following authorities: 
+  * Indian embassy 
+  * Authorised officials of overseas branches of scheduled commercial banks registered in India 
+  * Public notaries 
+  * Court magistrates 
+  * Judges 
+  * Indian embassy or consulate general in your country of residence (where the NRI resides). 
+The attesting authority should affix a "verified with original" stamp and mention their name, designation, authority or employee code, signature, and date on the documents.
+
+##### s045 | factual_lookup | spoken_conversational | new_prospect
+== https://support.zerodha.com/category/account-opening/nri-account-opening/process-nri/articles/convert-resident-account-to-nri-account | Convert resident account to NRI: steps & documents. | page passages: p0352-p0359
+[p0352] # How to convert a resident demat account to an NRI demat account?
+You can convert your resident demat account to a Non-Resident Indian (NRI) demat account by couriering the account modification forms, identity documents, address and bank proof, and a ₹500 account opening fee (by cheque) to Zerodha. You can only convert to a Non-Resident Ordinary (NRO) account, not a Non-Resident External (NRE) account. Before you start,  ensure your residential status shows as non-resident on the Income Tax Department (ITD) website. 
+Your user ID stays the same. The conversion takes up to 7 working days, during which you cannot access Kite but can view your holdings through  CDSL Easi. 
+As per guidelines, you cannot convert your account if you reside in a blacklisted country. If you reside in a greylisted country, you can convert only after Zerodha's compliance team approves it.
+
+##### s046 | factual_lookup | clean_written | existing_client_issue
+== https://zerodha.com/open-account | Open a free demat and trading account online at Zerodha | page passages: p0028-p0037
+[p0033] ## FAQs
+### What is a Zerodha account
+A Zerodha account is a combined demat and trading account that allows investors to buy, sell, and hold securities digitally.
+### What documents are required to open a demat account?
+The following documents are required to open a Zerodha account online:
+  * PAN number
+  * Aadhaar Card (Linked with a phone number for OTP verification)
+  * Cancelled cheque or bank account statement (To link your bank account)
+  * Income proof (Required only if you wish to trade in Futures & options)
+[p0034] ### Is Zerodha account opening free?
+Yes, It is completely free.
+### Are there any AMC (Account Maintenance Charges) for a demat account?
+There is no AMC for the first year on all new resident individual accounts opened from June 1, 2026. From the second year, charges depend on the account type.  
+For Basic Services Demat Account (BSDA): Zero charges on holdings up to ₹4 lakh; ₹100/year between ₹4 lakh and ₹10 lakh.  
+For non-Basic Services Demat Account: ₹300 per year + GST.  
+To learn more about BSDA, Click here.
+
+##### s047 | multi_fact | clean_written | active_trader
+== https://zerodha.com/open-account/minor | Open minor demat account online for free with Zerodha | page passages: p0144-p0154
+[p0150] ### What are the tax implications for a minor demat account?
+Income earned by a minor from investments, such as capital gains and dividends, is generally clubbed with the income of the higher-earning parent. The parent is responsible for paying taxes on this combined income. It's advisable to consult with a tax professional to understand the specific tax implications and compliance requirements.
+[p0151] ### Can I open a Zerodha account for all my kids at the same time?
+Yes, you can open accounts for multiple children. For complete details, see how to open zerodha accounts for multiple children.
+###  What are the documents required to open a minor account online? 
+  * Child’s PAN & Aadhaar
+  * Guardian’s PAN
+  * Guardian’s Address proof
+  * Birth certificate, school leaving certificate, passport or mark sheet issued by a higher secondary board as proof of date of birth
+  * Passport-size photograph
+  * Bank proof
+  * Guardian's signature
+== https://zerodha.com/products/console | Console by Zerodha: Tax ready reports, statement and analytics | page passages: p0180-p0183
+[p0181] ## In-depth breakdowns
+Complete history break down of your stocks by the trade from the day of acquisition. Understand your trades better with per-trade charge breakdowns showing brokerage, STT etc. 
+## True P&L
+Console crunches tens of billions of rows of historical trade breakdowns to keep track of corporate actions, splits, transfers, and more to compute the most accurate profit and loss statements (P&L) for your portfolio.
+[p0182] ## Tax-ready reports
+Tax-ready reports covering everything from capital gains to “grandfathering clause” for a full financial year ready to be submitted to your Chartered Accountant. 
+## Stock gifting
+Now gift stocks & ETFs to your friends and loved ones. Read more.
+[p0183] ## Tag and track your trading progress
+Tag the reason for taking a trade in the P&L statement or on the holdings / positions page, acting as your trading journal that will also display your performance. 
+## Consolidated family portfolio
+Add up to 10 family member portfolios (Zerodha accounts) and track the consolidated portfolio through one account. Read more. 
+## Open a Zerodha account
+Excellent platforms and apps · ₹0 investments and flat ₹20 intraday and F&O trades. 
+Sign up for free
+
+##### s048 | multi_fact | clean_written | long_term_investor_learner
+== https://support.zerodha.com/category/account-opening/nri-account-opening/process-nri/articles/immigration-document-for-nri | Why do I need to submit an immigration document while opening an NRI account? | page passages: p0363-p0363
+[p0363] # Why do I need to submit an immigration document while opening an NRI account?
+Need help? 
+You  can  open an   NRI demat account online.  However, if you submit your documents physically in India or get them notarised while visiting India, Zerodha requires proof of your current physical presence in the country. You can verify your presence by submitting a copy of your passport page displaying your latest immigration arrival stamp. 
+If you entered India using the eGates and did not receive a physical stamp on your passport, you can verify your entry by uploading any one of the following documents: 
+  * **FTI-TTP approval:** The official email confirming your Trusted Traveller status. 
+  * **Proof of travel:** A recent boarding pass or air ticket that clearly shows your arrival date. 
+  * **Portal records:** Download your travel details or history by logging into the 
+Still need help?
+Create a ticket
+== https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/company/articles/process-to-close-a-non-individual-zerodha-account | What is the process to close a non-individual Zerodha account? | page passages: p0232-p0233
+[p0233] ##  Things to keep in mind 
+  * Once Zerodha receives the documents, the closure process will be completed within 48 working hours. 
+  * The account cannot be closed if there are pending dues or negative balances. 
+  * Ensure there are no securities in the demat account before closure. The holdings can be sold and the funds can be withdrawn, or the  shares can be transferred to another demat account.    Locked-in shares, government securities, and mutual funds can be moved only to a CDSL demat account that belongs to the account holder.
+== https://support.zerodha.com/category/account-opening/nri-account-opening/process-nri/articles/documents-required-for-nri | What documents are required to open a Zerodha account as an NRI? | page passages: p0360-p0362
+[p0360] # What documents are required to open a Zerodha account as an NRI?
+Need help? 
+Non-Resident Indians (NRIs) and Persons of Indian Origin (PIOs) must ensure that their residential status is marked as Non-resident on the Income Tax Department (ITD) website before opening an account. 
+You can upload soft copies of all required supporting documents while submitting your application for an  NRI demat account online.
+[p0361] ##  Documents required 
+  * **Valid passport:**
+    * Indian passport: Valid passport copy with your place of birth as India, and a valid visa. 
+    * Foreign passport: Valid passport, a valid visa, and your Person of Indian Origin (PIO), Overseas Citizen of India (OCI), or resident card. 
+  * **PAN card**
+  * **Bank account proof:**
+    * Personalised cancelled cheque or bank statement from your Non-Resident Ordinary (NRO) account. 
+    * Personalised cancelled cheque or bank statement from your Non-Resident External (NRE) account. 
+  * **Address proof:**
+    * Copy of your Indian address proof, if available. 
+    * Copy of your overseas address proof in English. You can submit any of the following: 
+      * Driving licence 
+      * Foreign passport 
+      * Utility bills 
+      * Bank statement 
+      * Banker letter attested by the bank on the bank's letterhead 
+      * Rental agreement, lease, or sale deed 
+      * Mariner’s declaration or certified copy of Continuous Discharge Certificate (CDC) for Merchant Navy NRIs 
+      * Resident permit card 
+      * Overseas Citizen of India (OCI) card 
+If your overseas address proof is not in English, you must submit a copy translated by an authorised translator. 
+  * **Income proof:** Because NRIs are classified as Clients of Special Category (CSC), you must submit income proof when opening an account. You can submit any of the following: 
+    * Bank statement or passbook for the last 6 months 
+    * Latest salary slip 
+    * Form 16 or Income Tax Return (ITR) acknowledgement 
+    * Net worth certificate 
+    * Statement of demat holdings 
+  * **Passport-size photograph:** A recent digital copy of the passport-size photograph. 
+  * **Signature:** A clear image of your signature on white paper. 
+  * **Portfolio Investment Scheme (PIS) letter:** Applicable only if you are opening an NRE-PIS account. A PIS account requires a permission letter from the RBI to buy and sell stocks in the Indian market. The permission letter must be obtained through one of Zerodha's partner banks: 
+    * HDFC Bank 
+    * IndusInd Bank 
+    * IDFC First Bank 
+    * Axis Bank 
+    * Yes Bank 
+    * ICICI Bank 
+    * Kotak Mahindra Bank
+
+##### s049 | multi_fact | spoken_conversational | non_technical_senior_user
+== https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/company/articles/trust-account | What documents are required to open an account for a trust at Zerodha? | page passages: p0237-p0244
+[p0240] ##  KYC of the trust and the trustees are registered 
+The table below shows the documents required if the KYC of the trust and the trustees are registered:   
+|  **Type of document**  |  **Requirements**  |  
+| --- | --- |  
+|  Application form   | 
+  * Equity application form Sample equity form 
+  * Segment addition form to trade in commodities.   
+  * Refer to the signature guidelines to learn how to sign all the forms. 
+ |  
+|  Foreign Account Tax Compliance Act (FATCA) declaration   | 
+  * FATCA declaration Sample FATCA form 
+ |  
+|  Account opening annexures   | 
+  * Annexure 4 on the trust letterhead 
+  * Sample annexures 
+ |  
+|  Balance sheet   | 
+  * The latest two financial years' balance sheet copy with the seal and signature of the authorised signatory or trustee. The balance sheet must be attested by a Chartered Accountant (CA) and have the CA's name, CA company name, member registration number (M.NO), UDIN, date and city. The balance sheet has to be submitted every financial year after the account is opened. Sample balance sheet 
+ |  
+|  Net-worth certificate   | 
+  * A net-worth certificate from a Chartered Accountant (CA) if the trust is newly incorporated. It must have the UDIN- number. Income tax declaration on the trust letterhead with authorised signatory or director seal and signature. 
+ |  
+|  Bank account proof   | 
+  * A bank account proof of the trust for linking with Zerodha. The proof can be any one of the following: 
+    * Personalised cancelled cheque with the trust name printed on it. 
+    * A bank statement or bank passbook copy with the bank account number, MICR, and IFSC code clearly visible. 
+ |  
+|  Income proof   | 
+  * Any of the following income proof to activate the F&O and commodity segment: 
+    * The latest six months' bank statement or passbook of the trust account. 
+    * Latest year audited profit and loss statement. 
+    * Latest year Income Tax Return (ITR) acknowledgement. 
+    * Net-worth certificate from the chartered accountant with the UDIN number specified. 
+    * DP holding statement of the entity.   
+ |
+== https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/company/articles/how-to-open-a-corporate-account-for-a-private-or-public-company | What are the documents required to open a corporate account? | page passages: p0220-p0227
+[p0223] ##  ** ** KYC of the company and the directors are registered 
+The table below shows the documents required if the KYC of the company and the directors are registered:   
+|  **Type of Document**  |  **Requirements**  |  
+| --- | --- |  
+|  Application form   | 
+  * Equity application form Sample equity form   
+  * Refer to the signature guidelines to learn how to sign all the forms. 
+ |  
+|  Foreign Account Tax Compliance Act (FATCA) declaration   | 
+  * FATCA declaration Sample FATCA form 
+ |  
+|  Account opening annexures   | 
+  * Board resolution on the company letterhead   
+ |  
+|  Declaration for MOA and AOA   | 
+  * Declaration for Memorandum of Association (MOA) and Articles of Association (AOA) 
+ |  
+|  Balance sheet   | 
+  * The latest two financial years' balance sheet copy with the seal and signature of the authorised signatory or director. The balance sheet must be attested by a Chartered Accountant (CA) and have the CA's name, CA company name, member registration number (M.NO), UDIN, date and city. The balance sheet has to be submitted every financial year after the account is opened. Sample balance sheet 
+ |  
+|  Net-worth certificate   | 
+  * A net-worth certificate from a Chartered Accountant (CA) if the company is newly incorporated. It must have the UDIN number. Income tax declaration on the company letterhead with the authorised signatory or director's seal and signature. 
+ |  
+|  Bank account proof   | 
+  * A bank account proof of the company for linking with Zerodha. The proof can be any one of the following: 
+    * Personalised cancelled cheque with the company name printed on it. 
+    * A bank statement or bank passbook copy with the bank account number, MICR, and IFSC code clearly visible. 
+ |  
+|  Income proof   | 
+  * Any of the following income proofs to activate the F&O and commodity segment: 
+    * The latest six months' bank statement or passbook of the company account. 
+    * The latest year's audited profit and loss statement. 
+    * The latest year's Income Tax Return (ITR) acknowledgement. 
+    * Net-worth certificate from the chartered accountant with the UDIN number specified. 
+    * DP holding statement of the entity. 
+ |
+
+##### s050 | multi_fact | spoken_conversational | new_prospect
+== https://support.zerodha.com/category/account-opening/nri-account-opening/pis-non-pis/articles/mismatch-between-the-pis-account-balance-and-what-is-updated-on-kite | Why is there a mismatch between PIS account balance and Kite balance? | page passages: p0321-p0322
+[p0321] # Why is there a mismatch between PIS account balance and Kite balance?
+Need help? 
+Your  PIS account  balance differs from what you see on Kite because Zerodha reduces certain amounts as part of risk management measures. This ensures sufficient funds remain in your PIS account to avoid delays in bank settlements.
+[p0322] ##  What Zerodha deducts from your PIS balance 
+Zerodha updates your funds on Kite after reducing: 
+  * 0.5% of your PIS closing balance 
+  * Bank reporting charges of ₹118 (₹100 + 18% GST) 
+  * Value of shares you bought 
+##  How the calculation works 
+Scenario 1: No trades placed 
+  * PIS closing balance: ₹10,00,000 
+  * Deductions: ₹5,000 (0.5%) + ₹118 (bank charges) = ₹5,118 
+  * Your Kite balance: ₹9,94,882 
+Scenario 2: Trades placed 
+  * PIS closing balance: ₹15,00,000 
+  * Trade value: ₹9,94,000 
+  * Deductions: ₹7,500 (0.5%) + ₹118 (bank charges) + ₹9,94,000 (trades) = ₹10,01,618 
+  * Your Kite balance: ₹4,98,382
+== https://support.zerodha.com/category/account-opening/nri-account-opening/trading/articles/what-is-the-trading-process-and-rules-for-nri-accounts | How can NRIs add money to their Zerodha account? | page passages: p0386-p0387
+[p0386] # How can NRIs add money to their Zerodha account?
+Need help? 
+Money is added and reported differently in a PIS and Non-PIS account. The differences are as follows: 
+##  PIS 
+  1. Clients must transfer funds from their NRE or NRO savings bank account to the PIS bank account. 
+  2. The PIS account balance is reported to Zerodha by the bank at the end of the same day. 
+  3. Zerodha updates the fund balance before the markets open on the next day. 
+**PIS account holders must not transfer funds using IMPS/NEFT/RTGS.**
+[p0387] ##  NRO Non- PIS 
+Funds can be added in the following ways: 
+  * **UPI:** Instant fund transfers from the registered bank account using UPI for free.  UPI transfers  must be initiated from Zerodha’s payment gateway for the funds to be updated to the Zerodha account instantly. 
+  * **Instant payment gateway:**  Instant payment gateway  comes at a charge of ₹9 + 18% GST with the convenience of instant credit. 
+  * **IMPS/NEFT/RTGS/Cheque:** Fund transfer using  IMPS/NEFT/RTGS  is free at Zerodha. However, bank charges may apply. Fund transfer using a  cheque  is free.   
+**Did you know?**
+  * To learn the difference between PIS and Non-PIS accounts, see  What is the difference between a PIS and a NON-PIS account? 
+  * To convert an NRO PIS account to an NRO NON-PIS account, see  What documents are required to convert an NRO PIS account to an NRO Non-PIS account?
+== https://support.zerodha.com/category/account-opening/nri-account-opening/trading/articles/segments-in-which-nris-are-allowed-to-trade | What are the trading restrictions for NRIs? | page passages: p0379-p0382
+[p0380] ##  Trading restrictions by account type   
+|  Trading activity   |  NRO NON-PIS   |  NRE-PIS   |  
+| --- | --- | --- |  
+|  Equity Delivery   |  Allowed   |  Allowed   |  
+|  Intraday Equity Trading   |  Allowed   |  Not allowed   |  
+|  F&O Trading   |  Allowed   |  Not allowed   |  
+|  Buy Today Sell Tomorrow  (BTST)   |  Allowed   |  Not allowed   |  
+|  Margin Trading Facility (MTF)   |  Not allowed   |  Not allowed   |  
+|  Pledging Securities as Collateral (F&O)   |  Allowed   |  Not allowed   |  
+|  Currency Trading   |  Not allowed   |  Not allowed   |  
+|  Commodity Trading   |  Not allowed   |  Not allowed   |
+[p0381] ##  Mutual fund restrictions 
+If you are an NRI from the USA or Canada, you cannot invest in mutual funds through Zerodha due to operational reasons. If you are an NRI from any other country, you can invest in mutual funds if you have an  NRI demat account with Zerodha.
+
+##### s051 | multi_fact | clean_written | existing_client_issue
+== https://account.zerodha.com/account | Manage and update your Zerodha account details | page passages: p0045-p0045
+[p0045] # Manage your Zerodha account
+Update your KYC details, segments, nominee details, and more.  Login 
+### FAQs
+#### Why did I receive an email asking to update my KYC details?
+You may receive Re-KYC requests for several reasons: 
+  * No trading activity for 24 consecutive months.
+  * As part of the Prevention of Money Laundering (PMLA) surveillance, if the transactions in the Zerodha account exceed the income details declared earlier.
+  * Periodic review of clients' financial information and proofs as per SEBI guidelines
+  * To collect valid Tax Identification Numbers (TINs) from clients who have submitted incorrect or invalid TINs.
+#### What happens if I don't complete the Re-KYC process?
+Failure to complete the process could lead to the deactivation of the Zerodha account.
+#### How do I reactivate my dormant Zerodha account?
+Visit signup.zerodha.com/rekyc to start the reactivation process. For detailed step-by-step instructions, see How to reactivate the Zerodha account?
+#### How long does account reactivation take?
+The account will be reactivated within 24 - 48 hours of completing the steps. However, once Zerodha approves the request, the exchange may take additional time to enable the segments.
+#### Can I update my address during the Re-KYC process?
+Yes, if the address needs to be updated, you can click on Update details as per AADHAAR during the reactivation process. An account modification charge of ₹25 + 18% GST is applicable for updating the address.
+#### Can I receive dividends while my account is dormant?
+Yes, dormant account holders will continue to receive cash and stock dividends. However, to participate in buybacks, OFS, rights issues, etc., the account must be reactivated by verifying the KYC details first.
+#### Are there any charges to update my KYC?
+If there are no modifications made to your KYC, there are no charges.   
+However, a fee of Rs. 25 + GST is applicable if modifications including address are made to your details. This cost covers the fees associated with the e-signing process and KRA (KYC Registration Agency) handling.
+You need to complete Re-KYC before proceeding with this modification.  Learn more
+Cancel  Start Re-KYC 
+Are you sure?
+Continuing will discard your progress. You will have to start over to open your secondary demat account. 
+BackContinue
+== https://support.zerodha.com/category/account-opening/nri-account-opening/process-nri/articles/can-nri-account-be-opened-online | How to open an NRI demat account online? | page passages: p0341-p0342
+[p0342] ##  Things to keep in mind 
+  * You can  convert your resident demat account to a Non-Resident Indian (NRI) demat account  by couriering the account modification forms, identity documents, address and bank proof, and a ₹500 account opening fee (by cheque) to Zerodha. 
+  * All documents must be within their  validity periods  when you submit your application. If any document expires before you complete the account opening process, you must obtain a fresh copy. 
+  * Non-Resident Indians can invest in equity delivery and trade in futures and options (F&O). However, intraday equity trading is prohibited for NRIs under RBI and exchange regulations. 
+  * FATF country compliance: 
+    * **High-risk or blacklisted jurisdictions:** Account opening remains restricted and cannot proceed. 
+    * **Greylisted jurisdictions:** Due to compliance rules, residents of cannot use eSign. Start your application online, then download, print, and sign the pre-filled form before the eSign stage. Courier it with your  supporting documents  to  Zerodha. 
+Still need help?
+Create a ticket
+
+##### s052 | multi_fact | short_keyword | active_trader
+== https://zerodha.com/marketintel/bulletin/465704/revision-in-bse-transaction-charges-from-january-1-2027 | Revision in BSE transaction charges from January 1, 2027 | page passages: p0202-p0202
+[p0202] Skip to main content
+#  Bulletin 
+  Subscribe 
+18 Dec 2026, 11:55 AM
+# Revision in BSE transaction charges from January 1, 2027
+BSE has revised the transaction charges for the equity cash segment and Sensex and Bankex options, effective January 1, 2027.
+Transaction charges in the equity cash segment have been reduced from ₹375 to ₹300 per crore of turnover, while charges for Sensex and Bankex options have been increased from ₹3,250 to ₹3,550 per crore of premium turnover.  
+| Segment  | Existing charges (%)  | Revised charges (%)  | Existing charges per crore  | Revised charges per crore  |  
+| --- | --- | --- | --- | --- |  
+| Equity delivery  | 0.00375%  | 0.003%  | ₹375  | ₹300  |  
+| Equity intraday  | 0.00375%  | 0.003%  | ₹375  | ₹300  |  
+| Sensex options  | 0.0325%  | 0.0355%  | ₹3,250  | ₹3,550  |  
+| Bankex options  | 0.0325%  | 0.0355%  | ₹3,250  | ₹3,550  |  
+The revised equity cash charges apply to securities in groups A, B, E, F, FC, G, GC, NS, NT, W and T.
+Transaction charges for index futures and stock F&O contracts remain unchanged. Check list of all the applicable charges here.
+Check the exchange circular and .
+== https://zerodha.com/brokerage-calculator | Brokerage calculator | page passages: p0121-p0125
+[p0121] Skip to main content
+# Brokerage calculator
+### Equities - F&O
+##### Intraday equity
+BUY
+SELL
+QUANTITY
+NSE
+BSE
+Turnover 840000
+Zerodha charges 
+Brokerage 40
+Statutory charges * 
+STT total 110
+Exchange txn charge 25.79
+GST 11.99
+SEBI charges 0.84
+Stamp duty 12
+Total tax and charges 200.62
+Points to breakeven 0.5
+Net P&L 39799.38
++ Contract note
+##### Delivery equity
+BUY
+SELL
+QUANTITY
+NSE
+BSE
+Turnover 840000
+Zerodha charges 
+Brokerage 0
+Statutory charges * 
+STT total 840
+Exchange txn charge 25.79
+GST 4.79
+SEBI charges 0.84
+Stamp duty 60
+Total tax and charges 931.42
+Points to breakeven 2.33
+Net P&L 39068.58
++ Contract note
+##### F&O - Futures
+BUY
+SELL
+QUANTITY
+NSE
+BSE
+Turnover 840000
+Zerodha charges 
+Brokerage 40
+Statutory charges * 
+STT total 220
+Exchange txn charge 15.37
+GST 10.12
+SEBI charges 0.84
+Stamp duty 8
+Total tax and charges 294.33
+Points to breakeven 0.74
+Net P&L 39705.67
++ Contract note
+##### F&O - Options
+BUY
+SELL
+QUANTITY
+NSE
+BSE
+Turnover 84000
+Zerodha charges 
+Brokerage 40
+Statutory charges * 
+STT total 66
+Exchange txn charge 29.85
+GST 12.59
+SEBI charges 0.08
+Stamp duty 1
+Total tax and charges 149.52
+Points to breakeven 0.37
+Net P&L 3850.48
++ Contract note

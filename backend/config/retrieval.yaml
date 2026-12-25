@@ -1,0 +1,10 @@
+# Reference: notebooks/zerodha_embeddings_qdrant.ipynb (search cells)
+# Filled with notebook starting values. Phase 2 will tune these after evals.
+
+top_k: 20
+fetch_k: 20
+mmr_enabled: false
+mmr_lambda: 0.6
+reranker_enabled: false
+reranker_model_id: BAAI/bge-reranker-base
+confidence_threshold: null

@@ -1,0 +1,378 @@
+{
+ "n_pages": 226,
+ "pages_by_section": {
+  "main": 39,
+  "support": 127,
+  "varsity": 60
+ },
+ "chunks": 1462,
+ "chunks_by_section": {
+  "main": 92,
+  "support": 176,
+  "varsity": 1194
+ },
+ "chunk_urls": 190,
+ "raw_words_quantiles": {
+  "0": 15,
+  "10": 249,
+  "25": 408,
+  "50": 615,
+  "75": 899,
+  "90": 2401,
+  "100": 134935
+ },
+ "fit_words_quantiles": {
+  "0": 0,
+  "10": 27,
+  "25": 101,
+  "50": 224,
+  "75": 495,
+  "90": 1593,
+  "100": 91068
+ },
+ "fit_empty": 13,
+ "drop_reasons": {
+  "KEPT": 105,
+  "demo_app_ui": 6,
+  "too_short_raw<150": 6,
+  "login_page": 5,
+  "support_listing": 38,
+  "duplicate_of": 14,
+  "contact_form": 2,
+  "too_short_body<150": 1,
+  "varsity_listing": 44,
+  "too_short_body<50": 5
+ },
+ "kept_pages": 105,
+ "kept_by_section": {
+  "main": 22,
+  "support": 75,
+  "varsity": 8
+ },
+ "exact_dup_groups": [
+  [
+   "https://zerodha.com/",
+   "http://zerodha.com/"
+  ],
+  [
+   "https://console.zerodha.com/account/segment-activation",
+   "https://console.zerodha.com/funds/statement?segment=equity&src=kiteweb",
+   "https://console.zerodha.com/funds/statement?segment=commodity&src=kiteweb"
+  ],
+  [
+   "https://support.zerodha.com/category/account-opening/charges-at-zerodha/articles/what-is-the-annual-maintenance-charge",
+   "https://support.zerodha.com/category/account-opening/charges-at-zerodha/statutory-and-exchange/articles/what-is-the-annual-maintenance-charge"
+  ],
+  [
+   "https://support.zerodha.com/category/account-opening/offline-account-opening/bsda/articles/how-to-open-a-basic-service-demat-account-at-zerodha",
+   "https://support.zerodha.com/category/account-opening/online-account-opening/online-account-opening-process/articles/how-to-open-a-basic-service-demat-account-at-zerodha"
+  ],
+  [
+   "https://support.zerodha.com/category/console",
+   "https://support.zerodha.com/category/console/portfolio"
+  ],
+  [
+   "https://support.zerodha.com/category/account-opening/resident-individual",
+   "https://support.zerodha.com/category/account-opening"
+  ],
+  [
+   "https://support.zerodha.com/category/trading-and-markets",
+   "https://support.zerodha.com/category/trading-and-markets/ipo"
+  ],
+  [
+   "https://support.zerodha.com/tickets",
+   "https://support.zerodha.com/login?next=%2Ftickets%2F"
+  ],
+  [
+   "https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/company/articles/how-to-open-a-corporate-account-for-a-private-or-public-company",
+   "https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/company/articles/what-are-the-documents-required-to-open-a-corporate-account"
+  ],
+  [
+   "https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/huf/articles/huf-account-opening",
+   "https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/huf/articles/how-to-open-a-huf-account-at-zerodha",
+   "https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/huf/articles/what-are-the-documents-required-to-open-a-huf-account-at-zerodha"
+  ],
+  [
+   "https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/llp/articles/documents-for-llp",
+   "https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/llp/articles/open-llp"
+  ],
+  [
+   "https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/partnership/articles/how-to-open-a-partnership-account",
+   "https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/partnership/articles/what-are-the-documents-required-to-open-a-partnership-or-llp-account"
+  ],
+  [
+   "https://support.zerodha.com/category/account-opening/nri-account-opening/process-nri/articles/can-nri-account-be-opened-online",
+   "https://support.zerodha.com/category/account-opening/nri-account-opening/process-nri/articles/nri-non-pis",
+   "https://support.zerodha.com/category/account-opening/nri-account-opening/process-nri/articles/how-to-open-an-account-as-a-nri"
+  ],
+  [
+   "https://support.zerodha.com/category/account-opening/nri-account-opening/process-nri/articles/nri-notarised-documents",
+   "https://support.zerodha.com/category/account-opening/nri-account-opening/process-nri/articles/nri-proof-attestation"
+  ],
+  [
+   "https://zerodha.com/varsity",
+   "http://zerodha.com/varsity"
+  ],
+  [
+   "https://zerodha.com/varsity/chapter/5-types-of-share-capital",
+   "https://zerodha.com/varsity/chapter/how-ofs-allotment-is-done",
+   "https://zerodha.com/varsity/chapter/building-a-mutual-fund-portfolio",
+   "https://zerodha.com/varsity/chapter/impact-cost-and-how-it-can-ruin-a-trade",
+   "https://zerodha.com/varsity/chapter/should-you-invest-in-real-estate-stocks-how-to-analyse-them",
+   "https://zerodha.com/varsity/module/assorted-concepts"
+  ],
+  [
+   "https://zerodha.com/varsity/chapter/social-stock-exchanges-an-introduction",
+   "https://zerodha.com/varsity/chapter/social-stock-exchanges-an-introduction?comments=all",
+   "https://zerodha.com/varsity?comments=all&p=16837"
+  ],
+  [
+   "https://zerodha.com/varsity/chapter/futures-pricing",
+   "https://zerodha.com/varsity/chapter/futures-pricing?comments=all",
+   "https://zerodha.com/varsity?comments=all&p=1626"
+  ],
+  [
+   "https://zerodha.com/varsity/chapter/the-trading-terminal",
+   "https://zerodha.com/varsity/chapter/the-trading-terminal?comments=all",
+   "https://zerodha.com/varsity?comments=all&p=289"
+  ]
+ ],
+ "near_dup_pairs": [
+  [
+   1.0,
+   "https://zerodha.com/open-account",
+   "https://zerodha.com/open-account?c=ZMPVAR"
+  ],
+  [
+   0.929,
+   "https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/company/articles/charges-society-account",
+   "https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/company/articles/charges-trust-account"
+  ],
+  [
+   0.908,
+   "https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/company/articles/charges-society-account",
+   "https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/partnership/articles/what-is-the-brokerage-and-charges-to-open-a-partnership-account-at-zerodha"
+  ],
+  [
+   0.908,
+   "https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/company/articles/charges-trust-account",
+   "https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/partnership/articles/what-is-the-brokerage-and-charges-to-open-a-partnership-account-at-zerodha"
+  ],
+  [
+   0.815,
+   "https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/company/articles/what-is-the-brokerage-and-charges-for-trading-with-a-corporate-account-at-zerodha",
+   "https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/llp/articles/charges-llp"
+  ]
+ ],
+ "passages": 447,
+ "passages_by_section": {
+  "main": 149,
+  "support": 254,
+  "varsity": 44
+ },
+ "kept_urls_without_chunks": [
+  "https://zerodha.com/open-account?c=ZMPVAR",
+  "https://zerodha.com/varsity/chapter/futures-pricing",
+  "https://zerodha.com/varsity/chapter/social-stock-exchanges-an-introduction",
+  "https://zerodha.com/varsity/chapter/the-trading-terminal"
+ ],
+ "cluster_from_alias": {
+  "https://zerodha.com/varsity/chapter/futures-pricing": "https://zerodha.com/varsity?comments=all&p=1626",
+  "https://zerodha.com/varsity/chapter/social-stock-exchanges-an-introduction": "https://zerodha.com/varsity?comments=all&p=16837",
+  "https://zerodha.com/varsity/chapter/the-trading-terminal": "https://zerodha.com/varsity?comments=all&p=289"
+ },
+ "cluster_encoded_body": [
+  "https://zerodha.com/open-account?c=ZMPVAR"
+ ],
+ "crawled_at_range": [
+  "2026-12-18T17:57:44.046753+00:00",
+  "2026-12-18T18:01:13.521071+00:00"
+ ],
+ "kept_pages_per_cluster": {
+  "0": 12,
+  "1": 5,
+  "2": 4,
+  "5": 4,
+  "6": 3,
+  "7": 16,
+  "8": 7,
+  "9": 11,
+  "10": 8,
+  "12": 5,
+  "13": 9,
+  "14": 4,
+  "15": 2,
+  "17": 7,
+  "18": 5,
+  "19": 3
+ },
+ "cluster_sections": {
+  "0": {
+   "main": 3,
+   "support": 9
+  },
+  "1": {
+   "support": 3,
+   "main": 2
+  },
+  "2": {
+   "support": 4
+  },
+  "5": {
+   "varsity": 4
+  },
+  "6": {
+   "support": 3
+  },
+  "7": {
+   "main": 2,
+   "support": 14
+  },
+  "8": {
+   "support": 7
+  },
+  "9": {
+   "main": 1,
+   "support": 10
+  },
+  "10": {
+   "main": 3,
+   "support": 5
+  },
+  "12": {
+   "support": 5
+  },
+  "13": {
+   "support": 5,
+   "main": 2,
+   "varsity": 2
+  },
+  "14": {
+   "support": 4
+  },
+  "15": {
+   "varsity": 2
+  },
+  "17": {
+   "main": 6,
+   "support": 1
+  },
+  "18": {
+   "support": 5
+  },
+  "19": {
+   "main": 3
+  }
+ },
+ "cluster_titles": {
+  "0": [
+   "Zerodha brokerage charges, fees & taxes on trading",
+   "What does \"Delayed payment charges\" entry on the f",
+   "How to get a refund on transfer charges when movin",
+   "Brokerage calculator",
+   "Revision in BSE transaction charges from January 1",
+   "What are the account opening, brokerage and other "
+  ],
+  "1": [
+   "How to generate CDSL TPIN to authorise delivery se",
+   "Privacy Policy",
+   "Console by Zerodha: Tax ready reports, statement a",
+   "How can I create a ticket or raise a complaint at ",
+   "How to open a non-individual commodity account if "
+  ],
+  "2": [
+   "What is the difference between a PIS and a NON-PIS",
+   "What is PIS? How NRIs Can Get a PIS Permission Let",
+   "NRE vs NRO bank account: differences explained",
+   "What are the trading restrictions for NRIs?"
+  ],
+  "5": [
+   "Stock Market Jargons explained: Key terms for begi",
+   "What is Hedging in Stock Market? Hedging with Futu",
+   "Futures Pricing Formula: Spot-Future Parity & Arbi",
+   "Nifty Futures Trading: Benefits, Liquidity & Impac"
+  ],
+  "6": [
+   "What is an Overseas Corporate Body (OCB), and can ",
+   "Can a One-Person Company (OPC) open an account wit",
+   "What is the procedure for a foreign national to op"
+  ],
+  "7": [
+   "Manage and update your Zerodha account details",
+   "Open NRI demat & trading account online with Zerod",
+   "What is the process to close a non-individual Zero",
+   "What documents are required to convert an NRO PIS ",
+   "How to migrate from Orbis CP to Zerodha’s Non-PIS ",
+   "How to change PIS account linked with Zerodha?"
+  ],
+  "8": [
+   "What documents are required to change a director, ",
+   "What are the documents required to open a society ",
+   "What are the documents required to open a corporat",
+   "What documents are required to open an account for",
+   "What documents are required to open an account for",
+   "What are the documents required to open an Associa"
+  ],
+  "9": [
+   "Open a free HUF demat account online with Zerodha",
+   "How to open a non-Individual account with Zerodha?",
+   "Documents required to add a co-parcener to a Zerod",
+   "What is an ancestral PAN for an HUF?",
+   "How to change the Karta's or coparcener's name in ",
+   "What is the procedure for changing the co-parcener"
+  ],
+  "10": [
+   "Open a free demat and trading account online at Ze",
+   "Account Maintenance Charge (AMC): Explanation and ",
+   "What is a demat account?: Meaning, Benefits & Proc",
+   "Basic Services Demat Account (BSDA): Explained alo",
+   "Why is \"Purchases are blocked as CDSL doesn't allo",
+   "Open minor demat account online for free with Zero"
+  ],
+  "12": [
+   "How to fill the E-Net form (CBX) to update your PI",
+   "Why is there a mismatch between PIS account balanc",
+   "How can a PIS account be mapped with Zerodha?",
+   "Why are funds added to the PIS account not reflect",
+   "How can NRIs add money to their Zerodha account?"
+  ],
+  "13": [
+   "Why is the error \"The market order was rejected si",
+   "Why is my rejected order not displayed in the orde",
+   "What does IRP (Insolvency Resolution Process) mean",
+   "What happens when a stock is suspended?",
+   "Why are intraday (MIS/CO) orders not allowed for s",
+   "Zerodha transparency discloures"
+  ],
+  "14": [
+   "What is Kill switch?",
+   "How to check the active segments in my Zerodha acc",
+   "Why was the sell Good Till Triggered (GTT) order r",
+   "How to deactivate F&O, Commodity, or Currency segm"
+  ],
+  "15": [
+   "Social Stock Exchange Introduction: NPOs, FPEs & I",
+   "SSE Eligibility Criteria: Who Can Raise Funds on S"
+  ],
+  "17": [
+   "Zerodha: Online brokerage platform for stock tradi",
+   "Kite Connect APIs: Trading and investment HTTP API",
+   "Zerodha's Products: Our technology, trading and in",
+   "Kite: Zerodha's premier trading platform for all d",
+   "Surveillance measure on scrips - December 2026",
+   "Will Zerodha offer higher leverage if a corporate "
+  ],
+  "18": [
+   "What is Nudge?",
+   "How to disable order slicing nudge?",
+   "What are Trade to Trade or T2T stocks?",
+   "Why is a nudge displayed mentioning: \"Selling this",
+   "How can unsolicited stock tips SMS be stopped?"
+  ],
+  "19": [
+   "Product and business philosophies",
+   "smallcase - Invest in ideas",
+   "Stock market investments instruments and financial"
+  ]
+ }
+}

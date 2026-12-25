@@ -1,0 +1,617 @@
+[
+ {
+  "source_id": "s074",
+  "query": "can a one person company open a trading account with Zerodha?",
+  "statements": [
+   {
+    "text": "A One-Person Company (OPC) account cannot be opened with Zerodha.",
+    "quote": "No, you cannot open a One-Person Company (OPC) account with Zerodha.",
+    "url": "https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/company/articles/opc"
+   },
+   {
+    "text": "An OPC cannot carry out Non-Banking Financial Investment activities, including investment in securities.",
+    "quote": "an OPC cannot carry out Non-Banking Financial Investment activities, including investment in securities.",
+    "url": "https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/company/articles/opc"
+   }
+  ],
+  "time_sensitive": false,
+  "query_type_override": "factual_lookup",
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s075",
+  "query": "can a company or partnership open a Zerodha account online?",
+  "statements": [
+   {
+    "text": "Non-individual accounts, except HUF accounts, can only be opened offline.",
+    "quote": "Non-individual accounts, except HUF accounts, can only be opened offline.",
+    "url": "https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/company/articles/non-individual-account"
+   },
+   {
+    "text": "Individual and HUF accounts can be opened online.",
+    "quote": "Individual and HUF accounts can be opened online.",
+    "url": "https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/company/articles/non-individual-account"
+   }
+  ],
+  "time_sensitive": false,
+  "query_type_override": "factual_lookup",
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s076",
+  "query": "HUF demat account tax benefits",
+  "statements": [
+   {
+    "text": "A HUF is treated as a separate tax entity with its own PAN.",
+    "quote": "A HUF is treated as a separate tax entity with its own PAN",
+    "url": "https://zerodha.com/open-account/huf"
+   },
+   {
+    "text": "A HUF gets its own basic exemption limit under the Income Tax Act.",
+    "quote": "gets its own basic exemption limit under the Income Tax Act.",
+    "url": "https://zerodha.com/open-account/huf"
+   },
+   {
+    "text": "Income and capital gains from HUF investments are taxed separately from the individual members' income.",
+    "quote": "the income and capital gains from HUF investments are taxed separately from the individual members' income",
+    "url": "https://zerodha.com/open-account/huf"
+   }
+  ],
+  "time_sensitive": false,
+  "query_type_override": "factual_lookup",
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s077",
+  "query": "can a daughter become the karta of our HUF after my father passes away?",
+  "statements": [
+   {
+    "text": "The eldest daughter can become the Karta of her father's HUF after the demise of the father.",
+    "quote": "Yes, the eldest daughter can become the Karta of her father's HUF after the demise of the father.",
+    "url": "https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/huf/articles/huf-faqs"
+   },
+   {
+    "text": "The eldest child can act as a Karta in the event of the decease of the present Karta.",
+    "quote": "The eldest child can act as a Karta in the event of the decease of a present Karta.",
+    "url": "https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/huf/articles/huf-faqs"
+   },
+   {
+    "text": "The wife of the deceased Karta can only be a member of the HUF.",
+    "quote": "The wife of the deceased Karta can only be a member of the HUF.",
+    "url": "https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/huf/articles/huf-faqs"
+   }
+  ],
+  "time_sensitive": false,
+  "query_type_override": "factual_lookup",
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s078",
+  "query": "What are the account opening and maintenance charges for a corporate account?",
+  "statements": [
+   {
+    "text": "The account opening charge for a corporate account is ₹500.",
+    "quote": "₹500",
+    "url": "https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/company/articles/what-is-the-brokerage-and-charges-for-trading-with-a-corporate-account-at-zerodha"
+   },
+   {
+    "text": "The AMC for a corporate account is ₹250 + 18% GST every three months starting from the account opening date.",
+    "quote": "₹250 + 18% GST every three months starting from the account opening date.",
+    "url": "https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/company/articles/what-is-the-brokerage-and-charges-for-trading-with-a-corporate-account-at-zerodha"
+   },
+   {
+    "text": "Call and trade services for a corporate account cost ₹50 per order placed by the dealer.",
+    "quote": "₹50 per order placed by the dealer at Zerodha.",
+    "url": "https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/company/articles/what-is-the-brokerage-and-charges-for-trading-with-a-corporate-account-at-zerodha"
+   }
+  ],
+  "time_sensitive": true,
+  "query_type_override": null,
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s079",
+  "query": "if I open an HUF account after the previous karta died, what extra document do I need?",
+  "statements": [
+   {
+    "text": "If the HUF account is opened after the previous Karta's death, a notarised death certificate copy with the HUF seal and signature must be provided.",
+    "quote": "provide a notarised death certificate copy with the HUF seal and signature.",
+    "url": "https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/huf/articles/huf-account-opening"
+   },
+   {
+    "text": "For the online process, the death certificate can be merged with the HUF PAN and uploaded together.",
+    "quote": "you can merge this document with the HUF PAN and upload it together.",
+    "url": "https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/huf/articles/huf-account-opening"
+   },
+   {
+    "text": "Guardians must sign on behalf of minor coparceners.",
+    "quote": "Guardians must sign on behalf of minor coparceners.",
+    "url": "https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/huf/articles/huf-account-opening"
+   }
+  ],
+  "time_sensitive": false,
+  "query_type_override": "factual_lookup",
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s080",
+  "query": "can a partnership firm have both trading and demat accounts in the firm's own name?",
+  "statements": [
+   {
+    "text": "Both trading and demat accounts cannot be opened entirely in a partnership firm's or private trust's own name.",
+    "quote": "You cannot open both trading and demat accounts entirely in a partnership firm's or private trust's own name.",
+    "url": "https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/partnership/articles/trading-and-demat-account-in-their-partnership-firm-or-private-trust-s-name"
+   },
+   {
+    "text": "The trading account can be opened in the partnership firm's or private trust's name, but the demat account is opened in the names of authorised individuals.",
+    "quote": "the demat account is opened in the names of authorised individuals.",
+    "url": "https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/partnership/articles/trading-and-demat-account-in-their-partnership-firm-or-private-trust-s-name"
+   },
+   {
+    "text": "For partnership firms, the demat account is opened in the names of a minimum of two authorised partners.",
+    "quote": "the demat account is opened in the names of a minimum of two authorised partners.",
+    "url": "https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/partnership/articles/trading-and-demat-account-in-their-partnership-firm-or-private-trust-s-name"
+   }
+  ],
+  "time_sensitive": false,
+  "query_type_override": "factual_lookup",
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s081",
+  "query": "what is an overseas corporate body, and can it invest in Indian shares?",
+  "statements": [
+   {
+    "text": "An Overseas Corporate Body (OCB) is a company, partnership firm, society or any other corporate body owned directly or indirectly by a Non-Resident Indian.",
+    "quote": "An Overseas Corporate Body (OCB) is a company, partnership firm, society or any other corporate body owned directly or indirectly by a Non-Resident Indian.",
+    "url": "https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/company/articles/can-an-overseas-corporate-body-i-e-ocbs-invest-shares-in-the-indian-market"
+   },
+   {
+    "text": "OCBs cannot invest in the Indian markets.",
+    "quote": "OCBs cannot invest in the Indian markets",
+    "url": "https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/company/articles/can-an-overseas-corporate-body-i-e-ocbs-invest-shares-in-the-indian-market"
+   }
+  ],
+  "time_sensitive": false,
+  "query_type_override": "definition_concept",
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s082",
+  "query": "can I invest in a smallcase regularly through SIPs?",
+  "statements": [
+   {
+    "text": "smallcase supports investing regularly with SIPs.",
+    "quote": "Invest regularly with SIPs",
+    "url": "https://smallcase.zerodha.com/"
+   },
+   {
+    "text": "smallcase lets users buy multiple stocks in 1 click.",
+    "quote": "Buy multiple stocks in 1 click",
+    "url": "https://smallcase.zerodha.com/"
+   }
+  ],
+  "time_sensitive": false,
+  "query_type_override": "factual_lookup",
+  "style_override": null,
+  "gen_note": "facts from other passages on the same smallcase page"
+ },
+ {
+  "source_id": "s083",
+  "query": "how many family members' portfolios can I track together on console?",
+  "statements": [
+   {
+    "text": "Console allows adding up to 10 family member portfolios (Zerodha accounts).",
+    "quote": "Add up to 10 family member portfolios (Zerodha accounts)",
+    "url": "https://zerodha.com/products/console"
+   },
+   {
+    "text": "The consolidated family portfolio can be tracked through one account.",
+    "quote": "track the consolidated portfolio through one account.",
+    "url": "https://zerodha.com/products/console"
+   },
+   {
+    "text": "Console lets users gift stocks and ETFs to friends and loved ones.",
+    "quote": "Now gift stocks & ETFs to your friends and loved ones.",
+    "url": "https://zerodha.com/products/console"
+   }
+  ],
+  "time_sensitive": false,
+  "query_type_override": "factual_lookup",
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s084",
+  "query": "can I trade commodity futures like gold or oil with Zerodha?",
+  "statements": [
+   {
+    "text": "Zerodha supports trading metals, oil, and agri commodities on MCX.",
+    "quote": "Trade metals, oil, and agri commodities on MCX",
+    "url": "https://zerodha.com/investments"
+   },
+   {
+    "text": "Zerodha supports trading stock and index futures and options on NSE.",
+    "quote": "stock and index futures and options on NSE.",
+    "url": "https://zerodha.com/investments"
+   }
+  ],
+  "time_sensitive": false,
+  "query_type_override": "factual_lookup",
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s085",
+  "query": "Which Zerodha app should I use to buy direct mutual funds?",
+  "statements": [
+   {
+    "text": "Coin is used to buy direct mutual funds online, commission-free.",
+    "quote": "Buy direct mutual funds online, commission-free, delivered directly to your Demat account.",
+    "url": "https://zerodha.com/products"
+   },
+   {
+    "text": "Kite is Zerodha's flagship trading platform with streaming market data and advanced charts.",
+    "quote": "Our ultra-fast flagship trading platform with streaming market data, advanced charts, an elegant UI, and more.",
+    "url": "https://zerodha.com/products"
+   }
+  ],
+  "time_sensitive": false,
+  "query_type_override": "factual_lookup",
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s086",
+  "query": "What does the free Personal plan of Kite Connect include?",
+  "statements": [
+   {
+    "text": "The Kite Connect Personal plan is free.",
+    "quote": "Personal (Free)",
+    "url": "https://zerodha.com/products/api"
+   },
+   {
+    "text": "The Personal plan includes full-fledged order, GTT and alerts management.",
+    "quote": "Full fledged order, GTT, alerts management.",
+    "url": "https://zerodha.com/products/api"
+   },
+   {
+    "text": "The Personal plan includes margin computation and portfolio management.",
+    "quote": "Margin computation, portfolio management etc.",
+    "url": "https://zerodha.com/products/api"
+   }
+  ],
+  "time_sensitive": true,
+  "query_type_override": "factual_lookup",
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s087",
+  "query": "where can I see why my order was rejected if it's not in the order book?",
+  "statements": [
+   {
+    "text": "Orders rejected by Zerodha's validation cannot be found in the order book.",
+    "quote": "You cannot find such orders in the order book",
+    "url": "https://support.zerodha.com/category/trading-and-markets/alerts-and-nudges/kite-error-messages/articles/kite-order-rejections"
+   },
+   {
+    "text": "The rejection reason can be seen in the order status notification.",
+    "quote": "you can see the rejection reason in the order status notification.",
+    "url": "https://support.zerodha.com/category/trading-and-markets/alerts-and-nudges/kite-error-messages/articles/kite-order-rejections"
+   },
+   {
+    "text": "Zerodha blocks orders placed with a quantity greater than 1,00,000 shares.",
+    "quote": "Blocks orders placed with a quantity greater than 1,00,000.",
+    "url": "https://support.zerodha.com/category/trading-and-markets/alerts-and-nudges/kite-error-messages/articles/kite-order-rejections"
+   }
+  ],
+  "time_sensitive": false,
+  "query_type_override": "troubleshooting",
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s088",
+  "query": "how often is the maintenance charge on a BSDA deducted, and can I pay it in advance?",
+  "statements": [
+   {
+    "text": "AMC is charged quarterly, every 91 days from the account opening date, and deducted from the Zerodha account.",
+    "quote": "AMC is charged quarterly (i.e., every 91 days from your account opening date) and deducted from your Zerodha account.",
+    "url": "https://support.zerodha.com/category/account-opening/offline-account-opening/bsda/articles/how-to-open-a-basic-service-demat-account-at-zerodha"
+   },
+   {
+    "text": "AMC can be paid in advance for 1 to 5 years.",
+    "quote": "pay your AMC in advance  for 1 to 5 years.",
+    "url": "https://support.zerodha.com/category/account-opening/offline-account-opening/bsda/articles/how-to-open-a-basic-service-demat-account-at-zerodha"
+   },
+   {
+    "text": "AMC charges are reflected in the funds statement.",
+    "quote": "These charges are reflected in your funds statement",
+    "url": "https://support.zerodha.com/category/account-opening/offline-account-opening/bsda/articles/how-to-open-a-basic-service-demat-account-at-zerodha"
+   }
+  ],
+  "time_sensitive": true,
+  "query_type_override": "numeric_policy",
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s089",
+  "query": "when did social stock exchanges first start, and how many countries have set one up?",
+  "statements": [
+   {
+    "text": "Starting with Brazil in 2003, at least seven countries established a social stock exchange (SSE).",
+    "quote": "Starting with Brazil in 2003, at least seven countries established a social stock exchange (SSE).",
+    "url": "https://zerodha.com/varsity/chapter/social-stock-exchanges-an-introduction"
+   },
+   {
+    "text": "Not all social stock exchanges established in other countries have survived.",
+    "quote": "Not all have survived.",
+    "url": "https://zerodha.com/varsity/chapter/social-stock-exchanges-an-introduction"
+   }
+  ],
+  "time_sensitive": false,
+  "query_type_override": "factual_lookup",
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s090",
+  "query": "delivery brokerage calculator zero",
+  "statements": [
+   {
+    "text": "The brokerage calculator shows zero brokerage for delivery equity.",
+    "quote": "Brokerage 0",
+    "url": "https://zerodha.com/brokerage-calculator"
+   }
+  ],
+  "time_sensitive": true,
+  "query_type_override": "numeric_policy",
+  "style_override": null,
+  "gen_note": "quote 'Brokerage 0' is short; reviewer should check"
+ },
+ {
+  "source_id": "s091",
+  "query": "Is opening a Zerodha account free, and is equity delivery free?",
+  "statements": [
+   {
+    "text": "Zerodha offers free account opening.",
+    "quote": "Free account",
+    "url": "https://zerodha.com/"
+   },
+   {
+    "text": "Zerodha offers free equity delivery and direct mutual funds.",
+    "quote": "Free equity delivery",
+    "url": "https://zerodha.com/"
+   },
+   {
+    "text": "Zerodha charges flat fees and has no hidden charges.",
+    "quote": "Flat fees and no hidden charges.",
+    "url": "https://zerodha.com/"
+   }
+  ],
+  "time_sensitive": true,
+  "query_type_override": "numeric_policy",
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s092",
+  "query": "do I have to take delivery of shares that are in the trade to trade segment?",
+  "statements": [
+   {
+    "text": "All purchases of T2T stocks must be taken as delivery.",
+    "quote": "You must take delivery of all T2T stock purchases and cannot square off positions on the same day.",
+    "url": "https://support.zerodha.com/category/trading-and-markets/corporate-actions/general/articles/what-are-trade-to-trade-stocks"
+   },
+   {
+    "text": "Trade to Trade (T2T) stocks are highly speculative stocks or those suspected of price manipulation.",
+    "quote": "Trade to Trade (T2T) stocks are highly speculative stocks or those suspected of price manipulation",
+    "url": "https://support.zerodha.com/category/trading-and-markets/corporate-actions/general/articles/what-are-trade-to-trade-stocks"
+   }
+  ],
+  "time_sensitive": false,
+  "query_type_override": "factual_lookup",
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s093",
+  "query": "How do I regenerate my CDSL TPIN from the CDSL website?",
+  "statements": [
+   {
+    "text": "To regenerate the TPIN from the CDSL website, the 16-digit demat ID and PAN are entered.",
+    "quote": "Enter your  16-digit demat ID  and PAN.",
+    "url": "https://support.zerodha.com/category/trading-and-markets/trading-faqs/general/articles/generate-cdsl-tpin"
+   },
+   {
+    "text": "The captcha is entered and Next is tapped.",
+    "quote": "Enter the captcha and tap on _Next._",
+    "url": "https://support.zerodha.com/category/trading-and-markets/trading-faqs/general/articles/generate-cdsl-tpin"
+   },
+   {
+    "text": "The OTP received on the registered email and number is entered.",
+    "quote": "Enter the OTP received on the registered email and number.",
+    "url": "https://support.zerodha.com/category/trading-and-markets/trading-faqs/general/articles/generate-cdsl-tpin"
+   },
+   {
+    "text": "The TPIN is sent to the registered email and mobile number.",
+    "quote": "TPIN will be sent to the registered email and mobile number.",
+    "url": "https://support.zerodha.com/category/trading-and-markets/trading-faqs/general/articles/generate-cdsl-tpin"
+   }
+  ],
+  "time_sensitive": false,
+  "query_type_override": null,
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s094",
+  "query": "how do I protect shares I already hold if I expect the price to fall?",
+  "statements": [
+   {
+    "text": "To hedge a long position in the spot market, a counter position is entered in the futures market.",
+    "quote": "In order to hedge the position in spot, we simply have to enter a counter position in the futures market.",
+    "url": "https://zerodha.com/varsity/chapter/hedging-futures"
+   },
+   {
+    "text": "If the spot position is long, the futures position taken is short.",
+    "quote": "Since the position in the spot is ‘**long** ’, we have to ‘**short** ’ in the futures market.",
+    "url": "https://zerodha.com/varsity/chapter/hedging-futures"
+   }
+  ],
+  "time_sensitive": false,
+  "query_type_override": "factual_lookup",
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s095",
+  "query": "What STT applies to futures and to options?",
+  "statements": [
+   {
+    "text": "STT on F&O futures is 0.05% on the sell side.",
+    "quote": "0.05% on the sell side",
+    "url": "https://zerodha.com/charges"
+   },
+   {
+    "text": "STT on options is 0.15% on the sell side (on premium).",
+    "quote": "0.15% on sell side (on premium)",
+    "url": "https://zerodha.com/charges"
+   },
+   {
+    "text": "STT of 0.15% of the intrinsic value applies on options that are bought and exercised.",
+    "quote": "0.15% of the intrinsic value on options that are bought and exercised",
+    "url": "https://zerodha.com/charges"
+   }
+  ],
+  "time_sensitive": true,
+  "query_type_override": "numeric_policy",
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s096",
+  "query": "how do I set up a cash and carry arbitrage when the futures price is above its fair value?",
+  "statements": [
+   {
+    "text": "The thumb rule in a spread trade is to buy the cheaper asset and sell the expensive one.",
+    "quote": "The thumb rule in any sort of ‘spread trade’ is to buy the cheaper asset and sell the expensive one.",
+    "url": "https://zerodha.com/varsity/chapter/futures-pricing"
+   },
+   {
+    "text": "In cash and carry arbitrage, the futures are sold and the stock is bought in the spot market when futures trade above fair value.",
+    "quote": "we can sell Wipro Futures on one hand and simultaneously buy Wipro in the spot market.",
+    "url": "https://zerodha.com/varsity/chapter/futures-pricing"
+   },
+   {
+    "text": "Cash and carry is a spread where one can buy in the spot and sell in the futures.",
+    "quote": "Cash and carry is a spread where one can buy in the spot and sell in the futures.",
+    "url": "https://zerodha.com/varsity/chapter/futures-pricing"
+   }
+  ],
+  "time_sensitive": false,
+  "query_type_override": null,
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s097",
+  "query": "How can I report unsolicited stock tip SMS messages?",
+  "statements": [
+   {
+    "text": "The TRAI DND 3.0 mobile app allows reporting unsolicited calls and SMS with a one-click process from the call log.",
+    "quote": "The app allows you to report unsolicited calls and SMS with a simple one-click process from your call log.",
+    "url": "https://support.zerodha.com/category/your-zerodha-account/your-profile/general-profile-questions/articles/i-am-getting-a-lot-of-unsolicited-stocks-tips-sms-messages-ever-since-i-opened-a-trading-account-how"
+   },
+   {
+    "text": "Unsolicited messages can also be reported on the stock exchange website.",
+    "quote": "You can report them on the on the exchange website.",
+    "url": "https://support.zerodha.com/category/your-zerodha-account/your-profile/general-profile-questions/articles/i-am-getting-a-lot-of-unsolicited-stocks-tips-sms-messages-ever-since-i-opened-a-trading-account-how"
+   }
+  ],
+  "time_sensitive": false,
+  "query_type_override": null,
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s098",
+  "query": "is it free to open a demat account with Zerodha, and is there any maintenance charge in the first year?",
+  "statements": [
+   {
+    "text": "Zerodha account opening is completely free.",
+    "quote": "Yes, It is completely free.",
+    "url": "https://zerodha.com/open-account"
+   },
+   {
+    "text": "There is no AMC for the first year on all new resident individual accounts opened from June 1, 2026.",
+    "quote": "There is no AMC for the first year on all new resident individual accounts opened from June 1, 2026.",
+    "url": "https://zerodha.com/open-account"
+   },
+   {
+    "text": "For non-BSDA accounts, the AMC from the second year is ₹300 per year + GST.",
+    "quote": "For non-Basic Services Demat Account: ₹300 per year + GST.",
+    "url": "https://zerodha.com/open-account"
+   }
+  ],
+  "time_sensitive": true,
+  "query_type_override": "numeric_policy",
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s099",
+  "query": "How do I move my holdings to Zerodha if my current broker is on NSDL?",
+  "statements": [
+   {
+    "text": "If the current broker is on NSDL, a Delivery Instruction Slip (DIS) is submitted to the current broker with Zerodha's DP details.",
+    "quote": "submit a  Delivery Instruction Slip (DIS)  to your current broker with Zerodha's DP details.",
+    "url": "https://support.zerodha.com/category/your-zerodha-account/transfer-of-shares-and-conversion-of-shares/transfer-securities/articles/refund-of-transfer-charges"
+   },
+   {
+    "text": "An offline transfer via DIS slip is usually processed within one to two working days.",
+    "quote": "The transfer is usually processed within one to two working days.",
+    "url": "https://support.zerodha.com/category/your-zerodha-account/transfer-of-shares-and-conversion-of-shares/transfer-securities/articles/refund-of-transfer-charges"
+   },
+   {
+    "text": "If both the current broker and Zerodha are on CDSL, holdings can be transferred online.",
+    "quote": "you can transfer your holdings online",
+    "url": "https://support.zerodha.com/category/your-zerodha-account/transfer-of-shares-and-conversion-of-shares/transfer-securities/articles/refund-of-transfer-charges"
+   }
+  ],
+  "time_sensitive": true,
+  "query_type_override": null,
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s100",
+  "query": "where can I check if a stock I own has been suspended?",
+  "statements": [
+   {
+    "text": "The list of suspended stocks can be checked on the BSE and NSE websites.",
+    "quote": "You can check the list of suspended stocks on the  BSE  and NSE  websites.",
+    "url": "https://support.zerodha.com/category/trading-and-markets/trading-faqs/trading-categories-and-groups/articles/what-does-suspension-of-trading-in-a-stock-mean"
+   },
+   {
+    "text": "Suspended stocks can still be viewed in Console if owned.",
+    "quote": "you can still view suspended stocks in Console if you own them.",
+    "url": "https://support.zerodha.com/category/trading-and-markets/trading-faqs/trading-categories-and-groups/articles/what-does-suspension-of-trading-in-a-stock-mean"
+   }
+  ],
+  "time_sensitive": false,
+  "query_type_override": "factual_lookup",
+  "style_override": null,
+  "gen_note": null
+ }
+]
