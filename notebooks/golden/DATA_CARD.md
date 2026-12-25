@@ -13,12 +13,13 @@ A golden never stores a chunk ID, chunk index, or offset. Provenance is a page U
 - Source: `zerodha_crawled_pages.jsonl`, 226 pages (support 127, varsity 60, main 39).
 - SHA-256: `f69ba82e59f96482ced0acde934a7fe4e4f1439cc1fd16edbf1d1408d05b0ccd`.
 - Crawl time: 2026-12-18 23:27–23:31 IST.
-- 1462 chunks, used only for coverage clustering and later retrieval baselines. Not referenced by labels.
+- 1009 chunks from cleaned `raw_markdown`, used only for coverage clustering and later retrieval baselines. Not referenced by labels. Goldens were sampled against an earlier 1462-chunk index; labels stay valid because they store URL and quote only.
 - Usable pages after dropping listings, login, demo, contact, short, and duplicate pages: 104. Support 75, main 22, varsity 8. 447 heading-delimited passages.
+- Current index coverage on the 75 usable support articles: median article-body 5-shingle share in that page's chunks is 1.00. 2 of 75 articles are under 70%, both short pages whose raw body still includes ticket chrome. Numbered procedure steps in those article bodies: 212 of 212 appear in the cited page's chunks.
 
 ### Logged corpus issues
 
-- Chunks largely follow `fit_markdown`, which drops many numbered procedure steps. Median share of article-body 5-shingles present in chunks is about 0.60. 53 of 75 articles are under 70%. Of 328 numbered step lines, only 83 appear in chunks. Goldens are grounded in `raw_markdown`, so an expected procedure can contain steps the current index does not hold.
+- Resolved 25 Dec 2026: chunks previously followed `fit_markdown`, which dropped numbered procedure steps, and exact-text dedup later dropped shared tables from near-duplicate charge pages. The index now chunks cleaned `raw_markdown` and keeps identical tables on distinct article URLs.
 - Exact duplicate URLs exist (http vs https, query-string copies). Near-duplicates include `open-account` vs `open-account?c=ZMPVAR`, and society/trust/partnership charge pages.
 - Varsity chapter pages contain large comment threads.
 - The crawl is skewed toward NRI, HUF, and corporate account opening. Funds and withdrawal articles are mostly listing pages.

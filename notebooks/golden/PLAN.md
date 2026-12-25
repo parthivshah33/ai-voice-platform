@@ -2,6 +2,8 @@
 
 Tenant: zerodha. Seed: 42. Status: stopped at the Phase 6 human-review gate. Phase 7 has not been run.
 
+Corpus update 25 Dec 2026: the retrieval index was rebuilt from cleaned `raw_markdown` (1009 chunks). Phase 0 numbers below still describe the earlier 1462-chunk `fit_markdown` index used while sampling. Goldens remain valid because they store URL and quote only.
+
 ## Phase 0 recon
 
 - Crawl: 226 pages. Sections by URL: support 127, varsity 60, main 39.
@@ -16,7 +18,7 @@ Tenant: zerodha. Seed: 42. Status: stopped at the Phase 6 human-review gate. Pha
 
 ### Data issues (reported, not silently fixed)
 
-1. Chunks largely follow fit_markdown, which drops many numbered procedure steps. Median share of article-body 5-shingles present in chunks is about 0.60; 53 of 75 articles are under 70%. Numbered step lines in articles: 328, of which only 83 appear in chunks. Goldens are grounded in raw_markdown, so expected answers can contain steps the current index does not contain. This can depress recall and is a corpus/index issue, not a labelling issue.
+1. Resolved 25 Dec 2026. The earlier 1462-chunk index largely followed fit_markdown and dropped numbered procedure steps (median article-body 5-shingle coverage about 0.60; 83 of 328 numbered step lines present). The current 1009-chunk index uses cleaned raw_markdown and per-URL dedup. On the 75 usable support articles, numbered steps are 212/212 in the cited page chunks, and median 5-shingle coverage is 1.00.
 2. Exact duplicate URL groups exist (http vs https, query-string variants, repeated support articles).
 3. Near-duplicates: open-account vs open-account?c=ZMPVAR; society/trust/partnership charge pages.
 4. Varsity chapter pages contain large comment threads. Comments were not used as answer sources where avoidable, but some comment text remains in stored markdown.

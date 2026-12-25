@@ -86,4 +86,4 @@ Synthetic bias, single-turn, English-only, 48 time-sensitive items, unmeasured L
 2. Run `eval/check_drift.py` against the pinned crawl, then the Tier 0 and Tier 1 baseline.
 3. Produce `judge_calibration.csv` on 30 goldens.
 4. Add real customer questions to `seeds.txt` and recalibrate R2.
-5. Fix or account for numbered steps missing from chunks before interpreting recall.
+5. Numbered procedure steps and article tables are now kept in the v2.1 `raw_markdown` chunk index. Re-run retrieval evals against that index before interpreting recall.

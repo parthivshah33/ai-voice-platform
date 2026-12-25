@@ -10,6 +10,5 @@ Other improvements:
 
 - Line-by-line human review is still outstanding. The current release is bulk-accepted, with `human_reviewed: false`.
 - Collect real voice/support questions into `golden/seeds.txt` and recalibrate R2 caps.
-- Investigate numbered procedure steps missing from chunks / fit_markdown.
 - Add Hinglish and multi-turn slices.
 - Noisy style is 13%, below the 20% target.
