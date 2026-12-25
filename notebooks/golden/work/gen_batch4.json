@@ -1,0 +1,342 @@
+[
+ {
+  "source_id": "s060",
+  "query": "Can Zerodha guarantee that my order gets cancelled if I ask for it, and does Zerodha sell my data if its products are free?",
+  "statements": [
+   {
+    "text": "Zerodha cannot guarantee the cancellation or modification of an order pursuant to a client's request.",
+    "quote": "Zerodha cannot guarantee the cancellation or modification of an order pursuant to a Client’s request to that effect.",
+    "url": "https://zerodha.com/terms-and-conditions"
+   },
+   {
+    "text": "An order is cancelled or modified only if the request reaches the Exchange before the order is executed.",
+    "quote": "The order will be cancelled or modified only if the Client’s request for cancellation or modification is received by the Exchange before it is executed.",
+    "url": "https://zerodha.com/terms-and-conditions"
+   },
+   {
+    "text": "Zerodha offers equity delivery and a wide range of products for free, charging only a nominal annual maintenance fee.",
+    "quote": "We offer equity delivery and a wide range of products for free, charging only a nominal annual maintenance fee.",
+    "url": "https://zerodha.com/about/philosophy"
+   }
+  ],
+  "time_sensitive": true,
+  "query_type_override": null,
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s061",
+  "query": "Which income proofs work for F&O when converting an NRI account to resident, how long is a net-worth certificate valid, and what is the fee for an NRI joint account?",
+  "statements": [
+   {
+    "text": "Income proof for F&O can be a net worth certificate above ₹10,00,000.",
+    "quote": "Net worth certificate above ₹10,00,000",
+    "url": "https://support.zerodha.com/category/account-opening/nri-account-opening/process-nri/articles/convert-nri-to-resident-account"
+   },
+   {
+    "text": "Income proof for F&O can be a bank statement for the last six months with an average balance above ₹10,000.",
+    "quote": "Bank statement for the last six months with an average balance above ₹10,000",
+    "url": "https://support.zerodha.com/category/account-opening/nri-account-opening/process-nri/articles/convert-nri-to-resident-account"
+   },
+   {
+    "text": "A net-worth certificate is valid for 90 days from the date of issue.",
+    "quote": "Valid for 90 days from the date of issue",
+    "url": "https://support.zerodha.com/category/account-opening/nri-account-opening/process-nri/articles/validity-of-nri-and-non-individual-account-opening-documents"
+   },
+   {
+    "text": "An NRI joint account requires a cheque in favour of Zerodha Broking Limited for ₹500 towards equity trading account opening charges.",
+    "quote": "a cheque in favour of Zerodha Broking Limited for ₹500 towards equity trading account opening charges",
+    "url": "https://support.zerodha.com/category/account-opening/nri-account-opening/process-nri/articles/can-nris-open-a-joint-demat-account"
+   }
+  ],
+  "time_sensitive": true,
+  "query_type_override": null,
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s062",
+  "query": "Why does Zerodha collect sensitive personal information, and where can I see past platform outages?",
+  "statements": [
+   {
+    "text": "Zerodha may ask for Sensitive Personal Data or Information while opening a trading and demat account to complete KYC.",
+    "quote": "you may be asked for certain Sensitive Personal Data or Information",
+    "url": "https://zerodha.com/privacy-policy"
+   },
+   {
+    "text": "Zerodha collects personal information for identity verification and background checking for account opening as per KYC and AML rules.",
+    "quote": "identity verification and background checking for account opening as per KYC & AML Rules",
+    "url": "https://zerodha.com/privacy-policy"
+   },
+   {
+    "text": "On 5th December 2025, order placement was affected between 02:26 PM and 02:42 PM due to a global outage at Cloudflare.",
+    "quote": "Cloudflare, the leading global network security provider, suffered a significant global outage.",
+    "url": "https://zerodha.com/marketintel/disclosures"
+   }
+  ],
+  "time_sensitive": true,
+  "query_type_override": null,
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s063",
+  "query": "so when I short a stock, do I have to buy it back the same day, and what exactly is a social stock exchange?",
+  "statements": [
+   {
+    "text": "When shorting a stock, the stock must be bought back the same day before the market closes.",
+    "quote": "when you short a stock, you must ensure that you buy back the stock the same day before the market closes.",
+    "url": "https://zerodha.com/varsity/chapter/commonly-used-jargons"
+   },
+   {
+    "text": "A short position in the cash market works only on an intraday basis.",
+    "quote": "a short position in the cash market works only on an intraday basis.",
+    "url": "https://zerodha.com/varsity/chapter/commonly-used-jargons"
+   },
+   {
+    "text": "A Social Stock Exchange (SSE) acts as a bridge between less-informed but willing donors and legitimate organizations doing real social work.",
+    "quote": "An SSE will act as a bridge between the less-informed but willing donors and legitimate organizations doing real social work.",
+    "url": "https://zerodha.com/varsity/chapter/social-stock-exchanges-an-introduction"
+   }
+  ],
+  "time_sensitive": false,
+  "query_type_override": null,
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s064",
+  "query": "is the interest I earn in an NRO account taxed, and what about an NRE account?",
+  "statements": [
+   {
+    "text": "Interest earned in an NRE bank account is tax-free.",
+    "quote": "Interest earned is tax-free.",
+    "url": "https://support.zerodha.com/category/account-opening/nri-account-opening/process-nri/articles/what-are-nre-and-nro-accounts-and-is-it-mandatory-to-open-a-nri-account"
+   },
+   {
+    "text": "Interest earned in an NRO bank account is taxed at 30.9%.",
+    "quote": "Interest earned is taxed at 30.9% (30% tax rate + education cess and surcharge if any).",
+    "url": "https://support.zerodha.com/category/account-opening/nri-account-opening/process-nri/articles/what-are-nre-and-nro-accounts-and-is-it-mandatory-to-open-a-nri-account"
+   },
+   {
+    "text": "An NRI cannot open a regular savings bank account in India and can only open an NRE or NRO bank account.",
+    "quote": "can only either open a  Non-Resident External Account (NRE) bank account or a Non-Resident Ordinary Account (NRO) bank account.",
+    "url": "https://support.zerodha.com/category/account-opening/nri-account-opening/process-nri/articles/what-are-nre-and-nro-accounts-and-is-it-mandatory-to-open-a-nri-account"
+   }
+  ],
+  "time_sensitive": true,
+  "query_type_override": null,
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s065",
+  "query": "Which documents are required to change a partner in a partnership account?",
+  "statements": [
+   {
+    "text": "Changing a partner in a partnership account requires an account modification form.",
+    "quote": "Account modification form",
+    "url": "https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/company/articles/change-director-partner-or-authorised-person"
+   },
+   {
+    "text": "Changing a partner requires the latest partnership deed with the partner's or authorised signatory's signature and the firm seal.",
+    "quote": "Latest partnership deed with the partner’s or the authorised signatory’s signature and the firm seal.",
+    "url": "https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/company/articles/change-director-partner-or-authorised-person"
+   },
+   {
+    "text": "Changing a partner requires an authority letter on the firm letterhead.",
+    "quote": "Authority letter on the firm letterhead with the partner’s or authorised signatory's signature and the firm seal.",
+    "url": "https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/company/articles/change-director-partner-or-authorised-person"
+   },
+   {
+    "text": "Changing a partner requires an account closure form with the existing partner's or authorised signatory's signature and the firm seal.",
+    "quote": "Account closure form with the existing partner’s or authorised signatory's signature and the firm seal.",
+    "url": "https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/company/articles/change-director-partner-or-authorised-person"
+   }
+  ],
+  "time_sensitive": false,
+  "query_type_override": "howto_procedure",
+  "style_override": null,
+  "gen_note": "assigned numeric_policy but source has no numeric policy"
+ },
+ {
+  "source_id": "s066",
+  "query": "can I add a nominee to an HUF demat account?",
+  "statements": [
+   {
+    "text": "As per CDSL guidelines, the nomination facility is available only for individual demat accounts.",
+    "quote": "the nomination facility is available only for individual demat accounts.",
+    "url": "https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/huf/articles/huf-account-opening-offline"
+   },
+   {
+    "text": "Non-individual account holders cannot add a nominee.",
+    "quote": "Non-individual account holders cannot add a nominee.",
+    "url": "https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/huf/articles/huf-account-opening-offline"
+   }
+  ],
+  "time_sensitive": false,
+  "query_type_override": "factual_lookup",
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s067",
+  "query": "how long does it take to add commodities to a non-individual account that already has equity?",
+  "statements": [
+   {
+    "text": "Opening a non-individual commodity account takes up to 5 working days.",
+    "quote": "Up to 5 working days",
+    "url": "https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/company/articles/non-individualcommodityaccount"
+   },
+   {
+    "text": "Adding a commodity segment to a non-individual account requires a segment addition form signed by the authorised person or Karta.",
+    "quote": "Segment addition form signed by the authorised person/Karta.",
+    "url": "https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/company/articles/non-individualcommodityaccount"
+   }
+  ],
+  "time_sensitive": true,
+  "query_type_override": null,
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s068",
+  "query": "What is an ancestral PAN for an HUF?",
+  "statements": [
+   {
+    "text": "An ancestral PAN is issued to a Hindu Undivided Family (HUF) that spans multiple generations and holds inherited assets.",
+    "quote": "An ancestral PAN is issued to a Hindu Undivided Family (HUF) that spans multiple generations and holds inherited assets.",
+    "url": "https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/huf/articles/ancestral-pan"
+   },
+   {
+    "text": "An ancestral HUF comes into existence through inheritance from ancestors.",
+    "quote": "An ancestral HUF comes into existence through inheritance from ancestors",
+    "url": "https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/huf/articles/ancestral-pan"
+   },
+   {
+    "text": "A newly created HUF is formed by an individual with their spouse and children.",
+    "quote": "a newly created HUF, which an individual forms with their spouse and children.",
+    "url": "https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/huf/articles/ancestral-pan"
+   }
+  ],
+  "time_sensitive": false,
+  "query_type_override": "definition_concept",
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s069",
+  "query": "Who is eligible to open an NRI demat account?",
+  "statements": [
+   {
+    "text": "An NRI demat account can be opened by an Indian citizen or a Person of Indian Origin (PIO) living outside India for more than 182 days.",
+    "quote": "You can open one if you are an Indian citizen or a Person of Indian Origin (PIO) living outside India for more than 182 days.",
+    "url": "https://zerodha.com/open-account/nri"
+   },
+   {
+    "text": "An NRI demat account lets the holder hold and trade Indian shares, mutual funds and IPOs while living abroad.",
+    "quote": "An NRI demat account lets you hold and trade Indian shares, mutual funds and IPOs while you live abroad.",
+    "url": "https://zerodha.com/open-account/nri"
+   }
+  ],
+  "time_sensitive": false,
+  "query_type_override": "factual_lookup",
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s070",
+  "query": "what's the maintenance charge for an LLP account, and is it charged every quarter?",
+  "statements": [
+   {
+    "text": "The AMC for an LLP account is ₹250 + 18% GST every three months starting from the account opening date.",
+    "quote": "₹250 + 18% GST every three months starting from the account opening date.",
+    "url": "https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/llp/articles/charges-llp"
+   },
+   {
+    "text": "The account opening charge for an LLP account is ₹500.",
+    "quote": "₹500",
+    "url": "https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/llp/articles/charges-llp"
+   },
+   {
+    "text": "Call and trade services for an LLP account cost ₹50 + 18% GST per order placed by the dealer.",
+    "quote": "₹50 + 18% GST per order placed by the dealer at Zerodha.",
+    "url": "https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/llp/articles/charges-llp"
+   }
+  ],
+  "time_sensitive": true,
+  "query_type_override": null,
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s071",
+  "query": "my father was the karta and passed away, what extra papers are needed if the new karta is a woman?",
+  "statements": [
+   {
+    "text": "If the new Karta is female, a self-declaration form must be submitted.",
+    "quote": "Self-declaration form",
+    "url": "https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/huf/articles/death-of-the-karta"
+   },
+   {
+    "text": "If the new Karta is female, a No Objection Certificate (NOC) signed by the co-parceners or members must be submitted.",
+    "quote": "No Objection Certificate (NOC) signed by the co-parceners or members.",
+    "url": "https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/huf/articles/death-of-the-karta"
+   },
+   {
+    "text": "If the new Karta is female, an undertaking by the Karta and Coparceners of the HUF must be submitted.",
+    "quote": "Undertaking by Karta and Coparceners of HUF",
+    "url": "https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/huf/articles/death-of-the-karta"
+   }
+  ],
+  "time_sensitive": false,
+  "query_type_override": "howto_procedure",
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s072",
+  "query": "How long does it take to open a PMS, AIF or FPI trading account, and what is the fee?",
+  "statements": [
+   {
+    "text": "A PMS/AIF/FPI account requires a cheque of ₹500 in favour of Zerodha Broking Limited.",
+    "quote": "a cheque of ₹500 in favour of Zerodha Broking Limited",
+    "url": "https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/company/articles/trading-account-for-pms-aif-fpi"
+   },
+   {
+    "text": "A PMS/AIF/FPI account is opened within 3 working days after Zerodha receives the documents.",
+    "quote": "Your account will be opened within 3 working days after Zerodha receives your documents.",
+    "url": "https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/company/articles/trading-account-for-pms-aif-fpi"
+   }
+  ],
+  "time_sensitive": true,
+  "query_type_override": null,
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s073",
+  "query": "What brokerage does a partnership account pay on equity delivery, and what is the DP charge?",
+  "statements": [
+   {
+    "text": "For a partnership account, equity delivery brokerage is ₹20 per executed order or 0.1% of turnover, whichever is lower.",
+    "quote": "Equity delivery: ₹20 per executed order or 0.1% of turnover, whichever is lower.",
+    "url": "https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/partnership/articles/what-is-the-brokerage-and-charges-to-open-a-partnership-account-at-zerodha"
+   },
+   {
+    "text": "The DP charge for a partnership account is ₹13 (₹9.50 Zerodha charges + ₹3.50 CDSL charges) + 18% GST.",
+    "quote": "₹13 (₹9.50 Zerodha charges + ₹3.50 CDSL charges) + 18% GST.",
+    "url": "https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/partnership/articles/what-is-the-brokerage-and-charges-to-open-a-partnership-account-at-zerodha"
+   },
+   {
+    "text": "If the account has a negative balance, a brokerage of ₹40 per executed order is charged instead of ₹20 when placing an F&O order.",
+    "quote": "a brokerage of ₹40 per executed order will be charged instead of ₹20",
+    "url": "https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/partnership/articles/what-is-the-brokerage-and-charges-to-open-a-partnership-account-at-zerodha"
+   }
+  ],
+  "time_sensitive": true,
+  "query_type_override": null,
+  "style_override": null,
+  "gen_note": null
+ }
+]

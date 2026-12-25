@@ -1,0 +1,1009 @@
+
+===== c_s143 | how do I withdraw money from my Zerodha trading account to my bank?
+D1 open-account | Open a free demat and trading account online at Zerodha Move your holdings to Zerodha and we'll cover your transfer costs, up to ₹500, learn more. Zero charges for equity & mutual 
+D2 refund-of-transfer-charges | How to get a refund on transfer charges when moving holdings to Zerodha? If both your current broker and Zerodha are on CDSL (Central Depository Services Limited), you can transfer
+D3 trading-account-for-pms-aif-fpi | How to open a trading account for PMS/AIF/FPI in Zerodha? *   1. After completing the review, courier the physical documents and a cheque of ₹500 in favour of Zerodha Broking Limit
+D4 refund-of-transfer-charges | How to get a refund on transfer charges when moving holdings to Zerodha? If you transfer your holdings from another broker to Zerodha, Zerodha refunds the transfer charges your cur
+D5 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets 715. If I sell my shares on Friday when can I withdraw the money , when will it arrive at the withdrawabel amount?? *   716. Sir gm
+D6 trading-account-for-pms-aif-fpi | How to open a trading account for PMS/AIF/FPI in Zerodha? You can open a Zerodha trading account for a SEBI-registered PMS (Portfolio Management Service), AIF (Alternative Investme
+D7 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets * If i sell my shares on Thursday when i will able to transfer money in my bank account from Trading account? *          *         
+D8 varsity?comments=all&p=289 | Trading Terminal Guide: Market Watch, Orders & Bid Over the last few chapters, we have understood several things related to the stock markets. It is time for us to figure out how o
+D9 two-factor-authentication-2fa | Two factor authentication (2FA) – Z-Connect by Zerodha 1. Use a long password that is not used anywhere else. Short phrases and sentences make for strong passwords. 2. Never share 
+D10 what-is-the-procedure-for-a-foreign-nati | What is the procedure for a foreign national to open a trading account at Zerodha? # What is the procedure for a foreign national to open a trading account at Zerodha? * The broker
+B1 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets 366. i have short sell VIPIND 1900@462.5 Thursday 12 August. My Query is T+2 days is 17 Aug 2021 so is posible this date is Auction
+B2 varsity?comments=all&p=289 | Trading Terminal Guide: Market Watch, Orders & Bid 344. If I buy a big volume of a liquid stock say 30000 stocks of SBI in MIS with a Limit Price of RS.252 would the order get exec
+B3 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets 6. I bought SBI Share and sold it the same day but I did not receive the amount in my funds. *        * But in the article it is me
+B4 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets 1172. Hello Kartik, You said that the stock will be credited to my Account on T+2 day. But, if I sell it on T+1 day, I\’ll be able 
+B5 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets *   477. Here i made a useful calculator for yrading calculayion on investment if you guys like please comment me … 478. Hi anybody
+B6 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets 554. If I have shares of \”Company A\” in holdings and I have shares of same \”Company A\” in T1 and I sell the shares with CNC opt
+B8 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets *   18. if we buy a stock for eg 100 rupee on next day when its price fluctuates to a high 110 does it take 110 for the stock to de
+B9 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets * Dont even think about it. This is a scam, please stay away from such things. 80. I have a simple query. I am having a zerodha acc
+B10 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets 187. I seles holding shares in cnc today, I was purchased Rs1574, now I sales that share today at Rs 1600 , but in my balance not s
+
+===== c_s144 | what time does the equity market open and close?
+D1 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets *   965. I understand that there is something called \”\” AFTER MARKET TRADING HOURS \” ( 3.45 PM to 4 PM ) suppose on a particular
+D2 commonly-used-jargons | Stock Market Jargons explained: Key terms for beginners **_**_[](http://zerodha.com/varsity/wp-content/uploads/2014/08/glossary.png)_**_** OHLC – OHLC in stock prices refers to ope
+D3 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets * You can place an AMO on all after market hours(Weekends, Market holidays), but the orders will only go through the next trading d
+D4 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets *   12. Sir if i buy and sell share in a day and in terminal i say i am going to go for long will it classify as intraday? * It is 
+D5 commonly-used-jargons | Stock Market Jargons explained: Key terms for beginners 162. Hello sir ? Suppose some share closed at rupees 100 on Monday and it opened at 110 on Tuesday, so does it mean that the
+D6 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets *            * Hi Karthik, I am confused about selling an instrument and settlement. Following is my understanding: 1. If we buy an
+D7 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets 1026. if i initaited trade on t day and price changes after t+1 day and u said it wil be sold on t+2 day,then what will be the sell
+D8 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets 938. I have placed the sell order for 500 quantity and it shows -500. Do I have to Exit also or my transaction is complete??? Pleas
+D9 commonly-used-jargons | Stock Market Jargons explained: Key terms for beginners 209. Hi Karthik If I have sufficient funds in my account, will the MIS orders still be squared off at the end of the day? Sa
+D10 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets * Arjun, when you sell stocks you get a credit of 80% on T day and the balance on T+2. 528. Hello… I would like to know… Do I have 
+B1 commonly-used-jargons | Stock Market Jargons explained: Key terms for beginners * 1. IPO can be bought using ASBA service provided by your Bank whenever the company is open for issue. If allotted, the sha
+B2 varsity?comments=all&p=1626 | Futures Pricing Formula: Spot-Future Parity & Arbitrage We will take up trading stratergies as a module – but before we get there ppl should be clear with Options and futures…so we
+B3 commonly-used-jargons | Stock Market Jargons explained: Key terms for beginners In fact when you short a stock, it works so seamlessly that you will not even realize that you are borrowing it from someone
+B4 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets 4. When you sell shares, the shares are blocked immediately, and the sale proceeds are credited again on T+1 day. 5. Earmarking of 
+B5 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets * I\’d suggest you speak to the support desk. These are debit charges against a purchase/sale of stocks. 434. Sir,if I sell my exis
+B6 varsity?comments=all&p=1626 | Futures Pricing Formula: Spot-Future Parity & Arbitrage 169. Sir, I used to study any reading material that I find on stock trading, especially so after becoming Zerodha`s tradding
+B7 charts-and-orders | Zerodha Support Portal: Kite 1. Why has the value of historical candles on the chart changed after a refresh or opening a new chart? 2. Why does the ChartIQ theme not change when t
+B8 commonly-used-jargons | Stock Market Jargons explained: Key terms for beginners * Not yet, we are currently working on Module 8 – currencies, commodities etc. Will start work on that after this. 216. I am
+B9 varsity?comments=all&p=1626 | Futures Pricing Formula: Spot-Future Parity & Arbitrage * Not necessary that they have to be the same. The price of current month futures and spot will be the same, whereas the mid
+B10 documents-for-llp | What documents are required to open an account for Limited Liability Partnership (LLP) at Zerodha? # What documents are required to open an account for Limited Liability Partnershi
+
+===== c_s145 | can I add funds to my account using UPI?
+D1 adding-funds | Zerodha Support Portal: Funds 1. How to add money on Kite app if your UPI app is on a different device?   1. Why is the money added through netbanking on Kite not reflecting in the
+D2 what-is-the-trading-process-and-rules-fo | How can NRIs add money to their Zerodha account? Money is added and reported differently in a PIS and Non-PIS account. The differences are as follows: 1. Clients must transfer fund
+D3 varsity?comments=all&p=289 | Trading Terminal Guide: Market Watch, Orders & Bid Does it identify my trading account based on my linked bank account where I initiate the transfer from? * I\’d suggest you login 
+D4 investments | Stock market investments instruments and financial products - mutual funds, bonds and more Trade stocks for delivery or intraday on over 5000 stocks listed on National Stock Exchan
+D5 payments-and-orders | Zerodha Support Portal: Coin > Payments and Orders > Payment methods # Payments and Orders   ## Payment methods 1. How to complete payments for the purchase orders on Coin? 2. How 
+D6 nri-funds-not-seen-on-trading-account | Why are funds added to the PIS account not reflected in the Zerodha account? * Funds update one day after you add them to your PIS account, only during market hours. * Your PIS acc
+D7 huf | Open a free HUF demat account online with Zerodha Get a demat and trading account for your Hindu Undivided Family (HUF). Invest in stocks, mutual funds, IPOs, futures and options (
+D8 what-is-the-procedure-for-a-foreign-nati | What is the procedure for a foreign national to open a trading account at Zerodha? # What is the procedure for a foreign national to open a trading account at Zerodha? * The broker
+D9 trading-account-for-pms-aif-fpi | How to open a trading account for PMS/AIF/FPI in Zerodha? You can open a Zerodha trading account for a SEBI-registered PMS (Portfolio Management Service), AIF (Alternative Investme
+D10 nri | Open NRI demat & trading account online with Zerodha Start investing in Indian markets from anywhere in the world. With transparent pricing, fast & secure trading platforms, and su
+B3 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets * Adjusted against applicable charges (STT, Transaction, stamp duty etc). Do check the list of charges here – https://zerodha.com/c
+B5 trading-and-markets | Zerodha Support Portal: Kite 1. What is Real Estate Investment Trust (REIT), and how to invest in REIT IPOs using UPI? 2. What are Infrastructure Investment Trusts (InvIT), and how
+B6 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets * The sooner the better, and MFs is better over stocks. At least when you are trying to get started. Module 1 is a good start. Of c
+B7 resident-individual | Zerodha Support Portal: Account Opening 1. Can I open a demat account if I already have a trading or commodity account? 2. Can I open a trading and demat account with Zerodha if I 
+B8 varsity?comments=all&p=289 | Trading Terminal Guide: Market Watch, Orders & Bid 344. If I buy a big volume of a liquid stock say 30000 stocks of SBI in MIS with a Limit Price of RS.252 would the order get exec
+B9 transfer-of-shares-and-conversion-of-sha | Zerodha Support Portal: Your Zerodha Account 1. How to transfer shares from my Zerodha account to other CDSL demat account using CDSL Easiest? 2. What are the different ways to tra
+B10 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets *   477. Here i made a useful calculator for yrading calculayion on investment if you guys like please comment me … 478. Hi anybody
+
+===== c_s146 | how do I change the bank account linked to my Zerodha account?
+D1 pis-account-yes-bank-change | How to change PIS account linked with Zerodha? 1. **Close your existing PIS account:** Initiate the PIS account closure with your existing bank and obtain the No Objection Certific
+D2 address-change-nri-account | How can I change the address linked to my NRI Zerodha account? You can change the address registered with your  NRI Zerodha account  only through an offline process, unlike residen
+D3 address-change-nri-account | How can I change the address linked to my NRI Zerodha account? | | --- | | * TINs for countries can be found by visiting The common TINs are as follows:   | | * Indian passport * S
+D4 pis-account-mapping-to-zerodha-account | How can a PIS account be mapped with Zerodha? * **For multiple brokers:** Contact your ICICI Bank Relationship Manager (RM) to request a PIS extension account, then submit the new 
+D5 what-is-the-procedure-to-change-the-addr | How to change the address for a Zerodha HUF account? To change the address for your HUF account, you need to submit the following documents: * with the seal and signature of the HU
+D6 pis-account-mapping-to-zerodha-account | How can a PIS account be mapped with Zerodha? For multiple brokers, contact your HDFC Bank PIS relationship manager to request a PIS extension, then submit the extension letter to 
+D7 process-to-close-a-non-individual-zerodh | What is the process to close a non-individual Zerodha account? You can close your non-individual Zerodha account by submitting the account closure form with the required signatures
+D8 coparcener-signature-change | What is the procedure for changing the co-parcener’s signature in a HUF account at Zerodha? # What is the procedure for changing the co-parcener’s signature in a HUF account at Zer
+D9 pis-account-mapping-to-zerodha-account | How can a PIS account be mapped with Zerodha? The process to map your  Portfolio Investment Scheme (PIS)  account with Zerodha varies by bank. Each bank requires specific documents
+D10 convert-resident-account-to-nri-account | Convert resident account to NRI: steps & documents. 1. Ensure all signatures match your existing signature proof. To find it, visit  console.zerodha.com/account/documents,  select 
+B1 varsity?comments=all&p=289 | Trading Terminal Guide: Market Watch, Orders & Bid 344. If I buy a big volume of a liquid stock say 30000 stocks of SBI in MIS with a Limit Price of RS.252 would the order get exec
+B4 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets 892. Hello , Assume I don’t have ABC shares In my demat account but I sold it on my T day on CNC type. Can I buy it back on my T+1 
+B5 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets 589. Due to settlement holiday my cnc order shows as t1 but today is t2 day according to calendar . I want to sell my share can I s
+B6 varsity?comments=all&p=289 | Trading Terminal Guide: Market Watch, Orders & Bid * No trade will happen. For a trade to happen, the price on the ask should match the bid. 323. Hey karthik, I’m a huge fan of zer
+B7 varsity?comments=all&p=289 | Trading Terminal Guide: Market Watch, Orders & Bid Does it identify my trading account based on my linked bank account where I initiate the transfer from? * I\’d suggest you login 
+B8 resident-individual | Zerodha Support Portal: Account Opening 1. Can I open a demat account if I already have a trading or commodity account? 2. Can I open a trading and demat account with Zerodha if I 
+B10 varsity?comments=all&p=289 | Trading Terminal Guide: Market Watch, Orders & Bid * Navin, you get the leverage when you place an order. I\’d suggest you read the futures module to get an overview on this. 222. 
+
+===== c_s147 | what is the interest rate on margin trading facility?
+D1 varsity?comments=all&p=289 | Trading Terminal Guide: Market Watch, Orders & Bid 3) MArgin varies for each stock/index – here is a margin calculator that helps you understand this better – https://zerodha.com/m
+D2 varsity?comments=all&p=1626 | Futures Pricing Formula: Spot-Future Parity & Arbitrage Also, is it possible to place spread orders in kite? If we do it one by one we would need a lot of margin to execute the fir
+D3 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets * I checked the brokerage amount and the ledger and the balance is fine today. Thanks * The P&L is adjusted at the end of the day w
+D4 nifty-futures | Nifty Futures Trading: Benefits, Liquidity & Impact Cost 92. Will there be interest charged on margin funding? Example if I buy 1 lot of nifty future (delivery) margin required is 
+D5 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets 548. Hi Nakul, Thanks for replying! I have raised a ticket mentioning the exact dates using the link shared by you with my client I
+D6 varsity?comments=all&p=1626 | Futures Pricing Formula: Spot-Future Parity & Arbitrage * Yes, but this is based on the assumption that the loss will turn to a profit 67.   68. Sorry both Nov & Dec contracts exit
+D7 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets * The profit that you make is always the difference between the buy price and sell price multiplied by the number of shares. 1040. 
+D8 varsity?comments=all&p=1626 | Futures Pricing Formula: Spot-Future Parity & Arbitrage * Yes, that is correct. As long as you hold a futures position there is mark to market applicable to it. Good luck with it! 
+D9 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets And Because, I read on z-connect in margin policy article. The below statement is shown on there. “This credit is available for you
+D10 brokerage-calculator | Brokerage calculator | |  | | | Two working days prior to the last business day of the expiry month at 12:30 PM.  | | Last working day (excluding Saturdays) of the expiry month. Th
+B1 varsity?comments=all&p=1626 | Futures Pricing Formula: Spot-Future Parity & Arbitrage * Yes, you do have a point here, Aman. The example was to give you a basic idea of how calendar spreads can be done. I will 
+B2 varsity?comments=all&p=1626 | Futures Pricing Formula: Spot-Future Parity & Arbitrage * Nope, Futures – ETF arbitrage may not be a great idea as the ETF has low liquidity and higher tracking error. * Thanks Kar
+B3 introduction-to-stock-markets-video-seri | Why Should You Invest? [Watch Video] Stock Market Basics * You mean buy around the open of 2nd day? The only problem is that we wont have the confirmation that its bullish day, tha
+B4 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets * You need to talk to the support desk about this, I won\’t be able to help 577. I sold 9400 stocks of a company that were in my ho
+B5 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets And if so, how will the broker collect the balance amount (if any) from the client? Are there practically any client accounts that 
+B6 hedging-futures | What is Hedging in Stock Market? Hedging with Futures * Yes, option writing requires a margin deposit even if you have the underlying in the account. Yes, you can pledge shares and
+B7 varsity?comments=all&p=1626 | Futures Pricing Formula: Spot-Future Parity & Arbitrage The difference in price is attributable to the **‘Spot – Future Parity’**. The spot future parity the difference between the
+B8 interest-charges | What does "Delayed payment charges" entry on the funds statement mean? Delayed payment charges appear on your  funds statement  when your Zerodha account is negative or when you ex
+B9 varsity?comments=all&p=1626 | Futures Pricing Formula: Spot-Future Parity & Arbitrage 61. I had the understanding that interest on the leverage is priced into the futures price. Shouldn\’t that be a part of the
+B10 varsity?comments=all&p=1626 | Futures Pricing Formula: Spot-Future Parity & Arbitrage 174. Hi Karthik, usually T bills are quoted at simple discount rate. Please advise if the risk free rate (8.3528%) which is 
+
+===== c_s148 | how do I close my Zerodha demat account?
+D1 process-to-close-a-non-individual-zerodh | What is the process to close a non-individual Zerodha account? You can close your non-individual Zerodha account by submitting the account closure form with the required signatures
+D2 open-account | Open a free demat and trading account online at Zerodha Move your holdings to Zerodha and we'll cover your transfer costs, up to ₹500, learn more. Zero charges for equity & mutual 
+D3 can-nri-account-be-opened-online | How to open an NRI demat account online? Non-Resident Indians (NRIs) and Persons of Indian Origin (PIOs) must ensure that their residential status is marked as Non-resident on the 
+D4 transfer-of-shares-and-conversion-of-sha | Zerodha Support Portal: Your Zerodha Account 1. How to transfer shares from my Zerodha account to other CDSL demat account using CDSL Easiest? 2. What are the different ways to tra
+D5 resident-individual | Zerodha Support Portal: Account Opening 1. Can I open a demat account if I already have a trading or commodity account? 2. Can I open a trading and demat account with Zerodha if I 
+D6 convert-nri-to-resident-account | Convert NRI account to resident: steps & documents. You can convert your Non-Resident Indian (NRI) demat account to a resident demat account by couriering the account modification 
+D7  | Open a free demat & trading account online | Signup to open a zerodha account > Open a free demat & trading account online # Open a free demat & trading account online Start invest
+D8 convert-nri-to-resident-account | Convert NRI account to resident: steps & documents. 1. Ensure all signatures match your existing signature proof. To find it, visit  console.zerodha.com/account/documents,  _select
+D9 refund-of-transfer-charges | How to get a refund on transfer charges when moving holdings to Zerodha? If you transfer your holdings from another broker to Zerodha, Zerodha refunds the transfer charges your cur
+D10 convert-resident-account-to-nri-account | Convert resident account to NRI: steps & documents. 1. Ensure all signatures match your existing signature proof. To find it, visit  console.zerodha.com/account/documents,  select 
+B1 two-factor-authentication-2fa | Two factor authentication (2FA) – Z-Connect by Zerodha * Hi Bhavesh, could you please reinstall the app and recheck? If the issue persists, please create a ticket here so our team 
+B3 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets 318. Have shares in demat with different entity for instance Kotak Sec ,, so Can I sell shares in zerodha platform * Yes, you can t
+B5 two-factor-authentication-2fa | Two factor authentication (2FA) – Z-Connect by Zerodha Alternatively, you can enable device lock on your mobile, 2FA will not be asked. Here’s how to do it. 10. CLIENT CODE FLU177 
+B6 varsity?comments=all&p=289 | Trading Terminal Guide: Market Watch, Orders & Bid * 1) Its not a technical problem The position tab shows your day\’s activity since this is a CNC sell, you can ignore the same 2)
+B7 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets * Yes, but best if you can sell on Thursday after confirming its availability in your DEMAT. 673. I sold my stocks on Thursday. Tod
+B8 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets *   18. if we buy a stock for eg 100 rupee on next day when its price fluctuates to a high 110 does it take 110 for the stock to de
+B9 commonly-used-jargons | Stock Market Jargons explained: Key terms for beginners *   64. How Can I short a stock for week like I want to short on Tata Power, I select Sell on Zerodha and want to sell 10 qu
+B10 varsity?comments=all&p=289 | Trading Terminal Guide: Market Watch, Orders & Bid 1. Will my sell order for Demat shares be held void/cancelled (the one placed at 9.43am)? 2. The support page https://support.zer
+
+===== c_s149 | can I trade US stocks through Zerodha?
+D1 varsity?comments=all&p=289 | Trading Terminal Guide: Market Watch, Orders & Bid 191. Can we do day trading in US markets using Zerodha account? If yes , what is the process? * You cant do day trading in US mar
+D2 varsity?comments=all&p=289 | Trading Terminal Guide: Market Watch, Orders & Bid Really looking forward to your replies Karthik, so that I can place my first ever stock trading order. Without Zerodha Varsity, I
+D3  | Zerodha: Online brokerage platform for stock trading & investing That's why 1.8+ crore customers trust Zerodha with ~ ₹9 lakh crores of equity investments, making us India’s larges
+D4 what-is-the-procedure-for-a-foreign-nati | What is the procedure for a foreign national to open a trading account at Zerodha? # What is the procedure for a foreign national to open a trading account at Zerodha? * The broker
+D5 open-account | Open a free demat and trading account online at Zerodha Move your holdings to Zerodha and we'll cover your transfer costs, up to ₹500, learn more. Zero charges for equity & mutual 
+D7 varsity?comments=all&p=289 | Trading Terminal Guide: Market Watch, Orders & Bid 371. In zerodha margin calculator i see \”securities under ban\”..does it mean we cannot trade only derivatives of these securiti
+D8 varsity?comments=all&p=289 | Trading Terminal Guide: Market Watch, Orders & Bid * 1) Yes, you can manage this on your own 2) Yes, you can square off the trade anytime within the day 3) The risk of price going 
+D9 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets * Yes, it\’s T+2. Did you have any pending debits? Anyway, please do call the support desk for this, they will help you better. 315
+D10 privacy-policy | Privacy Policy Zerodha allows any person to use/visit/browse the website without registering on the website. The term "We", "Us" , "Our" and "Team Zerodha" shall mean Zerodha Broki
+B1 varsity?comments=all&p=289 | Trading Terminal Guide: Market Watch, Orders & Bid 436. First of all Thank you so much Karthik for educating us. i have some Questions 1) If i open account with Zerodha – Do you pr
+B2 varsity?comments=all&p=289 | Trading Terminal Guide: Market Watch, Orders & Bid * 1) Its not a technical problem The position tab shows your day\’s activity since this is a CNC sell, you can ignore the same 2)
+B3 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets 930.      * The system takes care of this, Mayank. You need not have to worry about it. 931. I bought few shares on just say 10 day
+B4 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets 1291. Sir today I bought shares of Sintex Ind. will I be eligible for getting Sintex plast shares? * No, I dont think so Uday. I ne
+B5 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets * The funds will be blocked against your trade…in fact without sufficient amount the order will not go through at all. This also me
+B6 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets * Ah, you will have to contact our support for this. I wont be of much help here. 1280. mr.k i like this very much thanks for that.
+B7 junior | Ideas by the lake – Unfortunately, it does take time to make these episodes. The next one should be out within a month. 21. Thanks Karthik and Team, Really appreciate the effort yo
+B8 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets 1153. I have found multiple discrepancies in my account PA2411 in the past two months (October 2017 and November 2017). I have prev
+B10 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets 814. Today I opted to sell my shares. Now the status shows cancelled what does that mean. Why is the sell cancelled? *   815. If I 
+
+===== c_s150 | how do I add a nominee to my demat account?
+D1 trust-account | What documents are required to open an account for a trust at Zerodha? To learn about the applicable charges, see  What are the account opening, brokerage and other transactional c
+D2 can-nri-account-be-opened-online | How to open an NRI demat account online? Non-Resident Indians (NRIs) and Persons of Indian Origin (PIOs) must ensure that their residential status is marked as Non-resident on the 
+D3 how-to-open-a-corporate-account-for-a-pr | What are the documents required to open a corporate account? * As per the CDSL guidelines the nomination facility is available only for individual demat accounts. Therefore, non-in
+D4 what-is-a-demat-account | What is a demat account?: Meaning, Benefits & Process A demat account, short for "dematerialised account," is a digital storage space for your investments. Instead of getting physi
+D5 open-account | Open a free demat and trading account online at Zerodha Move your holdings to Zerodha and we'll cover your transfer costs, up to ₹500, learn more. Zero charges for equity & mutual 
+D6 what-is-a-demat-account | What is a demat account?: Meaning, Benefits & Process * **Trading account:** A trading account is used to place buy and sell orders in the stock market. It serves as the interface 
+D7 what-is-a-demat-account | What is a demat account?: Meaning, Benefits & Process A demat account works similarly to a bank account, except it holds investments instead of money:   Your demat account is linke
+D8 documents-for-llp | What documents are required to open an account for Limited Liability Partnership (LLP) at Zerodha? Your account will be opened within 3 working days. For further assistance, call 0
+D9 convert-nri-to-resident-account | Convert NRI account to resident: steps & documents. You can convert your Non-Resident Indian (NRI) demat account to a resident demat account by couriering the account modification 
+D10  | Open a free demat & trading account online | Signup to open a zerodha account > Open a free demat & trading account online # Open a free demat & trading account online Start invest
+B1 transfer-of-shares-and-conversion-of-sha | Zerodha Support Portal: Your Zerodha Account 1. How to transfer shares from my Zerodha account to other CDSL demat account using CDSL Easiest? 2. What are the different ways to tra
+B3 nomination-process | Zerodha Support Portal: Your Zerodha Account 1. How can shares be claimed if a nominee was not appointed and the holdings and funds are worth more than ₹30 lakhs? 2. Why has the ex
+B5 resident-individual | Zerodha Support Portal: Account Opening 1. Can I open a demat account if I already have a trading or commodity account? 2. Can I open a trading and demat account with Zerodha if I 
+B6 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets 75. I sold my shares at a profit. However I see the total P&l showing negative. Does this mean I have incurred loss and not profit.
+B9 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets * Can you check your Profit & Loss statement in Q- Backoffice>> Reports? This will help you understand your actual profits. Do keep
+B10 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets 366. i have short sell VIPIND 1900@462.5 Thursday 12 August. My Query is T+2 days is 17 Aug 2021 so is posible this date is Auction
+
+===== c_s151 | what is the customer care phone number for Zerodha?
+D1 how-do-i-create-a-ticket-at-zerodha | How can I create a ticket or raise a complaint at Zerodha? To place an investor grievance complaint, see  How to place an investor grievance complaint at Zerodha? You can submit qu
+D2 privacy-policy | Privacy Policy In the course of using this website or any of the websites under the ‘Zerodha’ domain or availing the products and services vide the online application forms and que
+D3 your-profile | Zerodha Support Portal: Your Zerodha Account 1. How long does it take to reach a customer support executive via call at Zerodha? 2. Does Zerodha call clients seeking personal, sens
+D4 terms-and-conditions | Terms and Conditions 25.     1. Investor satisfaction is of utmost importance to Zerodha, for which we have implemented the necessary mechanisms and systems. 2. The grievance offic
+D5 terms-and-conditions | Terms and Conditions 2. Upon suspension/termination of Zerodha’s services, regardless of the reason(s), the Client’s right to use the services immediately ceases. Zerodha will not 
+D6 trading-account-for-pms-aif-fpi | How to open a trading account for PMS/AIF/FPI in Zerodha? *   1. After completing the review, courier the physical documents and a cheque of ₹500 in favour of Zerodha Broking Limit
+D7 terms-and-conditions | Terms and Conditions 5. In case of Call & trade facilities over the telephone, Clients are required to mention the last 4 digits of their Client ID and their personalised 4 digit P
+D8 privacy-policy | Privacy Policy In case of any changes with respect to any of your information, especially Personal Information has been changed or in case you would not like to continue the servic
+D9 terms-and-conditions | Terms and Conditions 2. Upon execution of any order at the Exchange, Zerodha shall send the Client an electronic contract note as a confirmation via email. This shall be sent withi
+D10 terms-and-conditions | Terms and Conditions 4. The Client hereby authorizes Zerodha, its affiliates and representatives to contact them via phone calls and SMS, notwithstanding the Client's registration 
+B1 varsity?comments=all&p=289 | Trading Terminal Guide: Market Watch, Orders & Bid *   234. How much timewill it take to get money in my bank after i filed a withdrawal request? *   235. Dear sir, suppose I place
+B2 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets Please note, there is no brokerage for buying and selling of Equities (as long as you are not doing this intraday). Can you please 
+B3 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets Question: How trade will get settled. I got two answers upon calling zerodha support number. Ans1 – Trade2 abd Trade3 will get sett
+B4 varsity?comments=all&p=289 | Trading Terminal Guide: Market Watch, Orders & Bid 436. First of all Thank you so much Karthik for educating us. i have some Questions 1) If i open account with Zerodha – Do you pr
+B5 documents-required-to-open-an-associatio | What are the documents required to open an Association of Persons (AOP) account? * A copy of the balance sheet of the latest two financial years with the seal and signature of the 
+B7 coparcener-signature-change | What is the procedure for changing the co-parcener’s signature in a HUF account at Zerodha? # What is the procedure for changing the co-parcener’s signature in a HUF account at Zer
+B8 two-factor-authentication-2fa | Two factor authentication (2FA) – Z-Connect by Zerodha SEBI, on December 3rd, 2018, released a circular () highlighting the need for stock brokers and depository participants to ma
+B9 two-factor-authentication-2fa | Two factor authentication (2FA) – Z-Connect by Zerodha 19.   20.   21. 3FA is not enough you atleast need 10 FA or 20 FA so actual user cannot place the orders 22. What if mobile p
+B10 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets 352. Hello Karthik, my qty shows \”0\” for equities bought under CNC and a small font T1 with quantity and the zero next. It takes 
+
+===== c_s152 | how do I place a basket order on kite?
+D1 varsity?comments=all&p=289 | Trading Terminal Guide: Market Watch, Orders & Bid 243. Sir, Say, I want to buy shares today and make sells say after 1/2 months. What option should i choose on KITE to sell on mar
+D2 varsity?comments=all&p=289 | Trading Terminal Guide: Market Watch, Orders & Bid * Yup, you are right in all the cases, except for the Q1, case 2. For this I would suggest you check out Bracket order. More on B
+D3 general-kite | Zerodha Support Portal: Kite 2. Why do I get "maximum allowed order request exceeded" error even though I haven't placed 5000 orders on Kite Connect API?   1. How to login to Kite 
+D4 varsity?comments=all&p=289 | Trading Terminal Guide: Market Watch, Orders & Bid 250. Hey Karthik, I had a doubt regarding the Cover Orders on Kite. Basically, I wanted to know whether we can utilise this featu
+D5 charts-and-orders | Zerodha Support Portal: Kite 15. How to save the time frame, chart style, and indicator settings as a view on ChartIQ? 16. Why is the previous day’s candle data not visible between
+D6 varsity?comments=all&p=289 | Trading Terminal Guide: Market Watch, Orders & Bid * How to trading commodity in kite app and what is leverage process in kite app 304. Dear sir, can i place equity cash order (Buy
+D7 kite-order-rejections | Why is my rejected order not displayed in the order book? Zerodha has added an additional layer of order validation that rejects your order if it does not qualify for certain rules
+D8 varsity?comments=all&p=289 | Trading Terminal Guide: Market Watch, Orders & Bid 177. I heard that call trade have more chances of execution compare to (kite)online trade.Is this correct? 178. On update of Orde
+D9 varsity?comments=all&p=289 | Trading Terminal Guide: Market Watch, Orders & Bid I am requesting you to please incorporate all order events (in Kite & Pi) with a Sound & Better to be it as a Normal sound like B
+D10 varsity?comments=all&p=289 | Trading Terminal Guide: Market Watch, Orders & Bid 131. Can we set GTT for MIS orders? How to put target and stop loss for MIS orders on Kite? 132. I have purchased shares on CNC. 
+B2 varsity?comments=all&p=289 | Trading Terminal Guide: Market Watch, Orders & Bid * Hey Ankit, thanks for pointing this out. Pardon those silly mistakes, those were my early days at writing articles, must have m
+B5 nifty-futures | Nifty Futures Trading: Benefits, Liquidity & Impact Cost 228. Sir if we buy nifty future current month 1 lot then sir our order is executed at market price or its execute above 10 
+B6 varsity?comments=all&p=289 | Trading Terminal Guide: Market Watch, Orders & Bid * I guess what you need is a trailing stoploss, Instead of SL-M, you need to use an SL-limit. * IF i do intraday trading, i bough
+B7 varsity?comments=all&p=289 | Trading Terminal Guide: Market Watch, Orders & Bid *            * Nopes I don\’t have any open pending order, what could be the possible reason for the same? *   406. sir if i were
+B8 varsity?comments=all&p=289 | Trading Terminal Guide: Market Watch, Orders & Bid 2. When placing a stop loss buy order, do we get the option to buy the stock as a market or limit order? I need to know, at what 
+B9 nifty-futures | Nifty Futures Trading: Benefits, Liquidity & Impact Cost * For every one point movement in Nifty, you end up making or losing Rs.75. So if Nifty moves up by 10 points you make 75*1
+B10 varsity?comments=all&p=1626 | Futures Pricing Formula: Spot-Future Parity & Arbitrage * The only issue with calendar spread is the expiry day scenario, where one of your contracts expires, but the other one wil
+
+===== c_s153 | when will my IPO refund be credited?
+D1 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets * You need to talk to the support desk about this, I won\’t be able to help 577. I sold 9400 stocks of a company that were in my ho
+D2 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets 376. Hi , i sold my sun pharma shares on 5 th aug. But still no fund is recd. Also no margin is showing .plz guide. *   377. Hi , i
+D3 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets *   463. I have sold 1 NCC share at dated 24th in delivery ,but share amount is not credited in my account on the date of 1 June.Wh
+D4 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets 840. I sold a stock on 15 June 2020 from Zerodha account. I was supposed get back credit in my account as per Zerodha on T+2 days. 
+D5 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets *   750. I sold some of my shares on friday i.e 25sep 2020, but the amount has still not been available for withdrawl. What is the 
+D6 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets 1215. When can we expect the Reliance bonus share to be credited in our demand ac in kite. * Can you please check with the Support 
+D7 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets *   359. what happens to the intraday profits earned on a friday …..is it credited to total funds on monday or saturday? *   360. I
+D8 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets *   455. I want to know the profit i have made in inrtaday when does it will be added to my account ? And how much charges i have t
+D9 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets I understand the money will be usable in 2days time but it should show the correct amount at sale. * YOu get credit to the extent o
+D10 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets * No need to convert, you can sell it like that only. It will be treated as in intraday trade. No issues as such. 828. If I buy ITC
+B4 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets *   537. i bought a company\’s share on 12th april. still its showing under t1. when will i be able to sell it? *   538. I have a q
+B5 payments-and-orders | Zerodha Support Portal: Coin > Payments and Orders > Payment methods # Payments and Orders   ## Payment methods 1. How to complete payments for the purchase orders on Coin? 2. How 
+B6 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets * You need to ensure you are the shareholder on the record date – hence you need to buy it 2 days prior. 1106. I bought shares on C
+B7 commonly-used-jargons | Stock Market Jargons explained: Key terms for beginners * Avi, you can short (overnight) only in the derivatives segment and not in the spot. Warrants and bills are short term debt
+B9 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets * It will be settled on T+2 basis, basically 2 days after you do the sell transaction. 137. Why should wait for \”Funds from the sa
+B10 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets * For this, I\’d suggest you speak to the customer support desk. They will help you with it. 142. Hello, I want to buy shares in a 
+
+===== c_s154 | how do I download my annual tax P&L statement?
+D1 documents-for-llp | What documents are required to open an account for Limited Liability Partnership (LLP) at Zerodha? # What documents are required to open an account for Limited Liability Partnershi
+D2 console | Console by Zerodha: Tax ready reports, statement and analytics The central dashboard for your Zerodha account with in-depth reporting and analytics on your trades and investments. 
+D6 how-to-open-a-corporate-account-for-a-pr | What are the documents required to open a corporate account? The brokerage charges for Institutional accounts (PMS/AIF/FPI) differ from the regular Non-Individual accounts. To open
+D7 change-director-partner-or-authorised-pe | What documents are required to change a director, partner or authorised person in a corporate, partnership or LLP account? # What documents are required to change a director, partn
+B1 financial-modelling | All About Building Financial Models * 1.1 – Unusual approach We are all living in a very uncertain and unprecedented time. Covid 2nd wave has been brutally devastating and has caus
+B2 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets * When you buy & sell stocks the same day, they have no bearing on the stocks held in your demat account. The trade is considered a
+B3 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets 452. 1) If I were to purchase say 60 shares of xyz firm on 8th June 2021 and the ex date for xyz’s bonus issues of 1:2 is on 10th J
+B4 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets * Can you check your Profit & Loss statement in Q- Backoffice>> Reports? This will help you understand your actual profits. Do keep
+B5 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets 1291. Sir today I bought shares of Sintex Ind. will I be eligible for getting Sintex plast shares? * No, I dont think so Uday. I ne
+B6 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets * 1) Can you please elaborate on intraday trading settlement process from both buyer and seller sides. From your answer it is still
+B8 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets * I am beginner to trading and for past 2 days I have been doing intra day trading. I had funds of 5k in my account. 1. on day 1. I
+B9 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets * The funds will be blocked against your trade…in fact without sufficient amount the order will not go through at all. This also me
+B10 varsity?comments=all&p=289 | Trading Terminal Guide: Market Watch, Orders & Bid 1. Will my sell order for Demat shares be held void/cancelled (the one placed at 9.43am)? 2. The support page https://support.zer
+
+===== c_s155 | what are the charges for trading currency futures?
+D1 charges | Zerodha brokerage charges, fees & taxes on trading and investing Interest is levied at 18% a year or 0.05% per day on the debit balance in your trading account. Learn more. For Del
+D2 varsity?comments=all&p=1626 | Futures Pricing Formula: Spot-Future Parity & Arbitrage Also, how does all this differ if we bring into context the commodity and the currency futures ? * They work across any asse
+D3 varsity?comments=all&p=1626 | Futures Pricing Formula: Spot-Future Parity & Arbitrage * Because upon expiry, the futures is physically settled. Just to avoid the physical settlement headache. 102. i am getting 
+D4 nifty-futures | Nifty Futures Trading: Benefits, Liquidity & Impact Cost 92. Will there be interest charged on margin funding? Example if I buy 1 lot of nifty future (delivery) margin required is 
+D5 varsity?comments=all&p=1626 | Futures Pricing Formula: Spot-Future Parity & Arbitrage * No STT implication on futures. Yes, the exchange will settle the current month contract for you upon expiry. However, the 
+D6 varsity?comments=all&p=1626 | Futures Pricing Formula: Spot-Future Parity & Arbitrage Accommodate for market charges, the futures should be trading in and around 205.20. Now what if instead the futures contract
+D7 nifty-futures | Nifty Futures Trading: Benefits, Liquidity & Impact Cost * You can do a quick calculation on excle for this. Explained here – https://zerodha.com/varsity/chapter/understanding-vola
+D8 varsity?comments=all&p=1626 | Futures Pricing Formula: Spot-Future Parity & Arbitrage * Only the current month contract will be squared off, the next month will continue to stay open. No penalty charges as such
+D9 varsity?comments=all&p=1626 | Futures Pricing Formula: Spot-Future Parity & Arbitrage * Rohin – unfortunately you cannot short in spot and carry forward the short position overnight. In such cases, you will sim
+D10 varsity?comments=all&p=1626 | Futures Pricing Formula: Spot-Future Parity & Arbitrage 268. I have a query on Calendar Spreads. If current month future price is cheaper than fair price and far month price is hig
+B2 varsity?comments=all&p=289 | Trading Terminal Guide: Market Watch, Orders & Bid I have a final query before i start though and wonder if you can tell me if my calculations are correct… Suppose i use cover orde
+B3 commonly-used-jargons | Stock Market Jargons explained: Key terms for beginners 2. Futures and Options (FO) – Futures and Options, generally referred to as the equity derivative segment, are where leverag
+B4 company-partnership-and-huf-account-open | Zerodha Support Portal: Account Opening 1. What are the account opening, brokerage and other transactional charges applicable to a corporate account at Zerodha? 2. What documents a
+B5 charges | Zerodha brokerage charges, fees & taxes on trading and investing When trading at Zerodha, STT/CTT can be a lot more than the brokerage we charge. Important to keep a tab. BSE has r
+B6 charges-llp | What are the account opening, brokerage and other transactional charges for a Limited Liability Partnership (LLP) account at Zerodha? # What are the account opening, brokerage and 
+B7 what-is-the-brokerage-and-charges-to-ope | What are the account opening, brokerage and other transactional charges applicable to a partnership account at Zerodha? # What are the account opening, brokerage and other transact
+B8 what-is-the-brokerage-and-charges-to-ope | Charges for a Hindu Undivided Family (HUF) account at Zerodha > What are the account opening, brokerage, and other transactional charges applicable to a Hindu Undivided Family (HUF
+B9 commodities-currency-government-securiti | All About Currency, Commodity & G-Sec Futures & Options * 1.1 – Module Orientation At the onset, let me give you a quick orientation so that you can set your expectations for this 
+B10 charges | Zerodha brokerage charges, fees & taxes on trading and investing All equity delivery investments (NSE, BSE), are absolutely free — ₹ 0 brokerage. Flat ₹ 20 or 0.03% (whichever is l
+
+===== c_s156 | can I pledge my mutual fund units for margin?
+D1 hedging-futures | What is Hedging in Stock Market? Hedging with Futures 156. Okay…thank you Karthik & Nakul. Guess then pledging wouldn\’t solve the issue either. The only option left is to sell the
+D2 commonly-used-jargons | Stock Market Jargons explained: Key terms for beginners * 1) Yes, you can pledge your shares to avail margins for intraday trading, more details on pledging here – http://zerodha.c
+D3 ledger | Zerodha Support Portal: Console 1. When I pledge shares and receive collateral margin, my funds statement shows a debit balance. Will I be charged delayed payment charges on this d
+D4 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets * I checked the brokerage amount and the ledger and the balance is fine today. Thanks * The P&L is adjusted at the end of the day w
+D5 console | Zerodha Support Portal: Console 1. How is my buy average affected when I sell shares from holdings and buy them back on the same day? 2. How to calculate buy average when you sell 
+D6 varsity?comments=all&p=1626 | Futures Pricing Formula: Spot-Future Parity & Arbitrage Also, is it possible to place spread orders in kite? If we do it one by one we would need a lot of margin to execute the fir
+D7 hedging-futures | What is Hedging in Stock Market? Hedging with Futures * Yes, option writing requires a margin deposit even if you have the underlying in the account. Yes, you can pledge shares and
+D8 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets *   304.      *   305. When I sell my holding share how much amount do I have to keep in my account as margin money.. After selling
+D9 varsity?comments=all&p=1626 | Futures Pricing Formula: Spot-Future Parity & Arbitrage * Yes, that is correct. As long as you hold a futures position there is mark to market applicable to it. Good luck with it! 
+D10 varsity?comments=all&p=1626 | Futures Pricing Formula: Spot-Future Parity & Arbitrage 225. *I have to buy in full amount in spot after that can I pledge it and use that money in shorting futures? 226. This ques
+B1 features-on-coin | Zerodha Support Portal: Coin 1. How can units be authorised for redemption on CDSL after a SWP order is triggered?   1. How long will it take for mutual fund units to show up in th
+B3 understanding-mutual-funds | Zerodha Support Portal: Coin 1. What is my Coin login ID and how to log in to the Coin app?   1. Can I place multiple purchase or redemption orders in the same mutual fund scheme o
+B4 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets * You need to ensure you are the shareholder on the record date – hence you need to buy it 2 days prior. 1106. I bought shares on C
+B5 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets 532. i have sell shares worth of 3276 rupees but the amouny credited is 2675 around in withdaw optiin where is my 600 rupess ?? 533
+B6 payments-and-orders | Zerodha Support Portal: Coin > Payments and Orders > Orders on Coin ## Orders on Coin 1. Why did the mutual fund order get rejected? 2. Why is the mutual fund order rejected with t
+B7 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets 54. where does the proceeds of sold GS Govt of India units sold are credited? into fund balance or credited directly into the bank 
+B9 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets 1231. Above query is only for CASH N CARRY trade. Same 3000 rs can i use for multiple trading in different stock on the same day. T
+B10 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets 544. I guess the settlement process chnages to T+1 days recently. can yu pls update on this 545. I bought shares of IOLCP on Tuesda
+
+===== c_s157 | how do I enable the DDPI for my account?
+D1 generate-cdsl-tpin | How to generate CDSL TPIN to authorise delivery sell transactions You can activate  DDPI  for your Zerodha account to skip placing CDSL TPIN authorisation requests every time you p
+D2 how-to-open-a-partnership-account | What are the documents required to open a partnership account? You can only open a partnership account offline, unlike resident individual accounts that you can open online. The do
+D3 how-to-open-a-partnership-account | What are the documents required to open a partnership account? **Additional documents are to be provided for opening a partnership account in case another private limited or public
+D4 documents-required-for-society-account | What are the documents required to open a society account? Society accounts can only be opened offline, unlike resident individual accounts that can be opened online. The documents
+D5 documents-required-to-open-an-associatio | What are the documents required to open an Association of Persons (AOP) account? You can only open an Association of Persons (AOP) account offline, unlike resident individual accou
+D6 account-modification-and-segment-additio | Zerodha Support Portal: Your Zerodha Account 1. Why is the error "Nominee addition cannot be processed online for your account. Please initiate request offline." displayed? 2. Why 
+D7 trading-account-for-pms-aif-fpi | How to open a trading account for PMS/AIF/FPI in Zerodha? You can open a Zerodha trading account for a SEBI-registered PMS (Portfolio Management Service), AIF (Alternative Investme
+D8 your-profile | Zerodha Support Portal: Your Zerodha Account 1. How long does it take to reach a customer support executive via call at Zerodha? 2. Does Zerodha call clients seeking personal, sens
+D9 segments | Zerodha Support Portal: Console Support Portal My tickets Account Opening *  Resident individual *  Minor *  Non Resident Indian (NRI) *  Company, Partnership, HUF and LLP *  Gloss
+D10 documents-required-for-society-account | What are the documents required to open a society account? In case no individual is identified, the senior managing official may be considered as the UBO, and the following documen
+B2 two-factor-authentication-2fa | Two factor authentication (2FA) – Z-Connect by Zerodha Alternatively, you can enable device lock on your mobile, 2FA will not be asked. Here’s how to do it. 10. CLIENT CODE FLU177 
+B3 two-factor-authentication-2fa | Two factor authentication (2FA) – Z-Connect by Zerodha Kindly see the below comments and aware howmany of your customers expressed their displeasure about 2FA Hope you will take ne
+B7 varsity?comments=all&p=289 | Trading Terminal Guide: Market Watch, Orders & Bid * No, you cannot have a full screen, its available on to the left side with minimum attributes. Click on the marketdepth for more
+B8 two-factor-authentication-2fa | Two factor authentication (2FA) – Z-Connect by Zerodha 19.   20.   21. 3FA is not enough you atleast need 10 FA or 20 FA so actual user cannot place the orders 22. What if mobile p
+B9 varsity?comments=all&p=1626 | Futures Pricing Formula: Spot-Future Parity & Arbitrage * Of course, you can, Bharath. However, you have to validate these opportunities to check if the spreads eventually make pro
+B10 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets 369.   370. Hi I placed an order on Monday and money got deducted from my trading account. I sold those shares on the same day in a
+
+===== c_s158 | which stock should I buy today?
+D1 varsity?comments=all&p=289 | Trading Terminal Guide: Market Watch, Orders & Bid *   196. During Intraday trading in the morning today, Company \”Titan\” share trading automatically get pop on the screen and it
+D2 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets 1265. I bought some shares on Wednesday. Technically it should show t+2 in my holdings sections but it is still showing t1 is it no
+D3 varsity?comments=all&p=289 | Trading Terminal Guide: Market Watch, Orders & Bid 78.   79. A quick query. What is the delay if any with online apps like Kite or any others against the Stock market. Do I get a r
+D4 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets 1328. If I buy shares under CNC mode & sell on the same day then for calculating profit which brokerage calculator applies 1329. If
+D5 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets * The day after you made the transaction is called the T+1 day. On T+1 day you can sell the stock that you purchased the previous d
+D6 varsity?comments=all&p=289 | Trading Terminal Guide: Market Watch, Orders & Bid 428. Sir I Want To Buy Nifty Future lot of current minth siries for intraday…. I want to buy It for Intraday by useing Levearge..
+D7 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets * Yes, you will. Safer to buy it few days in advance, maybe 7th or 8th. 446.   447. I don\’t understand what\’s wrong with my accou
+D8 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets 970.      *        * Thank u sir.. Appreciating your team work and approch to every person to make trading as well as other investm
+D9 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets *   1258. Hi, If I buy a share of particular company using CNC mode today i.e. on 17th July 2017 and Sell it on same day i.e today 
+D10 introduction-to-stock-markets-video-seri | Why Should You Invest? [Watch Video] Stock Market Basics 69. Such a excellent wark knoledge sharing is thw best for those who are new in shre maket 70.      *   71. WATCHING VIDEOS
+B1 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets * Sorry, go that wrong. Please do look for these stocks under your holdings. The stock is credited on T+2 day. 1065. I have exited 
+B2 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets 1059. hello sir on 31/5/2018 morning the balance in my trading account was RS 4033.8 on the same day i bought 3 shares of DBL (BSE)
+B4 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets 660. Please read the below sequence and help me with my query – 1. Bought 800 stocks through MIS order (AMO) 2. converted 800 into 
+B5 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets 993. I haven\’t traded anything for two market days, but my free cash has declined. What\’s the reason for this? *   994. As you sa
+B7 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets 1120. i purchased shares on 4jan 2018 thu, but still today (Monday) its showing t1and qty-0 so when its going to transfer . * It sh
+B8 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets * 1) Yes, you will get margins right away. You can utilize these funds to buy stocks 2) No other charges. 998. Hi, I have bought so
+B9 varsity?comments=all&p=289 | Trading Terminal Guide: Market Watch, Orders & Bid 261. Let say I have one stock of Axis bank which is currently trading at Rs 600. I want to sell this stock when it goes up to Rs 
+B10 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets *   583. I bought in the morning and sold it after 30mins with some profit but amount is ahowing same.Why. 584. Sometimes when I bu
+
+===== c_s159 | should I invest in nifty fifty now or wait for a dip?
+D1 nifty-futures | Nifty Futures Trading: Benefits, Liquidity & Impact Cost 64. If I am short on Nifty50 and I buy 75 lots,what is the profit I make if Nifty50 falls by 100 points? Is it 75×100=75000
+D2 nifty-futures | Nifty Futures Trading: Benefits, Liquidity & Impact Cost * Anil, you want no leverage, then you opt for the NRML position. Even NRML comes with some leverage, if you want 0 leverag
+D3 nifty-futures | Nifty Futures Trading: Benefits, Liquidity & Impact Cost 44. I understand the impact cost in respect of Futures. Can you pls throw some light on what should be idea %age of Bid/Ask
+D4 nifty-futures | Nifty Futures Trading: Benefits, Liquidity & Impact Cost Like currently nifty future is at premium of more than 100 points , does it indicate topping out ! * No, it does not. The f
+D5 nifty-futures | Nifty Futures Trading: Benefits, Liquidity & Impact Cost * I\’d suggest you start paper trading with Nifty 50 Futures and then look at other instruments. 105. Is it compulsory that
+D6 nifty-futures | Nifty Futures Trading: Benefits, Liquidity & Impact Cost * Cost of carry, is a theoretical reference to the cost of financing a futures position. 117. In the starting of this chapt
+D7 nifty-futures | Nifty Futures Trading: Benefits, Liquidity & Impact Cost 271. Hi Karthik, Thanks for all the information. Its been very useful. I have few basic qus: If I trade in large quantities
+D8 nifty-futures | Nifty Futures Trading: Benefits, Liquidity & Impact Cost * There is hardly any trading in these contracts, Harash. So liquidity is just not available. 135. If I have 8.5 lakhs with
+D9 nifty-futures | Nifty Futures Trading: Benefits, Liquidity & Impact Cost * If more and more ppl do this, then by virtue of shorts covering their position, the stock prices tend to go up. This is c
+D10 nifty-futures | Nifty Futures Trading: Benefits, Liquidity & Impact Cost 219. Hi I have a question If today difference between underlying and future of near month is 35 points On expiry will neces
+B2 commonly-used-jargons | Stock Market Jargons explained: Key terms for beginners *   158. sir , does face value changes on daily basis ? or it is fixed forever ? * No, it does not, changes as and when ther
+B4 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets * This is ok for now, but going forward you cannot buy shares the same day you sell with the funds that you are expecting from the 
+B5  | smallcase - Invest in ideas For e.g., **Rising Rural Demand** smallcase benefits from growing rural consumption. You can invest in all the stocks in 1 click, track & manage your sm
+B6 varsity?comments=all&p=289 | Trading Terminal Guide: Market Watch, Orders & Bid 240. Hi, Excuse me for asking for silly questions. Basically i am an engineer with interest in investing and learning about stock
+B7 commonly-used-jargons | Stock Market Jargons explained: Key terms for beginners *   10.   11. I am yet to experience Trading in share market Is there any buddy and mentor system where we can come up doubt
+B8 innerworth | Innerworth - Mind over markets |  Have you felt under extreme pressure while putting on a trade, and found that you just couldn’t think straight? You questioned your trading plan, 
+B9 nifty-futures | Nifty Futures Trading: Benefits, Liquidity & Impact Cost * Thanks for quick response Karthik, As you mentioned in 4th point you advice me not to trade MIS nifty futures positions….
+
+===== c_s160 | is it a good time to buy gold?
+D1 hedging-futures | What is Hedging in Stock Market? Hedging with Futures Position Entry Price Current Price Exit Price P&L -1x 27JAN2022 FUTURES 1875.55 1876.9 0 -742.5 +1x 27JAN2022 1880CE 52.45 49.
+D2 varsity?comments=all&p=1626 | Futures Pricing Formula: Spot-Future Parity & Arbitrage 41. In terms of commodies i.e. for example am looking to buy a 1 kg lot of gold – FUT 5 Dec 23 – what would be the gold pric
+D3 introduction-to-stock-markets-video-seri | Why Should You Invest? [Watch Video] Stock Market Basics 96.   97.      *   98. Such a excellent work knowledge sharing the best for those who are new in share market 99. Hii Good 
+D4 commonly-used-jargons | Stock Market Jargons explained: Key terms for beginners *   158. sir , does face value changes on daily basis ? or it is fixed forever ? * No, it does not, changes as and when ther
+D5 introduction-to-stock-markets-video-seri | Why Should You Invest? [Watch Video] Stock Market Basics 1. Risk and Return go hand in hand. Higher the risk, the higher the Return. Lower the risk; lower is the Return. 2. The cor
+D6 introduction-to-stock-markets-video-seri | Why Should You Invest? [Watch Video] Stock Market Basics * Aashish, Varsity is a good place to start, request you to start from module 1, chapter 1. Wishing you the best in your jo
+D7 varsity?comments=all&p=1626 | Futures Pricing Formula: Spot-Future Parity & Arbitrage So, is there a trade here?? Which one we should buy as both are trading at higher prices. * Not an exciting opportunity this
+D8 introduction-to-stock-markets-video-seri | Why Should You Invest? [Watch Video] Stock Market Basics 7.   8. Sir i also want ot learn it but it seems very tough and i am not 18 and 18 + aged now so i can\’t *   9.      * Hel
+D9 varsity?comments=all&p=289 | Trading Terminal Guide: Market Watch, Orders & Bid * You need a mobile trading app to do this. Have you tried Zerodha\’s mobile platform? 483. respected karthik sir, this is a supp
+D10 varsity?comments=all&p=289 | Trading Terminal Guide: Market Watch, Orders & Bid * Yes, when you want to buy you look at ask price and when you want to sell you look at bid price. When you buy at 25, you can se
+B4 commodities-currency-government-securiti | All About Currency, Commodity & G-Sec Futures & Options * 8.1 – The London fix In the previous chapter, we discussed the various Gold contracts that are available on MCX. I want to
+B6 futures-trading-futures-trading | Forwards Market Explained [Watch Video] Futures Basics * Hey Wilson, I\’d suggest you call the support desk for this, they will guide you. 6. i want to lear n trading from stating,
+B7 personalfinance | All About Personal Finance on Mutual Funds Investment * Personal Finance revolves around planning your financials today so you can have a better tomorrow. This chapter explains the
+B8 varsity?comments=all&p=1626 | Futures Pricing Formula: Spot-Future Parity & Arbitrage 309. Dear Karthik sir, Is there any formula for calculating the fair value of spot price? Thanks in advance. *   310. In the
+B9 varsity?comments=all&p=1626 | Futures Pricing Formula: Spot-Future Parity & Arbitrage We will take up trading stratergies as a module – but before we get there ppl should be clear with Options and futures…so we
+B10 hedging-futures | What is Hedging in Stock Market? Hedging with Futures * Ah, the beta does not work like this – at least not on a day to day basis. It gives you an over sense of the risk. Also, the
+
+===== c_s161 | which mutual fund is best for a long term investor?
+D1 building-a-mutual-fund-portfolio | Building a Mutual Fund Portfolio [Watch Video] 1.   2. I am confused by your advice about index funds. When I try to buy a large-cap fund on Zerodha, it recommends I do index-funds
+D2 personalfinance | All About Personal Finance on Mutual Funds Investment * 32.1 – Investments This is the sexiest part of the personal finance journey and one that most people focus on. The amount of
+D3 introduction-to-stock-markets-video-seri | Why Should You Invest? [Watch Video] Stock Market Basics 81. Way of ellaborating the knowledge will definitely amaze the beginner nd actually will encourage to try some new sourcev
+D4 personalfinance | All About Personal Finance on Mutual Funds Investment * 11.1 – The origins of debt Over the next couple of chapters, we will cover the basics of debt mutual funds. As you may recol
+D5 personalfinance | All About Personal Finance on Mutual Funds Investment * Personal Finance revolves around planning your financials today so you can have a better tomorrow. This chapter explains the
+D6  | smallcase - Invest in ideas I have been using @smallcaseHQ for last 2 months. And that's really something. I will recommend my other friends to use this. Thanks @smallcaseHQ. Doing
+D7 introduction-to-stock-markets-video-seri | Why Should You Invest? [Watch Video] Stock Market Basics 1. Risk and Return go hand in hand. Higher the risk, the higher the Return. Lower the risk; lower is the Return. 2. The cor
+D8  | smallcase - Invest in ideas With smallcases, you have complete flexiblity over your investments, so you can add or remove stocks anytime with the 'manage' option. However, please e
+D9 mf | Buy and sell thousands of commission-free direct mutual funds in seconds - Coin by Zerodha All investments on Coin are in direct plans of mutual funds. No hidden commissions, no ex
+D10 introduction-to-stock-markets-video-seri | Why Should You Invest? [Watch Video] Stock Market Basics 69. Such a excellent wark knoledge sharing is thw best for those who are new in shre maket 70.      *   71. WATCHING VIDEOS
+B1 hedging-futures | What is Hedging in Stock Market? Hedging with Futures * The factsheet of the fund will give you the beta. But my advice, don\’t worry about hedging, the fund manager does this for 
+B2 hedging-futures | What is Hedging in Stock Market? Hedging with Futures *   28. Loved this chapter. Derivatives are useful for long term investors to protect their portfolio in corrections. 29. If a
+B3 hedging-futures | What is Hedging in Stock Market? Hedging with Futures 144. I am a beginner and trying to understand this. So if i am an investor and i would want my portfolio for a very long perio
+B5 minor | Open minor demat account online for free with Zerodha Money management is an important life skill, and the best way to teach your child is to get them involved early. Open a free m
+B7 features-on-coin | Zerodha Support Portal: Coin 1. How can units be authorised for redemption on CDSL after a SWP order is triggered?   1. How long will it take for mutual fund units to show up in th
+B8 payments-and-orders | Zerodha Support Portal: Coin > Payments and Orders > Orders on Coin ## Orders on Coin 1. Why did the mutual fund order get rejected? 2. Why is the mutual fund order rejected with t
+B9 understanding-mutual-funds | Zerodha Support Portal: Coin 1. What is my Coin login ID and how to log in to the Coin app?   1. Can I place multiple purchase or redemption orders in the same mutual fund scheme o
+B10 hedging-futures | What is Hedging in Stock Market? Hedging with Futures 38.   39. Do you mean Nifty spot ATM? That\’s my exact question. Sorry to bother you again… *   40. Hi Karthik, I have a query
+
+===== c_s162 | should I sell my shares before the budget?
+D1 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets * The share will be debited to your account on Wednesday evening. So you can sell them on Wednesday. If you want to be very safe, t
+D2 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets * yeh but confusion is read somewhere in zerodha forum =that if you buy back same stock before share-debit [beforeT2day] ,then shar
+D3 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets *   304.      *   305. When I sell my holding share how much amount do I have to keep in my account as margin money.. After selling
+D4 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets * Yes, you will. Safer to buy it few days in advance, maybe 7th or 8th. 446.   447. I don\’t understand what\’s wrong with my accou
+D5 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets *   195. Hi. In case I buy 100 shares of xyz at 100 rs cnc and if before closing time it goes to 120 rs. Can I sell it .and if yes 
+D6 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets *   877. First of all , thanks for providing such a clean and neat information. I have a doubt.As stated , the shares we sell gets 
+D7 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets * 1) No, it is applicable only when the shares are debited from your DP. In BTST, the shares would not have hit your DP yet Scenari
+D8 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets * Yes, you can withdraw funds that are fully settled and credited to your account. But ensure its free balance. 24. Do I need to tr
+D9 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets * 1) You can hold the shares for however long you want. DP charges are applicable only upon the sale of securities. 2) No. Its appl
+D10 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets I had ~ 3.5k in my account. After selling 7000 shares, I could buy back only 5800 initially, then for the remaining batch, I could 
+B1 hedging-futures | What is Hedging in Stock Market? Hedging with Futures 323. Thank you very much, Jagdeesh, Karthik! I just have a couple of more questions. (1.) You mentioned earlier that the Nifty
+B2 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets * On Tuesday, you will get credit upto 80% of sales proceed, which you can use to buy new shares. 607. I am not getting 80% of sale
+B3 nifty-futures | Nifty Futures Trading: Benefits, Liquidity & Impact Cost *   177.   178. You explain so simply and so brilliantly. Thank you for such a great job. I have a question apart from trad
+B4 hedging-futures | What is Hedging in Stock Market? Hedging with Futures * 1) Yeah, 6 months at least 2) Both values are different, people use them according to trading style. For short term = 6 mont
+B5 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets * Avi, I\’d suggest you create a ticket, one of my colleagues can look into the details and get back to you soon. 280.   281. Every
+B6 hedging-futures | What is Hedging in Stock Market? Hedging with Futures * Thanks sir, in your experience, which of these methods are most widely used by delta neutral traders in the Indian market? *
+B7 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets * I\’d suggest you load the stock in your market watch again. Further, check the holdings, you will find the stock under T1 quantit
+B8 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets *   631. Hi I had BHEL shares qty 125 which i sold at price 39.50 per share on Tuesday after a week i purchased but i received only
+B9 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets if you required the order number i will share with you, also provide me the mail id so i can raise the query, i am not finding any 
+B10 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets *   463. I have sold 1 NCC share at dated 24th in delivery ,but share amount is not credited in my account on the date of 1 June.Wh
+
+===== c_s163 | can you recommend a safe stock for retirement?
+D1 introduction-to-stock-markets-video-seri | Why Should You Invest? [Watch Video] Stock Market Basics 69. Such a excellent wark knoledge sharing is thw best for those who are new in shre maket 70.      *   71. WATCHING VIDEOS
+D2 introduction-to-stock-markets-video-seri | Why Should You Invest? [Watch Video] Stock Market Basics 1. Risk and Return go hand in hand. Higher the risk, the higher the Return. Lower the risk; lower is the Return. 2. The cor
+D3 introduction-to-stock-markets-video-seri | Why Should You Invest? [Watch Video] Stock Market Basics 96.   97.      *   98. Such a excellent work knowledge sharing the best for those who are new in share market 99. Hii Good 
+D4 hedging-futures | What is Hedging in Stock Market? Hedging with Futures * The idea is to insulate the portfolio completely. When you do so, you neither make a profit or loss. 89. Also, since I learn
+D5 commonly-used-jargons | Stock Market Jargons explained: Key terms for beginners *   158. sir , does face value changes on daily basis ? or it is fixed forever ? * No, it does not, changes as and when ther
+D6 national-pension-scheme | All About National Pension System: NPS Investment & Tax * If you are interested in learning about the National Pension Scheme (NPS), take a moment and give yourself some credit—ser
+D7 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets * Yes, you will. Safer to buy it few days in advance, maybe 7th or 8th. 446.   447. I don\’t understand what\’s wrong with my accou
+D8 introduction-to-stock-markets-video-seri | Why Should You Invest? [Watch Video] Stock Market Basics The instructors were knowledgeable and passionate about trading. Their real-world examples made complex concepts relatable.
+D9 nps | Invest in National pension scheme for a secure future - Coin by Zerodha > Invest in NPS now, open your NPS profile instantly and invest in any of the Pension Fund House scheme thro
+D10 hedging-futures | What is Hedging in Stock Market? Hedging with Futures * 1) You can do this with the commodity index 2) That\’s what the math suggests i.e the stock and index moves in opposite dire
+B1 hedging-futures | What is Hedging in Stock Market? Hedging with Futures * That I\’m not sure Ron, but I\’d prefer to build these myself. It is quite doable…in fact, most of the option strategies cha
+B2 modules | Zerodha Varsity Module: Complete List of Modules * Sector analysis is an extension of fundamental analysis. Each sector exhibits unique features and reacts differently to the same 
+B3  | smallcase - Invest in ideas I have been using @smallcaseHQ for last 2 months. And that's really something. I will recommend my other friends to use this. Thanks @smallcaseHQ. Doing
+B5 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets * 1) Yes, you will get margins right away. You can utilize these funds to buy stocks 2) No other charges. 998. Hi, I have bought so
+B6 building-a-mutual-fund-portfolio | Building a Mutual Fund Portfolio [Watch Video] 1.   2. I am confused by your advice about index funds. When I try to buy a large-cap fund on Zerodha, it recommends I do index-funds
+B7 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets 452. 1) If I were to purchase say 60 shares of xyz firm on 8th June 2021 and the ex date for xyz’s bonus issues of 1:2 is on 10th J
+B8 hedging-futures | What is Hedging in Stock Market? Hedging with Futures 2. I saw a video to calculate Beta , they are using WEEKLY Closing price of 10 years instead of DAILY. So what about the big d
+B9 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets * The share will be debited to your account on Wednesday evening. So you can sell them on Wednesday. If you want to be very safe, t
+B10  | smallcase - Invest in ideas For e.g., **Rising Rural Demand** smallcase benefits from growing rural consumption. You can invest in all the stocks in 1 click, track & manage your sm
+
+===== c_s164 | which IPO should I apply for this week?
+D1 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets *   750. I sold some of my shares on friday i.e 25sep 2020, but the amount has still not been available for withdrawl. What is the 
+D2 trading-and-markets | Zerodha Support Portal: Kite 1. What is Real Estate Investment Trust (REIT), and how to invest in REIT IPOs using UPI? 2. What are Infrastructure Investment Trusts (InvIT), and how
+D3 commonly-used-jargons | Stock Market Jargons explained: Key terms for beginners * Avi, you can short (overnight) only in the derivatives segment and not in the spot. Warrants and bills are short term debt
+D4 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets 1328. If I buy shares under CNC mode & sell on the same day then for calculating profit which brokerage calculator applies 1329. If
+D5 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets *   12. Sir if i buy and sell share in a day and in terminal i say i am going to go for long will it classify as intraday? * It is 
+D6 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets 854.   855. If I buy a delivery trade on Friday(T Day), will Sat and Sun be counted as T+1 and T+2 respectively or Monday and Tuesd
+D7 nifty-futures | Nifty Futures Trading: Benefits, Liquidity & Impact Cost * If the impact cost is around 0.02% or so, I would consider it as liquid. 190. I want to know if I can buy 81000 shares of
+D8 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets * The transaction will be considered as an intraday trade for 1000 qty, but you will get delivery for 100. 1) Intraday brokerage wi
+D9 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets 625. I had 100 shares in my Demat account. I sold them on Monday. Can I buy another company share with that money on same day or th
+D10 hedging-futures | What is Hedging in Stock Market? Hedging with Futures 94. Is it possible for you to look at momentum 30 stocks selection criteria and shed some light on the math used. * Will try a
+B1 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets * You need to talk to the support desk about this, I won\’t be able to help 577. I sold 9400 stocks of a company that were in my ho
+B4 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets * But if i traded shared as intraday, in which some are holding too in my profile. i want not able to understand that why it was so
+B5 commonly-used-jargons | Stock Market Jargons explained: Key terms for beginners * Click on the 1 month time interval below the chart and it automatically changes to 4 hours candles. 183. Hi, I have bought
+B6 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets Since in scenario 1, 2, 3, the stock was practically not in my demat account and I sold it, what will be the repercussions? Will DP
+B7 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets 369.   370. Hi I placed an order on Monday and money got deducted from my trading account. I sold those shares on the same day in a
+B8 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets *   9. I invest 52.60 Lakh in IPO of Vikram Solar Pvt Ltd through Premji Invest Ex. Said IPO sell and gain total 1,66,03,978. I wan
+B10 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets *   1009. Assume that I have already 100 shares of HUL bought for cash showing in my dmat since a month. today I buy 100 more for C
+
+===== c_s165 | should I use margin trading or just buy delivery?
+D1 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets *   304.      *   305. When I sell my holding share how much amount do I have to keep in my account as margin money.. After selling
+D2 varsity?comments=all&p=289 | Trading Terminal Guide: Market Watch, Orders & Bid Returning to the main buy order entry form, we move directly to the quantity once the order type is selected. Remember the task i
+D3 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets 1199. If a contract note has several buy/sell trades in a scrip, resulting in both square-off and delivery, then how can I determin
+D4 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets If yes, then please tell me what is the difference between Intra day and delivery trading? What are the benefits of using MIS over 
+D5 varsity?comments=all&p=289 | Trading Terminal Guide: Market Watch, Orders & Bid 37. Why on KITE, Bank Nifty spot chart candle starts at 9:13 or 9:14. Why not at 9:15 38. When we short sell a share with it\’s p
+D6 varsity?comments=all&p=289 | Trading Terminal Guide: Market Watch, Orders & Bid * 1) Yes, the exchanges treat all orders the same way. MIS/CNC/NRML etc are all broker conventions 2) Yes, you can do that. 201. 
+D7 varsity?comments=all&p=289 | Trading Terminal Guide: Market Watch, Orders & Bid 7. An order book lets you track orders that are both open and completed. You can modify the open orders by clicking on the modify
+D8 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets I had ~ 3.5k in my account. After selling 7000 shares, I could buy back only 5800 initially, then for the remaining batch, I could 
+D9 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets * still yet to understand the Zero brokerage concept on Delivery trades as i believe brokerage is deducting while buying. * No, not
+D10 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets *   1359. Hi Karthik, 1. How to do I execute the order of short deliver trading (“CNC”?!!!) based on SLBS (Securities Lending and B
+B1 varsity?comments=all&p=289 | Trading Terminal Guide: Market Watch, Orders & Bid 508. Can you please expand the acronyms? What is CNC, MIS or NRML? Do other brokers also use these terms? I came to zerodha after
+B2 varsity?comments=all&p=289 | Trading Terminal Guide: Market Watch, Orders & Bid I am requesting you to please incorporate all order events (in Kite & Pi) with a Sound & Better to be it as a Normal sound like B
+B3 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets * I am beginner to trading and for past 2 days I have been doing intra day trading. I had funds of 5k in my account. 1. on day 1. I
+B4 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets 1162. I am a new to share market, just opened Demat and trading account a week ago with SBI and i am trading since last 3 days. I j
+B5 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets *        * Sir, Please let me know whether fund transfer from bank account to trading account or from trading account to bank accou
+B6 varsity?comments=all&p=289 | Trading Terminal Guide: Market Watch, Orders & Bid just a small segment of how to use them ? either here or on youtube . *   474.      * Use MIS when you want to square off your or
+B8 nifty-futures | Nifty Futures Trading: Benefits, Liquidity & Impact Cost *        * Hello sir You did reply, as i believe, in very philosphical way. I request you to elaborate, if possible, a litt
+B9 varsity?comments=all&p=289 | Trading Terminal Guide: Market Watch, Orders & Bid 298. I am verymuch new to Future trading. How much amount / margin need to do trade. Example if i buy SBI future for Rs.302/- e a
+B10 varsity?comments=all&p=289 | Trading Terminal Guide: Market Watch, Orders & Bid * Pramod, you must have other positions open. I\’d suggest you speak to the customer support desk for this. 68. In your Mobile te
+
+===== c_s166 | what stocks will go up tomorrow?
+D1 varsity?comments=all&p=289 | Trading Terminal Guide: Market Watch, Orders & Bid *   196. During Intraday trading in the morning today, Company \”Titan\” share trading automatically get pop on the screen and it
+D2 varsity?comments=all&p=1626 | Futures Pricing Formula: Spot-Future Parity & Arbitrage at time, I see nifty moves, 30-40 points but nifty future moves more than the underlying (say 45-55pts), what causes this? K
+D3 varsity?comments=all&p=1626 | Futures Pricing Formula: Spot-Future Parity & Arbitrage 425.      * Finally We are done with Futures! Will be uploading the same by end of this week. Thanks for your patience. 426.
+D4 varsity?comments=all&p=289 | Trading Terminal Guide: Market Watch, Orders & Bid * If the stock is not listed, then it wont show up in the order form. But yes, a company can be listed in more than 1 exchange. 4
+D5 varsity?comments=all&p=1626 | Futures Pricing Formula: Spot-Future Parity & Arbitrage * That won\’t really have an impact on future prices as the price will be adjusted and the futures will reflect the adjusted
+D6 varsity?comments=all&p=1626 | Futures Pricing Formula: Spot-Future Parity & Arbitrage 253. Thanks for the detailed description, Karthik. I had a major query: At multiple places, you have mentioned that the futu
+D7 varsity?comments=all&p=1626 | Futures Pricing Formula: Spot-Future Parity & Arbitrage 146. During short covering, how stock price increase.Future price derived from spot price, so buying in cash is required, wh
+D8 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets *        * The type is CNC, the placed a scale order yesterday it was open but automatically it got cancelled please help me i am i
+D9 varsity?comments=all&p=1626 | Futures Pricing Formula: Spot-Future Parity & Arbitrage 297.      *   298. So if the futures price on the index is above the current value of the index, will that have any effect o
+D10 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets 1265. I bought some shares on Wednesday. Technically it should show t+2 in my holdings sections but it is still showing t1 is it no
+B1 hedging-futures | What is Hedging in Stock Market? Hedging with Futures 173. A few doubts at this point again w.r.t portfolio hedging… 1. If I have a portfolio of mixed stocks, small cap, mid cap an
+B2 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets 796.   797. Will all complete 70 shares go for auction? Or only 50(after deducting 20 from my holdings) go for auction? Do I need t
+B3 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets * If you buy stocks today, then the stocks will hit your DEMAT on T+2 basis, not T+3. If I\’ve stated T+3, then please do ignore th
+B4 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets * 1) Yes, you will get margins right away. You can utilize these funds to buy stocks 2) No other charges. 998. Hi, I have bought so
+B5 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets * Amrut – my bad, I\’m not good at reading Hindi. Request you to kindly translate that to English. * Can buy now and pay latter (t+
+B6 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets *   395. I have a doubt that the stocks we are holding produces returns.. Soo now where the return money goes to either demat accou
+B7 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets *   195. Hi. In case I buy 100 shares of xyz at 100 rs cnc and if before closing time it goes to 120 rs. Can I sell it .and if yes 
+B8 nifty-futures | Nifty Futures Trading: Benefits, Liquidity & Impact Cost * 1) This simpler terms you need to take a call on the direction of the index. If you expect the index to go up, it implies
+B9 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets 1153. I have found multiple discrepancies in my account PA2411 in the past two months (October 2017 and November 2017). I have prev
+B10 hedging-futures | What is Hedging in Stock Market? Hedging with Futures In fact the answer to both these questions is not really straight forward. We will understand how and why shortly. For now we 
+
+===== c_s167 | what is Groww's brokerage for delivery trades?
+D1 varsity?comments=all&p=289 | Trading Terminal Guide: Market Watch, Orders & Bid * 1) The settlement from the broker\’s end happens on a EOD basis, so this enables intraday trading 2) Yes 3) The shares will for
+D2 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets 1199. If a contract note has several buy/sell trades in a scrip, resulting in both square-off and delivery, then how can I determin
+D3 varsity?comments=all&p=289 | Trading Terminal Guide: Market Watch, Orders & Bid 7. An order book lets you track orders that are both open and completed. You can modify the open orders by clicking on the modify
+D4 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets * There are no brokerage charges for delivery based trades, Pranav. I\’d suggest you look at your ledger for clarity. 983. Where ca
+D5 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets 1162. I am a new to share market, just opened Demat and trading account a week ago with SBI and i am trading since last 3 days. I j
+D6 varsity?comments=all&p=289 | Trading Terminal Guide: Market Watch, Orders & Bid * You will have to manually cover this. I\’d suggest you explore Bracker Order for both SL and target orders. * but in case of br
+D7 varsity?comments=all&p=289 | Trading Terminal Guide: Market Watch, Orders & Bid *   450. In order book snapshot: The order type is limit and you have limited the buy price at 332 In trade book snapshot: Why is
+D8 varsity?comments=all&p=289 | Trading Terminal Guide: Market Watch, Orders & Bid * Pramod, you must have other positions open. I\’d suggest you speak to the customer support desk for this. 68. In your Mobile te
+D9 varsity?comments=all&p=289 | Trading Terminal Guide: Market Watch, Orders & Bid Returning to the main buy order entry form, we move directly to the quantity once the order type is selected. Remember the task i
+D10 varsity?comments=all&p=289 | Trading Terminal Guide: Market Watch, Orders & Bid * Yup, you are right in all the cases, except for the Q1, case 2. For this I would suggest you check out Bracket order. More on B
+B1 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets And if so, how will the broker collect the balance amount (if any) from the client? Are there practically any client accounts that 
+B2 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets 1160. What is meant by \”Taxable value of Supply(brokerage)\”? Is it like the brokerage can only be partially taxed, if yes, why? *
+B6 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets * Squaring off a position means that you are closing or netting off an existent position. For example I have bought 100 shares of I
+B7 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets For example a short trade is placed and when trader tries to square off, two orders gets placed. First one is square off and second
+B8 charges | Zerodha brokerage charges, fees & taxes on trading and investing Interest is levied at 18% a year or 0.05% per day on the debit balance in your trading account. Learn more. For Del
+B9 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets * No risk involved, you make a profit of Rs.10 share. Yes, MIS product offers higher leverage. * To summarize Venkat\’s point, CNC 
+B10 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets *            * When can we expect the Reliance bonus share to be credited in our demand ac in kite. 1239.      *   1240. what is th
+
+===== c_s168 | how do I open an account with Upstox?
+D1 non-individualcommodityaccount | How to open a non-individual commodity account if an equity account already exists? To open a non-individual commodity account when an equity account already exists, the following 
+D2 non-individual-account | How to open a non-Individual account with Zerodha? Non-individual accounts, except HUF accounts, can only be opened offline. Individual and HUF accounts can be opened online. The d
+D3 how-to-open-a-corporate-account-for-a-pr | What are the documents required to open a corporate account? The brokerage charges for Institutional accounts (PMS/AIF/FPI) differ from the regular Non-Individual accounts. To open
+D4 what-is-the-procedure-for-a-foreign-nati | What is the procedure for a foreign national to open a trading account at Zerodha? # What is the procedure for a foreign national to open a trading account at Zerodha? * The broker
+D5 trading-account-for-pms-aif-fpi | How to open a trading account for PMS/AIF/FPI in Zerodha? You can open a Zerodha trading account for a SEBI-registered PMS (Portfolio Management Service), AIF (Alternative Investme
+D6 huf-account-opening | How to open a HUF account at Zerodha online? You can open a Hindu Undivided Family (HUF) account at Zerodha entirely online, and it is completely free. Your account will be opened 
+D7 company-partnership-and-huf-account-open | Zerodha Support Portal: Account Opening 1. What are the account opening, brokerage and other transactional charges applicable to a corporate account at Zerodha? 2. What documents a
+D8 terms-and-conditions | Terms and Conditions 3.     1. Before availing of any online trading services on the Platform, the Client is required to complete Zerodha’s registration process, as may be prescrib
+D9 resident-individual | Zerodha Support Portal: Account Opening 1. Can I open a demat account if I already have a trading or commodity account? 2. Can I open a trading and demat account with Zerodha if I 
+D10 huf-account-opening | How to open a HUF account at Zerodha online? 5. Enter the Karta and coparcener details, including the coparcener's passport-size photo and their wet signatures. Complete the DigiLo
+B1 two-factor-authentication-2fa | Two factor authentication (2FA) – Z-Connect by Zerodha 1. Use a long password that is not used anywhere else. Short phrases and sentences make for strong passwords. 2. Never share 
+B3 varsity?comments=all&p=289 | Trading Terminal Guide: Market Watch, Orders & Bid Please let me know under what circumstances this happens, that LTP price will be different from the one listed in NSE site ? * An
+B4 general-kite | Zerodha Support Portal: Kite 2. Why do I get "maximum allowed order request exceeded" error even though I haven't placed 5000 orders on Kite Connect API?   1. How to login to Kite 
+B5 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets As part of our goal to provide you with the best trading exposures and seamless reporting of your margins to the Exchange, we have 
+B6 commonly-used-jargons | Stock Market Jargons explained: Key terms for beginners 165. hello karthik, i need a feedback on nifty trading academy… or can you suggest me the best trading academy in india to b
+B7 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets *   883. *Please tell me refund is possible or not ??? *How can i get my account opening fee?? *What\’s the processor for refund ??
+B8 varsity?comments=all&p=289 | Trading Terminal Guide: Market Watch, Orders & Bid * I\’m glad you liked the services offered. I\’ll pass this feedback on Kite to the technology team. 374. I am new to Zerodha pla
+B9 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets 75. I sold my shares at a profit. However I see the total P&l showing negative. Does this mean I have incurred loss and not profit.
+B10 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets * 1) DP charges are Rs.13.5 per script, irrespective of the quantity 2) 13.5 + 13.5 3) No 4) On T+1, the shares are still not in yo
+
+===== c_s169 | does Angel One charge an annual maintenance fee?
+D1 what-is-the-annual-maintenance-charge | Account Maintenance Charge (AMC): Explanation and slabs of charges AMC is free for the first year for all resident individual accounts opened on or after 1st June 2026. Account Mai
+D2 huf | Open a free HUF demat account online with Zerodha > What are the charges involved in opening and maintaining a HUF demat account with Zerodha? ### What are the charges involved in 
+D3 charges-trust-account | What are the account opening, brokerage and other transactional charges applicable to a trust account at Zerodha? # What are the account opening, brokerage and other transactional 
+D4 charges | Zerodha brokerage charges, fees & taxes on trading and investing Interest is levied at 18% a year or 0.05% per day on the debit balance in your trading account. Learn more. For Del
+D6 what-is-the-brokerage-and-charges-to-ope | Charges for a Hindu Undivided Family (HUF) account at Zerodha > What are the account opening, brokerage, and other transactional charges applicable to a Hindu Undivided Family (HUF
+D8 charges-llp | What are the account opening, brokerage and other transactional charges for a Limited Liability Partnership (LLP) account at Zerodha? # What are the account opening, brokerage and 
+D10 how-to-open-a-basic-service-demat-accoun | Basic Services Demat Account (BSDA): Explained along with charges > What is a Basic Services Demat Account (BSDA) and how can you open one at Zerodha? # What is a Basic Services De
+B2 philosophy | Product and business philosophies We do not subject our customers to incessant push notifications, UI dark patterns, and gimmicks designed to "engage" them. In fact, we fundamental
+B3 terms-and-conditions | Terms and Conditions 23.     1. The refund & cancellation policy for all payments made or fees paid towards account opening or availing of any other services from Zerodha shall be 
+B4 charges | Zerodha brokerage charges, fees & taxes on trading and investing * MTF Interest: 0.04% per day (₹40 per lakh) on the funded amount. The interest is applied from T+1 day until the d
+B5 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets I am still getting the 10 shares in my holding at the rate of 200 and I got profit of only (210-206)*10 = 40/- Please let me know h
+B6 charges | Zerodha brokerage charges, fees & taxes on trading and investing All equity delivery investments (NSE, BSE), are absolutely free — ₹ 0 brokerage. Flat ₹ 20 or 0.03% (whichever is l
+B7 minor | Open minor demat account online for free with Zerodha Money management is an important life skill, and the best way to teach your child is to get them involved early. Open a free m
+B8 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets 38. Why my amount is not showing in funds after selling ? I have received a mail in form of tax invoices but it’s not available in 
+B9 nri | Open NRI demat & trading account online with Zerodha Start investing in Indian markets from anywhere in the world. With transparent pricing, fast & secure trading platforms, and su
+B10 how-do-i-deactivate-f-o-on-my-account | How to deactivate F&O, Commodity, or Currency segment? You can deactivate your F&O (Futures and Options), Commodity, or Currency segment in two ways: You can temporarily disable yo
+
+===== c_s170 | what is ICICI Direct's brokerage?
+D1 nri | Open NRI demat & trading account online with Zerodha Start investing in Indian markets from anywhere in the world. With transparent pricing, fast & secure trading platforms, and su
+D2  | Zerodha: Online brokerage platform for stock trading & investing That's why 1.8+ crore customers trust Zerodha with ~ ₹9 lakh crores of equity investments, making us India’s larges
+D3 mf | Buy and sell thousands of commission-free direct mutual funds in seconds - Coin by Zerodha All investments on Coin are in direct plans of mutual funds. No hidden commissions, no ex
+D4 pis-account-mapping-to-zerodha-account | How can a PIS account be mapped with Zerodha? * **For multiple brokers:** Contact your ICICI Bank Relationship Manager (RM) to request a PIS extension account, then submit the new 
+D5 products | Zerodha's Products: Our technology, trading and investment platforms Our ultra-fast flagship trading platform with streaming market data, advanced charts, an elegant UI, and more. 
+D6  | Coin by Zerodha - Buy and sell thousands of commission-free direct mutual funds in seconds Save up to 1% in commissions by Investing in zero commission direct mutual funds for free
+D7 terms-and-conditions | Terms and Conditions 1.     1. These terms and conditions (“Terms”) contain important information pertaining to your trading and demat accounts with Zerodha Broking Limited and Zer
+D8 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets * There are no brokerage charges for delivery based trades, Pranav. I\’d suggest you look at your ledger for clarity. 983. Where ca
+D9 charges | Zerodha brokerage charges, fees & taxes on trading and investing Interest is levied at 18% a year or 0.05% per day on the debit balance in your trading account. Learn more. For Del
+D10 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets 721. I sell Option call today which i bought yesterday, When will be profit settled in my account ….? 722. If i sell my shares on F
+B1 varsity?comments=all&p=289 | Trading Terminal Guide: Market Watch, Orders & Bid * 1) Its not a technical problem The position tab shows your day\’s activity since this is a CNC sell, you can ignore the same 2)
+B2 varsity?comments=all&p=289 | Trading Terminal Guide: Market Watch, Orders & Bid Please let me know under what circumstances this happens, that LTP price will be different from the one listed in NSE site ? * An
+B3 commodities-currency-government-securiti | All About Currency, Commodity & G-Sec Futures & Options * 8.1 – The London fix In the previous chapter, we discussed the various Gold contracts that are available on MCX. I want to
+B4 commonly-used-jargons | Stock Market Jargons explained: Key terms for beginners 145. sir, In kite web, i have changed pin1 & pin2 as stocks, i want to keep nifty and sensex indices in pin1 & pin2, how to 
+B5 charges | Zerodha brokerage charges, fees & taxes on trading and investing All equity delivery investments (NSE, BSE), are absolutely free — ₹ 0 brokerage. Flat ₹ 20 or 0.03% (whichever is l
+B6 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets * 1) No, it is applicable only when the shares are debited from your DP. In BTST, the shares would not have hit your DP yet Scenari
+B7 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets 1160. What is meant by \”Taxable value of Supply(brokerage)\”? Is it like the brokerage can only be partially taxed, if yes, why? *
+B8 company-partnership-and-huf-account-open | Zerodha Support Portal: Account Opening 1. What are the account opening, brokerage and other transactional charges applicable to a corporate account at Zerodha? 2. What documents a
+B9 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets 1225. Divis lab\’s gives dividend of rs 10/share so how i check in my zerodha account about dividend amount. *   1226. hi i have ju
+B10 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets *   1346. what if i have 10000 rupees and have purchased 110 shares of reliance using the leverage option and have not sold the sha
+
+===== c_s171 | how do I close my HDFC Securities account?
+D1 process-to-close-a-non-individual-zerodh | What is the process to close a non-individual Zerodha account? You can close your non-individual Zerodha account by submitting the account closure form with the required signatures
+D2 pis-account-mapping-to-zerodha-account | How can a PIS account be mapped with Zerodha? For multiple brokers, contact your HDFC Bank PIS relationship manager to request a PIS extension, then submit the extension letter to 
+D3 pis-account-yes-bank-change | How to change PIS account linked with Zerodha? 1. **Close your existing PIS account:** Initiate the PIS account closure with your existing bank and obtain the No Objection Certific
+D4 pis-account-mapping-to-zerodha-account | How can a PIS account be mapped with Zerodha? The process to map your  Portfolio Investment Scheme (PIS)  account with Zerodha varies by bank. Each bank requires specific documents
+D5 hdfc-enet-form-cbx | How to fill the E-Net form (CBX) to update your PIS account balance in Kite? # How to fill the E-Net form (CBX) to update your PIS account balance in Kite? You need to submit the H
+D6 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets 311. Sir, I have shares in cdsl demat account opened through Zerodha it was under cnc, it was for long term, oppertunity arised for
+D7 how-to-open-a-corporate-account-for-a-pr | What are the documents required to open a corporate account? The brokerage charges for Institutional accounts (PMS/AIF/FPI) differ from the regular Non-Individual accounts. To open
+D8 refund-of-transfer-charges | How to get a refund on transfer charges when moving holdings to Zerodha? If you transfer your holdings from another broker to Zerodha, Zerodha refunds the transfer charges your cur
+D9 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets * Thats because the shares will hit your Demat on T+2 and further it gets debited from your DEMAT account. Hence DP charges are app
+D10 how-do-i-deactivate-f-o-on-my-account | How to deactivate F&O, Commodity, or Currency segment? You can deactivate your F&O (Futures and Options), Commodity, or Currency segment in two ways: You can temporarily disable yo
+B1 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets 938. I have placed the sell order for 500 quantity and it shows -500. Do I have to Exit also or my transaction is complete??? Pleas
+B2 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets *          * Krishna, I believe our Support team responded back to your ticket through Email yesterday. The issue is resolved 1082.
+B4 varsity?comments=all&p=1626 | Futures Pricing Formula: Spot-Future Parity & Arbitrage * Only the current month contract will be squared off, the next month will continue to stay open. No penalty charges as such
+B5 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets 1220. If I\’ve 10 shares of HDFC in my DEMAT and I sell them at 12:30 pm. If I sell them for 1700 at 12:30 pm. Can I buy other stoc
+B6 hedging-futures | What is Hedging in Stock Market? Hedging with Futures * 1) Yeah, 6 months at least 2) Both values are different, people use them according to trading style. For short term = 6 mont
+B7 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets 4. When you sell shares, the shares are blocked immediately, and the sale proceeds are credited again on T+1 day. 5. Earmarking of 
+B8 commonly-used-jargons | Stock Market Jargons explained: Key terms for beginners * 1. IPO can be bought using ASBA service provided by your Bank whenever the company is open for issue. If allotted, the sha
+B9 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets *   631. Hi I had BHEL shares qty 125 which i sold at price 39.50 per share on Tuesday after a week i purchased but i received only
+B10 two-factor-authentication-2fa | Two factor authentication (2FA) – Z-Connect by Zerodha Alternatively, you can enable device lock on your mobile, 2FA will not be asked. Here’s how to do it. 10. CLIENT CODE FLU177 
+
+===== c_s172 | is Dhan cheaper than other brokers?
+D1 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets The reason it\’s not included in the brokerage calculator is because it is charged per scrip, not per trade. We have this informati
+D2 charges | Zerodha brokerage charges, fees & taxes on trading and investing Interest is levied at 18% a year or 0.05% per day on the debit balance in your trading account. Learn more. For Del
+D3 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets * I have question if I sell one share after it got credited in Demat account. What are the charges I need to pay for it. Thanks. * 
+D4 varsity?comments=all&p=289 | Trading Terminal Guide: Market Watch, Orders & Bid * 1. Your buy average price is Rs 8.2 regardless of how many orders you\’ve bought it in(The calculation goes by (10000*7.7+10000
+D5 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets 1153. I have found multiple discrepancies in my account PA2411 in the past two months (October 2017 and November 2017). I have prev
+D6 open-account | Open a free demat and trading account online at Zerodha Move your holdings to Zerodha and we'll cover your transfer costs, up to ₹500, learn more. Zero charges for equity & mutual 
+D7 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets * 1) DP charges are Rs.13.5 per script, irrespective of the quantity 2) 13.5 + 13.5 3) No 4) On T+1, the shares are still not in yo
+D8 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets 954. Karthik Rangappa says: August 8, 2019 at 11:31 am The brokerage is dependent on the number of orders you place, Bhavesh. Eg: (
+D9 varsity?comments=all&p=289 | Trading Terminal Guide: Market Watch, Orders & Bid Shouldnt it be changed to green from red? as the price has increased to 1020.80? * I think its a typo, I guess in tented to say t
+D10 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets *          * Krishna, I believe our Support team responded back to your ticket through Email yesterday. The issue is resolved 1082.
+B1 varsity?comments=all&p=1626 | Futures Pricing Formula: Spot-Future Parity & Arbitrage So, is there a trade here?? Which one we should buy as both are trading at higher prices. * Not an exciting opportunity this
+B2 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets * I checked the brokerage amount and the ledger and the balance is fine today. Thanks * The P&L is adjusted at the end of the day w
+B3 nifty-futures | Nifty Futures Trading: Benefits, Liquidity & Impact Cost 9. The thing is that futures are costlier. Because of the value of the futures, higher STT and other charges. Synthetic fut
+B4 varsity?comments=all&p=1626 | Futures Pricing Formula: Spot-Future Parity & Arbitrage 2. The futures remained at a premium to the spot through most parts of the series. 3. Towards the end of the series (highlig
+B5 varsity?comments=all&p=1626 | Futures Pricing Formula: Spot-Future Parity & Arbitrage 2) Also, no matter how bearish the market is, i have noticed that the far month future is always in premium, why so ? *   75
+B6 nifty-futures | Nifty Futures Trading: Benefits, Liquidity & Impact Cost 123. i don\’t know if this is a right question.does derivatives affect the underlying in any possible way? *   124.   125. 
+B7 varsity?comments=all&p=1626 | Futures Pricing Formula: Spot-Future Parity & Arbitrage * Technically it should trade at a premium, but the short term demand supply can dictate the theoretical pricing formula. Sh
+B8 nifty-futures | Nifty Futures Trading: Benefits, Liquidity & Impact Cost * The monthly derivatives contract expires on the last Thursday of every month, Balaji. The date is set by the exchange, br
+B9 varsity?comments=all&p=1626 | Futures Pricing Formula: Spot-Future Parity & Arbitrage 268. I have a query on Calendar Spreads. If current month future price is cheaper than fair price and far month price is hig
+B10 introduction-to-stock-markets-video-seri | Why Should You Invest? [Watch Video] Stock Market Basics 69. Such a excellent wark knoledge sharing is thw best for those who are new in shre maket 70.      *   71. WATCHING VIDEOS
+
+===== c_s173 | what are the account charges at 5paisa?
+D1 what-is-the-brokerage-and-charges-for-tr | What are the account opening, brokerage and other transactional charges applicable to a corporate account at Zerodha? # What are the account opening, brokerage and other transactio
+D5 charges | Zerodha brokerage charges, fees & taxes on trading and investing Interest is levied at 18% a year or 0.05% per day on the debit balance in your trading account. Learn more. For Del
+D6 charges-llp | What are the account opening, brokerage and other transactional charges for a Limited Liability Partnership (LLP) account at Zerodha? # What are the account opening, brokerage and 
+D7 what-is-the-brokerage-and-charges-to-ope | Charges for a Hindu Undivided Family (HUF) account at Zerodha > What are the account opening, brokerage, and other transactional charges applicable to a Hindu Undivided Family (HUF
+D8 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets * I have question if I sell one share after it got credited in Demat account. What are the charges I need to pay for it. Thanks. * 
+D9 what-is-the-annual-maintenance-charge | Account Maintenance Charge (AMC): Explanation and slabs of charges AMC is free for the first year for all resident individual accounts opened on or after 1st June 2026. Account Mai
+D10 huf | Open a free HUF demat account online with Zerodha > What are the charges involved in opening and maintaining a HUF demat account with Zerodha? ### What are the charges involved in 
+B1 company-partnership-and-huf-account-open | Zerodha Support Portal: Account Opening 1. What are the account opening, brokerage and other transactional charges applicable to a corporate account at Zerodha? 2. What documents a
+B8 trust-account | What documents are required to open an account for a trust at Zerodha? To learn about the applicable charges, see  What are the account opening, brokerage and other transactional c
+B9 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets *   98. Can you explain with an example how the broker would misuse the shares in the earlier process where on sell, wherein shares
+B10 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets * You need the full amount at the time of placing the buy order for these shares. 152. I have sold.my shares on October 14, 2022 bu
+
+===== c_s174 | does Kotak Securities offer free equity delivery?
+D1 charges | Zerodha brokerage charges, fees & taxes on trading and investing All equity delivery investments (NSE, BSE), are absolutely free — ₹ 0 brokerage. Flat ₹ 20 or 0.03% (whichever is l
+D2 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets * There are no brokerage charges for delivery based trades, Pranav. I\’d suggest you look at your ledger for clarity. 983. Where ca
+D3 charges | Zerodha brokerage charges, fees & taxes on trading and investing Interest is levied at 18% a year or 0.05% per day on the debit balance in your trading account. Learn more. For Del
+D4 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets 54. where does the proceeds of sold GS Govt of India units sold are credited? into fund balance or credited directly into the bank 
+D5 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets 1162. I am a new to share market, just opened Demat and trading account a week ago with SBI and i am trading since last 3 days. I j
+D6 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets | Zero for Equity Delivery. For intraday, charges are 0.03% or Rs.20/- whichever is lower, per executed order  | | --- | Additional
+D7 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets * The bonus shares will be credited to your trading account the moment RIL issues them. I\’d suggest you speak to your broker about
+D8 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets 49. I am a bit confused in my friend\’s case of physical settlement of option. Please guide how will the monetory settlement work M
+D9 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets 1215. When can we expect the Reliance bonus share to be credited in our demand ac in kite. * Can you please check with the Support 
+D10 commonly-used-jargons | Stock Market Jargons explained: Key terms for beginners *   194. I\’m absolutely loving the varsity. What I want to ask is, if it\’s possible to short in delivery. I\’ve only heard
+B1 philosophy | Product and business philosophies We do not subject our customers to incessant push notifications, UI dark patterns, and gimmicks designed to "engage" them. In fact, we fundamental
+B2 personalfinance | All About Personal Finance on Mutual Funds Investment * 18.1 – Mutual Fund metrics By now, I suppose we understand different types of mutual fund categories and what goes under the
+B3 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets 4. When you sell shares, the shares are blocked immediately, and the sale proceeds are credited again on T+1 day. 5. Earmarking of 
+B5 varsity?comments=all&p=289 | Trading Terminal Guide: Market Watch, Orders & Bid * How to trading commodity in kite app and what is leverage process in kite app 304. Dear sir, can i place equity cash order (Buy
+B6 varsity?comments=all&p=1626 | Futures Pricing Formula: Spot-Future Parity & Arbitrage Also, how does all this differ if we bring into context the commodity and the currency futures ? * They work across any asse
+B8 terms-and-conditions | Terms and Conditions 3. Securities pay-in to Zerodha: Delivery of all securities required for fulfilment of trades must be made from the Client to Zerodha within 24 hours of execut
+B9 what-will-be-the-leverage-given-to-a-com | Will Zerodha offer higher leverage if a corporate account is held with Zerodha? No, Zerodha will not offer you higher leverage for corporate accounts. Zerodha does not distinguish 
+B10 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets * 1) You will get it the same day, which you can withdraw the next day 2) The profit will not get multiple, rather the amount with 
+
+===== c_s175 | how do I withdraw funds from my Paytm Money account?
+D1 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets *   477. Here i made a useful calculator for yrading calculayion on investment if you guys like please comment me … 478. Hi anybody
+D2 mandate | Zerodha Support Portal: Funds 1. How to set up automatic fund transfers from a bank account to a Zerodha account?   1. Why does money get debited from my bank account before the sc
+D3 fund-withdrawal | Zerodha Support Portal: Funds 1. When will I receive credit of funds for my withdrawal request if tomorrow is a bank holiday? 2. When will I receive the funds in my bank account af
+D4 varsity?comments=all&p=289 | Trading Terminal Guide: Market Watch, Orders & Bid Does it identify my trading account based on my linked bank account where I initiate the transfer from? * I\’d suggest you login 
+D5 introduction-to-stock-markets-video-seri | Why Should You Invest? [Watch Video] Stock Market Basics 7.   8. Sir i also want ot learn it but it seems very tough and i am not 18 and 18 + aged now so i can\’t *   9.      * Hel
+D6 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets 715. If I sell my shares on Friday when can I withdraw the money , when will it arrive at the withdrawabel amount?? *   716. Sir gm
+D7 varsity?comments=all&p=289 | Trading Terminal Guide: Market Watch, Orders & Bid *   234. How much timewill it take to get money in my bank after i filed a withdrawal request? *   235. Dear sir, suppose I place
+D8 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets *   560. Hey, I sold my shares on Friday around 3.15pm and it\’s close to 4pm on Monday and according to your T+2days concept I\’m 
+D9 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets 6. I bought SBI Share and sold it the same day but I did not receive the amount in my funds. *        * But in the article it is me
+D10 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets * If i sell my shares on Thursday when i will able to transfer money in my bank account from Trading account? *          *         
+B2 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets Can you please tell why is there such discrepancy? Do I have to put an EXTRA 20% as cash inspite of buying full price on CNC? If ye
+B3 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets 554. If I have shares of \”Company A\” in holdings and I have shares of same \”Company A\” in T1 and I sell the shares with CNC opt
+B4 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets *   98. Can you explain with an example how the broker would misuse the shares in the earlier process where on sell, wherein shares
+B5 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets 366. i have short sell VIPIND 1900@462.5 Thursday 12 August. My Query is T+2 days is 17 Aug 2021 so is posible this date is Auction
+B6 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets * All shares are credited and debited from your demat account only. 21st shares will be fully settled on 23rd i.e T+2, 23rd shares 
+B7 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets * This is a case of partial fill. The order will remain open and keep getting filled as and when the quantities are available for y
+B9 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets * You cannot withdraw the funds on T+1 as technically this is a credit given to you on T+1, which you can use to buy other stocks. 
+B10 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets 187. I seles holding shares in cnc today, I was purchased Rs1574, now I sales that share today at Rs 1600 , but in my balance not s
+
+===== c_s176 | what's the weather like today?
+D1 innerworth | Innerworth - Mind over markets |  We’ve been bombarded with stories about Martha Stewart all weekend. The media can’t seem to let up. If you haven’t heard, Ms Stewart was found gui
+D2 varsity?comments=all&p=289 | Trading Terminal Guide: Market Watch, Orders & Bid *   196. During Intraday trading in the morning today, Company \”Titan\” share trading automatically get pop on the screen and it
+D3 nifty-futures | Nifty Futures Trading: Benefits, Liquidity & Impact Cost * You can open the market depth on Kite, you will see where the maximum liquidity lies in the stock. * Thanks for reply. Ho
+D4 innerworth | Innerworth - Mind over markets |  Have you ever had a bad day when nothing seemed to go right, a day where it seemed as if every decision you made was wrong? Perhaps you bought at 
+D5 commonly-used-jargons | Stock Market Jargons explained: Key terms for beginners 162. Hello sir ? Suppose some share closed at rupees 100 on Monday and it opened at 110 on Tuesday, so does it mean that the
+D6 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets *   12. Sir if i buy and sell share in a day and in terminal i say i am going to go for long will it classify as intraday? * It is 
+D7 varsity?comments=all&p=289 | Trading Terminal Guide: Market Watch, Orders & Bid 335.      *   336. I have one doubt in CNC… Yesterday i just buy 20000 quantities for the price of 0.3paisa. but i can\’t sell th
+D8 innerworth | Innerworth - Mind over markets |  Trading is fast-paced. The markets can move rapidly, and it is sometimes necessary to react quickly and correctly. Depending on your experience an
+D9 nifty-futures | Nifty Futures Trading: Benefits, Liquidity & Impact Cost 219. Hi I have a question If today difference between underlying and future of near month is 35 points On expiry will neces
+D10 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets 993. I haven\’t traded anything for two market days, but my free cash has declined. What\’s the reason for this? *   994. As you sa
+B1 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets 486. I sold 5 Maruti shares today for Rs. 6800/- ,UTI charged Rs. 34 per share as brokerage, the next day and I bought 5 Maruti sha
+B2 innerworth | Innerworth - Mind over markets |  In the 1970s, Dr Martin Seligman conducted an influential experiment in which he taught laboratory animals to become helpless upon encountering se
+B3 innerworth | Innerworth - Mind over markets |  Did oil prices ruin your trading plans this week? Adverse events, such as foul weather in the Gulf, are just one of the many sources of stress an 
+B4 innerworth | Innerworth - Mind over markets |  When you have a psychological conflict, it’s in your best interest to resolve it as soon as possible. As an old saying goes, when you ignore a con
+B5 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets * The debit is towards applicable charges. Can you please call the support desk, they will explain the charges to you. 147. Hi, add
+B6 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets A) If I am shorting means immediately if I had buy the stock I experience uptrend for 3% and if the stock keeps falling then I sell
+B7 innerworth | Innerworth - Mind over markets |  In our everyday lives, we are used to doing things reflexively, on the spur of the moment. For example, we don’t consciously think about making a 
+B8 innerworth | Innerworth - Mind over markets |  You have several positions open and things have been going well for the past few months. Suddenly, there is yet another interest rate hike right o
+B9 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets * You need to talk to the support desk about this, I won\’t be able to help 577. I sold 9400 stocks of a company that were in my ho
+B10 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets * Yes, you will. Safer to buy it few days in advance, maybe 7th or 8th. 446.   447. I don\’t understand what\’s wrong with my accou
+
+===== c_s177 | how do I book a train ticket online?
+D1 nri | Open NRI demat & trading account online with Zerodha Yes. You can apply, complete video verification and eSign fully online. Most applicants do not need to courier anything. If you
+D2 can-nri-account-be-opened-online | How to open an NRI demat account online? Non-Resident Indians (NRIs) and Persons of Indian Origin (PIOs) must ensure that their residential status is marked as Non-resident on the 
+D3 nri-proof-attestation-rupeeflo | How can NRIs attest or notarise their documents online via Rupeeflo? You do not need to notarise your documents if your KYC status is Non-resident, or if your Aadhaar is linked to 
+D4 how-to-open-a-partnership-account | What are the documents required to open a partnership account? As part of the mandatory IPV requirement for all brokers, the authorised person must complete the verification.  In-P
+D5 huf-account-opening | How to open a HUF account at Zerodha online? 5. Enter the Karta and coparcener details, including the coparcener's passport-size photo and their wet signatures. Complete the DigiLo
+D6 varsity?comments=all&p=289 | Trading Terminal Guide: Market Watch, Orders & Bid * Prayaksh, you\’ll have to first login to https://console.zerodha.com/profile to know your Telephone Code. Once you have this av
+D7 varsity?comments=all&p=289 | Trading Terminal Guide: Market Watch, Orders & Bid *   327. sir, only my mobile number is linked to aadhar card. email is not linked.. Is it possible to open online account? kindly
+D8 terms-and-conditions | Terms and Conditions 3.     1. Before availing of any online trading services on the Platform, the Client is required to complete Zerodha’s registration process, as may be prescrib
+D9 how-to-open-a-partnership-account | What are the documents required to open a partnership account? You can only open a partnership account offline, unlike resident individual accounts that you can open online. The do
+D10 documents-required-for-society-account | What are the documents required to open a society account? Society accounts can only be opened offline, unlike resident individual accounts that can be opened online. The documents
+B1 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets 352. Hello Karthik, my qty shows \”0\” for equities bought under CNC and a small font T1 with quantity and the zero next. It takes 
+B2 how-do-i-create-a-ticket-at-zerodha | How can I create a ticket or raise a complaint at Zerodha? To place an investor grievance complaint, see  How to place an investor grievance complaint at Zerodha? You can submit qu
+B3 two-factor-authentication-2fa | Two factor authentication (2FA) – Z-Connect by Zerodha * Hi Bhavesh, could you please reinstall the app and recheck? If the issue persists, please create a ticket here so our team 
+B4 segments | Zerodha Support Portal: Console > Segments > Segment addition # Segments   ## Segment addition 1. How to activate F&O? 2.  How to open a commodity account? 3. What is the single le
+B5 immigration-document-for-nri | Why do I need to submit an immigration document while opening an NRI account? You  can  open an   NRI demat account online.  However, if you submit your documents physically in Ind
+B6 two-factor-authentication-2fa | Two factor authentication (2FA) – Z-Connect by Zerodha Alternatively, you can enable device lock on your mobile, 2FA will not be asked. Here’s how to do it. 10. CLIENT CODE FLU177 
+B7 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets THIS LEADS ME TO MY NEXT QUESTION – Q – If a buyer A places a CNC order of a share X at price Y, and a seller B places a MIS order 
+B8 varsity?comments=all&p=289 | Trading Terminal Guide: Market Watch, Orders & Bid * 1. Your buy average price is Rs 8.2 regardless of how many orders you\’ve bought it in(The calculation goes by (10000*7.7+10000
+B9 hedging-futures | What is Hedging in Stock Market? Hedging with Futures 173. A few doubts at this point again w.r.t portfolio hedging… 1. If I have a portfolio of mixed stocks, small cap, mid cap an
+B10 nifty-futures | Nifty Futures Trading: Benefits, Liquidity & Impact Cost * Amit, it just means that the speculations is not much in the current markets. The premium/discounts widen when there is t
+
+===== c_s178 | what's a good recipe for paneer butter masala?
+D1 %e0%a4%9f%e0%a5%87%e0%a4%95%e0%a5%8d%e0% | टेक्निकल एनालिसिस – * 6.1- स्पिनिंग टॉप (The Spinning Top) स्पिनिंग टॉप एक बहुत ही रोचक कैंडलस्टिक है। यह मारूबो .. * 7.1- पेपर अम्ब्रेला (Paper Umbrella) पेपर अंब्रेला एक ऐसा सिंग
+D2 junior | Ideas by the lake – Unfortunately, it does take time to make these episodes. The next one should be out within a month. 21. Thanks Karthik and Team, Really appreciate the effort yo
+D3 junior | Ideas by the lake – * We do but via – https://svatah.org/ , maybe you can write to Santosh at Svatah. *   14. This\’s Ajay from Mysuru. The videos are so nostalgic and brought back
+D4 pis-account-mapping-to-zerodha-account | How can a PIS account be mapped with Zerodha? For multiple brokers, contact your HDFC Bank PIS relationship manager to request a PIS extension, then submit the extension letter to 
+D5 introduction-to-stock-markets-video-seri | Why Should You Invest? [Watch Video] Stock Market Basics 81. Way of ellaborating the knowledge will definitely amaze the beginner nd actually will encourage to try some new sourcev
+D6 junior | Ideas by the lake – 1.   2. its been very informative with small finance lessons it has covered concept for compounding , budgeting , inflation , investments , interest and lastly 
+D7 change-karta-or-coparcener-s-name-in-huf | How to change the Karta's or coparcener's name in a HUF Zerodha account? * **Passport:** A copy of the passport showing the husband's or father's name, with the Karta's signature, 
+D8 %e0%a4%aa%e0%a4%b0%e0%a5%8d%e0%a4%b8%e0% | पर्सनल फाइनेंस – * 5.1 – धारणाएं रिटायरमेंट के बाद अपनी जीवन शैली में बदलाव किए बगैर, आराम की जिं� .. *   * 7.1 The Family Pot – फंड का फंडा उम्मीद करता हूं कि पिछले अध्याय से आपको
+D9 %e0%a4%9f%e0%a5%8d%e0%a4%b0%e0%a5%87%e0% | ट्रेडिंग के लिए ऑप्शन थ्योरी – * 10.1 – मॉडल सोच पिछले अध्याय में हमने पहले ऑप्शन ग्रीक – डेल्टा के बारे में कु� .. * 11.1 – डेल्टा को जोड़ना सीखीये डेल्टा की एक खास विशेषता यह है 
+D10 technical-analysis-video-series | Technical vs Fundamental Analysis [Watch Video] Key Differences 49. Please change the placement of the Varsity logo and next video thumbnail in the ending frame. The video summary 
+B1 innerworth | Innerworth - Mind over markets |  It’s often bantered about among short-term traders (traders that are flat the majority of nights), whether, one should “have an opinion”. Many tra
+B2 commonly-used-jargons | Stock Market Jargons explained: Key terms for beginners * Short Futures, buy puts, hedge your portfolio, prep cash for buying more of portfolio stocks….or you can choose to do noth
+B3 nifty-futures | Nifty Futures Trading: Benefits, Liquidity & Impact Cost * For any given contract, they are similar. However, you can look at the underlying\’s price movement and figure whats happ
+B4 hedging-futures | What is Hedging in Stock Market? Hedging with Futures * I think for the longest time, Airtel had a -ve beta. Not sure if that still exists. The market as a collective force influen
+B5 nifty-futures | Nifty Futures Trading: Benefits, Liquidity & Impact Cost 274. sir,thanks for advice.i will try swing trding with ur check list i think i should be little disiplined,patient&use all
+B6 varsity?comments=all&p=1626 | Futures Pricing Formula: Spot-Future Parity & Arbitrage We will take up trading stratergies as a module – but before we get there ppl should be clear with Options and futures…so we
+B7 hedging-futures | What is Hedging in Stock Market? Hedging with Futures 255. I understood hedging to be done for protecting your portfolio for minimising loss and hence buy future. Sir, I purchased 
+B8 nifty-futures | Nifty Futures Trading: Benefits, Liquidity & Impact Cost 276. sir ,when trading intradayits prctically not possible to check all checklist as u suggested(i know if we follow we nev
+B9 innerworth | Innerworth - Mind over markets |  James is considering whether to implement one of two trading strategies. Both strategies offer good odds of success, but James doesn’t want to mak
+B10 nifty-futures | Nifty Futures Trading: Benefits, Liquidity & Impact Cost One personal suggestion from you is required – Is it like we should enter futures and options market only after getting str
+
+===== c_s179 | who won the cricket match yesterday?
+D1 technical-analysis-video-series | Technical vs Fundamental Analysis [Watch Video] Key Differences 49. Please change the placement of the Varsity logo and next video thumbnail in the ending frame. The video summary 
+D2 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets *   622. Sir As I Buy Shares on 21st Jan and showing T+6 ..wt does this mean Sir.. * Which share and where did you buy this? Shares
+D3 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets *      *   1164.   1165. Hi sir My watchlist in kite app shows not a single value ( number) only shows script name What i do? * Mar
+D4 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets 486. I sold 5 Maruti shares today for Rs. 6800/- ,UTI charged Rs. 34 per share as brokerage, the next day and I bought 5 Maruti sha
+D5 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets * If your intention is to use that money towards buying another stock, then you can do that the moment you sell the stock. You can 
+D6 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets Btw, at Zerodha we have a single ledger to for this (with 2 segments). So a client need not have to break his head over fund transf
+D7 terms-and-conditions | Terms and Conditions 2. The website and the mobile applications named “Kite by Zerodha”, “Coin by Zerodha”, “Zerodha Varsity” and “Pulse by Zerodha” (collectively referred to as th
+D8 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets * You will make 5/- per share on the first trade and 3/- on the second minus applicable charges. Check this for more details – http
+D9 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets 498. I want to know if I purchased the shares on BSE worth ₹10000 and sell it on NSE on same day. What will be the consequences. Wi
+D10 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets *   9. I invest 52.60 Lakh in IPO of Vikram Solar Pvt Ltd through Premji Invest Ex. Said IPO sell and gain total 1,66,03,978. I wan
+B2 varsity?comments=all&p=289 | Trading Terminal Guide: Market Watch, Orders & Bid Please let me know under what circumstances this happens, that LTP price will be different from the one listed in NSE site ? * An
+B3 varsity?comments=all&p=289 | Trading Terminal Guide: Market Watch, Orders & Bid * IOC is an order type which looks to match the price and quantity. IOC = Immediate or cancel. If the price and qty are not avail
+B4 innerworth | Innerworth - Mind over markets |  Pride has been the downfall of many traders. Pride is a powerful emotion. We feel pride after making a significant achievement, and we are especia
+B5 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets Can you please tell why is there such discrepancy? Do I have to put an EXTRA 20% as cash inspite of buying full price on CNC? If ye
+B6 innerworth | Innerworth - Mind over markets |  The old saying, “It’s not whether you win or lose but how you play the game” is especially relevant to trading. Many novice traders work under the
+B7 hdfc-enet-form-cbx | How to fill the E-Net form (CBX) to update your PIS account balance in Kite? # How to fill the E-Net form (CBX) to update your PIS account balance in Kite? You need to submit the H
+B8 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets A) If I am shorting means immediately if I had buy the stock I experience uptrend for 3% and if the stock keeps falling then I sell
+B9 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets 1272. If I place BO/CO of 1000 quantity and it get executed in 5 orders for each 200 quantity..so brokerage will be charged on sepa
+B10 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets *          * Krishna, I believe our Support team responded back to your ticket through Email yesterday. The issue is resolved 1082.
+
+===== c_s180 | how do I reset my gmail password?
+D1 profile | Zerodha Support Portal: Console 1. How can the Zerodha account password be reset without having access to the linked mobile number and email ID? 2. Who is an Authorised Person (AP)
+D2 two-factor-authentication-2fa | Two factor authentication (2FA) – Z-Connect by Zerodha 19.   20.   21. 3FA is not enough you atleast need 10 FA or 20 FA so actual user cannot place the orders 22. What if mobile p
+D3 convert-nri-to-resident-account | Convert NRI account to resident: steps & documents. 1. Ensure all signatures match your existing signature proof. To find it, visit  console.zerodha.com/account/documents,  _select
+D4 two-factor-authentication-2fa | Two factor authentication (2FA) – Z-Connect by Zerodha Alternatively, you can enable device lock on your mobile, 2FA will not be asked. Here’s how to do it. 10. CLIENT CODE FLU177 
+D5 pis-account-yes-bank-change | How to change PIS account linked with Zerodha? 1. **Close your existing PIS account:** Initiate the PIS account closure with your existing bank and obtain the No Objection Certific
+D6 how-do-i-create-a-ticket-at-zerodha | How can I create a ticket or raise a complaint at Zerodha? To place an investor grievance complaint, see  How to place an investor grievance complaint at Zerodha? You can submit qu
+D7 two-factor-authentication-2fa | Two factor authentication (2FA) – Z-Connect by Zerodha 1. Use a long password that is not used anywhere else. Short phrases and sentences make for strong passwords. 2. Never share 
+D8 convert-resident-account-to-nri-account | Convert resident account to NRI: steps & documents. 1. Ensure all signatures match your existing signature proof. To find it, visit  console.zerodha.com/account/documents,  select 
+D9 what-is-the-procedure-to-change-the-addr | How to change the address for a Zerodha HUF account? To change the address for your HUF account, you need to submit the following documents: * with the seal and signature of the HU
+D10 terms-and-conditions | Terms and Conditions 5. In case of Call & trade facilities over the telephone, Clients are required to mention the last 4 digits of their Client ID and their personalised 4 digit P
+B1 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets * I\’d suggest you call the customer desk for a quicker understanding. Sorry to say, but some of the things you are stating does no
+B6 two-factor-authentication-2fa | Two factor authentication (2FA) – Z-Connect by Zerodha Kindly see the below comments and aware howmany of your customers expressed their displeasure about 2FA Hope you will take ne
+B7 resident-individual | Zerodha Support Portal: Account Opening 1. Can I open a demat account if I already have a trading or commodity account? 2. Can I open a trading and demat account with Zerodha if I 
+B8 nifty-futures | Nifty Futures Trading: Benefits, Liquidity & Impact Cost Like currently nifty future is at premium of more than 100 points , does it indicate topping out ! * No, it does not. The f
+B9 general-kite | Zerodha Support Portal: Kite 2. Why do I get "maximum allowed order request exceeded" error even though I haven't placed 5000 orders on Kite Connect API?   1. How to login to Kite 
+B10 two-factor-authentication-2fa | Two factor authentication (2FA) – Z-Connect by Zerodha * Hi Bhavesh, could you please reinstall the app and recheck? If the issue persists, please create a ticket here so our team 
+
+===== c_s181 | what is the capital of France?
+D1 commonly-used-jargons | Stock Market Jargons explained: Key terms for beginners * It leads to increased speculative activity leading to higher volatility, which is not good for small retail investors. Hen
+D2 introduction-to-stock-markets-video-seri | Why Should You Invest? [Watch Video] Stock Market Basics 108. Can you let me know the calculations of the second table?(the 12% interest per annum one?) *   109. Such a great effor
+D3 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets * You need to talk to the support desk about this, I won\’t be able to help 577. I sold 9400 stocks of a company that were in my ho
+D4 sector-analysis | All About Sector Analysis of Stocks: Industry Deep Dive * 9.1 – How to Analyse a Bank? The banking sector can be analyzed by studying its sources of revenues, capital adequacy, and
+D5 what-is-a-demat-account | What is a demat account?: Meaning, Benefits & Process A demat account, short for "dematerialised account," is a digital storage space for your investments. Instead of getting physi
+D6 privacy-policy | Privacy Policy * As and where any data is requested, it would be taken only post your prior consent.   We are permitted to process your personal data in compliance with Data Protec
+D7 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets 548. Hi Nakul, Thanks for replying! I have raised a ticket mentioning the exact dates using the link shared by you with my client I
+D8 coparcener-signature-change | What is the procedure for changing the co-parcener’s signature in a HUF account at Zerodha? # What is the procedure for changing the co-parcener’s signature in a HUF account at Zer
+D9 what-are-nre-and-nro-accounts-and-is-it- | NRE vs NRO bank account: differences explained A Non-Resident Indian (NRI) cannot open a regular savings bank account in their name in India, and can only either open a  Continuing
+D10 %e0%a4%b0%e0%a4%bf%e0%a4%b8%e0%a5%8d%e0% | रिस्क मैनेजमेंट और ट्रेडिंग साइकॉलजी – * 16.1 – एंकरिंग बायस मैंने शेयर बाजार में अलग-अलग भूमिकाओं में 13 साल गुजारे हैं, � ..
+B2 options-trading | Introduction to Options Trading [Watch Video] Basics 1. Options are traded in the Indian markets for over 15 years, but the real liquidity was available only since 2006 2. A buyer 
+B3 commonly-used-jargons | Stock Market Jargons explained: Key terms for beginners *   194. I\’m absolutely loving the varsity. What I want to ask is, if it\’s possible to short in delivery. I\’ve only heard
+B4 commonly-used-jargons | Stock Market Jargons explained: Key terms for beginners * S&P 500 is not listed in India right, so you cant really trade it. But you can invest in S&P 500 via Indian funds which in
+B5 varsity?comments=all&p=16837 | Social Stock Exchange Introduction: NPOs, FPEs & Impact Investing We often feel like helping the poor, the underprivileged, or the oppressed with whatever little we can afford. A c
+B6 varsity?comments=all&p=1626 | Futures Pricing Formula: Spot-Future Parity & Arbitrage Also, is it possible to place spread orders in kite? If we do it one by one we would need a lot of margin to execute the fir
+B7 varsity?comments=all&p=1626 | Futures Pricing Formula: Spot-Future Parity & Arbitrage *   204. How to get the index dividend yield? Is there any other formula, or source from where I can get it? 205. Hello Kart
+B8 documents-for-llp | What documents are required to open an account for Limited Liability Partnership (LLP) at Zerodha? | | * The latest two financial years' balance sheet copy with the seal and signat
+B9 hedging-futures | What is Hedging in Stock Market? Hedging with Futures * Gautam, its common for Futures to trade in premium/discount to spot. However, if the premium/discount is more than expected,
+B10 commonly-used-jargons | Stock Market Jargons explained: Key terms for beginners * The split depends on how the company intends to structure it. Split is reflected in the face value. Seed capital has nothi
+
+===== c_s182 | can you suggest some good restaurants near me?
+D1 junior | Ideas by the lake – * Glad your son liked it, we just published the 2nd episode, hope he likes it too 57. VIDEO WAS QUITE FASCINATING MATCHING WITH MY CURRENT VILLAGE SITUATION. SA
+D2 junior | Ideas by the lake – * Thanks so much for letting us know, Rimoy. We are working on this and will release more episodes soon 33. These are very educational for kids. Thanks for doin
+D3 junior | Ideas by the lake – * We do but via – https://svatah.org/ , maybe you can write to Santosh at Svatah. *   14. This\’s Ajay from Mysuru. The videos are so nostalgic and brought back
+D4 varsity?comments=all&p=289 | Trading Terminal Guide: Market Watch, Orders & Bid * Frankly, I\’ve never used this indicator and hence I cannot comment on it. From what you\’ve described, it seems to be quite no
+D5 junior | Ideas by the lake – 1.   2. its been very informative with small finance lessons it has covered concept for compounding , budgeting , inflation , investments , interest and lastly 
+D6 should-you-invest-in-real-estate-stocks- | Real Estate Stocks Analysis [Watch Video] Should You Invest 1. I am fresher in stock market. I haven\’t sny experience also any idea. How can i earn from stock market. Pls. Infom m
+D7 varsity?comments=all&p=289 | Trading Terminal Guide: Market Watch, Orders & Bid Really looking forward to your replies Karthik, so that I can place my first ever stock trading order. Without Zerodha Varsity, I
+D8 junior | Ideas by the lake – 9. Loved the content! Very clear and kid-friendly, reminds me of \”Malgudi Days.\” The voiceover is clear, but adding a bit more expression and feeling would ma
+D9 varsity?comments=all&p=289 | Trading Terminal Guide: Market Watch, Orders & Bid 428. Sir I Want To Buy Nifty Future lot of current minth siries for intraday…. I want to buy It for Intraday by useing Levearge..
+D10  | smallcase - Invest in ideas For e.g., **Rising Rural Demand** smallcase benefits from growing rural consumption. You can invest in all the stocks in 1 click, track & manage your sm
+B1 varsity?comments=all&p=289 | Trading Terminal Guide: Market Watch, Orders & Bid 1. I put a limit order at 95. 2. I put a SL-M order with trigger price 95. In both the cases, when the share come to 95 the order
+B2 nifty-futures | Nifty Futures Trading: Benefits, Liquidity & Impact Cost * 1) You can check this for the charges and breakdown – https://zerodha.com/brokerage-calculator#tab-equities 2) The intrad
+B3 hedging-futures | What is Hedging in Stock Market? Hedging with Futures 313. Can i provide the link to download the last 6 months daily close prices of Nifty and Stocks for Beta calculation? *   314
+B4 varsity?comments=all&p=1626 | Futures Pricing Formula: Spot-Future Parity & Arbitrage * Just by candlestick perspective it does, in fact its perfect. However I would not get carried away with it, I would check 
+B5 nifty-futures | Nifty Futures Trading: Benefits, Liquidity & Impact Cost 274. sir,thanks for advice.i will try swing trding with ur check list i think i should be little disiplined,patient&use all
+B6 varsity?comments=all&p=1626 | Futures Pricing Formula: Spot-Future Parity & Arbitrage so instead of using one\’s funds for taking arbitrage position , like as STFCL being closed on 29 th April 2016at 980, and h
+B7 hedging-futures | What is Hedging in Stock Market? Hedging with Futures * Gautam, its common for Futures to trade in premium/discount to spot. However, if the premium/discount is more than expected,
+B8 varsity?comments=all&p=289 | Trading Terminal Guide: Market Watch, Orders & Bid *   454. Hi Karthik, how to add multiple workspace on zerodha pi? I was not able to find any option to add multiple workspace. * 
+B9 varsity?comments=all&p=1626 | Futures Pricing Formula: Spot-Future Parity & Arbitrage *            * Okay. Thanks but still my query is not addressed. If I have to address you in tradingqna.com what is your use
+B10 hedging-futures | What is Hedging in Stock Market? Hedging with Futures * Thanks sir, in your experience, which of these methods are most widely used by delta neutral traders in the Indian market? *
+
+===== c_s183 | how do I convert dollars to rupees?
+D1 what-are-nre-and-nro-accounts-and-is-it- | NRE vs NRO bank account: differences explained A Non-Resident Indian (NRI) cannot open a regular savings bank account in their name in India, and can only either open a  Continuing
+D2 convert-resident-account-to-nri-account | Convert resident account to NRI: steps & documents. You can convert your resident demat account to a Non-Resident Indian (NRI) demat account by couriering the account modification 
+D3 convert-resident-account-to-nri-account | Convert resident account to NRI: steps & documents. 1. Ensure all signatures match your existing signature proof. To find it, visit  console.zerodha.com/account/documents,  select 
+D4 convert-nri-to-resident-account | Convert NRI account to resident: steps & documents. You can convert your Non-Resident Indian (NRI) demat account to a resident demat account by couriering the account modification 
+D5 varsity?comments=all&p=289 | Trading Terminal Guide: Market Watch, Orders & Bid * so my question is can look the nymex crude price chart alone for trading in mcx. 401. Suppose i got 10 rupees in my account and
+D6 convert-resident-account-to-nri-account | Convert resident account to NRI: steps & documents. * Income proof (Self-attested): NRIs count as  Clients of Special Category  (CSC), so you must submit one of the following: a ba
+D7 varsity?comments=all&p=289 | Trading Terminal Guide: Market Watch, Orders & Bid * 1) Yes, the exchanges treat all orders the same way. MIS/CNC/NRML etc are all broker conventions 2) Yes, you can do that. 201. 
+D8 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets *   612. Hi i want to know that if i have one lac rupees in my account and but want to purchase share 0f 2 lacs. Is it possible and
+D9 what-is-the-trading-process-and-rules-fo | How can NRIs add money to their Zerodha account? Money is added and reported differently in a PIS and Non-PIS account. The differences are as follows: 1. Clients must transfer fund
+D10 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets * You will be given 80% credits against the sale of stocks, you can buy to this extent. On T+2 i.e. Feb 3rd you\’ll get the balance
+B1 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets 340. What happens if I convert f&o position into mis and forget to sell in whole day. How it will be settled and what will be the c
+B2 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets 335. Ex-date of dividend of BPCL shares is 16th September (Record Date is 18th September), If I purchased the shares on 15th Septem
+B4 varsity?comments=all&p=289 | Trading Terminal Guide: Market Watch, Orders & Bid * If you want to short on a intraday basis, you are better off doing it as an MIS order. 416. I am new to zerodha. I have been CN
+B6 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets * You cannot withdraw the funds on T+1 as technically this is a credit given to you on T+1, which you can use to buy other stocks. 
+B7 varsity?comments=all&p=289 | Trading Terminal Guide: Market Watch, Orders & Bid *        * Thanks Faisal and Zerodha team, got call from Rakesh and i shared my experience.. and scheduled a live screen share se
+B8 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets *   1359. Hi Karthik, 1. How to do I execute the order of short deliver trading (“CNC”?!!!) based on SLBS (Securities Lending and B
+B9 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets * It will show up in T1 quantity t\’row and in your portfolio on T+2 basis. 308.   309. I have a question related to BTST. 1) I. Ha
+B10 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets * All you have to do is convert your MIS to CNC position and you carry forward the position. Check this – https://support.zerodha.c
+
+===== c_s184 | what are the symptoms of the flu?
+D1 disclosures | Zerodha transparency discloures * Duration: 09:21 AM to 09:49 AM Incident: Some of our users experienced intermittent issues while adding funds via UPI intent flow, starting around
+D2  | Zerodha Support Portal: Find answers to all your queries > Funds ## Funds * Add money * Withdraw money * Add bank accounts * eMandates  ## Console * Portfolio * Corporate actions *
+D3 varsity?comments=all&p=289 | Trading Terminal Guide: Market Watch, Orders & Bid . due to charting issues.. we are feel nervous to use these applications. Kindly do the needful as soon as possible so that such 
+D4 innerworth | Innerworth - Mind over markets |  “I’ll worry about it later.” When trying to deal with the fact that we must eventually cope with an onerous, unpleasant event, such statements hel
+D5 innerworth | Innerworth - Mind over markets |  We’ve been bombarded with stories about Martha Stewart all weekend. The media can’t seem to let up. If you haven’t heard, Ms Stewart was found gui
+D6 varsity?comments=all&p=289 | Trading Terminal Guide: Market Watch, Orders & Bid 367. Hi Zerodha, am repeatedly facing issues related to chart.. suddenly the graphs in the chart keeps showing old data . To expl
+D7 innerworth | Innerworth - Mind over markets |  In the 1970s, Dr Martin Seligman conducted an influential experiment in which he taught laboratory animals to become helpless upon encountering se
+D8 varsity?comments=all&p=1626 | Futures Pricing Formula: Spot-Future Parity & Arbitrage * Ganesh – the loss can occur as a function of 2 things – spread behavior and solvency. Let me refer to the Wipro example to
+D9 innerworth | Innerworth - Mind over markets |  Have you ever had a bad day when nothing seemed to go right, a day where it seemed as if every decision you made was wrong? Perhaps you bought at 
+D10 hedging-futures | What is Hedging in Stock Market? Hedging with Futures 19.      *   20. for calculating portfolio beat, when you say \”sum invested\” is it the \”total buy value\” or \”total curren
+B1 charges-llp | What are the account opening, brokerage and other transactional charges for a Limited Liability Partnership (LLP) account at Zerodha? # What are the account opening, brokerage and 
+B2 what-is-the-brokerage-and-charges-to-ope | Charges for a Hindu Undivided Family (HUF) account at Zerodha > What are the account opening, brokerage, and other transactional charges applicable to a Hindu Undivided Family (HUF
+B3 what-is-the-brokerage-and-charges-to-ope | What are the account opening, brokerage and other transactional charges applicable to a partnership account at Zerodha? # What are the account opening, brokerage and other transact
+B4 trading-faqs | Zerodha Support Portal: Kite 1. What is interoperability of exchanges and how does this affect my Equity and F&O trading? 2. If an F&O position results in taking delivery of the st
+B5 innerworth | Innerworth - Mind over markets |  The markets are often chaotic and uncertain. It is often unclear what will happen next. The astute trader is aware of this uncertainty and takes s
+B6 nps | Zerodha Support Portal: Coin > National Pension Scheme (NPS) > Understanding NPS # National Pension Scheme (NPS)   ## Understanding NPS 1. NPS FAQs 2. What are auto choice and acti
+B7 how-to-open-a-corporate-account-for-a-pr | What are the documents required to open a corporate account? * A copy of the UBO annexure with the authorised person's seal and signature, and the signatures of all the shareholder
+B9 commonly-used-jargons | Stock Market Jargons explained: Key terms for beginners * It leads to increased speculative activity leading to higher volatility, which is not good for small retail investors. Hen
+B10 commonly-used-jargons | Stock Market Jargons explained: Key terms for beginners 44. what happens when I short sell a stock and dont buy it again before the market closes? will the person buying the stock 
+
+===== c_s185 | how can I learn python for beginners?
+D1 commonly-used-jargons | Stock Market Jargons explained: Key terms for beginners * No Prakash, the bid-ask that you see constantly keeps changing, it reflects the demand-supply for that moment and nothing 
+D2 introduction-to-stock-markets-video-seri | Why Should You Invest? [Watch Video] Stock Market Basics 1. Risk and Return go hand in hand. Higher the risk, the higher the Return. Lower the risk; lower is the Return. 2. The cor
+D3 impact-cost-and-how-it-can-ruin-a-trade | Impact Cost in Stock Trading [Watch Video] Hidden Risk 1.   2.      * Yes, it is a good start, basis this you can start off and practice in real markets. *        *   3. Sir should
+D4 introduction-to-stock-markets-video-seri | Why Should You Invest? [Watch Video] Stock Market Basics * Taqdees, so SEBI has made it very clear that we cannot share data or expose client information to anyone outside. But I h
+D5 commonly-used-jargons | Stock Market Jargons explained: Key terms for beginners * Sarvesh, there is no borrowing as such since shorting EQ is on an intraday basis and you have to close the position within
+D6 commonly-used-jargons | Stock Market Jargons explained: Key terms for beginners 205. Hi, Suppose I have gone long with 500 shares of a particular company in normal delivery and currently my expected price
+D7 introduction-to-stock-markets-video-seri | Why Should You Invest? [Watch Video] Stock Market Basics The instructors were knowledgeable and passionate about trading. Their real-world examples made complex concepts relatable.
+D8 commonly-used-jargons | Stock Market Jargons explained: Key terms for beginners You may also wonder how can we sell a stock first if we don\’t own it? – This is basically an arrangement with the broker wi
+D9 commonly-used-jargons | Stock Market Jargons explained: Key terms for beginners 98. In the short position example that you gave how can we borrow shares from someone else ? I don\’t think there exist any 
+D10 commonly-used-jargons | Stock Market Jargons explained: Key terms for beginners * Click on the 1 month time interval below the chart and it automatically changes to 4 hours candles. 183. Hi, I have bought
+B1 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets * Ah, you will have to contact our support for this. I wont be of much help here. 1280. mr.k i like this very much thanks for that.
+B2 commonly-used-jargons | Stock Market Jargons explained: Key terms for beginners 4.      * Have done that in the module itself. Is there any particular segment you are keep to learn? 5. Can we also short i
+B3 varsity?comments=all&p=289 | Trading Terminal Guide: Market Watch, Orders & Bid Next question ->Lets say i my buy order is completed at 10:00AM,(order:- bought 1 share for Rs.250), and at 12:00AM, that 1 share
+B4 commonly-used-jargons | Stock Market Jargons explained: Key terms for beginners *   64. How Can I short a stock for week like I want to short on Tata Power, I select Sell on Zerodha and want to sell 10 qu
+B5 commonly-used-jargons | Stock Market Jargons explained: Key terms for beginners * 1. IPO can be bought using ASBA service provided by your Bank whenever the company is open for issue. If allotted, the sha
+B6 commonly-used-jargons | Stock Market Jargons explained: Key terms for beginners 110. I think that Shorting will do for intraday only . is it possible to shorting long time period? If it is possible to do,
+B7 options-trading | Introduction to Options Trading [Watch Video] Basics 19.   20.   21. what an explaination sir, understood very clearly. i simply lost my money by paid to one of the institution. I 
+B9 impact-cost-and-how-it-can-ruin-a-trade | Impact Cost in Stock Trading [Watch Video] Hidden Risk * I wish I could answer that for you. Unfortunately, there are no guarantees in the market, and there is no way with certaint
+B10 commonly-used-jargons | Stock Market Jargons explained: Key terms for beginners * no thats not what i meant in que 2 i asked that if i have 1 share of $$ company and they announced a annual dividend of 63
+
+===== c_s186 | what is the flight status of AI 101?
+D1 alerts-and-nudges | Zerodha Support Portal: Kite > Alerts and Nudges # Alerts and Nudges 1. Why does Kite show a sector concentration nudge?   * To create a ticket, select a relevant topic
+D2 varsity?comments=all&p=289 | Trading Terminal Guide: Market Watch, Orders & Bid 177. I heard that call trade have more chances of execution compare to (kite)online trade.Is this correct? 178. On update of Orde
+D3 disclosures | Zerodha transparency discloures * Duration: 09:00 AM to 09:31 AM Incident: There was an intermittent issue with the order placement, order modification and order cancellation tempo
+D4 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets *      *   1164.   1165. Hi sir My watchlist in kite app shows not a single value ( number) only shows script name What i do? * Mar
+D5 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets 1143. I purchased laxmi vilas share on 05.12.2017 and record date for right issue entitlement is 06.12.2017. whether i am eligible 
+D6 varsity?comments=all&p=289 | Trading Terminal Guide: Market Watch, Orders & Bid Later the article states that if there is a seller for 332 and order is sent it will get executed. Will it get executed at 332 wi
+D7 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets 1023. I bought 1000 shares of spcenet on 11th october but still after 4 days it is not reflecting in my account 1024. I want to kno
+D8  | Zerodha Support Portal: Find answers to all your queries Support Portal My tickets * Revision in BSE transaction charges from January 1, 2027 * Surveillance measure on scrips - Dec
+D9 varsity?comments=all&p=289 | Trading Terminal Guide: Market Watch, Orders & Bid 42.   43.      * But if it were, then like I mentioned, the order will stay pending in the system. 44. I have a doubt (price disc
+D10 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets 892. Hello , Assume I don’t have ABC shares In my demat account but I sold it on my T day on CNC type. Can I buy it back on my T+1 
+B1 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets 428. If I do Btst trade then when amount will be credited and I can do others trade from that money ? 429. I have a question, i pur
+B2 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets * Jack, dont hesitate to ask any queries. These are things everyone asks, and its important to clear up as you move ahead. So dont 
+B3 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets * The sooner the better, and MFs is better over stocks. At least when you are trying to get started. Module 1 is a good start. Of c
+B4 commonly-used-jargons | Stock Market Jargons explained: Key terms for beginners 234.   235.      * Preferred shares are shares allotted on a preferential basis. The preferential shareholders have few spec
+B6 varsity?comments=all&p=289 | Trading Terminal Guide: Market Watch, Orders & Bid *   450. In order book snapshot: The order type is limit and you have limited the buy price at 332 In trade book snapshot: Why is
+B7 how-ofs-allotment-is-done | OFS Allotment Process [Watch Video] Offer for Sale 1. The point about retail investors becoming price takers while HNIs and institutions discover the price is the part most people 
+B8 can-nris-open-a-joint-demat-account | Can NRIs open a joint demat account? Yes,  NRIs can open a joint demat account  if the NRI is the primary holder of the PIS or Non-PIS account and the Zerodha account. A resident i
+B9 documents-required-for-nri | What documents are required to open a Zerodha account as an NRI? * If your KYC status is Non-resident, or if your Aadhaar is linked with an active Indian mobile number, you do not 
+B10 account-modification-and-segment-additio | Zerodha Support Portal: Your Zerodha Account 1. Why is the error "Nominee addition cannot be processed online for your account. Please initiate request offline." displayed? 2. Why 
+
+===== c_s187 | who is the prime minister of India?
+D1 %e0%a4%b6%e0%a5%87%e0%a4%af%e0%a4%b0-%e0 | शेयर बाजार से परिचय – * IPO, OFS और FPO- क्या है अंतर? आईपीओ (IPO) आईपीओ (IPO) के जरिए कंपनी पहली बार शेयर बाजार में � .. * 20 मार्केट डेप्थ (लेवल 3 डेटा) विंडो मैं कई सालों से कार
+D2 %e0%a4%9f%e0%a5%8d%e0%a4%b0%e0%a5%87%e0% | ट्रेडिंग सिस्टम्स – * 16.1 – मोमेंटम की परिभाषा अगर आपने शेयर बाज़ार के साथ कुछ वक्त बिताया है तो मुझ� ..
+D3 %e0%a4%b6%e0%a5%87%e0%a4%af%e0%a4%b0-%e0 | शेयर बाजार से परिचय – * 5.1 संक्षिप्त विवरण पिछले अध्याय में हमने देखा कि एक कंपनी कैसे आइडिया के स्तर .. * 6.1 संक्षिप्त विवरण IPO प्रक्रिया समझने के बाद और कंपनी के प्राइमरी और स
+D4 %e0%a4%aa%e0%a4%b0%e0%a5%8d%e0%a4%b8%e0% | पर्सनल फाइनेंस – * 18.1 – म्यूचुअल फंड से जुड़े मापदंड अब तक हम म्यूचुअल फंड की कई अलग-अलग कैटेगरी .. * 19.1 – प्वाइंट टू प्वाइंट रिटर्न पिछले अध्याय में हमने सीखा कि किसी दिए हुए 
+D5 %e0%a4%ab%e0%a4%82%e0%a4%a1%e0%a4%be%e0% | फंडामेंटल एनालिसिस – * 1.1 संक्षिप्त विवरण किसी भी बिज़नेस को समझने के लिए फ़ंडामेंटल एनालिसिस का इस� .. * 2.1 सट्टेबाज या ट्रेडर या निवेशक (Speculator Vs Trader Vs Investor) शेयर 
+D6 %e0%a4%b0%e0%a4%bf%e0%a4%b8%e0%a5%8d%e0% | रिस्क मैनेजमेंट और ट्रेडिंग साइकॉलजी – * 16.1 – एंकरिंग बायस मैंने शेयर बाजार में अलग-अलग भूमिकाओं में 13 साल गुजारे हैं, � ..
+D7 can-nri-account-be-opened-online | How to open an NRI demat account online? Non-Resident Indians (NRIs) and Persons of Indian Origin (PIOs) must ensure that their residential status is marked as Non-resident on the 
+D8 %e0%a4%95%e0%a4%b0%e0%a5%87%e0%a4%82%e0% | करेंसी, कमोडिटी और सरकारी सिक्योरिटीज – * 15.1 – मॉनसून का असर एक समय था, जब मैं ICICI डायरेक्ट के जरिए शेयरों की ट्रेडिंग करत� .. * 16.1 – इतिहास और पृष्ठभूमि हम इस अध्याय में नैच
+D9 %e0%a4%91%e0%a4%aa%e0%a5%8d%e0%a4%b6%e0% | ऑप्शन स्ट्रैटेजी – * 6.1 – भूमिका अगर आपको निफ़्टी फ्यूचर्स की एक ही एक्सपायरी सीरीज में लॉन्ग पो� .. * 7.1 – स्प्रेड Vs नेकेड (Naked) पोजीशन पिछले 5 अध्यायों से हम कई चरणों वाली ब
+D10 nri | Open NRI demat & trading account online with Zerodha Yes. You can apply, complete video verification and eSign fully online. Most applicants do not need to courier anything. If you
+B1 varsity?comments=all&p=1626 | Futures Pricing Formula: Spot-Future Parity & Arbitrage If you were to take a conventional course on Futures trading, you would probably be introduced to the futures pricing formul
+B2 privacy-policy | Privacy Policy Any natural or legal person who has visited the Zerodha website/platform and/or the mobile application, and/or who may or may not have further agreed to initiate the
+B3 commonly-used-jargons | Stock Market Jargons explained: Key terms for beginners Someone told me that if i short share and don\’t buy it back same day before closing the market then may be penalty imposed 
+B4 trading-systems | All About Building Your Own Trading System * What is a trading system? Such a glorious day to start this module! Here is the headline that rocked the stock markets today – Yesterda
+B5 address-change-nri-account | How can I change the address linked to my NRI Zerodha account? You can change the address registered with your  NRI Zerodha account  only through an offline process, unlike residen
+B6 who-can-raise-funds-on-sse | SSE Eligibility Criteria: Who Can Raise Funds on Social Exchange Now that you’ve understood what a social stock exchange is from the first chapter let’s dive into what kind of enti
+B7 terms-and-conditions | Terms and Conditions 5. deceives or misleads the addressee about the origin of a message or knowingly and intentionally provides any misinformation or false information, 6. is iden
+B8 huf-faqs | FAQs on Hindu Undivided Family (HUF) demat account A Hindu Undivided Family (HUF) is a family unit recognised as a separate legal entity for tax and investment purposes. The head o
+B9 innerworth | Innerworth - Mind over markets _"Innerworth — Mind over markets"_ is a collection of newsletters on trading pschology published by Marketwise, a US stock broking firm, between 2002
+B10 varsity?comments=all&p=16837 | Social Stock Exchange Introduction: NPOs, FPEs & Impact Investing Return reporting aside, the not-for-profit social enterprises are not expected to deliver monetary returns. The fo
+
+===== c_s143_noisy | how do I withdraw money from my zero dha trading account to my bank
+D1 open-account | Open a free demat and trading account online at Zerodha Move your holdings to Zerodha and we'll cover your transfer costs, up to ₹500, learn more. Zero charges for equity & mutual 
+D2 trading-account-for-pms-aif-fpi | How to open a trading account for PMS/AIF/FPI in Zerodha? You can open a Zerodha trading account for a SEBI-registered PMS (Portfolio Management Service), AIF (Alternative Investme
+D3 refund-of-transfer-charges | How to get a refund on transfer charges when moving holdings to Zerodha? If both your current broker and Zerodha are on CDSL (Central Depository Services Limited), you can transfer
+D4 refund-of-transfer-charges | How to get a refund on transfer charges when moving holdings to Zerodha? If you transfer your holdings from another broker to Zerodha, Zerodha refunds the transfer charges your cur
+D5 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets * If i sell my shares on Thursday when i will able to transfer money in my bank account from Trading account? *          *         
+D6 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets 715. If I sell my shares on Friday when can I withdraw the money , when will it arrive at the withdrawabel amount?? *   716. Sir gm
+D7 trading-account-for-pms-aif-fpi | How to open a trading account for PMS/AIF/FPI in Zerodha? *   1. After completing the review, courier the physical documents and a cheque of ₹500 in favour of Zerodha Broking Limit
+D8 what-is-the-procedure-for-a-foreign-nati | What is the procedure for a foreign national to open a trading account at Zerodha? # What is the procedure for a foreign national to open a trading account at Zerodha? * The broker
+D9 two-factor-authentication-2fa | Two factor authentication (2FA) – Z-Connect by Zerodha 1. Use a long password that is not used anywhere else. Short phrases and sentences make for strong passwords. 2. Never share 
+D10 varsity?comments=all&p=289 | Trading Terminal Guide: Market Watch, Orders & Bid Does it identify my trading account based on my linked bank account where I initiate the transfer from? * I\’d suggest you login 
+B1 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets 6. I bought SBI Share and sold it the same day but I did not receive the amount in my funds. *        * But in the article it is me
+B2 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets 366. i have short sell VIPIND 1900@462.5 Thursday 12 August. My Query is T+2 days is 17 Aug 2021 so is posible this date is Auction
+B3 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets 1172. Hello Kartik, You said that the stock will be credited to my Account on T+2 day. But, if I sell it on T+1 day, I\’ll be able 
+B4 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets *   477. Here i made a useful calculator for yrading calculayion on investment if you guys like please comment me … 478. Hi anybody
+B5 varsity?comments=all&p=289 | Trading Terminal Guide: Market Watch, Orders & Bid 344. If I buy a big volume of a liquid stock say 30000 stocks of SBI in MIS with a Limit Price of RS.252 would the order get exec
+B6 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets * You cannot withdraw the funds on T+1 as technically this is a credit given to you on T+1, which you can use to buy other stocks. 
+B7 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets * All shares are credited and debited from your demat account only. 21st shares will be fully settled on 23rd i.e T+2, 23rd shares 
+B8 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets 554. If I have shares of \”Company A\” in holdings and I have shares of same \”Company A\” in T1 and I sell the shares with CNC opt
+B9 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets *   18. if we buy a stock for eg 100 rupee on next day when its price fluctuates to a high 110 does it take 110 for the stock to de
+B10 varsity?comments=all&p=289 | Trading Terminal Guide: Market Watch, Orders & Bid 428. Sir I Want To Buy Nifty Future lot of current minth siries for intraday…. I want to buy It for Intraday by useing Levearge..
+
+===== c_s147_noisy | what is the intrest rate on margin trading facility
+D1 varsity?comments=all&p=289 | Trading Terminal Guide: Market Watch, Orders & Bid 3) MArgin varies for each stock/index – here is a margin calculator that helps you understand this better – https://zerodha.com/m
+D2 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets * I checked the brokerage amount and the ledger and the balance is fine today. Thanks * The P&L is adjusted at the end of the day w
+D3 varsity?comments=all&p=1626 | Futures Pricing Formula: Spot-Future Parity & Arbitrage Also, is it possible to place spread orders in kite? If we do it one by one we would need a lot of margin to execute the fir
+D4 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets And Because, I read on z-connect in margin policy article. The below statement is shown on there. “This credit is available for you
+D5 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets 548. Hi Nakul, Thanks for replying! I have raised a ticket mentioning the exact dates using the link shared by you with my client I
+D6 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets * The profit that you make is always the difference between the buy price and sell price multiplied by the number of shares. 1040. 
+D7 brokerage-calculator | Brokerage calculator | |  | | | Two working days prior to the last business day of the expiry month at 12:30 PM.  | | Last working day (excluding Saturdays) of the expiry month. Th
+D8 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets Can you please tell why is there such discrepancy? Do I have to put an EXTRA 20% as cash inspite of buying full price on CNC? If ye
+D9 varsity?comments=all&p=289 | Trading Terminal Guide: Market Watch, Orders & Bid I have a final query before i start though and wonder if you can tell me if my calculations are correct… Suppose i use cover orde
+D10 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets * Day trading = you buy or sell and then square off the position the same day. Here you are not carrying your position forward Swin
+B1 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets * You need to talk to the support desk about this, I won\’t be able to help 577. I sold 9400 stocks of a company that were in my ho
+B2 varsity?comments=all&p=1626 | Futures Pricing Formula: Spot-Future Parity & Arbitrage *   123. Hi Karthic, I have a Lite trading Account with Edelweiss. How to go for \” Cash & Carry Arbitrage\” and \” Calendar
+B3 varsity?comments=all&p=1626 | Futures Pricing Formula: Spot-Future Parity & Arbitrage * It will have a short term effect on the spot, but its hard to sustain that effect. 162. Can you please tell me how we can 
+B4 varsity?comments=all&p=1626 | Futures Pricing Formula: Spot-Future Parity & Arbitrage *            *          *   415. Dear sir, currently I am holding SBI apr-15 future contract,is it possible to sell the same
+B5 varsity?comments=all&p=1626 | Futures Pricing Formula: Spot-Future Parity & Arbitrage * Nope, Futures – ETF arbitrage may not be a great idea as the ETF has low liquidity and higher tracking error. * Thanks Kar
+B6 varsity?comments=all&p=1626 | Futures Pricing Formula: Spot-Future Parity & Arbitrage * Yes, you do have a point here, Aman. The example was to give you a basic idea of how calendar spreads can be done. I will 
+B8 varsity?comments=all&p=289 | Trading Terminal Guide: Market Watch, Orders & Bid * No trade will happen. For a trade to happen, the price on the ask should match the bid. 323. Hey karthik, I’m a huge fan of zer
+B9 varsity?comments=all&p=1626 | Futures Pricing Formula: Spot-Future Parity & Arbitrage *   167. I tried to calculate fair value of INFY December contract and looks like I have arrived at a wrong value. INFY Dece
+B10 varsity?comments=all&p=1626 | Futures Pricing Formula: Spot-Future Parity & Arbitrage 305. Sir if i am getting current month and mid month future on discounted rate the what i should do… same as for both future
+
+===== c_s158_noisy | which stock should I buy tooday
+D1 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets * The day after you made the transaction is called the T+1 day. On T+1 day you can sell the stock that you purchased the previous d
+D2 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets 1328. If I buy shares under CNC mode & sell on the same day then for calculating profit which brokerage calculator applies 1329. If
+D3 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets 1220. If I\’ve 10 shares of HDFC in my DEMAT and I sell them at 12:30 pm. If I sell them for 1700 at 12:30 pm. Can I buy other stoc
+D4 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets *   597. does varied price between T+2 day affects the sold or buyed stocks on T day * Yes, that price variation leads to your prof
+D5 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets 1092. If I buy shares at early morning on Friday when it will credited in my demat account? Monday or Tuesday? *      *   1093. If 
+D6 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets 970.      *        * Thank u sir.. Appreciating your team work and approch to every person to make trading as well as other investm
+D7 varsity?comments=all&p=289 | Trading Terminal Guide: Market Watch, Orders & Bid *   196. During Intraday trading in the morning today, Company \”Titan\” share trading automatically get pop on the screen and it
+D8 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets 498. I want to know if I purchased the shares on BSE worth ₹10000 and sell it on NSE on same day. What will be the consequences. Wi
+D9 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets * If you buy stocks today, then the stocks will hit your DEMAT on T+2 basis, not T+3. If I\’ve stated T+3, then please do ignore th
+D10 varsity?comments=all&p=289 | Trading Terminal Guide: Market Watch, Orders & Bid *   229. Where can i check MIS purchasing power? Can you please provide any link or training module wherein I can see how MIS ord
+B1 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets From the above situation i got a profit of say 4 rupees. So first day 4 rupees second day 4 rupees. May i know how to stop this abo
+B2 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets * I hope you are checking your trading account and not your bank account. I\’d suggest you speak to the customer service desk about
+B3 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets 1059. hello sir on 31/5/2018 morning the balance in my trading account was RS 4033.8 on the same day i bought 3 shares of DBL (BSE)
+B4 varsity?comments=all&p=289 | Trading Terminal Guide: Market Watch, Orders & Bid * In that case the order would remain pending in the system. For higher chanced of execution, I\’d suggest you use SLM. 279. In t
+B5 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets * Sorry, go that wrong. Please do look for these stocks under your holdings. The stock is credited on T+2 day. 1065. I have exited 
+B7 should-you-invest-in-real-estate-stocks- | Real Estate Stocks Analysis [Watch Video] Should You Invest 1. I am fresher in stock market. I haven\’t sny experience also any idea. How can i earn from stock market. Pls. Infom m
+B8 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets *        * So as soon as we buy/ sell we have it in our Demat Account ..Am I correct? * If you buy on Monday, you will have the sha
+B9 varsity?comments=all&p=289 | Trading Terminal Guide: Market Watch, Orders & Bid * Not really, the market is like an ocean….its very hard for any one individual to mislead it. 403.   404. Hi karthik! sorry to p
+B10 varsity?comments=all&p=1626 | Futures Pricing Formula: Spot-Future Parity & Arbitrage 350. Stock future is trading at Rs.9 discount to spot. Volumes are heavy volumes both in spot and future. what should be don
+
+===== c_s167_noisy | what is grow brokerage for delivery trades
+D1 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets * There are no brokerage charges for delivery based trades, Pranav. I\’d suggest you look at your ledger for clarity. 983. Where ca
+D2 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets 1199. If a contract note has several buy/sell trades in a scrip, resulting in both square-off and delivery, then how can I determin
+D3 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets 1162. I am a new to share market, just opened Demat and trading account a week ago with SBI and i am trading since last 3 days. I j
+D4 varsity?comments=all&p=289 | Trading Terminal Guide: Market Watch, Orders & Bid * 1) The settlement from the broker\’s end happens on a EOD basis, so this enables intraday trading 2) Yes 3) The shares will for
+D5 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets * still yet to understand the Zero brokerage concept on Delivery trades as i believe brokerage is deducting while buying. * No, not
+D6 varsity?comments=all&p=289 | Trading Terminal Guide: Market Watch, Orders & Bid 7. An order book lets you track orders that are both open and completed. You can modify the open orders by clicking on the modify
+D7 charges | Zerodha brokerage charges, fees & taxes on trading and investing All equity delivery investments (NSE, BSE), are absolutely free — ₹ 0 brokerage. Flat ₹ 20 or 0.03% (whichever is l
+D8 varsity?comments=all&p=289 | Trading Terminal Guide: Market Watch, Orders & Bid Returning to the main buy order entry form, we move directly to the quantity once the order type is selected. Remember the task i
+D9 varsity?comments=all&p=289 | Trading Terminal Guide: Market Watch, Orders & Bid * Yup, you are right in all the cases, except for the Q1, case 2. For this I would suggest you check out Bracket order. More on B
+D10 varsity?comments=all&p=289 | Trading Terminal Guide: Market Watch, Orders & Bid *   450. In order book snapshot: The order type is limit and you have limited the buy price at 332 In trade book snapshot: Why is
+B1 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets * If you sell shares and buy it back the same day, it\’ll be considered as an intraday transaction and will not affect your holding
+B2 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets 1160. What is meant by \”Taxable value of Supply(brokerage)\”? Is it like the brokerage can only be partially taxed, if yes, why? *
+B6 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets * Squaring off a position means that you are closing or netting off an existent position. For example I have bought 100 shares of I
+B7 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets For example a short trade is placed and when trader tries to square off, two orders gets placed. First one is square off and second
+B8 charges | Zerodha brokerage charges, fees & taxes on trading and investing Interest is levied at 18% a year or 0.05% per day on the debit balance in your trading account. Learn more. For Del
+B9 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets *            * When can we expect the Reliance bonus share to be credited in our demand ac in kite. 1239.      *   1240. what is th
+B10 hedging-futures | What is Hedging in Stock Market? Hedging with Futures One of the most important and practical applications of Futures is ‘Hedging’. In the event of any adverse market movements, he
+
+===== c_s176_noisy | whats the whether like today
+D1 innerworth | Innerworth - Mind over markets |  We’ve been bombarded with stories about Martha Stewart all weekend. The media can’t seem to let up. If you haven’t heard, Ms Stewart was found gui
+D2 innerworth | Innerworth - Mind over markets |  Have you ever had a bad day when nothing seemed to go right, a day where it seemed as if every decision you made was wrong? Perhaps you bought at 
+D3 nifty-futures | Nifty Futures Trading: Benefits, Liquidity & Impact Cost 219. Hi I have a question If today difference between underlying and future of near month is 35 points On expiry will neces
+D4 nifty-futures | Nifty Futures Trading: Benefits, Liquidity & Impact Cost * You can open the market depth on Kite, you will see where the maximum liquidity lies in the stock. * Thanks for reply. Ho
+D5 innerworth | Innerworth - Mind over markets |  Is being a pessimist all so bad? Popular inspirational books, such as The Power of Positive Thinking imply that optimism is “good” and pessimism i
+D6 varsity?comments=all&p=289 | Trading Terminal Guide: Market Watch, Orders & Bid *        *          * On T+2 day basis. So you buy today…and 2 days later it will reflect in your DEMAT account. 269. Dear Karthi
+D7 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets * If you are referring to intraday tips etc, no we do not have one. Although this is something that you maybe interested in – http:
+D8 varsity?comments=all&p=1626 | Futures Pricing Formula: Spot-Future Parity & Arbitrage *   167. I tried to calculate fair value of INFY December contract and looks like I have arrived at a wrong value. INFY Dece
+D9 junior | Ideas by the lake – Unfortunately, it does take time to make these episodes. The next one should be out within a month. 21. Thanks Karthik and Team, Really appreciate the effort yo
+D10 varsity?comments=all&p=1626 | Futures Pricing Formula: Spot-Future Parity & Arbitrage * The present value will be the same, considering there isn\’t much time gap between the dividend date and date you receive 
+B1 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets * 1) Yes, this is correct 2) Yes, this is correct as well 3) This will be a BTST trade, suggest you read this – https://zerodha.com
+B2 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets * The transaction will be considered as an intraday trade for 1000 qty, but you will get delivery for 100. 1) Intraday brokerage wi
+B3 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets * All shares are credited and debited from your demat account only. 21st shares will be fully settled on 23rd i.e T+2, 23rd shares 
+B4 commonly-used-jargons | Stock Market Jargons explained: Key terms for beginners * It leads to increased speculative activity leading to higher volatility, which is not good for small retail investors. Hen
+B5 hedging-futures | What is Hedging in Stock Market? Hedging with Futures * Yes, if you hold SBI, then hedge with SBI only. No need to use other instruments. As a thumb rule, single stock positions sh
+B6 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets 616. I sell 500 shares of jktyres as MIS , but could not on same day, what will happen?? * The position should be squared off withi
+B7 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets A) If I am shorting means immediately if I had buy the stock I experience uptrend for 3% and if the stock keeps falling then I sell
+B8 clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets * There is a new change in regulations. You will get 80% credit on the day of sale and the remaining on the next day, more info her
+B9 varsity?comments=all&p=289 | Trading Terminal Guide: Market Watch, Orders & Bid * This could be a margin issue, I\’d suggest you speak to our support for this. Thanks. 459.   460. Hi Karthik, I am a new custom
+B10 nifty-futures | Nifty Futures Trading: Benefits, Liquidity & Impact Cost * For any given contract, they are similar. However, you can look at the underlying\’s price movement and figure whats happ

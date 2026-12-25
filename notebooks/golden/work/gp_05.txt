@@ -1,0 +1,572 @@
+===== URL https://zerodha.com/varsity/chapter/the-trading-terminal
+TITLE: Trading Terminal Guide: Market Watch, Orders & Bid
+SECTION varsity cluster 13
+[p0429] ## 9.1 – Trading Terminal
+Over the last few chapters, we have understood several things related to the stock markets. It is time for us to figure out how one can actually transact in the stock markets. There are three options available for you to place a transaction in the stock market –
+  1.     1. Call your stocks broker (usually on the central support number), and request to buy or sell a stock; this is called “Call & Trade.”
+    2. Use a web application
+    3. Use a mobile application
+
+
+Regardless of which method you choose, the selected method gives you access to the stock market. Think of this access as a gateway. The gateway allows you to do multiple things, such as transact in shares, track your Profit & Loss, track market movements, manage your funds, view stock charts, access trading tools, etc. This chapter aims to familiarize you with this gateway, also called a ‘Trading terminal’. To explain this chapter, I’ll use Zerodha’s trading terminal called ‘Kite.’ If you are with another broker, then the trading terminal provided to you will have (should have) similar features and functionality.
+
+[p0430] ## [![Ch-9-title](http://zerodha.com/varsity/wp-content/uploads/2014/09/Ch-9-title.jpg)](http://zerodha.com/varsity/wp-content/uploads/2014/09/Ch-9-title.jpg)
+You can access the trading terminal by entering the URL on your browser. For Zerodha Kite, it is kite.zerodha.com. To access the trading terminal, you must have a trading account with your broker. A good trading terminal offers many features. We will start by understanding a few basic features. Let us set two basic tasks, and we will accomplish them using the trading terminal, and in the process, we learn the basics practically. Here are the two tasks –
+  1.     1. Buy one share of ITC, and
+    2. Track the price of Infosys
+
+
+While we achieve the above two tasks, we will also learn about all the relevant concepts.
+
+[p0431] ## **9.2 – The login process**
+The trading terminal is quite sensitive as it contains information about all your securities and funds. SEBI has been working hard to ensure the relevant regulations are in place to prevent situations where access to the client’s trading terminal is compromised. To ensure adequate security, brokers have to follow a stringent login process. The process involves entering your broker-provided user ID (it’s referred to as the Kite ID in Zerodha), and a password.
+Once you click login, the user id and password are authenticated, and then you are prompted to enter an external TOTP (Time based one-time password). TOTPs, as the name suggests, are time sensitive and keep changing once in a few seconds. TOTPs can be set up using 3rd party authentication software like Google authenticator or Authy.
+[![](https://zerodha.com/varsity/wp-content/uploads/2022/11/M1C9_loginupdated-300x162.png)](https://zerodha.com/varsity/wp-content/uploads/2022/11/M1C9_loginupdated.png)
+Once you validate the TOTP, you will instantly get access to your trading account. I’d encourage you to [read this article](https://zerodha.com/z-connect/tradezerodha/kite/two-factor-authentication-2fa) to learn about TOTP, the general login process, and the need to safeguard your trading account.
+
+[p0432] ## **9.3 – The Market watch**
+Once you successfully log in to the platform, you must populate the ‘market watch’ with the stocks you are interested in. Think about the market watch as a blank slate. Once the stock is loaded on the market watch, you can easily transact and query information about it. A blank market watch looks like this (this is also the screen that you see once you log in)
+[![](https://zerodha.com/varsity/wp-content/uploads/2014/09/Screenshot_127-1-1024x499.png)](https://zerodha.com/varsity/wp-content/uploads/2014/09/Screenshot_127-1.png)
+The 600.2 under equity and 136.75 under commodities indicate my fund balance. So 600 Rupees for Equity (to buy and sell stocks), and 136 Rupees to buy commodities. You can add funds from your bank to your trading account or withdraw funds from your trading account back to your bank account by clicking on the fund tab on top.
+Alright, let us work on the first task, i.e., to buy one share of ITC. As a first step, we will load ITC Ltd onto the market watch. To do this, we have to search for ITC in the search bar, and the drop-down will show the stock in different exchanges(NSE/BSE).
+[![](https://zerodha.com/varsity/wp-content/uploads/2014/09/Screenshot_128-300x160.png)](https://zerodha.com/varsity/wp-content/uploads/2014/09/Screenshot_128.png)
+You only need to look for ‘ITC’; other instruments, like ITC-BE, ITC-BL, or ITC6, are all different instruments. We will discuss more of that later. We are interested in buying one share of ITC (or ITC stock), and the relevant instrument is ITC. So let us click on the ‘Add symbol’ to add the stock to the Market Watch
+[![](https://zerodha.com/varsity/wp-content/uploads/2014/09/Screenshot_7-1-300x149.png)](https://zerodha.com/varsity/wp-content/uploads/2014/09/Screenshot_7-1.png)The Marketwatch will display the last traded price, a percentage change of the stock.
+  * The last traded price of the stock (LTP) – This gives us a sense of how much the stock is trading at the very moment.
+  * Percentage change – This indicates the percentage change in the LTP with respect to the previous day’s close.
+
+
+Some basic information that will be needed at this point would be:
+  * The previous day’s close – As the name suggests, it’s the previous day’s close price.
+  * OHLC – Open, High, Low, and Close give us a sense of the range within which the stock is trading during the day. Do recollect we discussed OHLC in the previous chapter.
+  * Volumes – Gives a sense of how many shares are being traded at a particular time.
+
+
+You can find this information under Market Depth. If you hover over the stock name from the left, you will find Buy, Sell, Market Depth, and chart options. If you click on Marketdepth, you will find the above information, including the best bid and offer price ladder. We will cover the Bid and Offer prices soon.
+[![](https://zerodha.com/varsity/wp-content/uploads/2014/09/Screenshot_131-268x300.png)](https://zerodha.com/varsity/wp-content/uploads/2014/09/Screenshot_131.png)
+As you can see, the last traded price of ITC is Rs.262.25, and it is trading -0.40% lower than the previous day’s close, which was Rs.263.30. The open for the day was at Rs.265.90, the highest price and the lowest price at which the stock traded for the day was Rs.265.90 and Rs.262.15 respectively. The volume for the day is close to 27 lakh shares.
+
+[p0433] ## **9.4 – Buying stock through the trading terminal**
+Our goal is to buy one share of ITC. We now have ITC in our trading terminal. The first step for this process would be to invoke what is called a buy order form.
+  *     * Hover over the stock you want to Buy and click on the Buy Icon (B)
+    * Clicking on the Buy icon invokes the buy order form, as seen below
+
+
+[![](https://zerodha.com/varsity/wp-content/uploads/2014/09/Screenshot_133.png)](https://zerodha.com/varsity/wp-content/uploads/2014/09/Screenshot_133.png)
+The order form is pre-populated with some information like the price and quantity. We need to modify this as per our requirements. Let us begin with the first drop-down option on the top. By default, the exchange specified would be NSE, but you can select BSE if you wish.
+The next entry is the ‘order type.’ By clicking on the drop-down menu, you will see the following four options:
+  *     * Limit
+    * Market
+    * SL
+    * SL-Market
+
+
+Let us understand what these options mean.
+You can opt for a ‘**Limit** ’ order when you are particular about the price you want to pay for a stock. In our case, the last traded price of ITC is Rs.262.25 but say we want to limit our buy price to Rs.261, twenty-five paisa lower than the LTP. In such a situation, I can use the limit feature and specify the price at which I want to buy the stock. The limit feature is great as it gives us control over the price at which we want to buy, but on the flip side, if the stock price does not fall to our limit price, i.e., 261, our order will not get executed, and we won’t get to buy. This is one of the drawbacks of a limit order. The limit order stays valid till the market closes, i.e., 3:30 PM, and then gets canceled.
+You can also opt for a **market order** when you intend to buy at market-available prices instead of a limited price. So if you were to place a market order, as long as sellers are available, your order would go through, and ITC will be bought in and around Rs.262.25. Suppose the price goes up to Rs.265 coinciding with your market order placement, then you will get ITC at Rs.265. When you place a market order, you will never be sure of the price at which you will transact, which could be quite dangerous if you are an active trader. A market order will always ensure your order goes through, unlike a limit order.
+**A stop-loss order** protects you from an adverse movement in the market after initiating a position. Suppose you buy ITC at Rs.262.25 with an expectation that ITC will hit Rs.275 shortly. But instead, what if the price of ITC starts going down? We can protect our position by defining the worst possible loss you are willing to take. For instance, in the example, let us assume you don’t want to take a loss beyond Rs.255
+This means you have gone long on ITC at Rs.262.25, and the maximum loss you will take on this trade is Rs.6 (255). If the stock price drops to Rs.255, the stop loss order gets active and hits the exchange, and you will be out of the loss-making position. If the price is above 255, the stop-loss order will be dormant.
+A stop-loss order is a passive order. To activate it, we need to enter a trigger price. A trigger price, usually above the stop-loss price, acts as a price threshold, and only after crossing this price does the stop-loss order transition from a passive order to an active order.
+Going with the above example:
+We are long at Rs.261. If the trade goes bad, we want to get rid of the position at Rs.255. Therefore 255 is the stop-loss price. The trigger price is specified so the stop-loss order would transition from passive to active. The trigger price has to be higher (or equal) to the stop-loss price. We can set this to Rs.255 or higher. If the price drops below 255, the stop loss order gets active.
+Returning to the main buy order entry form, we move directly to the quantity once the order type is selected. Remember the task is to buy one share of ITC; hence we enter 1 in the quantity box. We ignore the trigger price and disclosed quantity for now. The next thing to select is the product type.
+Select CNC for delivery trades. If you intend to buy and hold the shares for multiple days/months/years, you must ensure the shares reside in your Demat account. Selecting CNC is your way of communicating this to your broker.
+Select MIS if you want to trade intraday. MIS is a margin product; we will understand more about this when we take up the derivatives module.
+Once these details are filled in your order form, the order is good to hit the markets. The order gets transmitted to the exchange as soon as you press the submit button on the order form. A unique order ticket number is generated against your order.
+Once the order is sent to the exchange, it will not get executed unless the price hits Rs.261. As soon as the price drops to Rs.261 (assuming sellers are willing to sell one share), your order gets through and is eventually executed. As soon as your order is executed, you will own one share of ITC.
+
+[p0434] ## **9.5 – The order book and Trade book**
+Think of the order book and trade book as online registers within the trading terminal. The order book keeps track of all the orders you have sent to the exchange, and the trade book tracks all the trades. Think of it this way – when you order goods on Amazon, you first add items to the cart. The cart is the order book. You can add items, delete, or modify the order from the cart (order book). But when you press the buy button on Amazon, the order gets placed, and a receipt is generated. The trade book is that receipt. You also get a detailed receipt emailed to you called a ‘Contract Note’; we will discuss that later; for now think about the trade book as a general receipt for all the trades you carry out on the terminal.
+So the order book has all the details regarding your order. You can navigate to the order book by clicking the Orders tab.
+[![](https://zerodha.com/varsity/wp-content/uploads/2014/09/Screenshot_134-1024x503.png)](https://zerodha.com/varsity/wp-content/uploads/2014/09/Screenshot_134.png)
+The order book provides the details of the orders you have placed. You should access the order book to:
+  *     * Double-check the order details – quantity, price, order type, product type
+    * Modify the orders – For example, if you want to modify the buy order, say from 261 to 259.
+    * Check Status – After placing the order, you can check the status. The status would state open if the order is completed partially, it would state completed if the order has been completed, and it would state rejected if your order has been rejected. You can also see the details of the rejection in the order book.
+
+
+If you notice, there is an open order to buy one share of ITC at Rs.261.
+If you hover over the pending orders, you can find the option to modify or cancel the order.
+[![](https://zerodha.com/varsity/wp-content/uploads/2014/09/Screenshot_137.png)](https://zerodha.com/varsity/wp-content/uploads/2014/09/Screenshot_137.png)
+By clicking ‘modify,’ the order form will be invoked, and you can make the desired changes to the order.
+Once the order is processed, and the trade has been executed, the trade details will be available in the trade book. You can find the trade book just below the order book.
+Here is a snapshot of the trade book:
+[![](https://zerodha.com/varsity/wp-content/uploads/2014/09/Screenshot_138.png)](https://zerodha.com/varsity/wp-content/uploads/2014/09/Screenshot_138.png)
+The trade book confirms that the user ordered to buy one share of ITC at Rs 262.2. Also, notice a unique exchange order number is generated for the trade.
+So with this, our first task is complete!
+We now officially own one share of ITC. This share will reside in our DEMAT account until you decide to sell it.
+The next task is to track the price of Infosys. The first step would be to add Infosys to the market watch. We can do this by searching for Infosys in the search box.
+[![](https://zerodha.com/varsity/wp-content/uploads/2014/09/Screenshot_139-300x182.png)](https://zerodha.com/varsity/wp-content/uploads/2014/09/Screenshot_139.png)
+Once we select Infy, we press add to add it to the market watch.
+[![](https://zerodha.com/varsity/wp-content/uploads/2014/09/Screenshot_141.png)](https://zerodha.com/varsity/wp-content/uploads/2014/09/Screenshot_141.png)
+Notice we have two stocks on the watchlist now – Infy and ITC. We can now track live price information on Infosys. The last trade price is Rs.1014.75; the stock is down -0.11% from its previous day’s close of Rs.1015.85. Infosys opened the day at Rs.1014.80, making a low of Rs.998.40 and a high of Rs.1028.95. The volumes were 3.6 million shares.
+Please note while the open price will be fixed at Rs. 1014.80, the high and low prices change as and when the price of Infosys changes. For example, if Infosys moves from Rs.1014.2 to Rs.1050, the high price will reflect Rs. 1050 as the new high.
+Notice below that the LTP of Infosys is in green, and ITC is in red. The cell is highlighted in green if the current LTP is higher than the previous close, and red otherwise.
+Have a look at the snapshot below:
+[![](https://zerodha.com/varsity/wp-content/uploads/2014/09/Screenshot_142-300x184.png)](https://zerodha.com/varsity/wp-content/uploads/2014/09/Screenshot_142.png)
+While writing this chapter, the price of Infosys moved from 1014.20 to 1020.80, and the color changed to red from blue.
+Besides the basic information about the LTP, OHLC, and volume, we can also dig deeper to understand real-time market participation, which is available in market depth. I want to draw your attention to the blue and red numbers called the Bid and Offer prices.
+
+[p0435] ## 9.6 – The Bid and Offer Price
+If you want to buy a share, you need to buy it from a seller. The seller will offer the shares at a price that he or she thinks is fair. The price that the seller offers you is called the ‘**Offer Price.’** The offer price is highlighted in red. Let us analyze this in a bit more detail.  
+| Sl No  | Offer Price  | Offer Quantity  | Number of Sellers  |  
+| --- | --- | --- | --- |  
+| 01  | 3294.80  | 2  | 2  |  
+| 02  | 3294.85  | 4  | 2  |  
+| 03  | 3295.00  | 8  | 2  |  
+| 04  | 3296.20  | 25  | 1  |  
+| 05  | 3296.25  | 5  | 1  |  
+By default, the market depth window displays the top 5 bids and offer prices. In the table above, we have the top 5 offer prices.
+The first offer price is Rs.3294.80. At this particular moment, this is the best price to buy the stock and there are only two shares available at this price being offered by two different sellers (both of them are selling one share each). The next best price is Rs.3294.85. At this price, four shares are offered by two different sellers. The third best price is Rs.3295, at which eight shares are available, and two sellers offer this. So on and so forth.
+As you notice, the higher the asking price, the lower the priority. For example, the 5th position is an asking price of Rs.3296.25 for five shares. This is because the stock exchanges prioritize sellers willing to offer their shares at the lowest possible price.
+Notice that even if you want to buy ten shares at Rs.3294.8, you can only buy two shares because only two are being offered at Rs.3294.8. However, if you are not particular about the price (aka limit price), you can place a market order. When you place a market order to buy 10 shares, this is how it will go –
+  *     * Two shares are bought @ Rs.3294.8
+    * Four shares are bought @ Rs.3294.85
+    * Four shares are bought @ Rs.3295.00
+
+
+The ten shares will be bought at three different prices. Also, in the process, the LTP of Infosys will jump to Rs.3295 from Rs.3294.8
+If you want to sell a share, you need to sell it to a buyer willing to buy it from you. The buyer will buy the shares at a price that they thinks is fair. The price that the buyer expects is called the ‘bid price.’ The bid price is highlighted in blue. Let us analyze this part in a bit more detail:  
+| Sl No  | Bid Price  | Bid Quantity  | Number of Buyers  |  
+| --- | --- | --- | --- |  
+| 01  | 3294.75  | 10  | 5  |  
+| 02  | 3294.20  | 6  | 1  |  
+| 03  | 3294.15  | 1  | 1  |  
+| 04  | 3293.85  | 6  | 1  |  
+| 05  | 3293.75  | 125  | 1  |  
+Again by default, the market depth window displays the top five bid prices. Notice the best price at which you can sell shares is Rs.3294.75, and at this price, you can only sell ten shares as only five buyers are willing to buy from you.
+If you were to sell 20 shares at market price, the following would be the execution pattern :
+  * Ten shares sold @ Rs.3294.75
+  * Six shares sold @ Rs.3294.20
+  * One share sold @ Rs.3294.15
+  * Three shares sold @ Rs.3293.85
+
+
+So, in a nutshell, the bid and offer prices give you information about the top 5 prices at which the buyers and sellers are stacked. You need to understand how buyers and sellers place their trades, especially if you are an intraday trader.
+By default, the bid-offer is shown only for the top 5 prices. You can, however, get an insight into the top 20 bids and offers by looking at the 20-depth window. I have discussed 20 in-depth details in the last chpater of this module.
+
+[p0436] ## 9.7 – Conclusion
+The trading terminal is your gateway to markets. The trading terminal has many features that are useful to traders. We will explore these features as we progress through the various learning modules. At this stage, you should know how to set up a market watch, transact (buy and sell) in stocks, view the order and trade book, and understand the market depth window.
+One last thing before we wind up this chapter – the trading terminal is continuously evolving to ensure the user experience is smooth. A few years down the lane, the UI/UX may have changed, but the concepts of the order book, trade book, SL, limit order, etc, will remain the same.
+* * *
+
+[p0437] ### Key takeaways from this chapter
+  1. A trading terminal is your gateway to markets. You must know the operations of a trading terminal if you aspire to become an active trader.
+  2. You can load the stock you are interested in on the market watch to track all the relevant information.
+  3. Some basic information on a market watch is – LTP, % change, OHLC, and volumes.
+  4. You must invoke a buy order form by pressing the ‘B’ key to buy a stock. Likewise, to sell a stock, you need to invoke a sell order form by pressing ‘S’ key.
+  5. You choose a limit order type when you are keen on transacting at a particular price; else, you can opt for a market order.
+  6. You choose CNC as the product type if you want to buy and hold the stock across multiple days. If you want to trade intraday, you choose MIS.
+  7. An order book lets you track orders that are both open and completed. You can modify the open orders by clicking on the modify button in the order book’s bottom.
+  8. Once the order is completed, you can view the trade details in the trade book. In the case of a market order, you can view the exact trade price by accessing the trade book.
+  9. The market watch enables you to see bids and offer prices.
+  10. The bid & offer prices refer to the price at which you can buy and sell shares. The top 5 bid and offer prices are displayed in the market depth window by default.
+
+
+  
+  
+
+[← Previous](https://zerodha.com/varsity/chapter/commonly-used-jargons/) [Chapters](https://zerodha.com/varsity/module/introduction-to-stock-markets/) [Next →](https://zerodha.com/varsity/chapter/clearing-and-settlement-process/)
+* * *
+
+===== URL https://zerodha.com/varsity/chapter/who-can-raise-funds-on-sse
+TITLE: SSE Eligibility Criteria: Who Can Raise Funds on Social Exchange
+SECTION varsity cluster 15
+[p0438] ## **2.1 – Introduction**
+Now that you’ve understood what a social stock exchange is from the first chapter let’s dive into what kind of entities can get on the platform.
+The concept of allowing social entities to raise funds through a stock exchange is a game-changer. Not only does it offer entities access to a wider pool of potential donors, it also gives investors an assurance that their money is being put to good use.
+Getting access to public markets means taking up some grown-up responsibilities. With increased transparency and disclosure requirements, the entities will now be accountable to investors for the ultimate usage of funds.
+As per Sebi, two types of entities – non-profit organizations (NPOs) and for-profit social enterprises (FPEs) – can list on the social stock exchange. For your reference, you may check the NPOs listed on NSE .
+Unlike some other countries, where they keep NPOs and FPEs separate, India offers both these entities a shared platform.
+![](https://zerodha.com/varsity/wp-content/uploads/2023/12/SSE-2.png)
+Now, you might be thinking, “Hold up, why are we letting those profit-making entities (FPEs) join the social stock exchange?” Well, that’s the same question Nithin Kamath from Zerodha asked Hemant Gupta, head of BSE Social Stock Exchange.
+Gupta said that FPSEs are becoming an integral part of the social development in India and excluding them would make the social stock exchange incomplete. “Further, when non-profit and for-profit organizations come together, they can deliver far more impact than either one of them can do individually,” he replied.
+
+[p0439] ## **2.2 – Social Enterprise**
+Both NPOs and FPEs put together are called ‘social enterprises (SEs).’
+To get on to SSE, they have to show that social intent and impact are its primary goals. There is a checklist to prove that.
+Firstly, the entity has to engage in at least one of the 16 welfare activities that the regulator suggests. We are talking about things like eradicating hunger, promoting education, and promoting livelihoods for rural and urban poor. You can check the list of 16 themes here in the table.
+![](https://zerodha.com/varsity/wp-content/uploads/2023/12/Who-can-raise-funds-on-SSE.png)
+_*As and when the list is updated, the eligible activities for social enterprises also changes_
+Two, the entity must target an underserved or less privileged population. Or it could be regions that have recorded lower performance in the development priorities of the government.
+Now, the third one is the real test. The entity should prove that it has been earning its revenue from or spending money on those who really need it.
+How, you ask? There are again a few metrics to check-
+About two-thirds of the entity’s average revenue in the preceding 3 years must come from providing welfare activities to the target population. The welfare activity must be part of one of the 16 themes mentioned above.
+Or, it has to show that two-thirds of their expenditure, as calculated above, was spent towards the welfare of the target population.
+Or, there’s one more card in the deck. The entity can prove that the welfare activities were provided to a population that makes up about two-thirds of their targeted customer base/beneficiaries.
+Pretty long list, huh? There are other conditions as well for an NPO and FPE separately.
+NPO, for example, has to be in existence for three years. It should have been registered as a trust, society, or a Section 8 company under the Companies Act 2013 or as stated. It has some minimum fund-raising (₹50 lakh) and spending requirements as well. 
+On the other hand, FPE has to meet all the eligibility criteria that any other commercial entity does. It can be listed either on the main board or SME platform (Small and Medium Enterprises) or Innovators Growth Platform for young fast-growing companies.
+Sebi wants to make sure there are enough safeguards and no illegal or bogus company raises funds from the social stock exchange. After all, investor protection is one of the principles on which the regulator functions.
+Back to eligibility criteria, a few entities, despite having a social intent, cannot become part of the SSE platform. Think political or religious organizations, professional or trade associations, and infrastructure and housing companies (except affordable housing). Even corporate groups that are mostly funded by their parent companies don’t make the cut.
+Keep in mind that some of these conditions could be tweaked as the SSE keeps growing and shaping up.
+
+[p0440] ## **2.3 – NPO vs FPE**
+Investors will be able to differentiate between an NPO and an FPE entity on the social stock exchange, as they would be labeled differently.
+To step onto the Social Stock Exchange (SSE), NPOs need to go through a registration process, unlike FPEs, who can jump right in for listing.
+FPE has the flexibility to list its securities on the main board, SME platform, or startup platform and raise funds. 
+On the other hand, once NPOs are on the SSE, they can choose whether or not to raise funds.
+Remember, for most NGOs, funding is required at a project level. Whenever they want to raise funds for specific projects, they can do so by filing paperwork each time.
+You might ask, “Why bother with registration for NPOs then?”
+Registering allows NPOs to familiarize themselves with the rules of public fundraising. By registering, all NPOs agree to follow the same legal rules, which encourages them to be more open about how they get their funds. For-profit organizations would already have some idea of what listing means and entails. 
+Registering serves as a good transition for NPOs, especially the smaller ones. Even if they don’t plan on listing anything right away, registering shows off their intent of social development to the public. Periodic disclosures and assessments also help improve governance in these organizations. Of course, this all comes with some extra compliance costs.
+The registration for an NPO is valid only for 12 months and can be renewed based on meeting the eligibility criteria each year.
+![](https://zerodha.com/varsity/wp-content/uploads/2023/12/Table.png)
+Once onboarded, NPOs and FPEs can raise funds using different instruments/modes such as – ZCZP bonds (Zero Coupon Zero Principal), donations through mutual funds, development impact bonds, and social impact funds – which we will discuss in the next chapter.
+
+[p0441] ###  **Key takeaways:**
+  1.      * Any organization that wants to get on to SSE has to prove ‘social intent.’ 
+     * Non-profit organizations have first to register themselves on SSE. Once registered, they can decide whether to raise funds or not.
+     * Registration on SSE will be valid only for 12 months. 
+     * For-profit social enterprises can directly list on the mainboard or SME or Innovators Growth Platforms.
+     * FPEs will be clearly distinguished from other commercial listed entities.
+
+
+  
+  
+
+[← Previous](https://zerodha.com/varsity/chapter/social-stock-exchanges-an-introduction/) [Chapters](https://zerodha.com/varsity/module/social-stock-exchanges-sses/) [Next →](https://zerodha.com/varsity/chapter/modes-of-raising-funds-part-1-zczp-and-other-instruments/)
+* * *
+
+===== URL https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/company/articles/charges-trust-account
+TITLE: What are the account opening, brokerage and other transactional charges applicable to a trust account at Zerodha?
+SECTION support cluster 0
+[p0205] # What are the account opening, brokerage and other transactional charges applicable to a trust account at Zerodha?
+The charges applicable for a trust account are as follows: 
+
+##  Charges structure   
+|  **Type of charge**  |  **Amount**  |  
+| --- | --- |  
+|  Account opening charges   | 
+  * ₹500 
+
+ |  
+|  Account Maintenance Charge (AMC)   | 
+  * ₹75 + 18% GST every three months starting from the account opening date. 
+
+ |  
+|  Brokerage   | 
+  * Equity delivery: ₹20 per executed order or 0.1% of turnover, whichever is lower. 
+  * Equity intraday: ₹20 per executed order or 0.03% of turnover, whichever is lower. 
+  * Futures: ₹20 per executed order or 0.03% of turnover, whichever is lower. 
+  * Options: ₹20 per executed order. 
+
+ |  
+|  Depository Participant (DP) charge   | 
+  * ₹13 (₹9.50 Zerodha charges + ₹3.50 CDSL charges) + 18% GST. 
+
+ |  
+|  Account with a debit balance   | 
+  * If the Zerodha account has a negative balance, or if the collateral margin cash shortfall exceeds ₹5 lakhs, [ a brokerage of ₹40 per executed order will be charged instead of ₹20 ](https://support.zerodha.com/category/trading-and-markets/trading-faqs/f-otrading/articles/40rs-brokerage) when placing an F&O order. Regulations require at least 50% of F&O margin to be in cash or cash equivalents, with the remaining 50% from pledged securities. 
+
+ |  
+|  Call and Trade services   | 
+  * ₹50 per order placed by the dealer at Zerodha. 
+
+ |  
+**Did you know?** Except for the equity delivery charge, the brokerage for an HUF account is the same as that for an individual account. However, account opening charges are higher due to higher compliance costs. To know more about applicable charges, visit [ List of all fees, charges, and taxes on trading and investing – Zerodha. ](https://zerodha.com/charges/#tab-equities)
+Still need help?
+[Create a ticket](https://support.zerodha.com/contact-us?article=charges-trust-account&category=company)
+
+===== URL https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/huf/articles/change-karta-or-coparcener-s-name-in-huf
+TITLE: How to change the Karta's or coparcener's name in a HUF Zerodha account?
+SECTION support cluster 9
+[p0251] # How to change the Karta's or coparcener's name in a HUF Zerodha account?
+You can change the Karta's or a coparcener's name in a HUF Zerodha account by first updating the name with the Income Tax Department (ITD) and then creating a ticket and couriering the required documents to Zerodha. 
+Zerodha updates your account name from ITD records, not from the documents you submitted when opening your account. If your name on Zerodha differs from your submitted documents, you must first before raising a request with Zerodha.
+
+[p0252] ##  Required documents 
+All documents must carry a wet signature from the relevant client, followed by the HUF seal. 
+To update the name, you need to submit the following: 
+  * Account modification form and KYC   
+
+  * HUF Declaration and Annexure   
+
+  * Annexure B with the Karta's signature in the Applicant signature box, followed by the HUF seal   
+
+  * Copy of the Karta's or coparcener's updated PAN card with the Karta's signature, followed by the HUF seal   
+
+  * Copy of the Karta's or coparcener's updated address proof with the Karta's signature, followed by the HUF seal   
+
+  * Copy of the updated HUF PAN with the Karta's signature in the Applicant signature box, followed by the HUF seal   
+
+  * Copy of the updated HUF address proof with the Karta's signature, followed by the HUF seal 
+
+
+If you submit Aadhaar as address proof, ensure you submit a [ masked Aadhaar. ](https://support.zerodha.com/category/account-opening/resident-individual/ri-online/articles/masked-aadhar)
+
+[p0253] ##  Additional documents for specific name changes 
+If the name change is due to marriage or divorce, any other reason, or removal of a middle or last name, you need to submit one of the following: 
+  * **Marriage or divorce certificate:** A notarised copy with the Karta's signature, followed by the HUF seal.   
+
+  * **Passport:** A copy of the passport showing the husband's or father's name, with the Karta's signature, followed by the HUF seal.   
+
+  * **Publication:** If you reside in Karnataka or Punjab, provide an original newspaper publication or a notarised photocopy. For all other states, provide an original notarised copy of the name change publication in the official gazette. The document must be signed by the Karta, followed by the HUF seal. The old or existing name on the gazette must match the name on the PAN you submitted when opening your account with Zerodha. See the sample copy
+
+[p0254] ##  How to submit your documents 
+You do not need to fill in the address on the KYC or modification forms. 
+  1. [ Create a ticket ](https://support.zerodha.com/contact-us?article=change-karta-or-coparcener-s-name-in-huf&category=huf) with soft copies of all your documents so the team can verify everything is in place.   
+
+  2. Ensure your signature on these documents matches the [ signature you provided when opening your account. ](https://support.zerodha.com/category/console/profile/account/articles/scanned)   
+
+  3. Courier the physical copies to: 
+
+
+Zerodha Customer Support Centre   
+#192A, 4th Floor, Kalyani Vista   
+3rd Main Road, JP Nagar 4th Phase   
+Bengaluru 560076 
+**Charges:** ₹25 + 18% GST, debited from your Zerodha account.   
+**Time taken:** Zerodha processes the request within 3 working days of receiving the documents and sends a confirmation email once the name is updated. 
+Still need help?
+[Create a ticket](https://support.zerodha.com/contact-us?article=change-karta-or-coparcener-s-name-in-huf&category=huf)
+
+===== URL https://zerodha.com/marketintel/bulletin/464477/surveillance-measure-on-scrips-december-2026
+TITLE: Surveillance measure on scrips - December 2026
+SECTION main cluster 17
+[p0201] [Skip to main content](https://zerodha.com/marketintel/bulletin/464477/surveillance-measure-on-scrips-december-2026#content)
+
+#  Bulletin 
+[ ![Subscribe to RSS feed](https://zerodha.com/static/images/rss-icon.svg) Subscribe ](https://zerodha.com/marketintel/bulletin/?format=xml "Subscribe to RSS feed")
+18 Dec 2026, 08:30 AM
+
+# Surveillance measure on scrips - December 2026
+In order to enhance market integrity and safeguard the interest of investors, SEBI and exchanges, have introduced various surveillance measures, such as reduction in price bands, periodic call auctions, and moving securities to the Trade to Trade ([T2T](https://support.zerodha.com/category/trading-and-markets/corporate-actions/general/articles/what-are-trade-to-trade-stocks)) segment from time to time.
+Enhanced Surveillance Measure (ESM) Stage II: Scrips will be under Trade to Trade category with a price band of 2%, and the trading will be permitted on all trading days under Periodic Call Auction. .
+Graded Surveillance Measure (GSM) Stage III: Scrips will be permitted for trading only once a week (Every Monday or the 1st trading day of the week) and an Additional Surveillance Deposit (ASD) of 100% of the trade value to be deposited by the buyer.
+Additional surveillance measure (ASM): Scrips will be undergoing an Insolvency Resolution Process ([IRP](https://support.zerodha.com/category/trading-and-markets/corporate-actions/general/articles/irp-stage-insolvency-resolution-process-ibc)) as per the Insolvency and Bankruptcy Code (IBC) and the stock will trade only once a week (Every Monday or the 1st trading day of the week).
+For more details, check the support articles here ([ESM](https://support.zerodha.com/category/trading-and-markets/kite-features/nudges/articles/esm), [GSM](https://support.zerodha.com/category/trading-and-markets/trading-faqs/trading-categories-and-groups/articles/what-does-gsm-mean), [ASM](https://support.zerodha.com/category/trading-and-markets/trading-faqs/trading-categories-and-groups/articles/what-is-asm)).
+**Note:** The shares held by you will not be visible on Kite on days other than Mondays but you can check them on [Console](https://console.zerodha.com/portfolio/holdings).
+Refer to the table below.  
+| Scrip  | Surveillance stage  | Effective date  |  
+| --- | --- | --- |  
+|   | GSM Stage 3  | 2026-12-07  |  
+|   | non-compliance  | 2026-12-10  |  
+|   | non-compliance  | 2026-12-10  |  
+|   | non-compliance  | 2026-12-10  |  
+|   | non-compliance  | 2026-12-10  |  
+|   | non-compliance  | 2026-12-10  |  
+|   | non-compliance  | 2026-12-10  |  
+|   | GSM Stage 3  | 2026-12-10  |  
+|   | ASM  | 2026-12-15  |  
+|   | GSM Stage 3  | 2026-12-15  |  
+|   | GSM Stage 3  | 2026-12-16  |  
+|   | GSM Stage 3  | 2026-12-16  |  
+|   | GSM Stage 3  | 2026-12-16  |  
+|   | GSM Stage 3  | 2026-12-16  |  
+|   | GSM Stage 3  | 2026-12-16  |  
+|   | GSM Stage 3  | 2026-12-16  |  
+|   | GSM Stage 3  | 2026-12-17  |  
+|   | GSM Stage 3  | 2026-12-18  |
+
+===== URL https://zerodha.com/z-connect/tradezerodha/kite/two-factor-authentication-2fa
+TITLE: Two factor authentication (2FA) – Z-Connect by Zerodha
+SECTION main cluster 17
+[p0442] [Home](https://zerodha.com/z-connect/) » [Posts](https://zerodha.com/z-connect/posts) » [General](https://zerodha.com/z-connect/category/general) » Two factor authentication (2FA)
+![](https://zerodha.com/z-connect/wp-content/uploads/2022/10/2FA.png)
+
+# [Two factor authentication (2FA)](https://zerodha.com/z-connect/kite/two-factor-authentication-2fa)
+October 21, 2022 
+Hindi: [इस पोस्ट को हिंदी में पढ़ने के लिए यहाँ क्लिक करें।](https://zerodha.com/z-connect/hindi/%e0%a4%9f%e0%a5%82-%e0%a4%ab%e0%a5%88%e0%a4%95%e0%a5%8d%e0%a4%9f%e0%a4%b0-%e0%a4%91%e0%a4%a5%e0%a5%87%e0%a4%82%e0%a4%9f%e0%a4%bf%e0%a4%95%e0%a5%87%e0%a4%b6%e0%a4%a8-2fa)
+SEBI, on December 3rd, 2018, released a circular () highlighting the need for stock brokers and depository participants to maintain robust cyber security and a cyber resilience framework to protect the integrity of data and guard against breaches of privacy. This came into force on 30th September 2022, when brokers across the industry started offering various forms of 2FA. Zerodha has offered external TOTP 2FA support since 2018.
+2FA is a subset of MFA (Multi-factor authentication). The different factors are typically classified like this and 2FA requires at least two distinct factors from this.
+  * What a person knows (a password, PIN, or a secret)
+  * What a person has in their possession (an identifiable physical device like a phone, a smartcard or a hardware token)
+  * What you are (biometric)
+
+
+Thus, the combination of password and a PIN are not valid 2FA. A PIN is merely a numerical password that a person remembers.
+
+[p0443] ### The new Kite App Code
+When you login to Kite web:  
+1FA – You are prompted for your username and password (what you know).  
+2FA – You are prompted to enter the App Code that pops up on your logged in session on the Kite App on your mobile device. The Kite mobile app has a mandatory biometric device lock, so in fact, it also acts as 3FA (What you have; your phone with the cryptographically authenticated Kite session. What you are; biometric). Again, it is imperative that biometric device lock here is enabled to enforce true 2FA.
+The Kite mobile App Code internally uses the cryptographic . For ease of use, this is integrated directly into the Kite app. When you login to Kite web and enter your password, the 2FA App Code, which is only valid for a few seconds, pops up on your authenticated Kite mobile app on your phone. The significant majority (~99%) of our users who use Kite web also use Kite mobile, so this is a seamless experience.
+The first login to Kite mobile requires a username and password (1FA) and an SMS OTP (2FA), after which, the biometric device lock kicks in for subsequent 2FA.
+
+[p0444] ### External TOTP
+If you do not use the Kite mobile app, then you can set up an external TOTP app. This is typically done by using one of the many external TOTP options (BitWarden, Authy, Google Authenticator, Microsoft Authenticator, etc). It involves scanning a dynamically generated QR code on the Kite web app with the external TOTP authenticator. From then on, Kite web and Kite mobile will prompt for the external TOTP upon login, which the authenticator will produce. These TOTP codes only live up to a few seconds. The authenticator apps require no internet connection and the TOTP codes are generated cryptographically on the device with no data transmission.
+
+[p0445] ### How external TOTP / Kite mobile App Code is better than SMS
+SMS is the most commonly used form of 2FA across industries. However, unlike other industries, capital markets have some peculiarities that have an impact on SMS has a 2FA mode. Active traders and investors not only use, but login to trading platforms daily, as users are forcibly logged out at the end of the day as per regulations.
+Around the market opening every day, millions of users log into trading platforms within a short period of time. This can also happen during volatile instances at any point in the day without warning. Sending tens of thousands of SMSes per second via telcos carrying a time-sensitive login OTP has several problems.
+  * The regulation for forced daily log out, the phenomenon of tens of thousands of users logging in per second, every day, is unique to the broking industry.
+  * The criticality of login to a trading platform is extremely high. A delayed SMS OTP which prevents a user from logging in and squaring off a position in a timely manner can be disastrous. This disaster can happen on a large scale on a volatile day and can affect millions of users.
+  * Non-delivery and late delivery of SMS OTPs are known problems. This is guaranteed to be exacerbated in a situation where millions of SMS OTPs must be sent within seconds, causing many users to be locked out of trading platforms.
+
+
+Thus, SMS OTPs for 2FA in the specific context of trading platforms pose a high risk for large numbers of users. Kite mobile’s App Code and external TOTP support have been built with careful consideration.
+
+[p0446] ### Cyberfrauds
+We actively assist our clients and investigations by law enforcement agencies with cases of account takeover, fraud, and unauthorized hacking. Numerous such cases over the years boil down to these top reasons in order.
+  1. Users willingly sharing their login credentials with unscrupulous parties who promise to trade on their behalf and generate returns.
+  2. Users unknowingly sharing their login credentials via social engineering.
+  3. Users unknowingly sharing their login credentials on a phishing website.
+  4. Using an e-mail service with weak security where the user’s e-mail box is compromised, and an attacker is able to use the e-mail box to do a password reset to gain access to the trading platform. We have had to block clients from using e-mails with insecure providers to prevent rampant targeting of our users.
+
+
+To keep your account safe:
+  1. Use a long password that is not used anywhere else. Short phrases and sentences make for strong passwords.
+  2. Never share your account credentials with others. Zerodha will never ask for account credentials or OTPs over e-mail, messages, or phone.
+  3. Stay away from people promising to trade on your behalf and promising returns. The significant majority of cyber fraud cases we have assisted with are our clients being defrauded this way.
+  4. Enable a strong device lock on your phone.
+  5. Be extremely cautious when entering credentials into websites opened via links sent to SMSes, e-mails etc. Make sure the address of the webpage is legitimate, for example, *.zerodha.com for any of our portals.
+
+
+**Tags:**
+  
+  
+
+![](https://secure.gravatar.com/avatar/48197431b96187c109ad9cec95277dad5d96c853020ea2b0f26c675792bd17a5?s=64&d=mm&r=g)
+**[Team Zerodha](https://zerodha.com/z-connect/author/team-zerodha)**
+Simple and secure, no nonsense investing and trading. 
+* * *
+
+===== URL https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/company/articles/documents-required-for-society-account
+TITLE: What are the documents required to open a society account?
+SECTION support cluster 8
+[p0211] # What are the documents required to open a society account?
+Society accounts can only be opened offline, unlike resident individual accounts that can be opened online. The documents required depend on the [ KYC status ](https://support.zerodha.com/category/your-zerodha-account/your-profile/kyc-re-activation/articles/what-is-know-your-customer-kyc-how-can-i-check-my-kyc-status) of the society and authorised signatories/members. All [ documents must be within their validity periods ](https://support.zerodha.com/category/account-opening/nri-account-opening/process-nri/articles/validity-of-nri-and-non-individual-account-opening-documents) when submitting your application. If any expire before you complete the account opening process, you'll need to obtain new copies.
+
+[p0212] ##  If your society and authorised signatory KYC are not registered 
+
+###  Application forms 
+Equity application and segment addition forms to trade in commodities 
+[ Demat Debit and Pledge Instruction (DDPI) ](https://support.zerodha.com/category/account-opening/offline-account-opening/oq-offline-accounts/articles/demat-debit-and-pledge-instruction) attached to the demat application form is a document that allows a broker to debit the securities from the client’s demat account and deliver them to the exchange. The client does not have to enter the CDSL T-PIN and OTP to sell shares once the DDPI is submitted. However, DDPI is optional. If clients do not wish to submit the DDPI, CDSL T-PIN can be used for authorisation.
+
+[p0213] ###  Fatca declaration 
+Foreign Account Tax Compliance Act (FATCA) declaration 
+
+###  Supporting documents 
+  * A PAN copy of the society with the seal and signature of the authorised signatory or member(s). 
+  * Address proof in the society name with the seal and signature of the authorised signatory or member(s). Address proof can be any of the following: The latest month's transaction copy of the bank statement, utility bill, lease or rent agreement or registration certificate. 
+  * Self-attested individual PAN copies of all the authorised signatories or members. 
+  * Self-attested individual address proof of all the authorised signatories or members such as passport, Aadhaar, driving licence etc. If an Aadhaar is being submitted as proof, ensure that a [ masked Aadhaar ](https://support.zerodha.com/category/account-opening/online-account-opening/aadhaar-queries/articles/masked-aadhar) is submitted. 
+  * Individual KYC form filled and signed by the authorised signatory or member(s). The members have to sign without the stamp on individual KYCs and supporting documents. 
+  * Additional copy of PAN and address proof of the authorised signatories with the society's seal and signature. 
+  * The Memorandum of Association (MOA) of the society, with authorised signatory or member seal and signature on the first 4 pages of the MOA. 
+  * A true copy of the society rules and by-laws certified by the chairman or secretary. 
+  * A copy of the registration certificate under the Society Registration Act, with the seal and signature of the authorised signatory or member(s). 
+  * A copy of the balance sheet of the previous two financial years of the society with the seal and signature of the authorised signatory or member(s). 
+  * If the society is newly incorporated, then a net-worth certificate from the CA with the Unique Document Identification Number (UDIN) specified and income tax declaration on the society letterhead with the seal and signature of the authorised signatory or member(s). 
+  * A bank account proof of the society for linking with the Zerodha account. The bank proof can be one of the following: A personalised cancelled cheque with the society name printed on it, a bank statement or bank passbook copy with the bank account number, MICR, and IFSC code clearly visible. 
+  * Any one of the following income proof to activate the F&O and commodity segment: 
+    * The latest six months' bank statement or passbook of the society account. 
+    * Latest year audited Profit and Loss statements. 
+    * Last year's Income Tax Return (ITR) acknowledgement. 
+    * Net-worth Certificate from the CA with the Unique Document Identification Number (UDIN) specified. 
+    * DP Holding statement of the society.
+
+[p0214] ###  Account opening annexures 
+  * Committee resolution on the society letterhead 
+  * List of managing committee members on the society letterhead 
+  * Annexure A on the society letterhead 
+
+
+
+###  In-Person Verification (IPV) 
+As part of the mandatory IPV requirement for all brokers, the authorised person must complete the verification. [ In-Person Verification (IPV) can be done online ](https://support.zerodha.com/category/account-opening/online-account-opening/articles/what-is-in-person-verification-and-why-is-it-needed) or offline. To do it offline, the authorised person must visit a Zerodha branch office, or a representative of Zerodha would be required to visit the client's offices or residences to complete the IPV procedure.
+
+[p0215] ###  Ultimate Beneficial Owner (UBO) 
+An individual is identified as an ultimate beneficiary if they have shareholding, capital or profits of 10% or more in the society. They are required to submit the UBO annexure 
+In case no individual is identified, the senior managing official may be considered as the UBO, and the following documents are to be submitted: 
+  * A copy of the UBO annexure with the UBO signature and the authorised person's seal and signature on the 3rd page if an individual holds 10% or more. 
+  * A copy of the PAN and address proof with self-attestation of those holding 10% or more. 
+
+
+If an entity has more than 10% of the shareholding, capital or profits in the firm. In that case, the entity should identify as an ultimate beneficiary, and the following documents are to be submitted: 
+  * A copy of the UBO annexure with the authorised person's seal and signature and signature of all the shareholders of such an entity holding 10% or more on the 3rd page. 
+  * A copy of the PAN and address proof with self-attestation of all the shareholders of such an entity holding 10% or more. 
+
+
+The latest shareholding pattern of an entity holding 10% or more, with the signature of the whole-time director or individual promoters.
+
+[p0216] ##  If your society and authorised signatory KYC are registered   
+
+
+###  Application form 
+Equity application form 
+[ Demat Debit and Pledge Instruction (DDPI) ](https://support.zerodha.com/category/account-opening/offline-account-opening/oq-offline-accounts/articles/demat-debit-and-pledge-instruction) attached to the demat application form is a document that allows a broker to debit the securities from the client’s demat account and deliver them to the exchange. The client does not have to enter the CDSL T-PIN and OTP to sell shares once the DDPI is submitted. However, DDPI is optional. If clients do not wish to submit the DDPI, CDSL T-PIN can be used for authorisation.
+
+[p0217] ###  FATCA Declaration 
+Foreign Account Tax Compliance Act (FATCA) declaration 
+
+###  Supporting documents 
+  * A copy of the balance sheet of the previous two financial years of the society with the seal and signature of the authorised signatory or member(s).   
+
+  * If the society is newly incorporated, then a net-worth certificate from the CA with the Unique Document Identification Number (UDIN) specified and income tax declaration on the society letterhead with the seal and signature of the authorised signatory or member(s). 
+  * A bank account proof of the society for linking with the Zerodha account. The bank proof can be one of the following: A personalised cancelled cheque with the society name printed on it, a bank statement or bank passbook copy with the bank account number, MICR, and IFSC code clearly visible. 
+  * Any one of the following income proof to activate the F&O and commodity segment: 
+    * The latest six months' bank statement or passbook of the society account. 
+    * Latest year audited Profit and Loss statements. 
+    * Last year's Income Tax Return (ITR) acknowledgement. 
+    * Net-worth Certificate from the CA with the UDIN specified. 
+    * DP Holding statement of the society.
+
+[p0218] ###  Account opening annexures   
+
+  * Committee resolution on the society letterhead 
+  * List of managing committee members on the society letterhead 
+  * Annexure A on the society letterhead 
+
+
+
+###  Sample copy and signature guidelines 
+Check the filled sample equity form sample FATCA form and sample annexures for reference. Refer to the signature guidelines to learn how to sign the forms.
+
+[p0219] ##  Submission process 
+  1. Email soft copies to for review. 
+  2. Make corrections if requested. 
+  3. Courier documents with ₹500 cheque payable to Zerodha Broking Limited to: 
+
+
+Zerodha Customer Support Centre   
+#192A, 4th Floor, Kalyani Vista   
+3rd Main Road, JP Nagar 4th Phase   
+Bengaluru 560076 
+**Time taken:** Zerodha processes the request within 3 working days of receiving the documents. 
+To learn about the applicable charges, see [ What are the account opening, brokerage and other transactional charges applicable to a society account at Zerodha? ](https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/company/articles/charges-society-account)   
+
+**Need help?** Call 080 4680 5727 or create a ticket. 
+Still need help?
+[Create a ticket](https://support.zerodha.com/contact-us?article=documents-required-for-society-account&category=company)
+
+===== URL https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/company/articles/charges-society-account
+TITLE: What are the account opening, brokerage and other transactional charges applicable to a society account at Zerodha?
+SECTION support cluster 0
+[p0204] # What are the account opening, brokerage and other transactional charges applicable to a society account at Zerodha?
+The charges applicable for a society account are as follows: 
+
+##  Charges structure   
+|  **Type of charge**  |  **Amount**  |  
+| --- | --- |  
+|  Account opening charges   | 
+  * ₹500 
+
+ |  
+|  Account Maintenance Charge (AMC)   | 
+  * ₹75 + 18% GST every three months starting from the account opening date. 
+
+ |  
+|  Brokerage   | 
+  * Equity delivery: ₹20 per executed order or 0.1% of turnover, whichever is lower. 
+  * Equity intraday: ₹20 per executed order or 0.03% of turnover, whichever is lower. 
+  * Futures: ₹20 per executed order or 0.03% of turnover, whichever is lower. 
+  * Options: ₹20 per executed order. 
+
+ |  
+|  Depository Participant (DP) charge   | 
+  * ₹13 (₹9.50 Zerodha charges + ₹3.50 CDSL charges) + 18% GST. 
+
+ |  
+|  Account with a debit balance   | 
+  * If the Zerodha account has a negative balance, or if the collateral margin cash shortfall exceeds ₹5 lakhs, [ a brokerage of ₹40 per executed order will be charged instead of ₹20 ](https://support.zerodha.com/category/trading-and-markets/trading-faqs/f-otrading/articles/40rs-brokerage) when placing an F&O order. Regulations require at least 50% of F&O margin to be in cash or cash equivalents, with the remaining 50% from pledged securities. 
+
+ |  
+|  Call and Trade services   | 
+  * ₹50 per order placed by the dealer at Zerodha. 
+
+ |  
+**Did you know?** Except for the equity delivery charge, the brokerage for an HUF account is the same as that for an individual account. However, account opening charges are higher due to higher compliance costs. To know more about applicable charges, visit [ List of all fees, charges, and taxes on trading and investing – Zerodha. ](https://zerodha.com/charges/#tab-equities)
+Still need help?
+[Create a ticket](https://support.zerodha.com/contact-us?article=charges-society-account&category=company)

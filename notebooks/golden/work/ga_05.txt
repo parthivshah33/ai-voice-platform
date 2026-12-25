@@ -1,0 +1,396 @@
+##### s101 | howto_procedure | clean_written | existing_client_issue
+== https://support.zerodha.com/category/trading-and-markets/charts-and-orders/gtt/articles/why-was-my-sell-gtt-order-rejected | Why was the sell Good Till Triggered (GTT) order rejected? | page passages: p0094-p0095
+[p0094] # Why was the sell Good Till Triggered (GTT) order rejected?
+Your GTT order can be rejected for various reasons: 
+  * **Holdings not authorised using CDSL TPIN for sell GTT orders:** You need to pre-authorise sell GTT orders using  CDSL TPIN  if you opened your trading account without submitting the physical POA or  DDPI.  The authorisations are valid for only one day, and you must make a fresh authorisation every trading day after 7 AM, as Kite updates the holdings by that time. 
+  * **Insufficient holdings in the demat account:** When the GTT is triggered, a limit or a market order is placed on the exchange. If you do not have enough holdings of the specific stock in your demat account, the exchange will reject your GTT order. 
+  * **Series change or suspension of the share:** The exchange rejects GTT orders if the shares have undergone a  series change. 
+  * **Segment disabled using Kill switch:** If you have disabled the segment using the  Kill Switch  feature, the exchange will reject GTT orders triggered for that segment.
+
+##### s102 | howto_procedure | clean_written | active_trader
+== https://support.zerodha.com/category/console/ledger/articles/interest-charges | What does "Delayed payment charges" entry on the funds statement mean? | page passages: p0082-p0088
+[p0083] ##  Negative balance in your Zerodha account 
+You will see delayed payment charges when your account shows a negative balance: 
+  * If your utilised funds exceed your available balance, your account results in a debit balance 
+  * This can also happen when Zerodha debits charges without you having sufficient funds 
+  * Zerodha charges interest at 0.05% per day (₹50 per lakh) or 18% per annum on your debit balance 
+  * GST does not apply to this interest charge
+[p0084] ##  Over-utilisation of non-cash equivalent collateral margin 
+For F&O positions, you must maintain 50% of the margin in cash or cash-equivalent collateral, while you can hold the remaining 50% in non-cash collateral: 
+  * If you do not maintain sufficient cash margins, Zerodha funds your shortfall 
+  * Zerodha will levy interest of 0.035% per day (₹35 per lakh) or 12.775% per annum on your shortfall 
+  * An 18% GST is levied on this charge
+
+##### s103 | howto_procedure | clean_written | long_term_investor_learner
+== https://zerodha.com/varsity/chapter/the-trading-terminal | Trading Terminal Guide: Market Watch, Orders & Bid | page passages: p0429-p0437
+[p0434] ## **9.5 – The order book and Trade book**
+Think of the order book and trade book as online registers within the trading terminal. The order book keeps track of all the orders you have sent to the exchange, and the trade book tracks all the trades. Think of it this way – when you order goods on Amazon, you first add items to the cart. The cart is the order book. You can add items, delete, or modify the order from the cart (order book). But when you press the buy button on Amazon, the order gets placed, and a receipt is generated. The trade book is that receipt. You also get a detailed receipt emailed to you called a ‘Contract Note’; we will discuss that later; for now think about the trade book as a general receipt for all the trades you carry out on the terminal.
+So the order book has all the details regarding your order. You can navigate to the order book by clicking the Orders tab.
+The order book provides the details of the orders you have placed. You should access the order book to:
+  *     * Double-check the order details – quantity, price, order type, product type
+    * Modify the orders – For example, if you want to modify the buy order, say from 261 to 259.
+    * Check Status – After placing the order, you can check the status. The status would state open if the order is completed partially, it would state completed if the order has been completed, and it would state rejected if your order has been rejected. You can also see the details of the rejection in the order book.
+If you notice, there is an open order to buy one share of ITC at Rs.261.
+If you hover over the pending orders, you can find the option to modify or cancel the order.
+By clicking ‘modify,’ the order form will be invoked, and you can make the desired changes to the order.
+Once the order is processed, and the trade has been executed, the trade details will be available in the trade book. You can find the trade book just below the order book.
+Here is a snapshot of the trade book:
+The trade book confirms that the user ordered to buy one share of ITC at Rs 262.2. Also, notice a unique exchange order number is generated for the trade.
+So with this, our first task is complete!
+We now officially own one share of ITC. This share will reside in our DEMAT account until you decide to sell it.
+The next task is to track the price of Infosys. The first step would be to add Infosys to the market watch. We can do this by searching for Infosys in the search box.
+Once we select Infy, we press add to add it to the market watch.
+Notice we have two stocks on the watchlist now – Infy and ITC. We can now track live price information on Infosys. The last trade price is Rs.1014.75; the stock is down -0.11% from its previous day’s close of Rs.1015.85. Infosys opened the day at Rs.1014.80, making a low of Rs.998.40 and a high of Rs.1028.95. The volumes were 3.6 million shares.
+Please note while the open price will be fixed at Rs. 1014.80, the high and low prices change as and when the price of Infosys changes. For example, if Infosys moves from Rs.1014.2 to Rs.1050, the high price will reflect Rs. 1050 as the new high.
+Notice below that the LTP of Infosys is in green, and ITC is in red. The cell is highlighted in green if the current LTP is higher than the previous close, and red otherwise.
+Have a look at the snapshot below:
+While writing this chapter, the price of Infosys moved from 1014.20 to 1020.80, and the color changed to red from blue.
+Besides the basic information about the LTP, OHLC, and volume, we can also dig deeper to understand real-time market participation, which is available in market depth. I want to draw your attention to the blue and red numbers called the Bid and Offer prices.
+
+##### s104 | howto_procedure | clean_written | non_technical_senior_user
+== https://zerodha.com/products/kite | Kite: Zerodha's premier trading platform for all devices | page passages: p0184-p0190
+[p0189] ## Apply for IPOs using UPI
+Now apply online and invest in companies listing on the Indian exchanges with an IPO (Initial Public Offering) with your BHIM UPI app. Read more.
+## True P&L
+Console crunches tens of billions of rows of historical trade breakdowns to keep track of corporate actions, splits, transfers, and more to compute the most accurate profit and loss statements (P&L) for your portfolio.
+[p0190] ## Kite mobile
+A clean, light, and fast app with an intuitive UI for all your investment and trading needs. 
+## Unlimited extensibility
+Kite is not just an app, but a complete ecosystem. Discover innovative investment apps that integrate seamlessly into your trading experience on Kite. Not enough? Build your own applications with Kite Connect APIs. 
+## Open a Zerodha account
+Modern platforms and apps, ₹0 investments, and flat ₹20 intraday and F&O trades. 
+Sign up for free
+
+##### s105 | howto_procedure | short_keyword | new_prospect
+== https://zerodha.com/varsity/chapter/nifty-futures | Nifty Futures Trading: Benefits, Liquidity & Impact Cost | page passages: p0418-p0421
+[p0419] ## **9.2 – Impact Cost**
+**Updated 24th August 2021** – As per the NSE’s definition, Impact Cost is defined as the cost that a buyer or a seller needs to bear when executing a transaction in a given security. It is a measure to gauge the market liquidity and provides a much more accurate picture of the cost traders bear when executing a trade in comparison to the bid-ask spread. It is measured separately for the buy-side & the sell-side and varies according to the size of the transaction. The Impact cost is dynamic in nature and keeps changing based on the order book. For stocks that are to be included in indices (like Nifty 50, Nifty 500), one of the criteria for eligibility is the impact cost being below a certain threshold (For more details about this, refer to the ).
+The for calculating the impact cost is as follows –
+Ideal Price = (Best Buy Price in Orderbook + Best Sell Price in Orderbook) / 2
+Actual Buy Price = Sum of (Quantity * Execution Price) / Total Quantity
+Impact Cost (for that particular quantity) = (Actual Buy Price – Ideal Price) / Ideal Price * 100
+To explain this using an example, let us consider Infosys –
+Let’s suppose a person wants to buy **1000 quantities of Infosys**. Now let us calculate the impact cost for this transaction –
+Ideal Price = (1316.10 + 1316.30) / 2 = 1316.20
+Actual Buy Price = (468 * 1316.30) + (532 * 1316.50) / 1000 = 1316.4064 ~ 1316.41
+Impact Cost for buying 1000 shares = ((1316.41 – 1316.20) / 1316.20) * 100 = **0.016%**
+The few key messages that I want you to take away from this discussion are these –
+  1. Impact cost gives a sense of liquidity.
+  2. The higher the liquidity in a stock, the lower is the impact cost.
+  3. The spread between the buying and selling price is also an indicator of liquidity. 
+    1. Higher the spread, higher the impact cost
+    2. Lower the spread, lower the impact cost
+  4. Higher the liquidity, lesser the volatility
+  5. If the stock is not liquid, placing market orders is not a great idea
+
+##### s106 | howto_procedure | spoken_conversational | existing_client_issue
+== https://support.zerodha.com/category/trading-and-markets/margins/margin-trading-facility/articles/selling-holdings-with-open-buy-mtf-position | Why is a nudge displayed mentioning: "Selling this stock will affect your MTF position since you have existing holdings. If you wish to hold that MTF position, avoid selling this stock"? | page passages: p0101-p0103
+[p0102] ##  How transaction netting affects your MTF position 
+Here's how the netting process works: 
+###  Example scenario 
+  1. You take an MTF buy position for 100 shares of ABC Ltd at ₹500 each during the day. 
+  2. Later that day, you place a CNC sell order for 100 shares of ABC Ltd from your regular holdings. 
+  3. At the end of the trading day, the system nets off these two transactions. 
+Your MTF buy position for 100 shares gets offset by the CNC sell order, and no MTF position is created because the buy and sell orders cancel each other out.
+[p0103] ##  How to maintain your MTF position 
+Avoid selling shares from regular holdings on the same day as an MTF buy to prevent these adjustments and keep your MTF position unaffected. 
+For more information about MTF, see  Margin Trading Facility (MTF) FAQs.   
+Still need help?
+Create a ticket
+
+##### s107 | howto_procedure | spoken_conversational | active_trader
+== https://zerodha.com/z-connect/tradezerodha/kite/two-factor-authentication-2fa | Two factor authentication (2FA) – Z-Connect by Zerodha | page passages: p0442-p0446
+[p0443] ### The new Kite App Code
+When you login to Kite web:  
+1FA – You are prompted for your username and password (what you know).  
+2FA – You are prompted to enter the App Code that pops up on your logged in session on the Kite App on your mobile device. The Kite mobile app has a mandatory biometric device lock, so in fact, it also acts as 3FA (What you have; your phone with the cryptographically authenticated Kite session. What you are; biometric). Again, it is imperative that biometric device lock here is enabled to enforce true 2FA.
+The Kite mobile App Code internally uses the cryptographic . For ease of use, this is integrated directly into the Kite app. When you login to Kite web and enter your password, the 2FA App Code, which is only valid for a few seconds, pops up on your authenticated Kite mobile app on your phone. The significant majority (~99%) of our users who use Kite web also use Kite mobile, so this is a seamless experience.
+The first login to Kite mobile requires a username and password (1FA) and an SMS OTP (2FA), after which, the biometric device lock kicks in for subsequent 2FA.
+
+##### s108 | howto_procedure | clean_written | long_term_investor_learner
+== https://zerodha.com/marketintel/bulletin/465704/revision-in-bse-transaction-charges-from-january-1-2027 | Revision in BSE transaction charges from January 1, 2027 | page passages: p0202-p0202
+[p0202] Skip to main content
+#  Bulletin 
+  Subscribe 
+18 Dec 2026, 11:55 AM
+# Revision in BSE transaction charges from January 1, 2027
+BSE has revised the transaction charges for the equity cash segment and Sensex and Bankex options, effective January 1, 2027.
+Transaction charges in the equity cash segment have been reduced from ₹375 to ₹300 per crore of turnover, while charges for Sensex and Bankex options have been increased from ₹3,250 to ₹3,550 per crore of premium turnover.  
+| Segment  | Existing charges (%)  | Revised charges (%)  | Existing charges per crore  | Revised charges per crore  |  
+| --- | --- | --- | --- | --- |  
+| Equity delivery  | 0.00375%  | 0.003%  | ₹375  | ₹300  |  
+| Equity intraday  | 0.00375%  | 0.003%  | ₹375  | ₹300  |  
+| Sensex options  | 0.0325%  | 0.0355%  | ₹3,250  | ₹3,550  |  
+| Bankex options  | 0.0325%  | 0.0355%  | ₹3,250  | ₹3,550  |  
+The revised equity cash charges apply to securities in groups A, B, E, F, FC, G, GC, NS, NT, W and T.
+Transaction charges for index futures and stock F&O contracts remain unchanged. Check list of all the applicable charges here.
+Check the exchange circular and .
+
+##### s109 | howto_procedure | short_keyword | non_technical_senior_user
+== https://support.zerodha.com/category/account-opening/charges-at-zerodha/articles/what-is-the-annual-maintenance-charge | Account Maintenance Charge (AMC): Explanation and slabs of charges | page passages: p0046-p0051
+[p0050] ##  AMC charges for non-BSDA accounts   
+|  **Type of account**  |  **Annual charges**  |  **Quarterly charges**  |  
+| --- | --- | --- |  
+|  Individual, HUF, and partnership firms   |  ₹300 + 18% GST   |  ₹75 + 18% GST   |  
+|  NRI   |  ₹500 + 18% GST   |  ₹125 + 18% GST   |  
+|  Corporates, i.e. LLPs and private & public companies   |  ₹1,000 + 18% GST   |  ₹250 + 18% GST   |  
+|  IL&FS demat (accounts opened before 15th Sep 2015)   |  ₹400 + 18% GST   |  ₹100 + 18% GST   |
+[p0051] ##  AMC charges for a secondary demat account 
+If you have a  secondary demat account  with Zerodha, you will be charged ₹300 + 18% GST annually (₹75 + 18% GST quarterly) for each account separately: 
+  * ₹300 + 18% GST for your primary account 
+  * ₹300 + 18% GST for your secondary account 
+Your accounts will not qualify as BSDA accounts when you have multiple demat accounts. BSDA criteria require you to have only one demat account. Even if your primary account has holdings worth ₹20,000 and your secondary account has holdings worth ₹40,000 (both under the ₹4 lakh BSDA limit individually), you will still pay regular AMC charges for both accounts instead of the reduced BSDA charges. 
+**Did you know?**
+  * There is no AMC for  minor accounts at Zerodha. 
+  * You can  refer friends and family  to open a Zerodha account and earn referral points, which can be used to pay AMC. The waiver for one year of AMC requires 900 reward points. 
+Still need help?
+Create a ticket
+
+##### s110 | howto_procedure | spoken_conversational | new_prospect
+== https://zerodha.com/varsity/chapter/clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets | page passages: p0413-p0417
+[p0416] ## 10.4 – What is earmarking?
+Earlier, for the settlement of a sell trade, the broker would be required to debit shares from a selling client, hold the securities in the broker’s pool account, and transfer the securities to the clearing corporation (CC) on T+2. Upon transfer, the client would receive a credit of funds against the sale, and the transaction would have been said to be settled. It was usual practice for brokers to debit shares on T day or T+1 day and transfer it to CC on T+2 (since the settlement was on T+2).
+From the time the shares were debited until they were settled, the client shares lie in the broker’s pool account, possibly allowing a broker to misuse these securities. SEBI identified this as a potential risk and introduced “earmarking” for settlement. In this new earmarking system, shares are no longer debited from the client’s account; they are only earmarked for settlement. Think of earmarking as a temporary hold on the securities towards an upcoming settlement for the sale transaction initiated by the client.
+On settlement day, the shares are debited from the investor’s account and credited to the clearing corporation. This new process eliminates the need for brokers to hold client shares in their pool account, thereby eliminating the risk that comes along. The new earmarking process has been made mandatory from November 2022.
+* * *
+
+##### s111 | howto_procedure | clean_written | existing_client_issue
+== https://zerodha.com/varsity/chapter/commonly-used-jargons | Stock Market Jargons explained: Key terms for beginners | page passages: p0398-p0400
+[p0399] In this transaction, your first leg was to buy Wipro at Rs.405, the second leg was to sell Wipro at Rs.425, and you were bullish on the stock.
+On day 4, the stock is trading at Rs.425, and you are now bearish. You are convinced that the stock will go back to Rs.405. Is there a way you can profit from your bearish expectation? You could, and it can be done by shorting the stock.
+You sell the stock at Rs.425, and 2 days later, assuming the stock trades at Rs.405, you repurchase it.
+If you realize the trade’s first leg was to sell at Rs.425, and the second leg was to buy the stock at Rs.405. This is always the case with shorting – you first sell at a price you perceive as high to buy it back at a lower price later.
+You have executed the same trade as buying at Rs.405 and selling at Rs.425 but in reverse order.
+An obvious question you may have is – How can one sell Wipro shares without owning them? You can do so, just like I sold a phone I did not own. So shorting is possible in the stock markets. The important point to remember is that when you short a stock, you must ensure that you buy back the stock the same day before the market closes. Of course, you can short a stock in the derivatives segment and carry forward the position for a few days. But at this point, ignore the derivatives bit and understand that all short positions in stocks (also called cash segment) have to be closed before the market closes. In other words, a short position in the cash market works only on an intraday basis.
+To sum it all up…
+  1.     1. When you short, you have a bearish view of the stock. You profit if the stock price goes down. After you short, if the stock price goes up, you will end up making a loss.
+    2. When you short a stock, ensure you buy the stock back the same day before the market closes unless you use derivatives to short.
+    3. Shorting a stock is easy – you select the stock you wish to short and click on sell.
+
+##### s112 | howto_procedure | short_keyword | active_trader
+== https://support.zerodha.com/category/trading-and-markets/corporate-actions/general/articles/irp-stage-insolvency-resolution-process-ibc | What does IRP (Insolvency Resolution Process) mean? | page passages: p0096-p0097
+[p0096] # What does IRP (Insolvency Resolution Process) mean?
+As per Zerodha's policy, fresh buying is blocked in stocks under IRP stage 1 and above 
+IRP, or Corporate Insolvency Resolution Process, is a procedure established under the Insolvency and Bankruptcy Code, 2016. The IBC serves as India's bankruptcy legislation. 
+Financial creditors can initiate the insolvency resolution process when a corporate debtor defaults on repayment of creditors' dues. The creditor must file an application with the National Company Law Tribunal (NCLT) to start the resolution process. 
+Once the NCLT admits the application, the company's assets freeze for six months. During this period, the NCLT reviews revival options and decides the future course of action through debt resolution, corporate restructuring, or liquidation. This process happens in stages.
+
+##### s113 | howto_procedure | clean_written | long_term_investor_learner
+== https://zerodha.com/open-account/minor | Open minor demat account online for free with Zerodha | page passages: p0144-p0154
+[p0150] ### What are the tax implications for a minor demat account?
+Income earned by a minor from investments, such as capital gains and dividends, is generally clubbed with the income of the higher-earning parent. The parent is responsible for paying taxes on this combined income. It's advisable to consult with a tax professional to understand the specific tax implications and compliance requirements.
+[p0151] ### Can I open a Zerodha account for all my kids at the same time?
+Yes, you can open accounts for multiple children. For complete details, see how to open zerodha accounts for multiple children.
+###  What are the documents required to open a minor account online? 
+  * Child’s PAN & Aadhaar
+  * Guardian’s PAN
+  * Guardian’s Address proof
+  * Birth certificate, school leaving certificate, passport or mark sheet issued by a higher secondary board as proof of date of birth
+  * Passport-size photograph
+  * Bank proof
+  * Guardian's signature
+
+##### s114 | howto_procedure | clean_written | non_technical_senior_user
+== https://zerodha.com/varsity/chapter/who-can-raise-funds-on-sse | SSE Eligibility Criteria: Who Can Raise Funds on Social Exchange | page passages: p0438-p0441
+[p0438] ## **2.1 – Introduction**
+Now that you’ve understood what a social stock exchange is from the first chapter let’s dive into what kind of entities can get on the platform.
+The concept of allowing social entities to raise funds through a stock exchange is a game-changer. Not only does it offer entities access to a wider pool of potential donors, it also gives investors an assurance that their money is being put to good use.
+Getting access to public markets means taking up some grown-up responsibilities. With increased transparency and disclosure requirements, the entities will now be accountable to investors for the ultimate usage of funds.
+As per Sebi, two types of entities – non-profit organizations (NPOs) and for-profit social enterprises (FPEs) – can list on the social stock exchange. For your reference, you may check the NPOs listed on NSE .
+Unlike some other countries, where they keep NPOs and FPEs separate, India offers both these entities a shared platform.
+Now, you might be thinking, “Hold up, why are we letting those profit-making entities (FPEs) join the social stock exchange?” Well, that’s the same question Nithin Kamath from Zerodha asked Hemant Gupta, head of BSE Social Stock Exchange.
+Gupta said that FPSEs are becoming an integral part of the social development in India and excluding them would make the social stock exchange incomplete. “Further, when non-profit and for-profit organizations come together, they can deliver far more impact than either one of them can do individually,” he replied.
+
+##### s115 | howto_procedure | spoken_conversational | new_prospect
+== https://account.zerodha.com/account | Manage and update your Zerodha account details | page passages: p0045-p0045
+[p0045] # Manage your Zerodha account
+Update your KYC details, segments, nominee details, and more.  Login 
+### FAQs
+#### Why did I receive an email asking to update my KYC details?
+You may receive Re-KYC requests for several reasons: 
+  * No trading activity for 24 consecutive months.
+  * As part of the Prevention of Money Laundering (PMLA) surveillance, if the transactions in the Zerodha account exceed the income details declared earlier.
+  * Periodic review of clients' financial information and proofs as per SEBI guidelines
+  * To collect valid Tax Identification Numbers (TINs) from clients who have submitted incorrect or invalid TINs.
+#### What happens if I don't complete the Re-KYC process?
+Failure to complete the process could lead to the deactivation of the Zerodha account.
+#### How do I reactivate my dormant Zerodha account?
+Visit signup.zerodha.com/rekyc to start the reactivation process. For detailed step-by-step instructions, see How to reactivate the Zerodha account?
+#### How long does account reactivation take?
+The account will be reactivated within 24 - 48 hours of completing the steps. However, once Zerodha approves the request, the exchange may take additional time to enable the segments.
+#### Can I update my address during the Re-KYC process?
+Yes, if the address needs to be updated, you can click on Update details as per AADHAAR during the reactivation process. An account modification charge of ₹25 + 18% GST is applicable for updating the address.
+#### Can I receive dividends while my account is dormant?
+Yes, dormant account holders will continue to receive cash and stock dividends. However, to participate in buybacks, OFS, rights issues, etc., the account must be reactivated by verifying the KYC details first.
+#### Are there any charges to update my KYC?
+If there are no modifications made to your KYC, there are no charges.   
+However, a fee of Rs. 25 + GST is applicable if modifications including address are made to your details. This cost covers the fees associated with the e-signing process and KRA (KYC Registration Agency) handling.
+You need to complete Re-KYC before proceeding with this modification.  Learn more
+Cancel  Start Re-KYC 
+Are you sure?
+Continuing will discard your progress. You will have to start over to open your secondary demat account. 
+BackContinue
+
+##### s116 | troubleshooting | short_keyword | existing_client_issue
+== https://support.zerodha.com/category/trading-and-markets/alerts-and-nudges/kite-error-messages/articles/market-order-rejected-fno | Why is the error "The market order was rejected since there are no trades in this instrument. Try placing a LIMIT order" displayed? | page passages: p0090-p0090
+[p0090] # Why is the error "The market order was rejected since there are no trades in this instrument. Try placing a LIMIT order" displayed?
+This error message is displayed when you place market orders for equity stocks or F&O contracts that have no volume (there are no buyers or sellers for the contract). As per NSE circulars for equity futures and options market orders for equity and F&O contracts (index and stocks) that are not traded during the day are restricted. When you place a market order for such instruments, the exchange displays this error message.    
+Placing orders for such instruments may lead to a loss, as the execution may occur at a random price, or your order may remain open due to a lack of volume. 
+To trade in such instruments, place a  limit order.
+
+##### s117 | troubleshooting | clean_written | active_trader
+== https://support.zerodha.com/category/your-zerodha-account/account-modification-and-segment-addition/account-modification/articles/how-do-i-deactivate-f-o-on-my-account | How to deactivate F&O, Commodity, or Currency segment? | page passages: p0110-p0112
+[p0111] ##  Deactivation through account modification 
+You can deactivate your F&O segment by submitting an account modification form: 
+**For individual accounts:**
+  1. Fill the account modification form 
+  2.  E-sign  the form. 
+  3. Submit the form by  creating a ticket. 
+**For non-individual accounts:**
+  1. Fill the account modification form   
+  2. Add your company seal and authorised signature. 
+  3. Send the hard copy to: 
+Zerodha Customer Support Centre   
+#192A, 4th Floor, Kalyani Vista   
+3rd Main Road, JP Nagar 4th Phase   
+Bengaluru 560076 
+Your F&O segment will be deactivated within 2 working days. Once  it is deactivated, you’ll need to complete the  F&O activation process to activate it again   .  **  
+**
+[p0112] ##  Things to keep in mind 
+  * Once the GTT triggers, if you have disabled the segment, your orders will be rejected. The same applies to basket orders and SIPs that get triggered. 
+  * Even if you disable the segment, your demat account remains open with Zerodha. Hence, you will still be charged  Account Maintenance Charge (AMC).
+
+##### s118 | troubleshooting | spoken_conversational | long_term_investor_learner
+== https://support.zerodha.com/category/account-opening/glossary/stock-markets/articles/what-is-a-demat-account | What is a demat account?: Meaning, Benefits & Process | page passages: p0065-p0078
+[p0078] ##  How to open a demat account 
+Opening a demat account is straightforward. If you're interested in beginning your investment journey, you can  open a Zerodha demat account  for free. Visit  signup.zerodha.com  and follow the instructions. You'll need your mobile number linked to your Aadhaar for verification. If your mobile number is not linked to your Aadhaar, you can follow the  offline account opening process. 
+Once your account is set up, you can begin investing in the stock market right away.
+
+##### s119 | troubleshooting | spoken_conversational | non_technical_senior_user
+== https://support.zerodha.com/category/console/profile/killswitch/articles/what-is-the-kill-switch | What is Kill switch? | page passages: p0004-p0008
+[p0007] ##  How to enable a segment 
+  1. Visit  console.zerodha.com/account/segment-activation. 
+  2. Click on the toggle switch for the particular segment and then _Continue._
+  3. Select _E-mail or Mobile_ to receive the OTP to your registered e-mail ID or mobile number and click on _Continue._
+  4. Enter the OTP you received and click on _Verify._
+_ _
+[p0008] ##  Things to keep in mind 
+  * Once the  GTT  triggers, if you have disabled the segment, your orders will be rejected. The same applies to basket orders and SIPs that get triggered. 
+  * Even if you disable the segment, your  demat account    remains open with Zerodha. Hence, you will still be charged the    Account Maintenance Charge (AMC)
+
+##### s120 | troubleshooting | spoken_conversational | new_prospect
+== https://support.zerodha.com/category/trading-and-markets/trading-faqs/general/articles/mis-not-allowed-on-certain-scrips | Why are intraday (MIS/CO) orders not allowed for some stocks? | page passages: p0108-p0109
+[p0109] ##  Reasons for blocking intraday orders 
+  * **Volatile markets or sudden movements:** Zerodha blocks intraday orders during high volatility periods to prevent losses beyond your available account funds and reduce credit risk. 
+  * **Low liquidity or volume:** You cannot place intraday orders for stocks with low liquidity or trading volume due to insufficient market depth for smooth order execution. 
+  * **Small circuit limit range:** Zerodha blocks intraday orders for stocks with narrow  circuit limits  to avoid excessive price fluctuations and potential market manipulation.   
+  * **High margin requirements:** Zerodha blocks intraday orders for stocks with high margin requirements to help you avoid  margin penalties  from inadequate margin coverage. 
+  * **Regulatory restrictions:** You cannot place intraday orders for stocks in special categories including  Trade-to-Trade (T2T),     Graded Surveillance Measures (GSM),  and the Unsolicited SMS category.
+
+##### s121 | troubleshooting | spoken_conversational | existing_client_issue
+== https://support.zerodha.com/category/trading-and-markets/kite-features/nudges/articles/what-is-nudge | What is Nudge? | page passages: p0017-p0017
+[p0017] # What is Nudge?
+Nudges are real-time alerts shown on Kite, our trading platform, that warn users of risks associated with a particular trade before they execute the trade. Nudge alerts show up on the order window. 
+Here are a few instances where a Nudge is displayed: 
+  * **For Trade to Trade (T2T) stocks.  **
+This nudge is displayed when trading in T2T stocks. Exchanges move stocks that are extremely speculative or are suspected of price manipulation to the Trade to Trade (T2T) segment. Intraday trades are not allowed in the T2T segment since all buy and sell transactions will be compulsorily delivered (T+1 settlement). 
+With delivery trades, the stocks sold are first debited from the demat account, and the stocks purchased are then credited to the demat account on T+1 day. 
+  * **For stocks circulated by unauthorised or unregistered entities via social media.**
+This nudge is displayed if stock tips are circulated to manipulate a stock's price. See   I am getting a lot of unsolicited stocks tips SMS messages ever since I opened a trading account, how do I stop these?   to know how to report such messages. 
+  * **For stocks undergoing corporate action such as bonus or stock split.**
+This nudge is displayed to inform the users that the sudden drop in the stock price is due to a corporate action and not because of a loss. 
+  * **For stocks undergoing Insolvency Resolution Process (IRP).  **
+This nudge is displayed for companies that are undergoing IRP, informing you about the risks of investing in such companies. There is a high chance of losing your entire investment if the shares are extinguished as part of the acquisition of the company. 
+  * **For illiquid stocks.**
+Stocks with market cap under ₹100 crores tend to be illiquid. They are also subject to price manipulation through pump and dump to move money illegally from one account to another. 
+After you click on _Buy,_ you will receive a secondary prompt for this. 
+  * **For Rights entitlement (RE).**
+This nudge is displayed to educate you that REs are temporary listed rights which will lapse if not applied for, with the chances of losing your entire investment. Hence, trading REs can be risky. 
+  * **For stocks to be suspended.**
+This nudge is displayed for stocks that are going to be  suspended  by exchanges. Buying these stocks could result in losing your entire capital invested. The reasons for suspension can vary.
+
+##### s122 | troubleshooting | spoken_conversational | active_trader
+== https://support.zerodha.com/category/trading-and-markets/alerts-and-nudges/kite-error-messages/articles/p-zp-category-stocks | Why is "Purchases are blocked as CDSL doesn't allow credit" error displayed? | page passages: p0091-p0091
+[p0091] # Why is "Purchases are blocked as CDSL doesn't allow credit" error displayed?
+This rejection message is displayed when you buy P or ZP category stocks. These stocks are not listed on CDSL and cannot be delivered to your demat account. 
+P-category stocks are restricted from buying due to their illiquidity, infrequent trading, and concerns related to depository matters and high taxation. Zerodha (Depository participant) maintains all demat accounts with CDSL (Depository). Once you buy the shares, CDSL delivers them to your demat account. If CDSL does not list a security, Zerodha cannot credit the shares in your demat account, and buy orders are blocked.
+
+##### s123 | troubleshooting | clean_written | long_term_investor_learner
+== https://support.zerodha.com/category/your-zerodha-account/your-profile/ticket-creation/articles/how-do-i-create-a-ticket-at-zerodha | How can I create a ticket or raise a complaint at Zerodha? | page passages: p0200-p0200
+[p0200] # How can I create a ticket or raise a complaint at Zerodha? 
+To place an investor grievance complaint, see  How to place an investor grievance complaint at Zerodha? 
+You can submit queries or raise complaints by creating a ticket on Zerodha's support portal. 
+To create a ticket: 
+  1. Search for the appropriate article on  support.zerodha.com. 
+  2. Scroll to the bottom of the page and tap on _Create ticket._
+  3. Select Yes or No from the drop-down menu for the question _If you have a Zerodha account, we can help you more effectively. Would you like to log in?_
+  4. Log in with your Zerodha credentials or enter your email and OTP. 
+  5. Enter your query details under _Describe your issue in detail._
+  6. Tap on Choose file if you want to attach a file (maximum 6 files, each smaller than 5 MB). 
+  7. Tap on _Create ticket._
+Zerodha will reply to your ticket within 2 working days. You can  track your tickets on the support portal or via email.
+
+##### s124 | troubleshooting | spoken_conversational | non_technical_senior_user
+== https://support.zerodha.com/category/trading-and-markets/alerts-and-nudges/nudges/articles/disable-order-slicing-nudge | How to disable order slicing nudge? | page passages: p0093-p0093
+[p0093] # How to disable order slicing nudge?
+The  order slicing nudge  is a notification that appears to inform you that your large order will be split into multiple smaller orders to comply with exchange freeze quantity limits. You can request to disable this nudge by  creating a ticket.  Your request will be processed within 3 working days. 
+Disabling the nudge will not affect the order slicing functionality. 
+Still need help?
+Create a ticket
+
+##### s125 | troubleshooting | spoken_conversational | new_prospect
+== https://zerodha.com/open-account/nri | Open NRI demat & trading account online with Zerodha | page passages: p0165-p0179
+[p0172] ## NRI investing guides
+Explore comprehensive resources to help you invest with confidence
+How NRIs can open a Zerodha account
+Browse NRI account Support topics
+Read blog posts on NRI investing
+## FAQs
+### What is an NRI demat account, and who is eligible?
+An NRI demat account lets you hold and trade Indian shares, mutual funds and IPOs while you live abroad. You can open one if you are an Indian citizen or a Person of Indian Origin (PIO) living outside India for more than 182 days.
+[p0173] ### Can an NRI demat account be opened online?
+Yes. You can apply, complete video verification and eSign fully online. Most applicants do not need to courier anything. If you live in an FATF grey-listed country, you can apply online but must print, sign and courier the forms to us.
+
+##### s126 | troubleshooting | spoken_conversational | existing_client_issue
+== https://support.zerodha.com/category/account-opening/nri-account-opening/process-nri/articles/documents-required-for-nri | What documents are required to open a Zerodha account as an NRI? | page passages: p0360-p0362
+[p0360] # What documents are required to open a Zerodha account as an NRI?
+Need help? 
+Non-Resident Indians (NRIs) and Persons of Indian Origin (PIOs) must ensure that their residential status is marked as Non-resident on the Income Tax Department (ITD) website before opening an account. 
+You can upload soft copies of all required supporting documents while submitting your application for an  NRI demat account online.
+[p0361] ##  Documents required 
+  * **Valid passport:**
+    * Indian passport: Valid passport copy with your place of birth as India, and a valid visa. 
+    * Foreign passport: Valid passport, a valid visa, and your Person of Indian Origin (PIO), Overseas Citizen of India (OCI), or resident card. 
+  * **PAN card**
+  * **Bank account proof:**
+    * Personalised cancelled cheque or bank statement from your Non-Resident Ordinary (NRO) account. 
+    * Personalised cancelled cheque or bank statement from your Non-Resident External (NRE) account. 
+  * **Address proof:**
+    * Copy of your Indian address proof, if available. 
+    * Copy of your overseas address proof in English. You can submit any of the following: 
+      * Driving licence 
+      * Foreign passport 
+      * Utility bills 
+      * Bank statement 
+      * Banker letter attested by the bank on the bank's letterhead 
+      * Rental agreement, lease, or sale deed 
+      * Mariner’s declaration or certified copy of Continuous Discharge Certificate (CDC) for Merchant Navy NRIs 
+      * Resident permit card 
+      * Overseas Citizen of India (OCI) card 
+If your overseas address proof is not in English, you must submit a copy translated by an authorised translator. 
+  * **Income proof:** Because NRIs are classified as Clients of Special Category (CSC), you must submit income proof when opening an account. You can submit any of the following: 
+    * Bank statement or passbook for the last 6 months 
+    * Latest salary slip 
+    * Form 16 or Income Tax Return (ITR) acknowledgement 
+    * Net worth certificate 
+    * Statement of demat holdings 
+  * **Passport-size photograph:** A recent digital copy of the passport-size photograph. 
+  * **Signature:** A clear image of your signature on white paper. 
+  * **Portfolio Investment Scheme (PIS) letter:** Applicable only if you are opening an NRE-PIS account. A PIS account requires a permission letter from the RBI to buy and sell stocks in the Indian market. The permission letter must be obtained through one of Zerodha's partner banks: 
+    * HDFC Bank 
+    * IndusInd Bank 
+    * IDFC First Bank 
+    * Axis Bank 
+    * Yes Bank 
+    * ICICI Bank 
+    * Kotak Mahindra Bank

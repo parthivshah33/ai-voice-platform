@@ -1,0 +1,597 @@
+[
+ {
+  "source_id": "s101",
+  "query": "How do I authorise holdings for a sell GTT, and how long does the authorisation last?",
+  "statements": [
+   {
+    "text": "Sell GTT orders need to be pre-authorised using CDSL TPIN if the trading account was opened without submitting the physical POA or DDPI.",
+    "quote": "You need to pre-authorise sell GTT orders using  CDSL TPIN",
+    "url": "https://support.zerodha.com/category/trading-and-markets/charts-and-orders/gtt/articles/why-was-my-sell-gtt-order-rejected"
+   },
+   {
+    "text": "CDSL TPIN authorisations are valid for only one day.",
+    "quote": "The authorisations are valid for only one day",
+    "url": "https://support.zerodha.com/category/trading-and-markets/charts-and-orders/gtt/articles/why-was-my-sell-gtt-order-rejected"
+   },
+   {
+    "text": "A fresh authorisation must be made every trading day after 7 AM.",
+    "quote": "you must make a fresh authorisation every trading day after 7 AM",
+    "url": "https://support.zerodha.com/category/trading-and-markets/charts-and-orders/gtt/articles/why-was-my-sell-gtt-order-rejected"
+   }
+  ],
+  "time_sensitive": true,
+  "query_type_override": null,
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s102",
+  "query": "What interest is charged if I do not keep enough cash margin for F&O positions?",
+  "statements": [
+   {
+    "text": "For F&O positions, 50% of the margin must be maintained in cash or cash-equivalent collateral.",
+    "quote": "you must maintain 50% of the margin in cash or cash-equivalent collateral",
+    "url": "https://support.zerodha.com/category/console/ledger/articles/interest-charges"
+   },
+   {
+    "text": "Zerodha levies interest of 0.035% per day or 12.775% per annum on the cash margin shortfall.",
+    "quote": "Zerodha will levy interest of 0.035% per day (₹35 per lakh) or 12.775% per annum on your shortfall",
+    "url": "https://support.zerodha.com/category/console/ledger/articles/interest-charges"
+   },
+   {
+    "text": "An 18% GST is levied on the interest charged on the cash margin shortfall.",
+    "quote": "An 18% GST is levied on this charge",
+    "url": "https://support.zerodha.com/category/console/ledger/articles/interest-charges"
+   }
+  ],
+  "time_sensitive": true,
+  "query_type_override": "numeric_policy",
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s103",
+  "query": "How can I change the price of an order that is still pending?",
+  "statements": [
+   {
+    "text": "The order book can be reached by clicking the Orders tab.",
+    "quote": "You can navigate to the order book by clicking the Orders tab.",
+    "url": "https://zerodha.com/varsity/chapter/the-trading-terminal"
+   },
+   {
+    "text": "Hovering over pending orders shows the option to modify or cancel the order.",
+    "quote": "If you hover over the pending orders, you can find the option to modify or cancel the order.",
+    "url": "https://zerodha.com/varsity/chapter/the-trading-terminal"
+   },
+   {
+    "text": "Clicking modify invokes the order form, where the desired changes can be made.",
+    "quote": "By clicking ‘modify,’ the order form will be invoked, and you can make the desired changes to the order.",
+    "url": "https://zerodha.com/varsity/chapter/the-trading-terminal"
+   }
+  ],
+  "time_sensitive": false,
+  "query_type_override": null,
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s104",
+  "query": "How can I apply for an IPO online?",
+  "statements": [
+   {
+    "text": "IPOs of companies listing on the Indian exchanges can be applied for online with a BHIM UPI app.",
+    "quote": "with an IPO (Initial Public Offering) with your BHIM UPI app.",
+    "url": "https://zerodha.com/products/kite"
+   }
+  ],
+  "time_sensitive": false,
+  "query_type_override": null,
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s105",
+  "query": "impact cost meaning",
+  "statements": [
+   {
+    "text": "Impact cost is the cost that a buyer or a seller needs to bear when executing a transaction in a given security.",
+    "quote": "Impact Cost is defined as the cost that a buyer or a seller needs to bear when executing a transaction in a given security.",
+    "url": "https://zerodha.com/varsity/chapter/nifty-futures"
+   },
+   {
+    "text": "Impact cost is a measure to gauge market liquidity.",
+    "quote": "It is a measure to gauge the market liquidity",
+    "url": "https://zerodha.com/varsity/chapter/nifty-futures"
+   },
+   {
+    "text": "Impact cost is measured separately for the buy-side and the sell-side and varies according to the size of the transaction.",
+    "quote": "It is measured separately for the buy-side & the sell-side and varies according to the size of the transaction.",
+    "url": "https://zerodha.com/varsity/chapter/nifty-futures"
+   }
+  ],
+  "time_sensitive": false,
+  "query_type_override": "definition_concept",
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s106",
+  "query": "how do I keep my MTF position from getting cancelled?",
+  "statements": [
+   {
+    "text": "Selling shares from regular holdings on the same day as an MTF buy should be avoided to keep the MTF position unaffected.",
+    "quote": "Avoid selling shares from regular holdings on the same day as an MTF buy",
+    "url": "https://support.zerodha.com/category/trading-and-markets/margins/margin-trading-facility/articles/selling-holdings-with-open-buy-mtf-position"
+   },
+   {
+    "text": "At the end of the trading day, the system nets off the MTF buy and the CNC sell in the same stock.",
+    "quote": "At the end of the trading day, the system nets off these two transactions.",
+    "url": "https://support.zerodha.com/category/trading-and-markets/margins/margin-trading-facility/articles/selling-holdings-with-open-buy-mtf-position"
+   }
+  ],
+  "time_sensitive": false,
+  "query_type_override": null,
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s107",
+  "query": "what do I need for the first login to the kite mobile app?",
+  "statements": [
+   {
+    "text": "The first login to Kite mobile requires a username and password and an SMS OTP.",
+    "quote": "The first login to Kite mobile requires a username and password (1FA) and an SMS OTP (2FA)",
+    "url": "https://zerodha.com/z-connect/tradezerodha/kite/two-factor-authentication-2fa"
+   },
+   {
+    "text": "After the first login, the biometric device lock kicks in for subsequent 2FA.",
+    "quote": "after which, the biometric device lock kicks in for subsequent 2FA.",
+    "url": "https://zerodha.com/z-connect/tradezerodha/kite/two-factor-authentication-2fa"
+   },
+   {
+    "text": "The Kite mobile app has a mandatory biometric device lock.",
+    "quote": "The Kite mobile app has a mandatory biometric device lock",
+    "url": "https://zerodha.com/z-connect/tradezerodha/kite/two-factor-authentication-2fa"
+   }
+  ],
+  "time_sensitive": false,
+  "query_type_override": null,
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s108",
+  "query": "Which securities do the revised BSE equity cash transaction charges apply to?",
+  "statements": [
+   {
+    "text": "The revised BSE equity cash charges apply to securities in groups A, B, E, F, FC, G, GC, NS, NT, W and T.",
+    "quote": "The revised equity cash charges apply to securities in groups A, B, E, F, FC, G, GC, NS, NT, W and T.",
+    "url": "https://zerodha.com/marketintel/bulletin/465704/revision-in-bse-transaction-charges-from-january-1-2027"
+   },
+   {
+    "text": "The revised BSE transaction charges are effective January 1, 2027.",
+    "quote": "effective January 1, 2027.",
+    "url": "https://zerodha.com/marketintel/bulletin/465704/revision-in-bse-transaction-charges-from-january-1-2027"
+   }
+  ],
+  "time_sensitive": true,
+  "query_type_override": "factual_lookup",
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s109",
+  "query": "secondary demat account AMC",
+  "statements": [
+   {
+    "text": "A secondary demat account is charged ₹300 + 18% GST annually for each account separately.",
+    "quote": "you will be charged ₹300 + 18% GST annually (₹75 + 18% GST quarterly) for each account separately",
+    "url": "https://support.zerodha.com/category/account-opening/charges-at-zerodha/articles/what-is-the-annual-maintenance-charge"
+   },
+   {
+    "text": "Accounts do not qualify as BSDA accounts when there are multiple demat accounts.",
+    "quote": "Your accounts will not qualify as BSDA accounts when you have multiple demat accounts.",
+    "url": "https://support.zerodha.com/category/account-opening/charges-at-zerodha/articles/what-is-the-annual-maintenance-charge"
+   },
+   {
+    "text": "Referral points can be used to pay AMC, and the waiver for one year of AMC requires 900 reward points.",
+    "quote": "The waiver for one year of AMC requires 900 reward points.",
+    "url": "https://support.zerodha.com/category/account-opening/charges-at-zerodha/articles/what-is-the-annual-maintenance-charge"
+   }
+  ],
+  "time_sensitive": true,
+  "query_type_override": "numeric_policy",
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s110",
+  "query": "so what happens to my shares after I sell them, with this earmarking thing?",
+  "statements": [
+   {
+    "text": "Under earmarking, shares are no longer debited from the client's account and are only earmarked for settlement.",
+    "quote": "shares are no longer debited from the client’s account; they are only earmarked for settlement.",
+    "url": "https://zerodha.com/varsity/chapter/clearing-and-settlement-process"
+   },
+   {
+    "text": "On settlement day, the shares are debited from the investor's account and credited to the clearing corporation.",
+    "quote": "On settlement day, the shares are debited from the investor’s account and credited to the clearing corporation.",
+    "url": "https://zerodha.com/varsity/chapter/clearing-and-settlement-process"
+   },
+   {
+    "text": "The earmarking process has been made mandatory from November 2022.",
+    "quote": "The new earmarking process has been made mandatory from November 2022.",
+    "url": "https://zerodha.com/varsity/chapter/clearing-and-settlement-process"
+   }
+  ],
+  "time_sensitive": true,
+  "query_type_override": "definition_concept",
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s111",
+  "query": "How do I short a stock?",
+  "statements": [
+   {
+    "text": "To short a stock, the stock to be shorted is selected and sell is clicked.",
+    "quote": "you select the stock you wish to short and click on sell.",
+    "url": "https://zerodha.com/varsity/chapter/commonly-used-jargons"
+   },
+   {
+    "text": "When shorting, the stock is first sold at a price perceived as high and bought back at a lower price later.",
+    "quote": "you first sell at a price you perceive as high to buy it back at a lower price later.",
+    "url": "https://zerodha.com/varsity/chapter/commonly-used-jargons"
+   },
+   {
+    "text": "Shorting reflects a bearish view, and the trade profits if the stock price goes down.",
+    "quote": "When you short, you have a bearish view of the stock. You profit if the stock price goes down.",
+    "url": "https://zerodha.com/varsity/chapter/commonly-used-jargons"
+   }
+  ],
+  "time_sensitive": false,
+  "query_type_override": null,
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s112",
+  "query": "IRP meaning",
+  "statements": [
+   {
+    "text": "IRP, or Corporate Insolvency Resolution Process, is a procedure established under the Insolvency and Bankruptcy Code, 2016.",
+    "quote": "IRP, or Corporate Insolvency Resolution Process, is a procedure established under the Insolvency and Bankruptcy Code, 2016.",
+    "url": "https://support.zerodha.com/category/trading-and-markets/corporate-actions/general/articles/irp-stage-insolvency-resolution-process-ibc"
+   },
+   {
+    "text": "Financial creditors can initiate the insolvency resolution process when a corporate debtor defaults on repayment of creditors' dues.",
+    "quote": "Financial creditors can initiate the insolvency resolution process when a corporate debtor defaults on repayment of creditors' dues.",
+    "url": "https://support.zerodha.com/category/trading-and-markets/corporate-actions/general/articles/irp-stage-insolvency-resolution-process-ibc"
+   },
+   {
+    "text": "Once the NCLT admits the application, the company's assets freeze for six months.",
+    "quote": "Once the NCLT admits the application, the company's assets freeze for six months.",
+    "url": "https://support.zerodha.com/category/trading-and-markets/corporate-actions/general/articles/irp-stage-insolvency-resolution-process-ibc"
+   }
+  ],
+  "time_sensitive": true,
+  "query_type_override": "definition_concept",
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s113",
+  "query": "Which documents are required to open a minor account online?",
+  "statements": [
+   {
+    "text": "Opening a minor account online requires the child's PAN and Aadhaar.",
+    "quote": "Child’s PAN & Aadhaar",
+    "url": "https://zerodha.com/open-account/minor"
+   },
+   {
+    "text": "Opening a minor account online requires the guardian's PAN and the guardian's address proof.",
+    "quote": "Guardian’s PAN",
+    "url": "https://zerodha.com/open-account/minor"
+   },
+   {
+    "text": "Proof of date of birth can be a birth certificate, school leaving certificate, passport or mark sheet issued by a higher secondary board.",
+    "quote": "Birth certificate, school leaving certificate, passport or mark sheet issued by a higher secondary board as proof of date of birth",
+    "url": "https://zerodha.com/open-account/minor"
+   },
+   {
+    "text": "Zerodha accounts can be opened for multiple children.",
+    "quote": "Yes, you can open accounts for multiple children.",
+    "url": "https://zerodha.com/open-account/minor"
+   }
+  ],
+  "time_sensitive": false,
+  "query_type_override": null,
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s114",
+  "query": "Which organisations can list on the social stock exchange?",
+  "statements": [
+   {
+    "text": "As per Sebi, non-profit organizations (NPOs) and for-profit social enterprises (FPEs) can list on the social stock exchange.",
+    "quote": "two types of entities – non-profit organizations (NPOs) and for-profit social enterprises (FPEs) – can list on the social stock exchange.",
+    "url": "https://zerodha.com/varsity/chapter/who-can-raise-funds-on-sse"
+   },
+   {
+    "text": "India offers NPOs and FPEs a shared platform on the social stock exchange.",
+    "quote": "India offers both these entities a shared platform.",
+    "url": "https://zerodha.com/varsity/chapter/who-can-raise-funds-on-sse"
+   }
+  ],
+  "time_sensitive": false,
+  "query_type_override": "factual_lookup",
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s115",
+  "query": "how do I reactivate my dormant Zerodha account, and how long does it take?",
+  "statements": [
+   {
+    "text": "The reactivation process is started by visiting signup.zerodha.com/rekyc.",
+    "quote": "Visit signup.zerodha.com/rekyc to start the reactivation process.",
+    "url": "https://account.zerodha.com/account"
+   },
+   {
+    "text": "The account is reactivated within 24 - 48 hours of completing the steps.",
+    "quote": "The account will be reactivated within 24 - 48 hours of completing the steps.",
+    "url": "https://account.zerodha.com/account"
+   },
+   {
+    "text": "Dormant account holders continue to receive cash and stock dividends.",
+    "quote": "dormant account holders will continue to receive cash and stock dividends.",
+    "url": "https://account.zerodha.com/account"
+   }
+  ],
+  "time_sensitive": true,
+  "query_type_override": null,
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s116",
+  "query": "market order rejected try limit order",
+  "statements": [
+   {
+    "text": "The error is displayed when market orders are placed for equity stocks or F&O contracts that have no volume.",
+    "quote": "This error message is displayed when you place market orders for equity stocks or F&O contracts that have no volume",
+    "url": "https://support.zerodha.com/category/trading-and-markets/alerts-and-nudges/kite-error-messages/articles/market-order-rejected-fno"
+   },
+   {
+    "text": "To trade in instruments with no volume, a limit order should be placed.",
+    "quote": "To trade in such instruments, place a  limit order.",
+    "url": "https://support.zerodha.com/category/trading-and-markets/alerts-and-nudges/kite-error-messages/articles/market-order-rejected-fno"
+   }
+  ],
+  "time_sensitive": false,
+  "query_type_override": null,
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s117",
+  "query": "I deactivated F&O on my account, how do I get it back?",
+  "statements": [
+   {
+    "text": "Once the F&O segment is deactivated, the F&O activation process must be completed to activate it again.",
+    "quote": "you’ll need to complete the  F&O activation process to activate it again",
+    "url": "https://support.zerodha.com/category/your-zerodha-account/account-modification-and-segment-addition/account-modification/articles/how-do-i-deactivate-f-o-on-my-account"
+   },
+   {
+    "text": "The F&O segment is deactivated within 2 working days.",
+    "quote": "Your F&O segment will be deactivated within 2 working days.",
+    "url": "https://support.zerodha.com/category/your-zerodha-account/account-modification-and-segment-addition/account-modification/articles/how-do-i-deactivate-f-o-on-my-account"
+   }
+  ],
+  "time_sensitive": true,
+  "query_type_override": null,
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s118",
+  "query": "my mobile isn't linked to aadhaar, can I still open a demat account?",
+  "statements": [
+   {
+    "text": "If the mobile number is not linked to Aadhaar, the offline account opening process can be followed.",
+    "quote": "If your mobile number is not linked to your Aadhaar, you can follow the  offline account opening process.",
+    "url": "https://support.zerodha.com/category/account-opening/glossary/stock-markets/articles/what-is-a-demat-account"
+   },
+   {
+    "text": "Opening a demat account online requires a mobile number linked to Aadhaar for verification.",
+    "quote": "You'll need your mobile number linked to your Aadhaar for verification.",
+    "url": "https://support.zerodha.com/category/account-opening/glossary/stock-markets/articles/what-is-a-demat-account"
+   }
+  ],
+  "time_sensitive": false,
+  "query_type_override": null,
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s119",
+  "query": "I paused trading with kill switch, how do I turn my segment back on?",
+  "statements": [
+   {
+    "text": "To enable a segment, the user visits console.zerodha.com/account/segment-activation.",
+    "quote": "Visit  console.zerodha.com/account/segment-activation.",
+    "url": "https://support.zerodha.com/category/console/profile/killswitch/articles/what-is-the-kill-switch"
+   },
+   {
+    "text": "The toggle switch for the particular segment is clicked, followed by Continue.",
+    "quote": "Click on the toggle switch for the particular segment and then _Continue._",
+    "url": "https://support.zerodha.com/category/console/profile/killswitch/articles/what-is-the-kill-switch"
+   },
+   {
+    "text": "E-mail or Mobile is selected to receive the OTP, and Continue is clicked.",
+    "quote": "Select _E-mail or Mobile_ to receive the OTP to your registered e-mail ID or mobile number and click on _Continue._",
+    "url": "https://support.zerodha.com/category/console/profile/killswitch/articles/what-is-the-kill-switch"
+   },
+   {
+    "text": "The OTP received is entered and Verify is clicked.",
+    "quote": "Enter the OTP you received and click on _Verify._",
+    "url": "https://support.zerodha.com/category/console/profile/killswitch/articles/what-is-the-kill-switch"
+   }
+  ],
+  "time_sensitive": false,
+  "query_type_override": "howto_procedure",
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s120",
+  "query": "why won't kite let me place an intraday order on this stock?",
+  "statements": [
+   {
+    "text": "Intraday orders cannot be placed for stocks with low liquidity or trading volume.",
+    "quote": "You cannot place intraday orders for stocks with low liquidity or trading volume",
+    "url": "https://support.zerodha.com/category/trading-and-markets/trading-faqs/general/articles/mis-not-allowed-on-certain-scrips"
+   },
+   {
+    "text": "Zerodha blocks intraday orders for stocks with high margin requirements.",
+    "quote": "Zerodha blocks intraday orders for stocks with high margin requirements",
+    "url": "https://support.zerodha.com/category/trading-and-markets/trading-faqs/general/articles/mis-not-allowed-on-certain-scrips"
+   },
+   {
+    "text": "Intraday orders cannot be placed for stocks in special categories including Trade-to-Trade (T2T), Graded Surveillance Measures (GSM), and the Unsolicited SMS category.",
+    "quote": "and the Unsolicited SMS category.",
+    "url": "https://support.zerodha.com/category/trading-and-markets/trading-faqs/general/articles/mis-not-allowed-on-certain-scrips"
+   }
+  ],
+  "time_sensitive": false,
+  "query_type_override": null,
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s121",
+  "query": "why did kite warn me that the stock price dropped because of a bonus or split?",
+  "statements": [
+   {
+    "text": "A nudge is displayed for stocks undergoing corporate action such as bonus or stock split.",
+    "quote": "This nudge is displayed to inform the users that the sudden drop in the stock price is due to a corporate action and not because of a loss.",
+    "url": "https://support.zerodha.com/category/trading-and-markets/kite-features/nudges/articles/what-is-nudge"
+   },
+   {
+    "text": "A nudge is displayed for companies undergoing the Insolvency Resolution Process (IRP).",
+    "quote": "This nudge is displayed for companies that are undergoing IRP",
+    "url": "https://support.zerodha.com/category/trading-and-markets/kite-features/nudges/articles/what-is-nudge"
+   },
+   {
+    "text": "Stocks with market cap under ₹100 crores tend to be illiquid.",
+    "quote": "Stocks with market cap under ₹100 crores tend to be illiquid.",
+    "url": "https://support.zerodha.com/category/trading-and-markets/kite-features/nudges/articles/what-is-nudge"
+   }
+  ],
+  "time_sensitive": true,
+  "query_type_override": null,
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s122",
+  "query": "why can't I buy this stock, it says purchases are blocked?",
+  "statements": [
+   {
+    "text": "The rejection message is displayed when buying P or ZP category stocks.",
+    "quote": "This rejection message is displayed when you buy P or ZP category stocks.",
+    "url": "https://support.zerodha.com/category/trading-and-markets/alerts-and-nudges/kite-error-messages/articles/p-zp-category-stocks"
+   },
+   {
+    "text": "P or ZP category stocks are not listed on CDSL and cannot be delivered to the demat account.",
+    "quote": "These stocks are not listed on CDSL and cannot be delivered to your demat account.",
+    "url": "https://support.zerodha.com/category/trading-and-markets/alerts-and-nudges/kite-error-messages/articles/p-zp-category-stocks"
+   }
+  ],
+  "time_sensitive": false,
+  "query_type_override": null,
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s123",
+  "query": "How many files can I attach to a support ticket, and how long does Zerodha take to reply?",
+  "statements": [
+   {
+    "text": "A support ticket can have a maximum of 6 attached files, each smaller than 5 MB.",
+    "quote": "maximum 6 files, each smaller than 5 MB",
+    "url": "https://support.zerodha.com/category/your-zerodha-account/your-profile/ticket-creation/articles/how-do-i-create-a-ticket-at-zerodha"
+   },
+   {
+    "text": "Zerodha replies to a ticket within 2 working days.",
+    "quote": "Zerodha will reply to your ticket within 2 working days.",
+    "url": "https://support.zerodha.com/category/your-zerodha-account/your-profile/ticket-creation/articles/how-do-i-create-a-ticket-at-zerodha"
+   }
+  ],
+  "time_sensitive": true,
+  "query_type_override": "numeric_policy",
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s124",
+  "query": "why does kite say my large order will be split into smaller orders?",
+  "statements": [
+   {
+    "text": "The order slicing nudge informs that a large order will be split into multiple smaller orders to comply with exchange freeze quantity limits.",
+    "quote": "your large order will be split into multiple smaller orders to comply with exchange freeze quantity limits.",
+    "url": "https://support.zerodha.com/category/trading-and-markets/alerts-and-nudges/nudges/articles/disable-order-slicing-nudge"
+   },
+   {
+    "text": "Disabling the nudge does not affect the order slicing functionality.",
+    "quote": "Disabling the nudge will not affect the order slicing functionality.",
+    "url": "https://support.zerodha.com/category/trading-and-markets/alerts-and-nudges/nudges/articles/disable-order-slicing-nudge"
+   }
+  ],
+  "time_sensitive": false,
+  "query_type_override": null,
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s125",
+  "query": "I'm an NRI living in a grey-listed country, can I still open the account online?",
+  "statements": [
+   {
+    "text": "NRIs living in an FATF grey-listed country can apply online but must print, sign and courier the forms to Zerodha.",
+    "quote": "If you live in an FATF grey-listed country, you can apply online but must print, sign and courier the forms to us.",
+    "url": "https://zerodha.com/open-account/nri"
+   },
+   {
+    "text": "An NRI demat account can be opened online by applying, completing video verification and eSign.",
+    "quote": "You can apply, complete video verification and eSign fully online.",
+    "url": "https://zerodha.com/open-account/nri"
+   }
+  ],
+  "time_sensitive": false,
+  "query_type_override": null,
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s126",
+  "query": "my residential status on the income tax site still shows resident, is that a problem for opening an NRI account?",
+  "statements": [
+   {
+    "text": "NRIs and PIOs must ensure that their residential status is marked as Non-resident on the Income Tax Department (ITD) website before opening an account.",
+    "quote": "must ensure that their residential status is marked as Non-resident on the Income Tax Department (ITD) website before opening an account.",
+    "url": "https://support.zerodha.com/category/account-opening/nri-account-opening/process-nri/articles/documents-required-for-nri"
+   },
+   {
+    "text": "Soft copies of all required supporting documents can be uploaded while submitting the application for an NRI demat account online.",
+    "quote": "You can upload soft copies of all required supporting documents while submitting your application",
+    "url": "https://support.zerodha.com/category/account-opening/nri-account-opening/process-nri/articles/documents-required-for-nri"
+   }
+  ],
+  "time_sensitive": false,
+  "query_type_override": null,
+  "style_override": null,
+  "gen_note": null
+ }
+]

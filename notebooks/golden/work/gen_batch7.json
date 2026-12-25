@@ -1,0 +1,352 @@
+[
+ {
+  "source_id": "s127",
+  "query": "I can't find where my active trading segments are listed on the Kite app",
+  "statements": [
+   {
+    "text": "On the Kite app, active segments are checked by tapping on the Client ID and then on Profile.",
+    "quote": "Tap on the _Client ID._",
+    "url": "https://support.zerodha.com/category/console/segments/segment-addition/articles/segments-enabled"
+   },
+   {
+    "text": "Clicking on any active segment redirects to Console, where the segment can be disabled using the Kill switch.",
+    "quote": "you will be redirected to Console, where you can disable them using the  Kill switch  feature.",
+    "url": "https://support.zerodha.com/category/console/segments/segment-addition/articles/segments-enabled"
+   }
+  ],
+  "time_sensitive": false,
+  "query_type_override": null,
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s128",
+  "query": "my PIS account is already mapped to another broker, can I still link it to Zerodha?",
+  "statements": [
+   {
+    "text": "Only one broker can be mapped to each PIS account.",
+    "quote": "only one broker can be mapped to each PIS account.",
+    "url": "https://support.zerodha.com/category/account-opening/nri-account-opening/pis-non-pis/articles/pis-account-mapping-to-zerodha-account"
+   },
+   {
+    "text": "If a PIS account is already mapped to another broker, the same account cannot be directly mapped to Zerodha.",
+    "quote": "you cannot directly map the same account to Zerodha.",
+    "url": "https://support.zerodha.com/category/account-opening/nri-account-opening/pis-non-pis/articles/pis-account-mapping-to-zerodha-account"
+   },
+   {
+    "text": "NRIs who want to trade with multiple brokers can use a PIS extension account with select banks.",
+    "quote": "you can use a PIS extension account with select banks that offer this facility.",
+    "url": "https://support.zerodha.com/category/account-opening/nri-account-opening/pis-non-pis/articles/pis-account-mapping-to-zerodha-account"
+   },
+   {
+    "text": "IDFC Bank, Yes Bank and Kotak Mahindra Bank do not offer PIS extension accounts.",
+    "quote": "Banks that do not offer PIS extension accounts:",
+    "url": "https://support.zerodha.com/category/account-opening/nri-account-opening/pis-non-pis/articles/pis-account-mapping-to-zerodha-account"
+   }
+  ],
+  "time_sensitive": false,
+  "query_type_override": null,
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s129",
+  "query": "Can I move money from my NRO account to my NRE account?",
+  "statements": [
+   {
+    "text": "Funds cannot be transferred from an NRO account to an NRE account.",
+    "quote": "Funds cannot be transferred from an NRO account to an NRE account.",
+    "url": "https://support.zerodha.com/category/account-opening/nri-account-opening/process-nri/articles/what-are-nre-and-nro-accounts-and-is-it-mandatory-to-open-a-nri-account"
+   },
+   {
+    "text": "Funds can be transferred from an NRE account to an NRO account.",
+    "quote": "Funds can be transferred from an NRE account to an NRO account.",
+    "url": "https://support.zerodha.com/category/account-opening/nri-account-opening/process-nri/articles/what-are-nre-and-nro-accounts-and-is-it-mandatory-to-open-a-nri-account"
+   }
+  ],
+  "time_sensitive": false,
+  "query_type_override": null,
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s130",
+  "query": "check KYC status NRI",
+  "statements": [
+   {
+    "text": "KYC status can be checked by clicking on KYC inquiry, entering the PAN and captcha, and clicking Submit.",
+    "quote": "Click on KYC inquiry.",
+    "url": "https://support.zerodha.com/category/account-opening/nri-account-opening/process-nri/articles/nri-notarised-documents"
+   },
+   {
+    "text": "The KRA and KYC Status column identifies the KYC Registration Agency (KRA) where the KYC is registered.",
+    "quote": "Check the KRA and KYC Status column to identify the KYC Registration Agency (KRA) where your KYC is registered.",
+    "url": "https://support.zerodha.com/category/account-opening/nri-account-opening/process-nri/articles/nri-notarised-documents"
+   },
+   {
+    "text": "If the KYC status shows validated or registered, the KYC is up to date.",
+    "quote": "If the KYC status shows validated/registered, your KYC is up to date.",
+    "url": "https://support.zerodha.com/category/account-opening/nri-account-opening/process-nri/articles/nri-notarised-documents"
+   }
+  ],
+  "time_sensitive": false,
+  "query_type_override": "howto_procedure",
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s131",
+  "query": "I am a foreign national living in a greylisted country, can I open a Zerodha account?",
+  "statements": [
+   {
+    "text": "Foreign nationals living in greylisted countries can open an account only after approval by Zerodha's compliance team.",
+    "quote": "Foreign nationals living in greylisted countries can open an account only after Zerodha's compliance team's approval.",
+    "url": "https://support.zerodha.com/category/account-opening/nri-account-opening/process-nri/articles/what-is-the-procedure-for-a-foreign-national-to-open-an-account-at-zerodha"
+   },
+   {
+    "text": "Foreign nationals living in blacklisted countries cannot open an account with Zerodha.",
+    "quote": "Foreign nationals living in blacklisted countries, as per the list, cannot open an account with Zerodha.",
+    "url": "https://support.zerodha.com/category/account-opening/nri-account-opening/process-nri/articles/what-is-the-procedure-for-a-foreign-national-to-open-an-account-at-zerodha"
+   }
+  ],
+  "time_sensitive": false,
+  "query_type_override": null,
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s132",
+  "query": "My HDFC E-Net form was rejected, what could be the reason?",
+  "statements": [
+   {
+    "text": "HDFC Bank rejects the E-Net form if the name and signature do not match HDFC Bank's records.",
+    "quote": "HDFC Bank will reject your form if these details don't match.",
+    "url": "https://support.zerodha.com/category/account-opening/nri-account-opening/pis-non-pis/articles/hdfc-enet-form-cbx"
+   },
+   {
+    "text": "The name and signature on the E-Net form must match HDFC Bank's records exactly.",
+    "quote": "Ensure all your details match HDFC Bank's records exactly",
+    "url": "https://support.zerodha.com/category/account-opening/nri-account-opening/pis-non-pis/articles/hdfc-enet-form-cbx"
+   }
+  ],
+  "time_sensitive": false,
+  "query_type_override": null,
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s133",
+  "query": "why can't I see some of my shares on kite except on Mondays?",
+  "statements": [
+   {
+    "text": "Shares under surveillance may not be visible on Kite on days other than Mondays, but can be checked on Console.",
+    "quote": "The shares held by you will not be visible on Kite on days other than Mondays but you can check them on Console.",
+    "url": "https://zerodha.com/marketintel/bulletin/464477/surveillance-measure-on-scrips-december-2026"
+   },
+   {
+    "text": "Scrips under GSM Stage III are permitted for trading only once a week.",
+    "quote": "Scrips will be permitted for trading only once a week (Every Monday or the 1st trading day of the week)",
+    "url": "https://zerodha.com/marketintel/bulletin/464477/surveillance-measure-on-scrips-december-2026"
+   },
+   {
+    "text": "Scrips under ESM Stage II are under the Trade to Trade category with a price band of 2%.",
+    "quote": "Scrips will be under Trade to Trade category with a price band of 2%",
+    "url": "https://zerodha.com/marketintel/bulletin/464477/surveillance-measure-on-scrips-december-2026"
+   }
+  ],
+  "time_sensitive": true,
+  "query_type_override": null,
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s134",
+  "query": "Contract note timing",
+  "statements": [
+   {
+    "text": "Zerodha sends an electronic contract note by email within 24 hours of the trade, subject to receipt of files from the Exchange.",
+    "quote": "This shall be sent within 24 hours of the trade, subject to receipt of files from the Exchange.",
+    "url": "https://zerodha.com/terms-and-conditions"
+   },
+   {
+    "text": "Errors in contract notes must be notified to Zerodha in writing by email within 24 hours of receipt.",
+    "quote": "Any such discrepancies shall be notified by the Client to Zerodha in writing by email within 24 hours of receipt",
+    "url": "https://zerodha.com/terms-and-conditions"
+   }
+  ],
+  "time_sensitive": true,
+  "query_type_override": "numeric_policy",
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s135",
+  "query": "Personal data copy request",
+  "statements": [
+   {
+    "text": "Under Regulation 5 of the IT Rules, 2011, Zerodha is obliged to provide every registered user a readable copy of the personal information provided.",
+    "quote": "Zerodha is obliged to provide every registered user of Zerodha with a readable copy of the personal information you have provided us.",
+    "url": "https://zerodha.com/privacy-policy"
+   },
+   {
+    "text": "Zerodha collects Personal Information only when the user voluntarily uses Zerodha's services or opens an account.",
+    "quote": "We collect Personal Information from you only when you voluntarily use the services provided by Zerodha",
+    "url": "https://zerodha.com/privacy-policy"
+   }
+  ],
+  "time_sensitive": false,
+  "query_type_override": "factual_lookup",
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s136",
+  "query": "Platform issues history",
+  "statements": [
+   {
+    "text": "On 6 July 2026, some users experienced intermittent issues while adding funds via the UPI intent flow.",
+    "quote": "Some of our users experienced intermittent issues while adding funds via UPI intent flow",
+    "url": "https://zerodha.com/marketintel/disclosures"
+   },
+   {
+    "text": "On 3 February 2026, there were intermittent issues with fetching margins in the Kite order window and loading the positions page.",
+    "quote": "there were intermittent issues with fetching margins in the Kite order window, loading the positions page",
+    "url": "https://zerodha.com/marketintel/disclosures"
+   }
+  ],
+  "time_sensitive": true,
+  "query_type_override": "factual_lookup",
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s137",
+  "query": "Does Zerodha track or profile its users?",
+  "statements": [
+   {
+    "text": "Zerodha does not engage in tracking, profiling, and user engagement practices.",
+    "quote": "Tracking, profiling, and user \"engagement\" are standard practices globally",
+    "url": "https://zerodha.com/about/philosophy"
+   }
+  ],
+  "time_sensitive": false,
+  "query_type_override": "factual_lookup",
+  "style_override": null,
+  "gen_note": "quote is a heading; statement support is weak, critic should check"
+ },
+ {
+  "source_id": "s138",
+  "query": "NRI address update",
+  "statements": [
+   {
+    "text": "An NRI address change costs ₹25 + 18% GST, debited from the Zerodha account.",
+    "quote": "₹25 + 18% GST, debited from your Zerodha account.",
+    "url": "https://support.zerodha.com/category/account-opening/nri-account-opening/process-nri/articles/address-change-nri-account"
+   },
+   {
+    "text": "Zerodha processes an NRI address change within 3 working days of receiving the documents.",
+    "quote": "Zerodha processes the request within 3 working days of receiving the documents",
+    "url": "https://support.zerodha.com/category/account-opening/nri-account-opening/process-nri/articles/address-change-nri-account"
+   }
+  ],
+  "time_sensitive": true,
+  "query_type_override": "numeric_policy",
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s139",
+  "query": "Moving back to India account conversion",
+  "statements": [
+   {
+    "text": "Converting an NRI account to a resident account requires an account modification form.",
+    "quote": "Account modification form sample copy",
+    "url": "https://support.zerodha.com/category/account-opening/nri-account-opening/process-nri/articles/convert-nri-to-resident-account"
+   },
+   {
+    "text": "Converting an NRI account to resident requires a self-attested PAN copy.",
+    "quote": "PAN copy (Self-attested).",
+    "url": "https://support.zerodha.com/category/account-opening/nri-account-opening/process-nri/articles/convert-nri-to-resident-account"
+   },
+   {
+    "text": "Indian address proof for the conversion can be a driving licence, passport, voter ID, or masked Aadhaar.",
+    "quote": "Driving licence, passport, voter ID, or  masked Aadhaar.",
+    "url": "https://support.zerodha.com/category/account-opening/nri-account-opening/process-nri/articles/convert-nri-to-resident-account"
+   }
+  ],
+  "time_sensitive": false,
+  "query_type_override": "howto_procedure",
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s140",
+  "query": "I came into India through the eGates and there's no stamp in my passport, what can I submit instead?",
+  "statements": [
+   {
+    "text": "NRIs who entered India using the eGates without a physical stamp can upload the FTI-TTP approval email.",
+    "quote": "The official email confirming your Trusted Traveller status.",
+    "url": "https://support.zerodha.com/category/account-opening/nri-account-opening/process-nri/articles/immigration-document-for-nri"
+   },
+   {
+    "text": "A recent boarding pass or air ticket that clearly shows the arrival date can be uploaded as proof of travel.",
+    "quote": "A recent boarding pass or air ticket that clearly shows your arrival date.",
+    "url": "https://support.zerodha.com/category/account-opening/nri-account-opening/process-nri/articles/immigration-document-for-nri"
+   },
+   {
+    "text": "Travel details or history can be downloaded from the portal records.",
+    "quote": "Download your travel details or history by logging into the",
+    "url": "https://support.zerodha.com/category/account-opening/nri-account-opening/process-nri/articles/immigration-document-for-nri"
+   }
+  ],
+  "time_sensitive": false,
+  "query_type_override": null,
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s141",
+  "query": "HUF tax",
+  "statements": [
+   {
+    "text": "A HUF is treated as a separate tax entity with its own PAN.",
+    "quote": "A HUF is treated as a separate tax entity with its own PAN",
+    "url": "https://zerodha.com/open-account/huf"
+   },
+   {
+    "text": "Income and capital gains from HUF investments are taxed separately from the individual members' income.",
+    "quote": "the income and capital gains from HUF investments are taxed separately from the individual members' income",
+    "url": "https://zerodha.com/open-account/huf"
+   }
+  ],
+  "time_sensitive": false,
+  "query_type_override": "factual_lookup",
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s142",
+  "query": "notarising documents as an NRI",
+  "statements": [
+   {
+    "text": "If the NRI's country is not supported by Rupeeflo, documents must be notarised by an authority such as the Indian embassy or a public notary.",
+    "quote": "you must get your documents notarised by any one of the following authorities:",
+    "url": "https://support.zerodha.com/category/account-opening/nri-account-opening/process-nri/articles/nri-proof-attestation-rupeeflo"
+   },
+   {
+    "text": "The attesting authority should affix a verified with original stamp and mention their name, designation, signature, and date.",
+    "quote": "The attesting authority should affix a \"verified with original\" stamp",
+    "url": "https://support.zerodha.com/category/account-opening/nri-account-opening/process-nri/articles/nri-proof-attestation-rupeeflo"
+   },
+   {
+    "text": "Zerodha has partnered with Rupeeflo to assist NRIs with attesting or notarising documents.",
+    "quote": "Zerodha has partnered with to assist NRIs with attesting or notarising documents.",
+    "url": "https://support.zerodha.com/category/account-opening/nri-account-opening/process-nri/articles/nri-proof-attestation-rupeeflo"
+   }
+  ],
+  "time_sensitive": false,
+  "query_type_override": "howto_procedure",
+  "style_override": null,
+  "gen_note": null
+ }
+]

@@ -1,0 +1,197 @@
+[
+ {
+  "source_id": "s053",
+  "query": "What does impact cost tell me about a stock, how do I hedge shares I already own using futures, and what is earmarking?",
+  "statements": [
+   {
+    "text": "Impact cost gives a sense of liquidity.",
+    "quote": "Impact cost gives a sense of liquidity.",
+    "url": "https://zerodha.com/varsity/chapter/nifty-futures"
+   },
+   {
+    "text": "The higher the liquidity in a stock, the lower is the impact cost.",
+    "quote": "The higher the liquidity in a stock, the lower is the impact cost.",
+    "url": "https://zerodha.com/varsity/chapter/nifty-futures"
+   },
+   {
+    "text": "To hedge a long spot position, a counter short position is entered in the futures market.",
+    "quote": "Since the position in the spot is ‘**long** ’, we have to ‘**short** ’ in the futures market.",
+    "url": "https://zerodha.com/varsity/chapter/hedging-futures"
+   },
+   {
+    "text": "Under earmarking, shares are no longer debited from the client's account and are only earmarked for settlement.",
+    "quote": "shares are no longer debited from the client’s account; they are only earmarked for settlement.",
+    "url": "https://zerodha.com/varsity/chapter/clearing-and-settlement-process"
+   }
+  ],
+  "time_sensitive": false,
+  "query_type_override": null,
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s054",
+  "query": "What does it cost to change a co-parcener's signature on an HUF account, and who counts as an ultimate beneficial owner for a partnership?",
+  "statements": [
+   {
+    "text": "Changing a co-parcener's signature costs ₹25 + 18% GST, debited from the Zerodha account.",
+    "quote": "₹25 + 18% GST, debited from your Zerodha account.",
+    "url": "https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/huf/articles/coparcener-signature-change"
+   },
+   {
+    "text": "Zerodha processes a co-parcener signature change within 3 working days of receiving the documents.",
+    "quote": "Zerodha processes the request within 3 working days of receiving the documents.",
+    "url": "https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/huf/articles/coparcener-signature-change"
+   },
+   {
+    "text": "An individual is identified as an ultimate beneficiary if the individual has shareholding, capital or profits of 10% or more.",
+    "quote": "An individual is identified as an ultimate beneficiary if they have shareholding, capital or profits of 10% or more in the company.",
+    "url": "https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/partnership/articles/how-to-open-a-partnership-account"
+   }
+  ],
+  "time_sensitive": true,
+  "query_type_override": null,
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s055",
+  "query": "options brokerage, HUF equity delivery brokerage",
+  "statements": [
+   {
+    "text": "Zerodha charges a flat Rs. 20 per executed order for F&O options.",
+    "quote": "Flat Rs. 20 per executed order",
+    "url": "https://zerodha.com/charges"
+   },
+   {
+    "text": "For an HUF account, equity delivery brokerage is ₹20 per executed order or 0.1% of turnover, whichever is lower.",
+    "quote": "Equity delivery: ₹20 per executed order or 0.1% of turnover, whichever is lower.",
+    "url": "https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/huf/articles/what-is-the-brokerage-and-charges-to-open-huf-accounts-at-zerodha"
+   },
+   {
+    "text": "Except for the equity delivery charge, the brokerage for an HUF account is the same as that for an individual account.",
+    "quote": "Except for the equity delivery charge, the brokerage for an HUF account is the same as that for an individual account.",
+    "url": "https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/huf/articles/what-is-the-brokerage-and-charges-to-open-huf-accounts-at-zerodha"
+   }
+  ],
+  "time_sensitive": true,
+  "query_type_override": "numeric_policy",
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s056",
+  "query": "futures discount backwardation, order book vs trade book, SSE eligible entities",
+  "statements": [
+   {
+    "text": "When futures trade cheaper than the corresponding spot, the futures are said to be trading at a discount to the spot.",
+    "quote": "This situation is when the futures is said to be trading at a discount to the spot.",
+    "url": "https://zerodha.com/varsity/chapter/futures-pricing"
+   },
+   {
+    "text": "In the commodities world, futures trading at a discount to spot is referred to as backwardation.",
+    "quote": "In the commodities world, the same situation is referred to as **“backwardation”**.",
+    "url": "https://zerodha.com/varsity/chapter/futures-pricing"
+   },
+   {
+    "text": "The order book keeps track of all the orders sent to the exchange, and the trade book tracks all the trades.",
+    "quote": "The order book keeps track of all the orders you have sent to the exchange, and the trade book tracks all the trades.",
+    "url": "https://zerodha.com/varsity/chapter/the-trading-terminal"
+   },
+   {
+    "text": "As per Sebi, non-profit organizations (NPOs) and for-profit social enterprises (FPEs) can list on the social stock exchange.",
+    "quote": "two types of entities – non-profit organizations (NPOs) and for-profit social enterprises (FPEs) – can list on the social stock exchange.",
+    "url": "https://zerodha.com/varsity/chapter/who-can-raise-funds-on-sse"
+   }
+  ],
+  "time_sensitive": false,
+  "query_type_override": null,
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s057",
+  "query": "how much does it cost to open a trust account, and what signatures are needed on documents for changing a karta's name?",
+  "statements": [
+   {
+    "text": "The account opening charge for a trust account is ₹500.",
+    "quote": "Account opening charges   | \n |  \n  * ₹500",
+    "url": "https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/company/articles/charges-trust-account"
+   },
+   {
+    "text": "The AMC for a trust account is ₹75 + 18% GST every three months starting from the account opening date.",
+    "quote": "₹75 + 18% GST every three months starting from the account opening date.",
+    "url": "https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/company/articles/charges-trust-account"
+   },
+   {
+    "text": "All documents for updating the Karta's or coparcener's name must carry a wet signature from the relevant client, followed by the HUF seal.",
+    "quote": "All documents must carry a wet signature from the relevant client, followed by the HUF seal.",
+    "url": "https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/huf/articles/change-karta-or-coparcener-s-name-in-huf"
+   }
+  ],
+  "time_sensitive": true,
+  "query_type_override": null,
+  "style_override": null,
+  "gen_note": "trust opening charge quote spans table markup; verify E8"
+ },
+ {
+  "source_id": "s058",
+  "query": "how often can I trade a stock under GSM stage three, and how does the kite app code work when I log in on the web?",
+  "statements": [
+   {
+    "text": "Scrips under Graded Surveillance Measure (GSM) Stage III are permitted for trading only once a week.",
+    "quote": "Scrips will be permitted for trading only once a week (Every Monday or the 1st trading day of the week)",
+    "url": "https://zerodha.com/marketintel/bulletin/464477/surveillance-measure-on-scrips-december-2026"
+   },
+   {
+    "text": "For GSM Stage III scrips, the buyer must deposit an Additional Surveillance Deposit (ASD) of 100% of the trade value.",
+    "quote": "an Additional Surveillance Deposit (ASD) of 100% of the trade value to be deposited by the buyer.",
+    "url": "https://zerodha.com/marketintel/bulletin/464477/surveillance-measure-on-scrips-december-2026"
+   },
+   {
+    "text": "When logging in to Kite web, the second factor is the App Code that pops up on the logged-in Kite App on the mobile device.",
+    "quote": "You are prompted to enter the App Code that pops up on your logged in session on the Kite App on your mobile device.",
+    "url": "https://zerodha.com/z-connect/tradezerodha/kite/two-factor-authentication-2fa"
+   },
+   {
+    "text": "The 2FA App Code is only valid for a few seconds.",
+    "quote": "the 2FA App Code, which is only valid for a few seconds, pops up on your authenticated Kite mobile app",
+    "url": "https://zerodha.com/z-connect/tradezerodha/kite/two-factor-authentication-2fa"
+   }
+  ],
+  "time_sensitive": true,
+  "query_type_override": null,
+  "style_override": null,
+  "gen_note": null
+ },
+ {
+  "source_id": "s059",
+  "query": "who is treated as the ultimate beneficial owner of a society, and what does opening a society account cost?",
+  "statements": [
+   {
+    "text": "An individual is identified as an ultimate beneficiary of a society if the individual has shareholding, capital or profits of 10% or more in the society.",
+    "quote": "An individual is identified as an ultimate beneficiary if they have shareholding, capital or profits of 10% or more in the society.",
+    "url": "https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/company/articles/documents-required-for-society-account"
+   },
+   {
+    "text": "If no individual is identified as the ultimate beneficiary, the senior managing official may be considered as the UBO.",
+    "quote": "In case no individual is identified, the senior managing official may be considered as the UBO",
+    "url": "https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/company/articles/documents-required-for-society-account"
+   },
+   {
+    "text": "The account opening charge for a society account is ₹500.",
+    "quote": "₹500",
+    "url": "https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/company/articles/charges-society-account"
+   },
+   {
+    "text": "The DP charge for a society account is ₹13 (₹9.50 Zerodha charges + ₹3.50 CDSL charges) + 18% GST.",
+    "quote": "₹13 (₹9.50 Zerodha charges + ₹3.50 CDSL charges) + 18% GST.",
+    "url": "https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/company/articles/charges-society-account"
+   }
+  ],
+  "time_sensitive": true,
+  "query_type_override": null,
+  "style_override": null,
+  "gen_note": null
+ }
+]

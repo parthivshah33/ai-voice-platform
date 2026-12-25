@@ -1,0 +1,951 @@
+===== URL https://support.zerodha.com/category/account-opening/nri-account-opening/pis-non-pis/articles/hdfc-enet-form-cbx
+TITLE: How to fill the E-Net form (CBX) to update your PIS account balance in Kite?
+SECTION support cluster 12
+[p0316] # How to fill the E-Net form (CBX) to update your PIS account balance in Kite?
+Need help? 
+You need to submit the HDFC E-Net form (CBX) to view your [ PIS account ](https://support.zerodha.com/category/account-opening/nri-account-opening/pis-non-pis/articles/what-is-a-pis-letter-and-how-do-i-get-this-pis-letter) balance and update the available funds in Kite. This enables you to purchase shares on the following day. HDFC Bank issues this form, and Zerodha forwards it to HDFC to process and map your PIS account with Zerodha. 
+Ensure all your details match HDFC Bank's records exactly, including your name (as per your bank account) and signature (as per bank records). HDFC Bank will reject your form if these details don't match. 
+To fill and submit the HDFC E-net form, follow these steps: 
+  1. Fill in the date of application and place.   
+![](https://s3.ap-south-1.amazonaws.com/staticassets.zerodha.net/support-portal/2025/05/30/Article/79Q7UTQQ_sVvgiHm6muyBTqYZ1748580133.png)   
+
+  2. Fill in your PIS account number, account holder name, and branch name.   
+![](https://s3.ap-south-1.amazonaws.com/staticassets.zerodha.net/support-portal/2025/05/30/Article/2HXG3PT9_EnypFwfXIRHXgi8c1748579935.png)   
+
+  3. Fill in your name and signature exactly as they appear in HDFC Bank's records.   
+![](https://s3.ap-south-1.amazonaws.com/staticassets.zerodha.net/support-portal/2025/05/30/Article/0G4YHHDV_M6giNsrNDlgsEtiB1748579935.png)   
+
+  4. [ Create a ticket ](https://support.zerodha.com/contact-us?article=hdfc-enet-form-cbx&category=pis-non-pis) with Zerodha and submit your completed form. Include:   
+• Your registered email with Zerodha   
+• Your user ID 
+
+
+Zerodha will verify your information and forward your completed form to HDFC Bank. HDFC Bank will approve your CBX form within 3-5 working days after receiving it. 
+Still need help?
+[Create a ticket](https://support.zerodha.com/contact-us?article=hdfc-enet-form-cbx&category=pis-non-pis)
+
+===== URL https://support.zerodha.com/category/account-opening/nri-account-opening/process-nri/articles/nri-proof-attestation-rupeeflo
+TITLE: How can NRIs attest or notarise their documents online via Rupeeflo?
+SECTION support cluster 7
+[p0375] # How can NRIs attest or notarise their documents online via Rupeeflo?
+You do not need to notarise your documents if your KYC status is Non-resident, or if your Aadhaar is linked to an active Indian mobile number. If your KYC is not registered as Non-resident and you do not have access to your Aadhaar, your documents must be attested or notarised and submitted [ online while opening your NRI demat account. ](https://support.zerodha.com/category/account-opening/nri-account-opening/process-nri/articles/how-to-open-an-account-as-a-nri)
+Need help? 
+Zerodha has partnered with to assist NRIs with attesting or notarising documents. You can use this service if you are an NRI in the following countries: 
+  * USA 
+  * United Kingdom 
+  * Singapore 
+  * UAE 
+  * Saudi Arabia 
+  * All European countries
+
+[p0376] ##  If your country is not listed 
+If your country is not part of the above list, you must get your documents notarised by any one of the following authorities: 
+  * Indian embassy 
+  * Authorised officials of overseas branches of scheduled commercial banks registered in India 
+  * Public notaries 
+  * Court magistrates 
+  * Judges 
+  * Indian embassy or consulate general in your country of residence (where the NRI resides). 
+
+
+The attesting authority should affix a "verified with original" stamp and mention their name, designation, authority or employee code, signature, and date on the documents.
+
+[p0377] ##  How to attest or notarise documents 
+
+###  Rupeeflo web 
+  1. Visit the 
+  2. Click on _Product._
+  3. Click on _Digital notarization._
+  4. Click on Book a notary call. 
+  5. Verify your email and mobile number. 
+  6. Click on _Start notarization_ and take photos of your documents or upload them. 
+  7. Rupeeflo will verify your documents. This can take up to 90 minutes. 
+  8. Once Rupeeflo verifies your documents, click on _Continue_ to payment. Make the payment and schedule an appointment with a public notary to complete the process. 
+  9. The public notary will verify your documents and basic details. You may need to upload an ID proof. 
+  10. After verification, you can download your notarised documents from the Rupeeflow web dashboard within 2 hours. Click on _Completed Documents_ to download them. 
+
+
+![](https://s3.ap-south-1.amazonaws.com/staticassets.zerodha.net/support-portal/2026/07/08/Article/EOURFPXZ_mpg8qAWqR2JS7yKC1783498563.gif)
+
+[p0378] ###  Rupeeflo app 
+  1. Download the 
+  2. Verify your email and mobile number. 
+  3. Tap on _Start now_ and take photos of your documents or upload them. 
+  4. Rupeeflo will verify your documents. This can take up to 90 minutes. 
+  5. Once Rupeeflo verifies your documents, tap on _Get payment link._ Make the payment and click on _Join now_ to start your appointment with a public notary. 
+  6. The public notary will verify your documents and basic details. You may need to upload an ID proof. 
+  7. After verification, you can download your notarised documents from the Rupeeflo app dashboard within 2 hours. Click on _Completed Documents_ to download them.   
+
+
+
+![](https://s3.ap-south-1.amazonaws.com/staticassets.zerodha.net/support-portal/2025/02/05/Article/45OMDD86_YnmuoDS0EnWRngYz1738761096.gif)   
+
+
+##  Things to keep in mind 
+  * You can only notarise documents in English. 
+  * If your country is not listed in the supported regions or if you need assistance with pricing and notarisation, contact
+
+===== URL https://support.zerodha.com/category/account-opening/nri-account-opening/process-nri/articles/convert-resident-account-to-nri-account
+TITLE: Convert resident account to NRI: steps & documents.
+SECTION support cluster 7
+[p0352] # How to convert a resident demat account to an NRI demat account?
+You can convert your resident demat account to a Non-Resident Indian (NRI) demat account by couriering the account modification forms, identity documents, address and bank proof, and a ₹500 account opening fee (by cheque) to Zerodha. You can only convert to a Non-Resident Ordinary (NRO) account, not a Non-Resident External (NRE) account. Before you start, [ ensure your residential status shows as non-resident on the Income Tax Department (ITD) website. ](https://support.zerodha.com/category/your-zerodha-account/your-profile/mail-queries/articles/nri-and-pio-pan-aadhar-linking)
+Your user ID stays the same. The conversion takes up to 7 working days, during which you cannot access Kite but can view your holdings through [ CDSL Easi. ](https://support.zerodha.com/category/your-zerodha-account/transfer-of-shares-and-conversion-of-shares/cdsl-easi-easiest/articles/what-is-cdsl-easi-and-how-do-i-register)
+As per guidelines, you cannot convert your account if you reside in a blacklisted country. If you reside in a greylisted country, you can convert only after Zerodha's compliance team approves it.
+
+[p0353] ##  Required documents 
+  * Account modification form sample copy 
+  * Segment addition page sample copy 
+  * Declarations and annexures form sample copy which includes FATCA, FEMA, Annexure B, client detail form, self-declaration, and modification form. 
+  * Nominee page (optional): Addition or modification of nominee details, sample copy 
+  * Annexure 1B (optional): Removal of nominee details, sample copy 
+  * Identity proof (Notarised and self-attested) (any one of the following): Indian passport, or a foreign passport copy with a visa, resident card, Overseas Citizen of India (OCI) card, or Person of Indian Origin (POI) document. 
+  * PAN card copy (self-attested). 
+  * Address proof in English (Notarised and self-attested): Submit one overseas address proof and one Indian address proof. You can provide any one of the following for each: driving licence, passport, utility bill, resident permit card, OCI card, bank statement, banker's letter on the bank's letterhead rental agreement, lease agreement, sale deed, or, for Merchant Navy NRIs, a mariner's declaration or a certified copy of the Continuous Discharge Certificate (CDC).   
+
+  * Bank proof (Self-attested): a personalised cancelled cheque or bank statement from your NRO account. 
+  * Income proof (Self-attested): NRIs count as [ Clients of Special Category ](https://support.zerodha.com/category/your-zerodha-account/your-profile/kyc-re-activation/articles/clients-of-special-category) (CSC), so you must submit one of the following: a bank statement or passbook for the last six months, latest salary slip, Form 16, Income Tax Return (ITR) acknowledgement, net worth certificate, or statement of demat holdings. 
+  * Immigration copy (Self-attested): provide your latest immigration copy if you are in India and submitting the documents to the Zerodha branch, or getting the notary done in India.
+
+[p0354] ##  Name or signature mismatch 
+If there is a [ major name mismatch ](https://support.zerodha.com/category/your-zerodha-account/your-profile/general-profile-questions/articles/why-is-the-name-on-my-zerodha-account-different-than-on-the-documents-i-ve-submitted) or [ signature mismatch ](https://support.zerodha.com/category/your-zerodha-account/account-modification-and-segment-addition/account-modification/articles/signature-modification) between your account and your documents, modify the detail in your account by submitting the required documents. If your signature does not match your KYC records, provide a Banker's signature letter from your bank (Indian or overseas).
+
+[p0355] ##  Notarisation and KYC status 
+You do not need to notarise your documents if your KYC status is "Non-Resident" or if you are physically submitting the documents at a Zerodha branch office. Otherwise, notarise all documents through the Indian embassy or consulate general in your country of residence, authorised officials of overseas branches of scheduled commercial banks registered in India, a local banker, public notaries, court magistrates, or judges. To check your KYC status, [ create a ticket ](https://support.zerodha.com/contact-us?article=convert-resident-account-to-nri-account&category=process-nri "ticket") mentioning your PAN and date of birth.
+
+[p0356] ##  Tax Identification Numbers (TINs) 
+If you submit a FATCA declaration, you can find the Tax Identification Number (TIN) for each country on the Organisation for Economic Co-operation and Development website. The common ones are USA (SSN, EIN, or ITIN), Canada (SIN), UK (UTR or NINO), Singapore (NRIC or FIN), and Australia (TFN).
+
+[p0357] ##  Steps to convert your account 
+Once you have prepared the documents above, follow these steps. 
+  1. Ensure all signatures match your existing signature proof. To find it, visit [ console.zerodha.com/account/documents, ](http://console.zerodha.com/account/documents) select _Signature proof_ in the drop-down menu, and click on _E-mail to me._
+  2. Email your completed documents to and make any corrections Zerodha requests. 
+  3. Complete In-Person Verification (IPV): 
+     * Visit [ signup.zerodha.com/ipv. ](http://signup.zerodha.com/ipv)
+     * Note the 4-digit one-time password (OTP) on the screen, [ enable your camera, ](https://support.zerodha.com/category/account-opening/resident-individual/ri-online/articles/how-to-enable-camera-during-an-in-person-verification-ipv) and show the OTP while you are clearly visible. 
+  4. Courier the documents and a ₹500 cheque (payable to Zerodha Broking Limited) for the account opening fee to: 
+
+
+Zerodha Customer Support Centre   
+#192A, 4th Floor, Kalyani Vista   
+3rd Main Road, JP Nagar 4th Phase   
+Bengaluru 560076
+
+[p0358] ##  Opening a new NRI account instead 
+Instead of converting, you can [ close your resident account ](https://support.zerodha.com/category/your-zerodha-account/your-profile/general-profile-questions/articles/how-do-i-close-my-zerodha-account) and [ open a new NRI demat account ](https://zerodha.com/open-account/nri/) online using the eSign facility. If you cannot complete digital eSign (for instance, if your Aadhaar is not linked to an active mobile number or email ID, or if you reside in an FATF greylisted jurisdiction), you must print, sign, and courier the physical form along with supporting documents to Zerodha.
+
+[p0359] ##  Things to keep in mind 
+  * If you are an Indian seafarer (Merchant Navy) and stay outside India for more than 182 days for employment, you are classified as a Non-Resident under FEMA and must convert your individual resident account to an NRO account. 
+  * If you are an NRI from the USA or Canada, you cannot invest in mutual funds through Zerodha due to operational reasons. Once you convert your account to an NRI account, the [ Coin ](https://support.zerodha.com/category/mutual-funds/understanding-mutual-funds/about-coin/articles/what-is-coin) platform becomes inactive. To redeem your mutual funds after conversion, you can either [ transfer ](https://support.zerodha.com/category/mutual-funds/coin-general/transferring-mf/articles/transfer-mutual-funds-out-of-coin) them to another demat account or [ rematerialise ](https://support.zerodha.com/category/mutual-funds/coin-general/transferring-mf/articles/how-to-re-materialize-mutual-funds) them and redeem directly through the Asset Management Company (AMC).
+
+===== URL https://zerodha.com/open-account
+TITLE: Open a free demat and trading account online at Zerodha
+SECTION main cluster 10
+[p0028] [Skip to main content](https://zerodha.com/open-account/#content)
+
+# Open a free demat and trading account online
+Start investing brokerage free and join a community of 1.8+ crore investors and traders 
+![](https://zerodha.com/static/images/account_open.svg)
+Open a free demat & trading account online
+Signup now
+Or track your existing application
+![](https://zerodha.com/static/images/india-flag.svg) +91 NRI account? [Click here](https://zerodha.com/open-account/nri/)
+Get OTP 
+By proceeding, you agree to the Zerodha [terms](https://zerodha.com/terms-and-conditions) & [privacy policy](https://zerodha.com/privacy-policy)
+* * *
+Looking to open NRI account? [Click here](https://zerodha.com/open-account/nri/)
+Already have a demat account?
+Move your holdings to Zerodha and we'll cover your transfer costs, up to ₹500, [learn more](https://support.zerodha.com/category/your-zerodha-account/transfer-of-shares-and-conversion-of-shares/transfer-securities/articles/refund-of-transfer-charges).
+
+[p0029] ##  Investment options with Zerodha demat account 
+![invest in stocks](https://zerodha.com/static/images/stocks-acop.svg)
+
+### Stocks
+Invest in all exchange-listed securities
+![invest in mutual funds](https://zerodha.com/static/images/mf-acop.svg)
+
+### Mutual funds
+Invest in commission-free direct mutual funds
+![invest in IPO](https://zerodha.com/static/images/ipo-acop.svg)
+
+### IPO
+Apply to the latest IPOs instantly via UPI
+![invest in Futures and Options](https://zerodha.com/static/images/fo-acop.svg)
+
+### Futures & options
+Hedge and mitigate market risk through simplified F&O trading
+[Explore Investments](https://zerodha.com/investments/)
+
+[p0030] ##  Steps to open a demat account with Zerodha 
+![Steps to open a demat account](https://zerodha.com/static/images/steps-acop.svg)
+01
+Enter the requested details
+02
+Complete e-sign & verification
+03
+Start investing!
+![benefits of Zerodha](https://zerodha.com/static/images/acop-benefits.svg)
+
+##  Benefits of opening a Zerodha demat account 
+
+### Unbeatable pricing
+Zero charges for equity & mutual fund investments. Flat ₹20 fees for intraday and F&O trades.
+
+[p0031] ### Best investing experience
+Simple and intuitive trading platform with an easy-to-understand user interface.
+  
+
+
+### No spam or gimmicks
+Committed to transparency — no gimmicks, spam, "gamification", or intrusive push notifications.
+  
+
+
+### The Zerodha universe
+More than just an app — gain free access to the entire ecosystem of our partner products.
+
+[p0032] ##  Explore different account types 
+[ ![individual account opening](https://zerodha.com/static/images/acop-individual.svg) Individual Account Invest in equity, mutual funds and derivatives ](https://zerodha.com/open-account/)
+[ ![HUF account opening](https://zerodha.com/static/images/acop-huf.svg) HUF Account Make tax-efficient investments for your family ](https://zerodha.com/open-account/huf/)
+[ ![NRI account opening](https://zerodha.com/static/images/acop-nri.svg) NRI Account Invest in equity, mutual funds, debentures, and more ](https://zerodha.com/open-account/nri/)
+  
+  
+
+[ ![minor account opening](https://zerodha.com/static/images/acop-minor.svg) Minor Account Teach your little ones about money & invest for their future with them ](https://zerodha.com/open-account/minor/)
+[ ![corporate account opening](https://zerodha.com/static/images/acop-corporate.svg) Corporate / LLP/ Partnership Manage your business surplus and investments easily ](https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening)
+
+[p0033] ## FAQs
+
+### What is a Zerodha account
+A Zerodha account is a combined demat and trading account that allows investors to buy, sell, and hold securities digitally.
+
+### What documents are required to open a demat account?
+The following documents are required to open a Zerodha account online:
+  * PAN number
+  * Aadhaar Card (Linked with a phone number for OTP verification)
+  * Cancelled cheque or bank account statement (To link your bank account)
+  * Income proof (Required only if you wish to trade in Futures & options)
+
+[p0034] ### Is Zerodha account opening free?
+Yes, It is completely free.
+
+### Are there any AMC (Account Maintenance Charges) for a demat account?
+There is no AMC for the first year on all new resident individual accounts opened from June 1, 2026. From the second year, charges depend on the account type.  
+For Basic Services Demat Account (BSDA): Zero charges on holdings up to ₹4 lakh; ₹100/year between ₹4 lakh and ₹10 lakh.  
+For non-Basic Services Demat Account: ₹300 per year + GST.  
+To learn more about BSDA, [Click here](https://support.zerodha.com/category/account-opening/online-account-opening/online-account-opening-process/articles/how-to-open-a-basic-service-demat-account-at-zerodha).
+
+[p0035] ### Can I open a demat account without a bank account?
+To open a demat account, you must have a bank account in your name.  
+If UPI verification is completed successfully, no proof of bank is needed. However, if bank verification fails, you'll need to provide either a cancelled cheque or a bank statement to link your bank account to Zerodha.
+
+[p0036] ### What is a Basic Services Demat Account (BSDA)?
+BSDA is a demat account designed for retail investors with smaller holdings. It automatically applies if you have only one demat account per PAN and holdings of up to ₹10 lakhs in it. You will not be charged any Account Maintenance Charge (AMC) for holdings up to ₹4 lakhs value, and only ₹25/quarter if holdings are between ₹4 lakhs and ₹10 lakhs.
+
+[p0037] ### Can I open a demat and trading account using the mobile app?
+Yes, You can open a demat and trading account completely online using the Zerodha Kite mobile app, available on Android and iOS.
+
+## Open a Zerodha account
+Simple and intuitive apps · ₹0 for investments · ₹20 for intraday and F&O trades.
+
+===== URL https://zerodha.com/open-account/minor
+TITLE: Open minor demat account online for free with Zerodha
+SECTION main cluster 10
+[p0144] [Skip to main content](https://zerodha.com/open-account/minor/#content)
+![Zerodha's signup landing page](https://zerodha.com/static/images/minor-heading.webp)
+
+# Open a minor demat account online for free
+Money management is an important life skill, and the best way to teach your child is to get them involved early. 
+Open a free minor account and help your kids invest in stocks, bonds, and mutual funds for their future. 
+Login with Kite to begin  ![Kite logo](https://zerodha.com/static/images/kite-logo-clear.svg)
+
+[p0145] ## Benefits of a minor demat account
+![Invest in stocks](https://zerodha.com/static/images/minor-family.webp)
+
+### Invest together
+Track your minor account investments with the rest of your family’s investments with our [family account feature](https://support.zerodha.com/category/console/profile/account/articles/family-account).
+
+### Teach money management early
+Give your kids their own account to learn investing hands-on.
+
+[p0146] ### Invest in everything
+A minor account can invest in mutual funds, IPOs, and receive stocks as gifts from family.
+
+### Easy transition
+When your child turns 18, we help convert their account to a major account at no cost.
+
+[p0147] ## How to open a minor demat account online
+![Steps to open a minor account](https://zerodha.com/static/images/minor-page-play-button.svg)
+01
+Apply online
+Login with your Zerodha account
+02
+Video KYC
+Complete verification with both guardian and child present
+03
+Start investing
+The account is set up and ready to use in 2-3 days
+[View detailed steps -> ](https://support.zerodha.com/category/account-opening/minor/minor-online/articles/open-minor-account-online)
+
+[p0148] ## Financial education resources for kids
+Spark your child’s curiosity and let them learn about money early with our illustrated stories and videos. 
+
+## FAQs
+
+### What are the charges for maintaining a minor demat account?
+Minor accounts have zero account opening fees and no [annual maintenance Charges (AMC)](https://support.zerodha.com/category/account-opening/resident-individual/ri-charges/articles/what-is-the-annual-maintenance-charge). You only pay brokerage, statutory charges, and taxes when trades are executed in your child's account.
+
+[p0149] ### Can a minor invest in mutual funds?
+Yes, minors can invest in mutual fund schemes through Coin. The guardian can set up Systematic Investment Plans (SIPs) and manage mutual fund investments on behalf of their children. Payments for mutual fund investments must be made from the child's bank account.
+
+[p0150] ### What are the tax implications for a minor demat account?
+Income earned by a minor from investments, such as capital gains and dividends, is generally clubbed with the income of the higher-earning parent. The parent is responsible for paying taxes on this combined income. It's advisable to consult with a tax professional to understand the specific tax implications and compliance requirements.
+
+[p0151] ### Can I open a Zerodha account for all my kids at the same time?
+Yes, you can open accounts for multiple children. For complete details, see [how to open zerodha accounts for multiple children](https://support.zerodha.com/category/account-opening/minor/minor-online/articles/multiple-minor-zerodha-accounts).
+
+###  What are the documents required to open a minor account online? 
+  * Child’s PAN & Aadhaar
+  * Guardian’s PAN
+  * Guardian’s Address proof
+  * Birth certificate, school leaving certificate, passport or mark sheet issued by a higher secondary board as proof of date of birth
+  * Passport-size photograph
+  * Bank proof
+  * Guardian's signature
+
+[p0152] ### What investments are allowed in a minor demat account?
+In a minor demat account, the following investments are allowed:
+  * Mutual fund schemes (including SIPs)
+  * IPOs, buybacks, and takeovers
+  * Transferred stocks and government securities
+  * Selling of existing equity holdings
+
+[p0153] ### What investments or activities are restricted in a minor demat account?
+The following are not allowed in a minor demat account:
+  * Direct purchase of stocks or government securities
+  * Intraday trading and derivatives (F&O)
+  * Participation in OFS (Offer for Sale)
+
+[p0154] ### What happens when a minor turns 18 years old?
+The minor account must be converted to an individual account with fresh KYC documentation. This conversion is completely free of charge, and all investments remain secure during the transition process. The conversion typically takes 2-3 working days to complete.
+
+===== URL https://zerodha.com/products/console
+TITLE: Console by Zerodha: Tax ready reports, statement and analytics
+SECTION main cluster 1
+[p0180] [Skip to main content](https://zerodha.com/products/console#content)
+
+# Console by Zerodha
+The central dashboard for your Zerodha account with in-depth reporting and analytics on your trades and investments. 
+[Login to Console](https://console.zerodha.com)
+![](https://zerodha.com/static/images/console-app.png)
+![](https://zerodha.com/static/images/console-1.png)
+
+## Analytics
+Multi-dimensional insights on your trades and portfolio presented as easy-to-understand visualisations.
+
+[p0181] ## In-depth breakdowns
+Complete history break down of your stocks by the trade from the day of acquisition. Understand your trades better with per-trade charge breakdowns showing brokerage, STT etc. 
+![](https://zerodha.com/static/images/console-2.png)
+
+## True P&L
+![](https://zerodha.com/static/images/kite-pnl.png)
+Console crunches tens of billions of rows of historical trade breakdowns to keep track of corporate actions, splits, transfers, and more to compute the most accurate profit and loss statements (P&L) for your portfolio. 
+![](https://zerodha.com/static/images/console-3.png)
+
+[p0182] ## Tax-ready reports
+Tax-ready reports covering everything from capital gains to “grandfathering clause” for a full financial year ready to be submitted to your Chartered Accountant. 
+
+## Stock gifting
+Now gift stocks & ETFs to your friends and loved ones. [Read more.](https://support.zerodha.com/category/your-zerodha-account/transfer-of-shares-and-conversion-of-shares/articles/gift-shares)
+[ ![](https://zerodha.com/static/images/stock-gift.png) ](https://console.zerodha.com/gift)
+[![](https://zerodha.com/static/images/tags-products.png)](https://console.zerodha.com/portfolio/tags)
+
+[p0183] ## Tag and track your trading progress
+Tag the reason for taking a trade in the P&L statement or on the [holdings](https://console.zerodha.com/portfolio/holdings) / [positions](https://console.zerodha.com/portfolio/positions) page, acting as your trading journal that will also display your performance. 
+
+## Consolidated family portfolio
+Add up to 10 family member portfolios (Zerodha accounts) and track the consolidated portfolio through one account. [Read more](https://support.zerodha.com/category/console/profile/account/articles/family-account). 
+![](https://zerodha.com/static/images/family-products.png)
+
+## Open a Zerodha account
+Excellent platforms and apps · ₹0 investments and flat ₹20 intraday and F&O trades. 
+[Sign up for free](https://zerodha.com/open-account)
+
+===== URL https://support.zerodha.com/category/account-opening/nri-account-opening/process-nri/articles/immigration-document-for-nri
+TITLE: Why do I need to submit an immigration document while opening an NRI account?
+SECTION support cluster 7
+[p0363] # Why do I need to submit an immigration document while opening an NRI account?
+Need help? 
+You  can  open an  [ NRI demat account online. ](https://zerodha.com/open-account/nri/) However, if you submit your documents physically in India or get them notarised while visiting India, Zerodha requires proof of your current physical presence in the country. You can verify your presence by submitting a copy of your passport page displaying your latest immigration arrival stamp. 
+If you entered India using the eGates and did not receive a physical stamp on your passport, you can verify your entry by uploading any one of the following documents: 
+  * **FTI-TTP approval:** The official email confirming your Trusted Traveller status. 
+  * **Proof of travel:** A recent boarding pass or air ticket that clearly shows your arrival date. 
+  * **Portal records:** Download your travel details or history by logging into the 
+
+
+Still need help?
+[Create a ticket](https://support.zerodha.com/contact-us?article=immigration-document-for-nri&category=process-nri)
+
+===== URL https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/company/articles/process-to-close-a-non-individual-zerodha-account
+TITLE: What is the process to close a non-individual Zerodha account?
+SECTION support cluster 7
+[p0232] # What is the process to close a non-individual Zerodha account?
+You can close your non-individual Zerodha account by submitting the account closure form with the required signatures based on your account type. 
+
+##  Account closure requirements by account type 
+  * **Corporate and One Person Company (OPC) account:** Account closure form  with seal and signature of the director or authorised signatory as per the board resolution submitted at the time of account opening. 
+
+
+  * **Partnership account:** Account closure form  with seal and signature of the partner or authorised signatory as per the authority letter, which was submitted at the time of account opening. 
+
+
+  * **Limited Liability Partnership (LLP) account:** Account closure form  with seal and signature of the partner or authorised signatory as per the board resolution, which was submitted at the time of account opening. 
+
+
+  * **HUF account:** Account closure form  with Karta’s signature on the  _ F  _ Box with the HUF seal affixed on the signature. 
+
+
+  * **Trust account:** Account closure form  with a seal and trustee(s) or authorised signatory's signature as per the authority letter, which was submitted at the time of account opening. 
+
+
+  * **Association of Persons (AOP) account:** Account closure form  with a seal and member or authorised signatory signature as per the authority letter, which was submitted at the time of account opening. 
+
+
+Courier the account closure form to the following address: 
+Zerodha Customer Support Centre   
+#192A, 4th Floor, Kalyani Vista   
+3rd Main Road, JP Nagar 4th Phase   
+Bengaluru 560076
+
+[p0233] ##  Things to keep in mind 
+  * Once Zerodha receives the documents, the closure process will be completed within 48 working hours. 
+  * The account cannot be closed if there are pending dues or negative balances. 
+  * Ensure there are no securities in the demat account before closure. The holdings can be sold and the funds can be withdrawn, or the [ shares can be transferred to another demat account. ](https://support.zerodha.com/category/your-zerodha-account/transfer-of-shares-and-conversion-of-shares/transfer-securities/articles/different-ways-to-transfer-shares-from-my-zerodha-account) [ ](https://support.zerodha.com/category/your-zerodha-account/transfer-of-shares-and-conversion-of-shares/transfer-securities/articles/different-ways-to-transfer-shares-from-my-zerodha-account) Locked-in shares, government securities, and mutual funds can be moved only to a CDSL demat account that belongs to the account holder.
+
+===== URL https://support.zerodha.com/category/account-opening/nri-account-opening/process-nri/articles/documents-required-for-nri
+TITLE: What documents are required to open a Zerodha account as an NRI?
+SECTION support cluster 7
+[p0360] # What documents are required to open a Zerodha account as an NRI?
+Need help? 
+Non-Resident Indians (NRIs) and Persons of Indian Origin (PIOs) must ensure that their residential status is marked as Non-resident on the Income Tax Department (ITD) website before opening an account. 
+You can upload soft copies of all required supporting documents while submitting your application for an [ NRI demat account online. ](https://support.zerodha.com/category/account-opening/nri-account-opening/process-nri/articles/can-nri-account-be-opened-online)
+
+[p0361] ##  Documents required 
+  * **Valid passport:**
+    * Indian passport: Valid passport copy with your place of birth as India, and a valid visa. 
+    * Foreign passport: Valid passport, a valid visa, and your Person of Indian Origin (PIO), Overseas Citizen of India (OCI), or resident card. 
+  * **PAN card**
+  * **Bank account proof:**
+    * Personalised cancelled cheque or bank statement from your Non-Resident Ordinary (NRO) account. 
+    * Personalised cancelled cheque or bank statement from your Non-Resident External (NRE) account. 
+  * **Address proof:**
+    * Copy of your Indian address proof, if available. 
+    * Copy of your overseas address proof in English. You can submit any of the following: 
+      * Driving licence 
+      * Foreign passport 
+      * Utility bills 
+      * Bank statement 
+      * Banker letter attested by the bank on the bank's letterhead 
+      * Rental agreement, lease, or sale deed 
+      * Mariner’s declaration or certified copy of Continuous Discharge Certificate (CDC) for Merchant Navy NRIs 
+      * Resident permit card 
+      * Overseas Citizen of India (OCI) card 
+
+
+If your overseas address proof is not in English, you must submit a copy translated by an authorised translator. 
+  * **Income proof:** Because NRIs are classified as Clients of Special Category (CSC), you must submit income proof when opening an account. You can submit any of the following: 
+    * Bank statement or passbook for the last 6 months 
+    * Latest salary slip 
+    * Form 16 or Income Tax Return (ITR) acknowledgement 
+    * Net worth certificate 
+    * Statement of demat holdings 
+  * **Passport-size photograph:** A recent digital copy of the passport-size photograph. 
+  * **Signature:** A clear image of your signature on white paper. 
+  * **Portfolio Investment Scheme (PIS) letter:** Applicable only if you are opening an NRE-PIS account. A PIS account requires a permission letter from the RBI to buy and sell stocks in the Indian market. The permission letter must be obtained through one of Zerodha's partner banks: 
+    * HDFC Bank 
+    * IndusInd Bank 
+    * IDFC First Bank 
+    * Axis Bank 
+    * Yes Bank 
+    * ICICI Bank 
+    * Kotak Mahindra Bank
+
+[p0362] ##  Things to keep in mind 
+  * All documents must be within their [ validity periods ](https://support.zerodha.com/category/account-opening/nri-account-opening/process-nri/articles/validity-of-nri-and-non-individual-account-opening-documents) when you submit your application. If any document expires before you complete the account opening process, you must obtain a fresh copy. 
+  * If your KYC status is Non-resident, or if your Aadhaar is linked with an active Indian mobile number, you do not need to notarise your documents. 
+  * If your KYC is not registered as Non-resident or if you don’t have access to your Aadhaar, your documents must be notarised by the Indian embassy, authorised officials of overseas branches of scheduled commercial banks registered in India, public notaries, court magistrates, judges, or the Indian embassy or consulate general in the country where you reside. 
+  * The attesting authority must affix a "verified with original" stamp, their name, designation, authority or employee code, signature, and date on the documents. To check your KYC status, [ create a ticket ](https://support.zerodha.com/contact-us?article=what-are-the-documents-required-to-open-a-corporate-account&category=company) mentioning your PAN and date of birth. 
+  * If you are in the Merchant Navy, you can open an account online only if your KYC is registered with Non-resident status. If your KYC is not registered as Non-resident, you must submit the application forms, download the pre-filled application form before the eSign stage, sign where indicated, and [ courier the physical form along with supporting documents to Zerodha. ](https://support.zerodha.com/category/account-opening/resident-individual/ri-offline/articles/which-address-should-i-send-my-forms-to)
+  * If you cannot complete digital eSign (for instance, if your Aadhaar is not linked to an active mobile number or email ID, if you are opening a joint or minor account, or if you reside in a Financial Action Task Force (FATF) greylisted jurisdiction), download the pre-filled application form before the eSign stage, sign where indicated, and [ courier the physical form along with supporting documents to Zerodha. ](https://support.zerodha.com/category/account-opening/resident-individual/ri-offline/articles/which-address-should-i-send-my-forms-to)
+
+
+Still need help?
+[Create a ticket](https://support.zerodha.com/contact-us?article=documents-required-for-nri&category=process-nri)
+
+===== URL https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/company/articles/trust-account
+TITLE: What documents are required to open an account for a trust at Zerodha?
+SECTION support cluster 8
+[p0237] # What documents are required to open an account for a trust at Zerodha?
+Trust accounts can only be opened offline, unlike resident individual accounts that can be opened online. The documents required depend on the [ KYC status ](https://support.zerodha.com/category/your-zerodha-account/your-profile/kyc-re-activation/articles/what-is-know-your-customer-kyc-how-can-i-check-my-kyc-status) of the trust and authorised signatories/members. All [ documents must be within their validity periods ](https://support.zerodha.com/category/account-opening/nri-account-opening/process-nri/articles/validity-of-nri-and-non-individual-account-opening-documents) when submitting your application. If any expire before you complete the account opening process, you'll need to obtain new copies. 
+To enable the Currency Derivative Segment (CDS), you need to submit the RBI declaration form along with your account opening documents.
+
+[p0238] ##  Table of contents 
+  * [ KYC of the trust and the trustees are not registered. ](https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/company/articles/trust-account#H1)
+  * [ KYC of the trust and the trustees are registered. ](https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/company/articles/trust-account#H2)
+  * [ If the trustee is an NRI. ](https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/company/articles/trust-account#nritrustee)
+  * [ Ultimate Beneficial Owner (UBO). ](https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/company/articles/trust-account#H3)
+  * [ In-Person Verification (IPV). ](https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/company/articles/trust-account#H4)
+
+[p0239] ##  KYC of the trust and the trustees are not registered 
+The table below shows the documents required if the KYC of the trust and the trustees are not registered:   
+|  **Type of document**  |  **Requirements**  |  
+| --- | --- |  
+|  Application form   | 
+  * Equity application form Sample equity form 
+  * Segment addition form to trade in commodities. 
+  * Refer to the signature guidelines to learn how to sign all the forms. 
+
+ |  
+|  Foreign Account Tax Compliance Act (FATCA) declaration   | 
+  * FATCA declaration Sample FATCA form 
+
+ |  
+|  Account opening annexures   | 
+  * Annexure A on the trust letterhead 
+  * Authority letter on the trust letterhead 
+  * Annexure 4 on the trust letterhead 
+  * Sample annexures 
+
+ |  
+|  PAN   | 
+  * A PAN copy of the trust with the seal and signature of the authorised signatory or trustee. 
+  * Self-attested individual PAN copies of all the authorised signatories or trustees. 
+  * Additional PAN copy of the authorised signatories with trust seal and signature.   
+
+
+ |  
+|  Address proof   | 
+  * Address proof in the trust’s name with the seal and signature of the authorised signatory or trustee. The proof can be any of the following: 
+    * The latest month's bank statement 
+    * Utility bill 
+    * Registration certificate 
+    * Lease or rent agreement. 
+  * Self-attested individual address proof of all the authorised signatories or trustees. If an Aadhaar is being submitted as proof, ensure that a masked Aadhaar is submitted. To learn how to get the [ masked Aadhaar. ](https://support.zerodha.com/category/account-opening/online-account-opening/aadhaar-queries/articles/masked-aadhar)
+  * Additional address proof copy of the authorised signatories with trust seal and signature.   
+
+
+ |  
+|  Individual KYC form   | 
+  * Each trustee must sign an individual KYC form without the trust stamp. 
+
+ |  
+|  Trust deed   | 
+  * A copy of the trust deed with the investment clause included and attested by a public notary. The first 3 pages of the deed (on all pages, if less than three) should have the seal and signature of the authorised signatory. 
+
+ |  
+|  Registration certificate   | 
+  * 12-AA Registration certificate for public registered trust. 
+
+ |  
+|  Balance sheet   | 
+  * The latest two financial years' balance sheet copy with the seal and signature of the authorised signatory or trustee. The balance sheet must be attested by a Chartered Accountant (CA) and have the CA's name, CA company name, member registration number (M.NO), UDIN, date and city. The balance sheet has to be submitted every financial year after the account is opened. Sample balance sheet 
+
+ |  
+|  Net-worth certificate   | 
+  * A net-worth certificate from a Chartered Accountant (CA) if the trust is newly incorporated. It must have the UDIN- number. Income tax declaration on the trust letterhead with authorised signatory or director seal and signature. 
+
+ |  
+|  Bank account proof   | 
+  * A bank account proof of the trust for linking with Zerodha. The proof can be any one of the following: 
+    * Personalised cancelled cheque with the trust name printed on it. 
+    * A bank statement or bank passbook copy with the bank account number, MICR, and IFSC code clearly visible.   
+
+
+ |  
+|  Income proof   | 
+  * Any of the following income proof to activate the F&O and commodity segment: 
+    * The latest six months' bank statement or passbook of the trust account. 
+    * Latest year audited profit and loss statement. 
+    * Latest year Income Tax Return (ITR) acknowledgement. 
+    * Net-worth certificate from the chartered accountant with the UDIN number specified. 
+    * DP holding statement of the entity.   
+
+
+ |
+
+[p0240] ##  KYC of the trust and the trustees are registered 
+The table below shows the documents required if the KYC of the trust and the trustees are registered:   
+|  **Type of document**  |  **Requirements**  |  
+| --- | --- |  
+|  Application form   | 
+  * Equity application form Sample equity form 
+  * Segment addition form to trade in commodities.   
+
+  * Refer to the signature guidelines to learn how to sign all the forms. 
+
+ |  
+|  Foreign Account Tax Compliance Act (FATCA) declaration   | 
+  * FATCA declaration Sample FATCA form 
+
+ |  
+|  Account opening annexures   | 
+  * Annexure 4 on the trust letterhead 
+  * Sample annexures 
+
+ |  
+|  Balance sheet   | 
+  * The latest two financial years' balance sheet copy with the seal and signature of the authorised signatory or trustee. The balance sheet must be attested by a Chartered Accountant (CA) and have the CA's name, CA company name, member registration number (M.NO), UDIN, date and city. The balance sheet has to be submitted every financial year after the account is opened. Sample balance sheet 
+
+ |  
+|  Net-worth certificate   | 
+  * A net-worth certificate from a Chartered Accountant (CA) if the trust is newly incorporated. It must have the UDIN- number. Income tax declaration on the trust letterhead with authorised signatory or director seal and signature. 
+
+ |  
+|  Bank account proof   | 
+  * A bank account proof of the trust for linking with Zerodha. The proof can be any one of the following: 
+    * Personalised cancelled cheque with the trust name printed on it. 
+    * A bank statement or bank passbook copy with the bank account number, MICR, and IFSC code clearly visible. 
+
+ |  
+|  Income proof   | 
+  * Any of the following income proof to activate the F&O and commodity segment: 
+    * The latest six months' bank statement or passbook of the trust account. 
+    * Latest year audited profit and loss statement. 
+    * Latest year Income Tax Return (ITR) acknowledgement. 
+    * Net-worth certificate from the chartered accountant with the UDIN number specified. 
+    * DP holding statement of the entity.   
+
+
+ |
+
+[p0241] ##  If the Trustee is an NRI 
+The following additional documents are required if the trustee is an NRI:   
+|  **Type of document**  |  **Requirements**  |  
+| --- | --- |  
+|  PAN card   |  A notarised and self-attested copy of the PAN card.   |  
+|  Overseas address proof   |  A notarised and self-attested copy of any one of the following: Driving licence, foreign passport, utility bill, bank statement, banker’s letter attested on the bank’s letterhead rental agreement, lease or sale deed.   
+For Merchant Navy NRIs: Mariner’s declaration or a certified copy of the Continuous Discharge Certificate (CDC).   |  
+|  Indian address proof (if available)   |  A notarised and self-attested copy of the Indian address proof.   |  
+|  Passport and Visa   | 
+  * If holding an Indian passport: A notarised and self-attested copy of the valid passport (with place of birth as India) and valid visa. 
+  * If holding a foreign passport: A notarised and self-attested copy of the valid passport, visa, and PIO/OCI/Resident card. 
+
+ |  
+|  FATCA declaration   |  FATCA declaration with Tax Identification Number (TIN) details filled.   |
+
+[p0242] ##  Ultimate Beneficial Owner (UBO) 
+An individual is identified as an ultimate beneficiary if they have shareholding, capital or profits of 10% or more in the trust. They are required to submit the UBO annexure 
+In case no individual is identified, the senior managing official may be considered as the UBO, and the following documents are to be submitted: 
+  * If an individual holds 10% or more, a copy of the UBO annexure (PDF) with the UBO signature and the authorised person's seal and signature on the third page is required. 
+  * A self-attested copy of the PAN and address proof of those holding 10% or more. 
+
+
+If an entity has more than 10% of the shareholding, capital or profits in the trust. The entity should identify as an ultimate beneficiary and is required to submit the following documents: 
+  * A copy of the UBO annexure with the authorised person's seal and signature and signature of all the shareholders of such an entity holding 10% or more on the 3rd page. 
+  * A copy of the PAN and address proof with self-attestation of all the shareholders of such an entity holding 10% or more. 
+  * The latest shareholding pattern (on the entity letterhead) of such an entity holding 10% or more, with the whole-time director's or individual promoters' signature. 
+
+
+Sample UBO annexure
+
+[p0243] ##  ** ** In-Person Verification (IPV) 
+As part of the mandatory IPV requirement for all brokers, the authorised person must complete the verification. [ In-Person Verification (IPV) can be done online ](https://support.zerodha.com/category/account-opening/online-account-opening/articles/what-is-in-person-verification-and-why-is-it-needed) or offline. To do it offline, the authorised person must visit a Zerodha branch office, or a representative of Zerodha would be required to visit the client's offices or residences to complete the IPV procedure.
+
+[p0244] ##  Submission process 
+  1. Email soft copies to for review. 
+  2. Make corrections if requested. 
+  3. Courier documents with ₹500 cheque payable to Zerodha Broking Limited to: 
+
+
+Zerodha Customer Support Centre   
+#192A, 4th Floor, Kalyani Vista   
+3rd Main Road, JP Nagar 4th Phase   
+Bengaluru 560076 
+**Time taken:** Zerodha processes the request within 3 working days of receiving the documents. 
+To learn about the applicable charges, see [ What are the account opening, brokerage and other transactional charges applicable to a Trust account at Zerodha? ](https://support.zerodha.com/category/account-opening/offline-account-opening/non-individual-accounts/articles/charges-trust-account)
+  * As per the CDSL guidelines the nomination facility is available only for individual demat accounts. Therefore, non-individual account holders cannot add a nominee. 
+  * Private trusts can open trading accounts in the trust's name, but demat accounts will be opened in the names of at least two authorised trustees, with both the trading and demat accounts registered under the trust's PAN as per [ CDSL operating guidelines. ](https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/partnership/articles/trading-and-demat-account-in-their-partnership-firm-or-private-trust-s-name)
+
+
+**Need help?** Call 080 4680 5727 or [ create a ticket. ](https://support.zerodha.com/contact-us?article=documents-required-to-open-an-association-of-persons-aop-account&category=partnership)
+
+===== URL https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/company/articles/how-to-open-a-corporate-account-for-a-private-or-public-company
+TITLE: What are the documents required to open a corporate account?
+SECTION support cluster 8
+[p0220] # What are the documents required to open a corporate account?
+The brokerage charges for Institutional accounts (PMS/AIF/FPI) differ from the regular Non-Individual accounts. To open an institutional account, create a ticket by clicking [ here. ](https://support.zerodha.com/contact-us?article=pms-account-opening&category=company)
+Corporate accounts can only be opened offline, unlike resident individual accounts that can be opened online. The documents required depend on the [ KYC status ](https://support.zerodha.com/category/your-zerodha-account/your-profile/kyc-re-activation/articles/what-is-know-your-customer-kyc-how-can-i-check-my-kyc-status) of the company and directors. All [ documents must be within their validity periods ](https://support.zerodha.com/category/account-opening/nri-account-opening/process-nri/articles/validity-of-nri-and-non-individual-account-opening-documents) when submitting your application. If any expire before you complete the account opening process, you'll need to obtain new copies. 
+To enable the Currency Derivative Segment (CDS), you need to submit the RBI declaration form along with your account opening documents.
+
+[p0221] ##  Table of contents 
+  * [ KYC of the company and the directors are not registered ](https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/company/articles/what-are-the-documents-required-to-open-a-corporate-account#H1)
+  * [ KYC of the company and the directors are registered ](https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/company/articles/what-are-the-documents-required-to-open-a-corporate-account#H2)
+  * [ A director is an NRI ](https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/company/articles/what-are-the-documents-required-to-open-a-corporate-account#H3)
+  * [ Ultimate Beneficial Owner (UBO) ](https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/company/articles/what-are-the-documents-required-to-open-a-corporate-account#H4)
+  * [ In-Person Verification (IPV) ](https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/company/articles/what-are-the-documents-required-to-open-a-corporate-account#H5)
+
+[p0222] ##  ** ** KYC of the company and the directors are not registered 
+The table below shows the documents required if the KYC of the company and the directors are not registered:   
+  
+|  **Type of Document**  |  **Requirements**  |  
+| --- | --- |  
+|  Application form   | 
+  * Equity application form Sample equity form 
+  * Refer to the signature guidelines to learn how to sign all the forms. 
+
+ |  
+|  Foreign Account Tax Compliance Act (FATCA) declaration   | 
+  * FATCA declaration Sample FATCA form 
+
+ |  
+|  Account opening annexures   | 
+  * Board resolution on the company letterhead 
+  * List of directors 
+  * Latest shareholding pattern 
+  * Annexure A on the company letterhead 
+  * Sample annexures 
+
+ |  
+|  PAN   | 
+  * A PAN copy of the company with the seal and signature of the authorised signatory or director. 
+  * Self-attested individual PAN copies of all the authorised signatories or directors. 
+  * Additional PAN copy of the authorised signatories with the company seal and signature. 
+
+ |  
+|  Address proof   | 
+  * Address proof in the company's name with the seal and signature of the authorised signatory or director. The proof can be any of the following: certificate of incorporation, the latest month's transaction copy of bank statement, utility bill, Ministry of Corporate Affairs (MCA) copy, or lease or rent agreement. 
+  * Self-attested individual address proof of all the authorised signatories or directors. 
+  * Additional address proof copy of the authorised signatories with the company seal and signature. 
+
+ |  
+|  Individual KYC form   | 
+  * Individual KYC form signed by each whole-time or executive director. The director has to sign without the stamp on individual KYCs and supporting documents.   
+
+
+ |  
+|  Certificate of incorporation   | 
+  * A copy of the certificate of incorporation with seal and signature of an authorised signatory or director. 
+
+ |  
+|  Memorandum of Association (MOA)   | 
+  * The Memorandum of Association (MOA) of the company, with the authorised signatory or director seal and signature on the first 4 pages. If the director's details are missing, an additional FORM-32 or DIR-12 copy must be submitted. 
+
+ |  
+|  Articles of Association (AOA)   | 
+  * The Articles of Association (AOA) of the company, with the authorised signatory or director seal and signature on the first 4 pages. If the director's details are missing, an additional FORM-32 or DIR-12 copy must be submitted. 
+
+ |  
+|  Balance sheet   | 
+  * The latest two financial years' balance sheet copy with the seal and signature of the authorised signatory or director. The balance sheet must be attested by a Chartered Accountant (CA) and have the CA's name, CA company name, member registration number (M.NO), UDIN, date and city. The balance sheet has to be submitted every financial year after the account is opened. Sample balance sheet 
+
+ |  
+|  Net-worth certificate   | 
+  * A net-worth certificate from a Chartered Accountant (CA) if the company is newly incorporated. It must have the UDIN number. Income tax declaration on the company letterhead with the authorised signatory or director seal and signature. 
+
+ |  
+|  Bank account proof   | 
+  * A bank account proof of the company for linking with Zerodha. The proof can be any one of the following: 
+    * Personalised cancelled cheque with the company name printed on it. 
+    * A bank statement or bank passbook copy with the bank account number, MICR, and IFSC code clearly visible. 
+
+ |  
+|  Income proof   | 
+  * Any of the following income proofs to activate the F&O and commodity segment: 
+    * The latest six months' bank statement or passbook of the company account. 
+    * The latest year's audited profit and loss statement. 
+    * The latest year's Income Tax Return (ITR) acknowledgement. 
+    * Net-worth certificate from the chartered accountant with the UDIN number specified. 
+    * DP holding statement of the entity. 
+
+ |
+
+[p0223] ##  ** ** KYC of the company and the directors are registered 
+The table below shows the documents required if the KYC of the company and the directors are registered:   
+|  **Type of Document**  |  **Requirements**  |  
+| --- | --- |  
+|  Application form   | 
+  * Equity application form Sample equity form   
+
+  * Refer to the signature guidelines to learn how to sign all the forms. 
+
+ |  
+|  Foreign Account Tax Compliance Act (FATCA) declaration   | 
+  * FATCA declaration Sample FATCA form 
+
+ |  
+|  Account opening annexures   | 
+  * Board resolution on the company letterhead   
+
+
+ |  
+|  Declaration for MOA and AOA   | 
+  * Declaration for Memorandum of Association (MOA) and Articles of Association (AOA) 
+
+ |  
+|  Balance sheet   | 
+  * The latest two financial years' balance sheet copy with the seal and signature of the authorised signatory or director. The balance sheet must be attested by a Chartered Accountant (CA) and have the CA's name, CA company name, member registration number (M.NO), UDIN, date and city. The balance sheet has to be submitted every financial year after the account is opened. Sample balance sheet 
+
+ |  
+|  Net-worth certificate   | 
+  * A net-worth certificate from a Chartered Accountant (CA) if the company is newly incorporated. It must have the UDIN number. Income tax declaration on the company letterhead with the authorised signatory or director's seal and signature. 
+
+ |  
+|  Bank account proof   | 
+  * A bank account proof of the company for linking with Zerodha. The proof can be any one of the following: 
+    * Personalised cancelled cheque with the company name printed on it. 
+    * A bank statement or bank passbook copy with the bank account number, MICR, and IFSC code clearly visible. 
+
+ |  
+|  Income proof   | 
+  * Any of the following income proofs to activate the F&O and commodity segment: 
+    * The latest six months' bank statement or passbook of the company account. 
+    * The latest year's audited profit and loss statement. 
+    * The latest year's Income Tax Return (ITR) acknowledgement. 
+    * Net-worth certificate from the chartered accountant with the UDIN number specified. 
+    * DP holding statement of the entity. 
+
+ |
+
+[p0224] ##  A director is an NRI 
+The table below shows the additional documents required if the director is an NRI:   
+|  **Type of Document**  |  **Requirements**  |  
+| --- | --- |  
+|  PAN   | 
+  * Self-attested copy of the PAN card. 
+  * Notarised copy of the PAN card. 
+
+ |  
+|  Address proof   | 
+  * Self-attested copy of the overseas address proof. The address proof can be any of the following: Driving licence, foreign passport, utility bills, a bank statement, banker letter attested by the bank (on the bank's letterhead) rental agreement, lease or sale deed. Mariner’s declaration or certified copy of the Continuous Discharge Certificate (CDC) in case of Merchant Navy NRIs. 
+  * Notarised copy of the overseas address proof. 
+  * Self-attested copy of the Indian address proof, if available. 
+
+ |  
+|  Passport and Visa   | 
+  * In case of an Indian passport, a self-attested and notarised copy of a valid passport with the place of birth as India and a valid visa. 
+  * In case of a foreign passport, a self-attested and notarised copy of a valid passport, visa and the PIO, OCI or resident card. 
+
+ |  
+|  Foreign Account Tax Compliance Act (FATCA) declaration   | 
+  * FATCA declaration 
+
+ |
+
+[p0225] ##  Ultimate Beneficial Owner (UBO) 
+An individual is identified as an ultimate beneficiary if they have shareholding, capital or profits of 10% or more in the company. They are required to submit the UBO annexure Sample UBO annexure 
+In case no individual is identified, the senior managing official may be considered as the UBO, and the following documents are to be submitted: 
+  * A copy of the UBO annexure  with the UBO signature and the authorised person's seal and signature on the 3rd page if an individual holds 10% or more. 
+  * A self-attested copy of the PAN and address proof of those holding 10% or more. 
+
+
+If an entity has more than 10% of the shareholding, capital or profits in the company. The entity should identify as an ultimate beneficiary and is required to submit the following documents: 
+  * A copy of the UBO annexure with the authorised person's seal and signature, and the signatures of all the shareholders of such an entity holding 10% or more on the 3rd page. 
+  * A copy of the PAN and address proof with self-attestation of all the shareholders of such an entity holding 10% or more. 
+  * The latest shareholding pattern  (on the company letterhead) of such an entity holding 10% or more, with the signature of the whole-time director or individual promoters.
+
+[p0226] ##  In-person Verification (IPV) 
+[ In-Person verification (IPV) ](https://support.zerodha.com/category/account-opening/resident-individual/ri-online/articles/what-is-in-person-verification-and-why-is-it-needed) is the process of verifying that the person opening the account and the documents submitted are of the same person. As part of the mandatory IPV requirement for all brokers, the authorised person must complete the verification. 
+To complete the IPV online, visit [ signup.zerodha.com/ipv. ](https://signup.zerodha.com/ipv) A 4-digit OTP is generated and shown on the screen. Clients are required to [ enable the camera ](https://support.zerodha.com/category/account-opening/online-account-opening/online-account-opening-process/articles/how-to-enable-camera-during-an-in-person-verification-ipv) and show the OTP while being clearly visible. 
+To complete the IPV offline, the authorised person must visit a Zerodha branch office, or a representative of Zerodha would be required to visit the offices or residences of the client to complete the IPV procedure.
+
+[p0227] ##  Submission process 
+  1. Email soft copies to for review. 
+  2. Make corrections if requested. 
+  3. Courier documents with a ₹500 cheque payable to Zerodha Broking Limited to: 
+
+
+Zerodha Customer Support Centre   
+#192A, 4th Floor, Kalyani Vista   
+3rd Main Road, JP Nagar 4th Phase   
+Bengaluru 560076 
+**Time taken:** Zerodha processes the request within 3 working days of receiving the documents. 
+To learn about the applicable charges, see  [ What are the account opening, brokerage and other transactional charges applicable to a Corporate account at Zerodha?  ](https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/company/articles/what-is-the-brokerage-and-charges-for-trading-with-a-corporate-account-at-zerodha)
+**Did you know?**
+  * As per Rule 3 (6) of the Companies (Incorporation) Rules, 2014 a One-Person Company (OPC) cannot carry out Non-Banking Financial Investment activities, including investment in securities. Hence, in line with regulations, Zerodha does not allow the opening of an OPC account. 
+  * As per the CDSL guidelines the nomination facility is available only for individual demat accounts. Therefore, non-individual account holders cannot add a nominee. 
+
+
+**Need help?** Call 080 4680 5727  or [ create a ticket. ](https://support.zerodha.com/contact-us?article=what-are-the-documents-required-to-open-a-corporate-account&category=company)
+
+===== URL https://support.zerodha.com/category/account-opening/nri-account-opening/pis-non-pis/articles/mismatch-between-the-pis-account-balance-and-what-is-updated-on-kite
+TITLE: Why is there a mismatch between PIS account balance and Kite balance?
+SECTION support cluster 12
+[p0321] # Why is there a mismatch between PIS account balance and Kite balance?
+Need help? 
+Your [ PIS account ](https://support.zerodha.com/category/account-opening/nri-account-opening/pis-non-pis/articles/what-is-a-pis-letter-and-how-do-i-get-this-pis-letter) balance differs from what you see on Kite because Zerodha reduces certain amounts as part of risk management measures. This ensures sufficient funds remain in your PIS account to avoid delays in bank settlements.
+
+[p0322] ##  What Zerodha deducts from your PIS balance 
+Zerodha updates your funds on Kite after reducing: 
+  * 0.5% of your PIS closing balance 
+  * Bank reporting charges of ₹118 (₹100 + 18% GST) 
+  * Value of shares you bought 
+
+
+
+##  How the calculation works 
+Scenario 1: No trades placed 
+  * PIS closing balance: ₹10,00,000 
+  * Deductions: ₹5,000 (0.5%) + ₹118 (bank charges) = ₹5,118 
+  * Your Kite balance: ₹9,94,882 
+
+
+Scenario 2: Trades placed 
+  * PIS closing balance: ₹15,00,000 
+  * Trade value: ₹9,94,000 
+  * Deductions: ₹7,500 (0.5%) + ₹118 (bank charges) + ₹9,94,000 (trades) = ₹10,01,618 
+  * Your Kite balance: ₹4,98,382
+
+===== URL https://support.zerodha.com/category/account-opening/nri-account-opening/trading/articles/what-is-the-trading-process-and-rules-for-nri-accounts
+TITLE: How can NRIs add money to their Zerodha account?
+SECTION support cluster 12
+[p0386] # How can NRIs add money to their Zerodha account?
+Need help? 
+Money is added and reported differently in a PIS and Non-PIS account. The differences are as follows: 
+
+##  PIS 
+  1. Clients must transfer funds from their NRE or NRO savings bank account to the PIS bank account. 
+  2. The PIS account balance is reported to Zerodha by the bank at the end of the same day. 
+  3. Zerodha updates the fund balance before the markets open on the next day. 
+
+
+**PIS account holders must not transfer funds using IMPS/NEFT/RTGS.**
+
+[p0387] ##  NRO Non- PIS 
+Funds can be added in the following ways: 
+  * **UPI:** Instant fund transfers from the registered bank account using UPI for free. [ UPI transfers ](https://support.zerodha.com/category/funds/adding-funds/how-to-add-funds/articles/add-money-using-upi-to-my-trading-account) must be initiated from Zerodha’s payment gateway for the funds to be updated to the Zerodha account instantly. 
+  * **Instant payment gateway:** [ Instant payment gateway ](https://support.zerodha.com/category/funds/adding-funds/how-to-add-funds/articles/how-do-i-add-money-to-my-trading-account-directly-through-kite) comes at a charge of ₹9 + 18% GST with the convenience of instant credit. 
+  * **IMPS/NEFT/RTGS/Cheque:** Fund transfer using [ IMPS/NEFT/RTGS ](https://support.zerodha.com/category/funds/adding-funds/how-to-add-funds/articles/how-do-i-add-money-to-my-trading-account-using-imps-neft-or-rtgs) is free at Zerodha. However, bank charges may apply. Fund transfer using a [ cheque ](https://support.zerodha.com/category/funds/adding-funds/how-to-add-funds/articles/how-do-i-add-money-to-my-trading-account-using-a-cheque) is free.   
+
+
+
+**Did you know?**
+  * To learn the difference between PIS and Non-PIS accounts, see [ What is the difference between a PIS and a NON-PIS account? ](https://support.zerodha.com/category/account-opening/nri-account-opening/pis-non-pis/articles/difference-between-pis-and-non-pis)
+  * To convert an NRO PIS account to an NRO NON-PIS account, see [ What documents are required to convert an NRO PIS account to an NRO Non-PIS account? ](https://support.zerodha.com/category/account-opening/nri-account-opening/pis-non-pis/articles/convert-nro-pis-account-to-nro-non-pis-account)
+
+===== URL https://support.zerodha.com/category/account-opening/nri-account-opening/trading/articles/segments-in-which-nris-are-allowed-to-trade
+TITLE: What are the trading restrictions for NRIs?
+SECTION support cluster 2
+[p0379] # What are the trading restrictions for NRIs?
+Need help? 
+As an NRI, you can invest in equity delivery and trade in F&O (derivatives) via NRO NON-PIS accounts. However, you will face certain restrictions depending on your account type and country of residence.
+
+[p0380] ##  Trading restrictions by account type   
+|  Trading activity   |  NRO NON-PIS   |  NRE-PIS   |  
+| --- | --- | --- |  
+|  Equity Delivery   |  Allowed   |  Allowed   |  
+|  Intraday Equity Trading   |  Allowed   |  Not allowed   |  
+|  F&O Trading   |  Allowed   |  Not allowed   |  
+|  Buy Today Sell Tomorrow [ (BTST) ](https://support.zerodha.com/category/trading-and-markets/trading-faqs/general/articles/btst-meaning)  |  Allowed   |  Not allowed   |  
+|  Margin Trading Facility (MTF)   |  Not allowed   |  Not allowed   |  
+|  Pledging Securities as Collateral (F&O)   |  Allowed   |  Not allowed   |  
+|  Currency Trading   |  Not allowed   |  Not allowed   |  
+|  Commodity Trading   |  Not allowed   |  Not allowed   |
+
+[p0381] ##  Mutual fund restrictions 
+If you are an NRI from the USA or Canada, you cannot invest in mutual funds through Zerodha due to operational reasons. If you are an NRI from any other country, you can invest in mutual funds if you have an [ NRI demat account with Zerodha. ](https://zerodha.com/open-account/nri/)
+
+[p0382] ##  Sovereign Gold Bonds (SGBs) 
+You cannot buy Sovereign Gold Bonds (SGBs). However, you can sell existing units or hold them until maturity. 
+As per you cannot transfer Sovereign Gold Bonds (SGBs) from a resident or any other demat account to an NRI demat account (NRE or NRO). 
+If you invested in SGBs as an Indian resident and subsequently changed your residential status to Non-Resident Indian (NRI), you can continue to hold your existing SGBs until early redemption or maturity, or sell them in the secondary market. 
+**Did you know?** You can map both an NRE and an NRO account to your Zerodha account. Submit two account opening applications to map both accounts.

@@ -1,0 +1,674 @@
+===== URL https://account.zerodha.com/account
+TITLE: Manage and update your Zerodha account details
+SECTION main cluster 7
+[p0045] ![Zerodha's signup landing page](https://account.zerodha.com/assets/rekyc-landing-ClHSvEpE.svg)
+
+# Manage your Zerodha account
+Update your KYC details, segments, nominee details, and more.  Login 
+
+### FAQs
+#### Why did I receive an email asking to update my KYC details?
+You may receive Re-KYC requests for several reasons: 
+  * No trading activity for 24 consecutive months.
+  * As part of the Prevention of Money Laundering (PMLA) surveillance, if the transactions in the Zerodha account exceed the income details declared earlier.
+  * Periodic review of clients' financial information and proofs as per SEBI guidelines
+  * To collect valid Tax Identification Numbers (TINs) from clients who have submitted incorrect or invalid TINs.
+
+
+#### What happens if I don't complete the Re-KYC process?
+Failure to complete the process could lead to the deactivation of the Zerodha account.
+#### How do I reactivate my dormant Zerodha account?
+Visit signup.zerodha.com/rekyc to start the reactivation process. For detailed step-by-step instructions, see [How to reactivate the Zerodha account?](https://support.zerodha.com/category/your-zerodha-account/your-profile/kyc-re-activation/articles/re-activate-my-account)
+#### How long does account reactivation take?
+The account will be reactivated within 24 - 48 hours of completing the steps. However, once Zerodha approves the request, the exchange may take additional time to enable the segments.
+#### Can I update my address during the Re-KYC process?
+Yes, if the address needs to be updated, you can click on Update details as per AADHAAR during the reactivation process. An account modification charge of ₹25 + 18% GST is applicable for updating the address.
+#### Can I receive dividends while my account is dormant?
+Yes, dormant account holders will continue to receive cash and stock dividends. However, to participate in buybacks, OFS, rights issues, etc., the account must be reactivated by verifying the KYC details first.
+#### Are there any charges to update my KYC?
+If there are no modifications made to your KYC, there are no charges.   
+However, a fee of Rs. 25 + GST is applicable if modifications including address are made to your details. This cost covers the fees associated with the e-signing process and KRA (KYC Registration Agency) handling.
+You need to complete Re-KYC before proceeding with this modification. [ Learn more](https://support.zerodha.com/category/your-zerodha-account/your-profile/kyc-re-activation/articles/re-activate-my-account)
+Cancel  Start Re-KYC 
+Are you sure?
+Continuing will discard your progress. You will have to start over to open your secondary demat account. 
+BackContinue
+
+===== URL https://support.zerodha.com/category/account-opening/nri-account-opening/process-nri/articles/can-nri-account-be-opened-online
+TITLE: How to open an NRI demat account online?
+SECTION support cluster 7
+[p0341] # How to open an NRI demat account online?
+Need help? 
+Non-Resident Indians (NRIs) and Persons of Indian Origin (PIOs) must ensure that their residential status is marked as Non-resident on the Income Tax Department (ITD) website before opening an account.
+You can open a Non-Resident Indian (NRI) trading and demat account at Zerodha completely online by following these steps: 
+  1. **Start your application:** Visit [ zerodha.com/open-account/nri ](https://zerodha.com/open-account/nri/) and verify your email ID and mobile number using WhatsApp OTP. 
+  2. **Choose account type:** Select [ Non-Resident Ordinary (NRO) or Non-Resident External (NRE). ](https://support.zerodha.com/category/account-opening/nri-account-opening/process-nri/articles/what-are-nre-and-nro-accounts-and-is-it-mandatory-to-open-a-nri-account)
+  3. **Verify PAN:** Enter your PAN and details as per the Income Tax Department (ITD) database. 
+  4. **Pay fee:** Pay the ₹500 account opening fee. 
+  5. **Fill personal details:** Enter your details, including your Politically Exposed Person (PEP) status. 
+  6. **Link bank account:** Provide your NRE or NRO bank account details. 
+  7. **Verify KYC:**
+     * If your KYC is registered: Confirm your details and proceed. 
+     * If your KYC isn’t registered or you want to change your details: 
+       * Upload an attested or notarised overseas address proof. 
+       * Verify your Aadhaar using email or mobile OTP and submit your address details. In this case, notarisation of documents is not required. 
+  8. **Webcam verification:** Complete In-Person Verification (IPV) by capturing your photo through your webcam. 
+  9. **FATCA declaration:** Declare your tax residency countries for Foreign Account Tax Compliance Act (FATCA) compliance. 
+  10. **Upload documents:** Submit all required supporting documents. 
+  11. **Add nominee:** Add a nominee to your demat account. If the nominee is a minor, provide the guardian details. 
+  12. **Complete VIPV:** Complete the live [ Video In-Person Verification (VIPV) ](https://support.zerodha.com/category/account-opening/nri-account-opening/oq-nri/articles/video-in-person-verification) with an authorised Zerodha official. Regulations require face-to-face verification to confirm your identity. 
+  13. **eSign application:** Complete the eSign verification using your Aadhaar details. 
+
+
+Zerodha activates your account within 1 working day after verifying your application and documents. 
+If you cannot complete digital eSign (e.g., for joint/minor accounts, or if your Aadhaar isn't linked to an active mobile number or email), download the pre-filled form before the eSign stage. Sign where indicated and courier it with your [ supporting documents ](https://support.zerodha.com/category/account-opening/nri-account-opening/process-nri/articles/documents-required-for-nri) to [ Zerodha. ](https://support.zerodha.com/category/account-opening/resident-individual/ri-offline/articles/which-address-should-i-send-my-forms-to) Your account will be activated within 3 working days once Zerodha receives your form.
+
+[p0342] ##  Things to keep in mind 
+  * You can [ convert your resident demat account to a Non-Resident Indian (NRI) demat account ](https://support.zerodha.com/category/account-opening/nri-account-opening/process-nri/articles/convert-resident-account-to-nri-account) by couriering the account modification forms, identity documents, address and bank proof, and a ₹500 account opening fee (by cheque) to Zerodha. 
+  * All documents must be within their [ validity periods ](https://support.zerodha.com/category/account-opening/nri-account-opening/process-nri/articles/validity-of-nri-and-non-individual-account-opening-documents) when you submit your application. If any document expires before you complete the account opening process, you must obtain a fresh copy. 
+  * Non-Resident Indians can invest in equity delivery and trade in futures and options (F&O). However, intraday equity trading is prohibited for NRIs under RBI and exchange regulations. 
+  * FATF country compliance: 
+    * **High-risk or blacklisted jurisdictions:** Account opening remains restricted and cannot proceed. 
+    * **Greylisted jurisdictions:** Due to compliance rules, residents of cannot use eSign. Start your application online, then download, print, and sign the pre-filled form before the eSign stage. Courier it with your [ supporting documents ](https://support.zerodha.com/category/account-opening/nri-account-opening/process-nri/articles/documents-required-for-nri) to [ Zerodha. ](https://support.zerodha.com/category/account-opening/resident-individual/ri-offline/articles/which-address-should-i-send-my-forms-to)
+
+
+Still need help?
+[Create a ticket](https://support.zerodha.com/contact-us?article=how-to-open-an-account-as-a-nri&category=process-nri)
+
+===== URL https://zerodha.com/marketintel/bulletin/465704/revision-in-bse-transaction-charges-from-january-1-2027
+TITLE: Revision in BSE transaction charges from January 1, 2027
+SECTION main cluster 0
+[p0202] [Skip to main content](https://zerodha.com/marketintel/bulletin/465704/revision-in-bse-transaction-charges-from-january-1-2027#content)
+
+#  Bulletin 
+[ ![Subscribe to RSS feed](https://zerodha.com/static/images/rss-icon.svg) Subscribe ](https://zerodha.com/marketintel/bulletin/?format=xml "Subscribe to RSS feed")
+18 Dec 2026, 11:55 AM
+
+# Revision in BSE transaction charges from January 1, 2027
+BSE has revised the transaction charges for the equity cash segment and Sensex and Bankex options, effective January 1, 2027.
+Transaction charges in the equity cash segment have been reduced from ₹375 to ₹300 per crore of turnover, while charges for Sensex and Bankex options have been increased from ₹3,250 to ₹3,550 per crore of premium turnover.  
+| Segment  | Existing charges (%)  | Revised charges (%)  | Existing charges per crore  | Revised charges per crore  |  
+| --- | --- | --- | --- | --- |  
+| Equity delivery  | 0.00375%  | 0.003%  | ₹375  | ₹300  |  
+| Equity intraday  | 0.00375%  | 0.003%  | ₹375  | ₹300  |  
+| Sensex options  | 0.0325%  | 0.0355%  | ₹3,250  | ₹3,550  |  
+| Bankex options  | 0.0325%  | 0.0355%  | ₹3,250  | ₹3,550  |  
+The revised equity cash charges apply to securities in groups A, B, E, F, FC, G, GC, NS, NT, W and T.
+Transaction charges for index futures and stock F&O contracts remain unchanged. Check list of all the applicable charges [here](https://zerodha.com/charges/#tab-equities).
+Check the exchange circular and .
+
+===== URL https://zerodha.com/brokerage-calculator
+TITLE: Brokerage calculator
+SECTION main cluster 0
+[p0121] [Skip to main content](https://zerodha.com/brokerage-calculator#content)
+
+# Brokerage calculator
+
+### Equities - F&O
+##### Intraday equity
+BUY
+SELL
+QUANTITY
+NSE
+BSE
+Turnover 840000
+Zerodha charges 
+Brokerage 40
+Statutory charges * 
+STT total 110
+Exchange txn charge 25.79
+GST 11.99
+SEBI charges 0.84
+Stamp duty 12
+Total tax and charges 200.62
+Points to breakeven 0.5
+Net P&L 39799.38
++ Contract note
+##### Delivery equity
+BUY
+SELL
+QUANTITY
+NSE
+BSE
+Turnover 840000
+Zerodha charges 
+Brokerage 0
+Statutory charges * 
+STT total 840
+Exchange txn charge 25.79
+GST 4.79
+SEBI charges 0.84
+Stamp duty 60
+Total tax and charges 931.42
+Points to breakeven 2.33
+Net P&L 39068.58
++ Contract note
+##### F&O - Futures
+BUY
+SELL
+QUANTITY
+NSE
+BSE
+Turnover 840000
+Zerodha charges 
+Brokerage 40
+Statutory charges * 
+STT total 220
+Exchange txn charge 15.37
+GST 10.12
+SEBI charges 0.84
+Stamp duty 8
+Total tax and charges 294.33
+Points to breakeven 0.74
+Net P&L 39705.67
++ Contract note
+##### F&O - Options
+BUY
+SELL
+QUANTITY
+NSE
+BSE
+Turnover 84000
+Zerodha charges 
+Brokerage 40
+Statutory charges * 
+STT total 66
+Exchange txn charge 29.85
+GST 12.59
+SEBI charges 0.08
+Stamp duty 1
+Total tax and charges 149.52
+Points to breakeven 0.37
+Net P&L 3850.48
++ Contract note
+
+[p0122] ### Currency
+##### Futures
+BUY
+SELL
+QUANTITY
+NSE
+BSE
+Turnover 176682.5
+Zerodha charges 
+Brokerage 40
+Statutory charges * 
+Exchange txn charge 0.71
+GST 7.34
+SEBI charges 0.18
+Stamp duty 0
+Total tax and charges 48.14
+Points to breakeven 0.05
+Pips to breakeven 20
+Net P&L -25.64
++ Contract note
+##### Options
+Strike price
+Buy
+Sell
+QUANTITY
+NSE
+BSE
+Turnover ? 176682.5
+Zerodha charges 
+Brokerage 40
+Statutory charges * 
+Exchange txn charge 58.48
+GST 17.76
+SEBI charges 0.18
+Stamp duty 0
+Total tax and charges 116.42
+Points to breakeven 0.1164
+Pips to breakeven 47
+Net P&L -93.92
++ Contract note  
+| Symbol  | USD-INR  | EUR-INR  | GBP-INR  | JPY-INR  |  
+| --- | --- | --- | --- | --- |  
+| Market type  | Normal  | Normal  | Normal  | Normal  |  
+| Instrument type  | FUTCUR  | FUTCUR  | FUTCUR  | FUTCUR  |  
+| Unit of trading  | 1 - 1 unit denotes 1000 USD  | 1 - 1 unit denotes 1000 EURO  | 1 - 1 unit denotes 1000 POUND STERLING  | 1 - 1 unit denotes 100000 JAPANESE YEN  |  
+| Underlying / Order quotation  | The exchange rate in Indian Rupees for US Dollars  | The exchange rate in Indian Rupees for Euro  | The exchange rate in Indian Rupees for Pound Sterling  | The exchange rate in Indian Rupees for 100 Japanese Yen  |  
+| Tick size  | 0.25 paise or INR 0.0025  |  
+| Trading hours  | 9:00 am to 5:00 pm (Monday to Friday on working days)  |  
+| Contract trading cycle  | 12 month trading cycle  |  
+| Last trading day  | Two working days prior to the last business day of the expiry month at 12:30 PM.  |  
+| Final settlement day  | Last working day (excluding Saturdays) of the expiry month. The last working day will be the same as that for interbank Settlements in Mumbai.   |  
+| Quantity freeze  | 10,001 or greater  |
+
+[p0123] ### Commodities
+##### Futures
+COMMODITY ALUMINI ALUMINIUM CARDAMOM CASTORSEED COPPER COTTONCNDY COTTONOIL CPO CRUDEOIL CRUDEOILM ELECDMBL GOLD GOLDGUINEA GOLDM GOLDPETAL GOLDTEN KAPAS LEAD LEADMINI MCXBULLDEX MCXENRGDEX MCXMETLDEX MENTHAOIL NATGASMINI NATURALGAS NICKEL PEPPER RBDPMOLEIN RUBBER SILVER SILVER100 SILVERM SILVERMIC STEELREBAR SUNOIL ZINC ZINCMINI
+BUY
+SELL
+QUANTITY
+**MCX**
+**NCO**
+Turnover 502000
+Zerodha charges 
+Brokerage 40.00
+Statutory charges * 
+Exchange charge 10.54
+GST 9.19
+CTT 25.2
+SEBI charges 0.5
+Stamp duty 5
+Total tax and charges 90.43
+Points to breakeven 0.09
+Net P&L 1909.57
++ Contract note
+##### Options
+COMMODITY COPPER CRUDEOIL CRUDEOILM GOLD GOLDM NATGASMINI NATURALGAS NICKEL SILVER SILVERM ZINC
+STRIKE PRICE
+BUY
+SELL
+QUANTITY
+**MCX**
+**NCO**
+Turnover ? 525000
+Zerodha charges 
+Brokerage 40.00
+Statutory charges * 
+Exchange charge 219.45
+GST 46.8
+CTT 137.5
+SEBI charges 0.53
+Stamp duty 8
+Total tax and charges 452.28
+Points to breakeven 0.18
+Net P&L 24547.72
++ Contract note
+###### Profit/Loss made for every ₹ 1 change in  
+ALUMINI 
+₹ 50
+Base valuePer kg
+Trading unit1 MT
+MMBTU = Metric Million British Thermal Unit.
+MT (Metric Ton) = 1000 Kilos/10 Quintals
+Quintal = 100 Kilos
+
+[p0124] ###  MTF ![](https://zerodha.com/static/images/external-link.svg)
+* Levied by the government and exchanges  
+[DP charges](https://support.zerodha.com/category/account-opening/charges-at-zerodha/articles/what-do-dp-charges-mean) applicable on equity delivery sell transactions. [All charges explained](https://zerodha.com/charges).  
+Exchange transaction charges may vary depending on the category of the stock. To know more, read [Why am I being charged higher exchange transaction charges for my trades?](https://support.zerodha.com/category/account-opening/charges-at-zerodha/statutory-and-exchange/articles/why-am-i-being-charged-higher-transaction-charges)
+#### Sample contract note (ECN)
+Equity & currency (0)
+Commodities (0)
+
+[p0125] ## Open a Zerodha account
+Excellent platforms and apps · ₹0 investments and flat ₹20 intraday and F&O trades. 
+[Sign up for free](https://zerodha.com/open-account)
+Stock brokers can accept securities as margin from clients only by way of pledge in the depository system w.e.f. September 1, 2020. 
+Update your mobile number & e-mail ID with your stock broker/depository participant and receive OTP directly from depository on your email id and/or mobile number to create pledge. 
+Pay 20% upfront margin of the transaction value to trade in cash market segment. 
+Investors may please refer to the Exchange's Frequently Asked Questions (FAQs) issued vide notice no. 20200731-7 (BSE) and circular no. NSE/INSP/45191 (NSE) dated July 31, 2020 and 20200831-45 (BSE) and NSE/INSP/45534 (NSE) dated August 31, 2020 and other guidelines issued from time to time in this regard. 
+Check your Securities/MF/Bonds in the consolidated account statement issued by NSDL/CDSL every month. 
+×
+#### Sample contract note
+##### Equity & Currency  
+| #  | Exchange  |   | Buy Price  | Sell Price  | Qty  | Gross profit  |  
+| --- | --- | --- | --- | --- | --- | --- |  
+Total gross profit
+Total charges
+Net P&L
+###### Charges breakdown
+Brokerage 
+  
+
+STT 
+Exchange txn charge 
+  
+
+GST 
+Stamp duty 
+  
+
+SEBI charges 
+  
+  
+
+×
+#### Sample contract note
+##### Commodity  
+| #  |   | Buy Price  | Sell Price  | Qty  | Profit  |  
+| --- | --- | --- | --- | --- | --- |  
+Total gross profit
+Total charges
+Net P&L
+###### Charges breakdown
+Brokerage 
+  
+
+CTT 
+Exchange txn charge 
+  
+
+Stamp duty 
+  
+
+SEBI charges 
+GST
+
+===== URL https://zerodha.com/varsity/chapter/nifty-futures
+TITLE: Nifty Futures Trading: Benefits, Liquidity & Impact Cost
+SECTION varsity cluster 5
+[p0418] ## 9.1 – Basics of the Index Futures
+Within the Indian derivatives world, the Nifty Futures has a very special place. The ‘Nifty Futures’ is one of the most widely traded futures instruments, thus making it one of the most liquid contracts in the Indian derivatives market. In fact, Nifty Futures continues to be among the most actively traded index futures contracts globally. Once you get comfortable with futures trading I would imagine, like many of us you too would actively track or trade the Nifty Futures. For this reason, it would make sense to understand Nifty Futures thoroughly. However before we proceed any further, I would request you to refresh your memory on the Index, we have discussed the same earlier.
+I assume you are comfortable with the basic understanding of the index; therefore I will proceed to discuss the Index Futures or the Nifty Futures.
+As we know the futures instrument is a derivative contract that derives its value from an underlying asset. In the context of Nifty Futures, the underlying is the Index itself. Hence the Nifty Futures derives its value from the Nifty Index. This means if the value of Nifty Index goes up, then the value of Nifty Futures also goes up. Likewise if the value of Nifty Index declines, so would the Index Futures.
+Here is the snapshot of Nifty Futures Contract –
+![](https://zerodha.com/varsity/wp-content/uploads/2015/02/image-8.png)
+Like any other futures contract, Nifty Futures is also available in three variants – current month, mid-month, and far month. I have highlighted the same in red for your reference. Further, I have highlighted the Nifty Futures price which at the time of taking this snapshot was **Rs.24,368.00** per unit of Nifty. The corresponding underlying value (index value in spot) was **Rs.24,353.55**. Of course, there is a difference between the spot price and the futures price, which is due to the futures pricing formula. We will understand the concepts related to futures pricing in the next chapter.
+Further, if you notice the lot size here is **65**. We know the contract value is –
+CV = Futures Price × Lot Size
+= **24,368.00 × 65**
+**= Rs.15,83,920/-**
+Here are the margin requirements for trading Nifty Futures; I’ve used Zerodha [Margin Calculator](https://zerodha.com/margin-calculator/SPAN/) to get the margin values –  
+| Order Type  | Margin  |  
+| --- | --- |  
+| NRML  | Rs.1,79,612/-  |  
+| MIS  | Rs.1,79,612/-  |  
+**Quick Note:** In earlier years, intraday products such as MIS often required lower margins than overnight products such as NRML. However, with updated peak margin regulations, brokers now generally collect similar margins for both MIS and NRML futures positions.
+These details should give you a basic overview of the Nifty Futures. One of the main features of Nifty Futures that makes it so popular is its liquidity. Let us now proceed to understand what liquidity is and how one would measure it.
+![M4-Ch9-title](http://zerodha.com/varsity/wp-content/uploads/2015/02/M4-Ch9-title.jpg)
+
+[p0419] ## **9.2 – Impact Cost**
+**Updated 24th August 2021** – As per the NSE’s definition, Impact Cost is defined as the cost that a buyer or a seller needs to bear when executing a transaction in a given security. It is a measure to gauge the market liquidity and provides a much more accurate picture of the cost traders bear when executing a trade in comparison to the bid-ask spread. It is measured separately for the buy-side & the sell-side and varies according to the size of the transaction. The Impact cost is dynamic in nature and keeps changing based on the order book. For stocks that are to be included in indices (like Nifty 50, Nifty 500), one of the criteria for eligibility is the impact cost being below a certain threshold (For more details about this, refer to the ).
+The for calculating the impact cost is as follows –
+Ideal Price = (Best Buy Price in Orderbook + Best Sell Price in Orderbook) / 2
+Actual Buy Price = Sum of (Quantity * Execution Price) / Total Quantity
+Impact Cost (for that particular quantity) = (Actual Buy Price – Ideal Price) / Ideal Price * 100
+To explain this using an example, let us consider Infosys –
+![](https://zerodha.com/varsity/wp-content/uploads/2015/01/IMG-20260420-WA0014.jpg)
+Let’s suppose a person wants to buy **1000 quantities of Infosys**. Now let us calculate the impact cost for this transaction –
+Ideal Price = (1316.10 + 1316.30) / 2 = 1316.20
+Actual Buy Price = (468 * 1316.30) + (532 * 1316.50) / 1000 = 1316.4064 ~ 1316.41
+Impact Cost for buying 1000 shares = ((1316.41 – 1316.20) / 1316.20) * 100 = **0.016%**
+The few key messages that I want you to take away from this discussion are these –
+  1. Impact cost gives a sense of liquidity.
+  2. The higher the liquidity in a stock, the lower is the impact cost.
+  3. The spread between the buying and selling price is also an indicator of liquidity. 
+    1. Higher the spread, higher the impact cost
+    2. Lower the spread, lower the impact cost
+  4. Higher the liquidity, lesser the volatility
+  5. If the stock is not liquid, placing market orders is not a great idea
+
+[p0420] ## **9.3 – Why trading Nifty makes sense**
+As you know the Nifty Index is a basket of 50 stocks. These stocks are selected to represent a wide section of the Indian economic sectors. This makes Nifty a good representative of the broader economic activity in India. This naturally means if the general economic activity is going up or at least expected to go up then Nifty’s value also goes up, and vice versa. This also makes trading Nifty Futures a much better choice as compared to single stock futures. There are many reasons for this, here are some –
+  1. **It is diversified** – At times taking a directional call on a single stock can be a tough task, this is mainly from the risk perspective. For example, let us just say I decide to buy Infosys Limited with a hope that the quarterly results would be good. In case the results don’t impress the markets, then obviously the stock would take a knock and so would my P&L. Nifty futures, on the other hand, has a diversified portfolio of 50 stocks. As it is a portfolio of stocks, the movement of the Index does not really depend on a single stock. Of course, occasionally a few stocks (index heavyweights) can influence Nifty to some extent but not on an everyday basis. In other words when you trade Nifty futures you largely eliminate ‘unsystematic risk’ and deal mainly with ‘systematic risk’. I know these are new jargons being introduced here, we will discuss these terms in more detail at a later stage when we talk about hedging.
+  2. **Hard to manipulate** – The movement in Nifty is a response to the collective movement in the top 50 companies in India (by market capitalization). Hence there is virtually no scope to manipulate the Nifty index. However the same cannot be said about individual stocks (remember Yes Bank, Indiabulls Housing Finance, Satyam, DHFL, Bhushan Steel etc).
+  3. **Highly Liquid (easy fills, less slippage)** – We discussed liquidity earlier in the chapter. Since the Nifty is highly liquid you can transact relatively large quantities of Nifty without worrying too much about impact cost under normal market conditions. Besides, there is usually enough liquidity to transact multiple contracts efficiently.
+  4. **Lesser margins** – Nifty futures generally require lesser margins as compared to many individual stock futures, primarily due to diversification and relatively lower volatility. To give you a perspective, the Nifty contract discussed above requires margin of roughly **11.34%** of the contract value, whereas individual stock futures margins can go as high as **30-50%** depending on the stock and market conditions.
+  5. **Broader economic call** – Trading the Nifty futures requires one to take a broad-based economic call rather than company specific directional calls. From my experience, doing the former is much easier than the latter.
+  6. **Application of Technical Analysis** – Technical Analysis works best on liquid instruments. Liquid markets are harder to manipulate, hence they usually move based on the demand-supply dynamics of the market, which obviously is what TA mainly relies on.
+  7. **Less volatile** – Nifty futures are less volatile compared to many individual stock futures. To give you perspective the Nifty futures has an annualized volatility of around **17.7%** , whereas individual stocks like Infosys can have annualized volatility of upwards of **30%** depending on the market phase.
+
+
+* * *
+
+[p0421] ### **Key takeaways from this chapter**
+  1. Nifty Futures derives its value based on the Nifty Index in spot, which is its underlying.
+  2. The Nifty futures lot size is periodically revised by the exchange (currently **65 units**).
+  3. The Nifty futures is one of the most liquid futures contracts in India.
+  4. Just like other futures contracts, Nifty Futures contracts are also available with three different expiry options (Current month, Mid Month, and Far Month).
+  5. A round trip trade is an arbitrary quick instantaneous trade which involves buying at the best available sell price and selling at the best available buy price.
+  6. A round trip trade always results in a loss.
+  7. Impact cost measures the loss of a round trip as a percentage of the average of bid and ask.
+  8. Higher the impact cost, lesser the liquidity and vice versa.
+  9. When you place a market order to transact, you may lose some money owing to impact cost.
+  10. Nifty has a very low impact cost, which makes it one of the most liquid contracts to trade.
+  11. Index futures are cash-settled instruments.
+
+
+  
+  
+
+[← Previous](https://zerodha.com/varsity/chapter/shorting/) [Chapters](https://zerodha.com/varsity/module/futures-trading/) [Next →](https://zerodha.com/varsity/chapter/futures-pricing/)
+* * *
+
+===== URL https://zerodha.com/varsity/chapter/hedging-futures
+TITLE: What is Hedging in Stock Market? Hedging with Futures
+SECTION varsity cluster 5
+[p0401] ## ![M4-Ch11-title](http://zerodha.com/varsity/wp-content/uploads/2015/03/M4-Ch11-title.jpg)
+
+## 11.1 – Hedging, what is it?  
+| Sl No  | Stock Name  | Beta  | Investment  | Weight in Portfolio  | Weighted Beta  |  
+| --- | --- | --- | --- | --- | --- |  
+| 01  | ACC Limited  | 1.22  | Rs.30,000/-  | 3.8%  | 0.046  |  
+| 02  | Axis Bank Limited  | 1.40  | Rs.125,000/-  | 15.6%  | 0.219  |  
+| 03  | BPCL  | 1.42  | Rs.180,000/-  | 22.5%  | 0.320  |  
+| 04  | Cipla  | 0.59  | Rs.65,000/-  | 8.1%  | 0.048  |  
+| 05  | DLF  | 1.86  | Rs.100,000/-  | 12.5%  | 0.233  |  
+| 06  | Infosys  | 0.43  | Rs.75,000/-  | 9.4%  | 0.040  |  
+| 07  | LT  | 1.43  | Rs.85,000/-  | 10.6%  | 0.152  |  
+| 08  | Maruti Suzuki  | 0.95  | Rs.140,000/-  | 17.5%  | 0.166  |  
+| Total  |   |   | Rs.800,000/-  | 100%  | 1.223  |  
+One of the most important and practical applications of Futures is ‘Hedging’. In the event of any adverse market movements, hedging is a simple workaround to protect your trading positions from making a loss. Let me attempt giving you an analogy to help you understand what hedging really is.
+Imagine you have a small bit of vacant barren land just outside your house, instead of seeing it lie vacant and barren you decide to lawn the entire plot and plant few nice flowering plants. You nurture the little garden, water it regularly, and watch it grow. Eventually your efforts are paid off and the lawn grows lush green and the flowers finally start to blossom. As the plants grow and flowers start to bloom it starts to attract attention of the wrong kind. Soon you realize your little garden has become a hot destination for a few stray cows. You notice these stray cows merrily grazing away the grass and spoiling the nice flowers. You are really annoyed with this and decide to protect your little garden. A simple workaround is what you have in mind – you erect a fence (maybe a wooden hedge) around the garden to prevent the cows from entering your garden. This little workaround ensures your garden stays protected and also lets your garden flourish.
+Let us now correlate this analogy to the markets –
+  * Imagine you nurture a portfolio by picking each stock after careful analysis. Slowly you invest a sizable corpus in your portfolio. This is equivalent to the garden you grow
+  * At some point after your money is invested in the markets you realize that the markets may soon enter a turbulent phase which would result in portfolio losses. This is equivalent to the stray cow grazing your lawn and spoiling your flower plants
+  * To prevent your market positions from losing money you construct a portfolio hedge by employing futures. This is equivalent to erecting a fence (wooden hedge) around your garden
+
+
+I hope the above analogy gave you a fair sense of what ‘hedging’ is all about. Like I had mentioned earlier, hedging is a technique to ensure your position in the market is not significantly affected by adverse movements. Please don’t be under the impression that hedging is done only to protect a portfolio of stocks, in fact you can employ a hedge to protect individual stock positions, albeit with some restrictions.
+
+[p0402] ## **11.2 – Hedge – But why?**
+A common question that gets asked frequently when one discusses about hedging is why really hedge a position? Imagine this – A trader or an investor has a stock which he has purchased at Rs.100. Now he feels the market is likely to decline and so would his stock. Given this, he can choose to do one of the following –
+  1. Take no action and let his stock decline with a hope it will eventually bounce back
+  2. Sell the stock and hope to buy it back later at a lower price
+  3. Hedge the position
+
+
+Firstly let us understand what really happens when the trader decides not to hedge. Imagine the stock you invested declines from Rs.100 to let us say Rs.75. We will also assume eventually as time passes by the stock will bounce back to Rs.100. So the point here is when the stock eventually moves back to its original price, why should one really hedge?
+Well, you would agree the drop from Rs.100/- to Rs.75/- is a 25% drop. However when the stock has to move back from Rs.75/- to Rs.100/- it is no longer a scale back of 25% instead it works out to that the stock has to move by 33.33% to reach the original investment value! This means when the stock drops it takes less effort to do so, but it requires extra effort to scale back to the original value. Also, from experience, stocks do not really go up that easily unless it is a strong bull market. Hence for this reason, whenever one anticipates a reasonably large adverse movement in the market, it is always prudent to hedge the positions.
+But what about the 2nd option? Well, the 2nd option where the investor sells the position and buys back the same at a later stage requires one to time the market, which is not something easy to do. Besides, depending on the holding period, there may be tax implications, and frequent transactions also incur additional brokerage and other costs.
+For all these reasons, hedging makes sense as it partially insulates the position in the market and reduces the impact of adverse movements. It is like taking a vaccine shot against a virus. Hence when the trader hedges, he can be relatively assured that adverse movements in the market will have a limited impact on his position.
+
+[p0403] ## **11.3 – Risk**
+Before we proceed to understand how we could hedge our positions in the market, I guess it is important to understand what it is that we are trying to hedge. Quite obviously, as you can imagine, we are hedging risk, but what kind of risk?
+When you buy the stock of a company you are essentially exposed to risk. In fact there are two types of risk – **Systematic Risk and Unsystematic Risk**. When you buy a stock or a stock future, you are automatically exposed to both these risks.
+The stock can decline (resulting in losses for you) for many reasons. Reasons such as –
+  1. Declining revenue
+  2. Declining profit margins
+  3. Higher financing cost
+  4. High leverage
+  5. Management misconduct
+
+
+All these reasons represent a form of risk, in fact there could be many other similar reasons and this list can go on. However if you notice, there is one thing common to all these risks – they are all **company specific risk**. For example imagine you have an investable capital of Rs.100,000/-. You decide to invest this money in HCL Technologies Limited. Few months later HCL makes a statement that their revenues have declined. Quite obviously HCL stock price will decline. Which means you will lose money on your investment. However this news will not impact HCL’s competitor’s (Tech Mahindra or Mindtree) stock price. Likewise if the management is guilty of any misconduct, then Tech Mahindra’s stock price will go down and not its competitors. Clearly these risks which are specific to the company affect only the company in question and not others. Such risks are often called the “**Unsystematic Risk** ”.
+Unsystematic risk can be diversified, meaning instead of investing all the money in one company, you can choose to diversify and invest in 2-3 different companies (preferably from different sectors). When you do so, unsystematic risk is drastically reduced. Going back to the above example imagine instead of buying HCL for the entire capital, you decide to buy HCL for Rs.50,000/- and maybe Karnataka Bank Limited for the other Rs.50,000/-. Under such a circumstance, even if HCL stock price declines (owing to the unsystematic risk) the damage is only on half of the investment as the other half is invested in a different company. In fact instead of just two stocks you can have a 5 stock or 10 or maybe 20 stock portfolio. The higher the number of stocks in your portfolio, higher the diversification and therefore lesser the unsystematic risk.
+This leads us to a very important question – how many stocks should a good portfolio have so that the unsystematic risk is completely diversified. Research has it that up to 21 stocks in the portfolio will have the required necessary diversification effect and anything beyond 21 stocks may not help much in diversification.
+The graph below should give you a fair sense of how diversification works –
+![graph-m4-ch11](http://zerodha.com/varsity/wp-content/uploads/2015/03/graph-m4-ch11.png)
+As you can notice from the graph above, the unsystematic risk drastically reduces when you diversify and add more stocks. However after about 20 stocks the unsystematic risk is not really diversifiable, this is evident as the graph starts to flatten out after 20 stocks. In fact the risk that remains even after diversification is called the “**Systematic Risk** ”.
+Systematic risk is the risk that is common to all stocks. These are usually the macroeconomic risks which tend to affect the whole market. Example of systematic risk include –
+  1. De-growth in GDP
+  2. Interest rate tightening
+  3. Inflation
+  4. Fiscal deficit
+  5. Geo political risk
+
+
+Of course the list can go on but I suppose you got a fair idea of what constitutes systematic risk. Systematic risk affects all stocks. So assuming you have a well diversified 20 stocks portfolio, a de-growth in GDP will certainly affect all 20 stocks and hence they are all likely to decline. Systematic risk is **inherent in the system** and it cannot really be diversified. However systematic risk can be ‘**hedged** ’. So when we are talking about hedging, do bear in mind that it is not the same as diversification.
+Remember, we diversify to minimize unsystematic risk and we hedge to minimize systematic risk.
+
+[p0404] ## **11.4 – Hedging a single stock position**
+We will first talk about hedging a single stock future as it is relatively simple and straight forward to implement. We will also understand its limitation and then proceed to understand how to hedge a portfolio of stocks.
+Imagine you have bought **400 shares of Infosys at Rs.1,320/- per share**. This works out to an investment of **Rs.528,000/-**. Clearly you are ‘**Long** ’ on Infosys in the spot market. After you initiated this position, you realize the quarterly results are expected soon. You are worried Infosys may announce a not so favorable set of numbers, as a result of which the stock price may decline considerably. To avoid making a loss in the spot market you decide to hedge the position.
+In order to hedge the position in spot, we simply have to enter a counter position in the futures market. Since the position in the spot is ‘**long** ’, we have to ‘**short** ’ in the futures market.
+Here are the short futures trade details –
+Short Futures @ **1322/-**
+Lot size = **400**
+Contract Value = **Rs.528,800/-**
+Now on one hand you are long on Infosys (in spot market) and on the other hand we are short on Infosys (in futures market), although at different prices. However the variation in price is not of concern as directionally we are ‘**neutral** ’. You will shortly understand what this means.
+After initiating this trade, let us arbitrarily imagine different price points for Infosys and see what will be the overall impact on the positions.  
+| Arbitrary Price  | Long Spot P&L  | Short Futures P&L  | Net P&L  |  
+| --- | --- | --- | --- |  
+| 1250  | 1250 – 1320 = –70  | 1322 – 1250 = +72  | -70 + 72 = +2  |  
+| 1325  | 1325 – 1320 = +5  | 1322 – 1325 = -3  | +5 – 3 = +2  |  
+| 1450  | 1450 – 1320 = +130  | 1322 – 1450 = -128  | +130 – 128 = +2  |  
+The point to note here is – irrespective of where the price is headed (whether it increases or decreases) the position will neither make money nor lose money. It is as if the overall position is frozen. In fact the position becomes indifferent to the market, which is why we say when a position is hedged it stays ‘neutral’ to the overall market condition. As I had mentioned earlier, hedging single stock positions is very straight forward with no complications. We can use the stock’s futures contract to hedge the position. But to use the stock’s futures position one must have the same number of shares as that of the lot size. If they vary, the P&L will vary and the position will no longer be perfectly hedged. This leads to a few important questions –
+  1. What if I have a position in a stock that does not have a futures contract? For example, not all listed stocks have a futures contract. Does that mean I cannot hedge a spot position in such a stock?
+  2. The example considered the spot position value was Rs.528,000/-, but what if I have relatively small positions – say Rs.50,000/- or Rs.100,000/-? Is it possible to hedge such positions?
+
+
+In fact the answer to both these questions is not really straight forward. We will understand how and why shortly. For now we will proceed to understand how we can hedge multiple spot positions (usually a portfolio). In order to do so, we first need to understand something called as “**Beta** ” of a stock.
+
+[p0405] ## **11.5 – Understanding Beta (β)**
+Beta, denoted by the Greek symbol β, plays a very crucial concept in market finance as it finds its application in multiple aspects of market finance. I guess we are at a good stage to introduce beta, as it also finds its application in hedging portfolio of stocks.
+In plain words Beta measures the sensitivity of the stock price with respect to the changes in the market, which means it helps us answer these kinds of questions –
+  1. If market moves up by 2% tomorrow, what is the likely movement in stock XYZ?
+  2. How risky (or volatile)is stock XYZ compared to market indices (Nifty, Sensex)?
+  3. How risky is stock XYZ compared to stock ABC?
+
+
+The beta of a stock can take any value greater or lower than zero. However, the beta of the market indices (Sensex and Nifty) is always +1. Now for example assume beta of BPCL is **+1.24** , the following things are implied –
+  1. For every +1.0% increase in market, BPCL is expected to move up by **1.24%**
+    1. If market moves up by 1.5%, BPCL is expected to move up by **1.86%**
+    2. If market decreases by 1.0%, BPCL is expected to decline by **1.24%**
+  2. Because BPCL’s beta is higher than the market beta (1.24 versus 1.0%) by 0.24%, it is believed that BPCL is relatively more sensitive to market movements 
+    1. One can even say, BPCL relatively carries higher systematic risk
+  3. Assuming HPCL’s beta is 0.85%, then BPCL is believed to be more volatile compared HPCL, therefore relatively riskier
+
+
+The following table should help you get a perspective on how to interpret beta value for stock –  
+| If Beta of a stock is  | Interpretation  |  
+| --- | --- |  
+| Less than 0, Ex : -0.4  | A -ve sign indicates the stock price and markets move in the opposite direction. If market moves up by 1%, then a -ve beta stock of -0.4 is expected to decline by 0.4%  |  
+| Equal to 0  | It means the stock is independent of the market movement. The variation in the market is not likely to affect the movement in the stock. However, stocks with 0 beta is hard to find  |  
+| Higher than 0 lesser than 1, Ex : 0.6  | It means the stock and the market move in the same direction; however the stock is relatively less risky. A move of 1% in the market influences the stock to move up by 0.6%. These are generally called the low beta stocks.  |  
+| Higher than 1, Ex : 1.2  | It means the stock moves in the same direction as the markets; however the stock tends to move 20% more than the market. Meaning, if the market increases by 1.0%, the stock is expected to go up by 1.2%. Likewise if the market declines by 1% the stock is expected to decline by 1.2%. These are generally called the high beta stocks.  |  
+As of current market data, here is the Beta value for a few blue chip stocks –  
+| Stock Name  | Beta Value  |  
+| --- | --- |  
+| ACC Limited  | 1.08  |  
+| Axis Bank Limited  | 1.21  |  
+| BPCL  | 1.24  |  
+| Cipla  | 0.58  |  
+| DLF  | 1.64  |  
+| Infosys  | 0.79  |  
+| LT  | 1.38  |  
+| Maruti Suzuki  | 1.07  |  
+| Reliance  | 0.98  |  
+| SBI Limited  | 0.98  |
+
+[p0406] ## 11.6 – Calculating beta in MS Excel
+You can easily calculate the beta value of any stock in excel by using a function called ‘=SLOPE’. Here is a step by step method to calculate the same; I have taken the example of BPCL.
+  1. Download the last 1 year daily close prices of Nifty and BPCL. You can get this from the NSE website.
+  2. Calculate the daily return of both Nifty and BPCL.  
+a. Daily return = [Today Closing price / Previous day closing price] – 1
+  3. In a blank cell enter the slope function.  
+a. Format for the slope function is =SLOPE(known_y’s,known_x’s), where known_y’s is the array of daily return of BPCL, and known_x’s is the array of daily returns of Nifty.
+  4. BPCL 1 year beta (based on the selected data period) works out to 1.24
+
+
+![](https://zerodha.com/varsity/wp-content/uploads/2015/01/BPCL-Beta.png)
+You can refer to this [**excel sheet**](http://zerodha.com/varsity/wp-content/uploads/2015/03/Beta-Calculation.xlsx) for the above calculation.
+
+[p0407] ## **11.7 – Hedging a stock Portfolio**
+Let us now focus back to hedging a portfolio of stocks by employing Nifty futures. However before we proceed with this, you may have this question – why should we use Nifty Futures to hedge a portfolio? Why not something else?
+Do recall there are 2 types of risk – systematic and unsystematic risk. When we have a diversified portfolio we are naturally minimizing the unsystematic risk. What is left after this is the systematic risk. As we know systematic risk is the risk associated with the markets, hence the best way to insulate against market risk is by employing an index which represents the market. Hence the Nifty futures come as a natural choice to hedge the systematic risk.
+Assume I have Rs.30,00,000/- invested across the following stocks –  
+| Sl No  | Stock Name  | Stock Beta  | Investment Amount  |  
+| --- | --- | --- | --- |  
+| 01  | ACC Limited  | 1.08  | Rs.1,12,500/-  |  
+| 02  | Axis Bank Limited  | 1.21  | Rs.4,68,750/-  |  
+| 03  | BPCL  | 1.24  | Rs.6,75,000/-  |  
+| 04  | Cipla  | 0.58  | Rs.2,43,750/-  |  
+| 05  | DLF  | 1.64  | Rs.3,75,000/-  |  
+| 06  | Infosys  | 0.79  | Rs.2,81,250/-  |  
+| 07  | LT  | 1.38  | Rs.3,18,750/-  |  
+| 08  | Maruti Suzuki  | 1.07  | Rs.5,25,000/-  |  
+|   | **Total**  |   | **Rs.30,00,000/-**  |  
+**Step 1 – Portfolio Beta**
+There are a few steps involved in hedging a stock portfolio. As the first step we need to calculate the overall “Portfolio Beta”.
+  * Portfolio beta is the sum of the “weighted beta of each stock”.
+  * Weighted beta is calculated by multiplying the individual stock beta with its respective weightage in the portfolio.
+  * Weightage of each stock in the portfolio is calculated by dividing the sum invested in each stock by the total portfolio value.
+
+[p0408] For example, weightage of Axis Bank is 4,68,750/30,00,000 = 15.6%
+Hence the weighted beta of Axis Bank on the portfolio would be 15.6% * 1.21 = 0.189
+The following table calculates the weighted beta of each stock in the portfolio –  
+| Sl No  | Stock Name  | Beta  | Investment  | Weight in Portfolio  | Weighted Beta  |  
+| --- | --- | --- | --- | --- | --- |  
+| 01  | ACC Limited  | 1.08  | Rs.1,12,500/-  | 3.8%  | 0.041  |  
+| 02  | Axis Bank Limited  | 1.21  | Rs.4,68,750/-  | 15.6%  | 0.189  |  
+| 03  | BPCL  | 1.24  | Rs.6,75,000/-  | 22.5%  | 0.279  |  
+| 04  | Cipla  | 0.58  | Rs.2,43,750/-  | 8.1%  | 0.047  |  
+| 05  | DLF  | 1.64  | Rs.3,75,000/-  | 12.5%  | 0.205  |  
+| 06  | Infosys  | 0.79  | Rs.2,81,250/-  | 9.4%  | 0.074  |  
+| 07  | LT  | 1.38  | Rs.3,18,750/-  | 10.6%  | 0.146  |  
+| 08  | Maruti Suzuki  | 1.07  | Rs.5,25,000/-  | 17.5%  | 0.187  |  
+|   | **Total**  |   | **Rs.30,00,000/-**  | **100%**  | **1.168**  |  
+The sum of the weighted beta is the overall Portfolio Beta. For the portfolio above the beta happens to be **1.168**. This means, if Nifty goes up by 1%, the portfolio as a whole is expected to go up by 1.168%. Likewise if Nifty goes down, the portfolio is expected to go down by 1.168%.
+**Step 2 – Calculate the hedge value**
+Hedge value is simply the product of the Portfolio Beta and the total portfolio investment
+= 1.168 * 30,00,000
+= 35,04,000/-
+Remember this is a long only portfolio, where we have purchased these stocks in the spot market. We know in order to hedge we need to take a counter position in the futures markets. The hedge value suggests, to hedge a portfolio of Rs.30,00,000/- we need to short futures worth Rs.35,04,000/-. This should be quite intuitive as the portfolio is a ‘high beta portfolio’.
+**Step 3 – Calculate the number of lots required**
+At present Nifty futures is trading at 24,394, and with the current lot size of 65, the contract value per lot works out to –
+= 24,394 * 65
+= Rs.15,85,610/-
+Hence the number of lots required to short Nifty Futures would be
+= Hedge Value / Contract Value
+= 35,04,000 / 15,85,610
+= 2.21
+The calculation above suggests that, in order to perfectly hedge a portfolio of Rs.30,00,000/- with a beta of 1.168, one needs to short 2.21 lots of Nifty futures. Clearly we cannot short 2.21 lots as we can short either 2 or 3 lots, fractional lot sizes are not available.
+If we choose to short 2 lots, we would be slightly under hedged. Likewise if we short 3 units we would be over hedged. In fact for this reason, we cannot always perfectly hedge a portfolio.
+Now, let as assume after employing the hedge, Nifty in fact goes down by 1,200 points (or about 4.9%). With this we will calculate the effectiveness of the portfolio hedge. Just for the purpose of illustration, I will assume we can short 2.21 lots.
+**Nifty Position**
+Short initiated at – 24,394
+Decline in Value – 1,200 points
+Nifty value – 23,194
+Number of lots – 2.21
+P & L = 2.21 * 65 * 1,200 = Rs.1,72,380
+The short position has gained Rs.1,72,380/-. We will look into what could have happened on the portfolio.
+**Portfolio Position**
+Portfolio Value = Rs.30,00,000/-
+Portfolio Beta = 1.168
+Decline in Market = 4.9%
+Expected Decline in Portfolio = 4.9% * 1.168 = 5.72%
+= 5.72% * 30,00,000
+= Rs.1,71,600
+Hence as you can see, one hand the Nifty short position has gained Rs.1,72,380 and on the other hand the long portfolio has lost Rs.1,71,600/-. As a net result, there is no loss or gain (please ignore the minor difference) in the net position in the market. The loss in portfolio is offset by the gain in the Nifty futures position.
+With this, I hope you are now in a position to understand how you could hedge a portfolio of stocks. I would encourage you to replace 2.21 lots by either 2 or 3 lots and run the same exercise.
+Finally before we wrap up this chapter, let us revisit two unanswered questions that we posted when we discussed hedging single stock positions. I will repost the same here for your convenience –
+  1. What if I have a position in a stock that does not have a futures contract? For example South Indian Bank does not have a futures contract, does that mean I cannot hedge a spot position in South Indian Bank?
+  2. In the earlier single stock hedging example, the spot position value was Rs.528,000/-, but what if I have relatively small positions, say Rs.50,000/- or Rs.100,000/- is it possible to hedge such positions?
+
+Well, you can hedge stocks that do not have stock futures. For example assume you have Rs.500,000/- worth of South Indian Bank. All you need to do is multiply the stocks beta with the investment value to identify the hedge value. Assuming the stock has a beta of 0.75, the hedge value would be
+500000 * 0.75
+= 375,000/-
+Once you arrive at this, directly divide the hedge value by the Nifty’s contract value to estimate the number of lots required (to short) in the futures market, and hence with this you can hedge the spot position safely.
+As far as the 2nd question goes – no, you cannot hedge small positions whose value is relatively lower than the contract value of Nifty. However you can hedge such positions by employing options. We will discuss the same when we take up options.
+
+[p0409] ### **Key takeaways from this chapter**
+  1. Hedging allows you to insulate your market position against any adverse movements in the market
+  2. When you hedge your loss in the spot market it is offset by gains in the futures market
+  3. There are two types of risk – systematic and unsystematic risk
+  4. Systematic risk is risk specific to macroeconomic events. Systematic risk can be hedged. Systematic risk is common to all stocks
+  5. Unsystematic risk is the risk associated with the company. This is unique to each company. Unsystematic risk cannot be hedge, but can be diversified
+  6. Research suggests, beyond 21 stocks unsystematic risk cannot be diversified any further
+  7. To hedge a single stock position in spot we simply have to take a counter position in the futures market. But the extent of spot value and futures value have to be same
+  8. Market beta is always +1.0
+  9. Beta measures the sensitivity of stock 
+    1. Stock with Beta of less than 1 is called low beta stock
+    2. Stock with Beta higher than 1 is called a high beta stock
+  10. One can easily estimate the stock beta in MS Excel by employing the ‘Slope’ function
+  11. To hedge a portfolio of stocks we need to follow the following steps 
+    1. Calculate individual stock beta
+    2. Calculate individual weightage of each stock in the portfolio
+    3. Estimate the weighted beta of each stock
+    4. Sum up the weighted beta to get the portfolio beta
+    5. Multiply the portfolio beta with Portfolio value to get the hedge value
+    6. Divide the hedge value by Nifty Contract Value to get the number of lots
+    7. Short the required number of lots in the futures market
+  12. Remember a perfect hedge is difficult to construct, for this reason we are forced to either under hedge or over hedge.
+
+
+  
+  
+
+[← Previous](https://zerodha.com/varsity/chapter/futures-pricing/) [Chapters](https://zerodha.com/varsity/module/futures-trading/) [Next →](https://zerodha.com/varsity/chapter/open-interest/)
+* * *

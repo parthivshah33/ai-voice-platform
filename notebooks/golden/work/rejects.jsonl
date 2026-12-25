@@ -1,0 +1,81 @@
+{"candidate_id": "c_s060", "query": "Can Zerodha guarantee that my order gets cancelled if I ask for it, and does Zerodha sell my data if its products are free?", "reasons": ["critic: second half (does Zerodha sell data) is not answered by the statements"]}
+{"candidate_id": "c_s062", "query": "Why does Zerodha collect sensitive personal information, and where can I see past platform outages?", "reasons": ["critic: does not say where past platform outages can be seen"]}
+{"candidate_id": "c_s087", "query": "where can I see why my order was rejected if it is missing from the order book?", "reasons": ["H2: same intent as c_s019 about rejected orders missing from the order book"]}
+{"candidate_id": "c_s116", "query": "market order got rejected, should I try a limit order instead", "reasons": ["H2: same intent as c_s003 about a rejected market order with no trades"]}
+{"candidate_id": "c_s122", "query": "why can't I buy this stock, it says purchases are blocked?", "reasons": ["H2: same intent as c_s021 about purchases blocked / CDSL credit"]}
+{"candidate_id": "c_s127", "query": "I can't find where my active trading segments are listed on the Kite app", "reasons": ["H2: same intent as c_s014 about where active segments are shown"]}
+{"candidate_id": "c_s136", "query": "where can I see past platform issues", "reasons": ["critic: does not say where past platform issues can be seen"]}
+{"candidate_id": "c_s138", "query": "charges for updating my NRI address", "reasons": ["H2: same intent as c_s027 about NRI address change charges"]}
+{"candidate_id": "c_s122_noisy", "query": "why cant I buy this stock it says purchases are blocked", "reasons": ["H2: same intent as c_s021 about purchases blocked / CDSL credit"]}
+{"candidate_id": "c_s074", "reasons": ["quota_trim"]}
+{"candidate_id": "c_s075", "reasons": ["quota_trim"]}
+{"candidate_id": "c_s082", "reasons": ["quota_trim"]}
+{"candidate_id": "c_s113", "reasons": ["quota_trim"]}
+{"candidate_id": "c_s115", "reasons": ["quota_trim"]}
+{"candidate_id": "c_s130", "reasons": ["quota_trim"]}
+{"candidate_id": "c_s140", "reasons": ["quota_trim"]}
+{"candidate_id": "c_s097", "reasons": ["quota_trim"]}
+{"candidate_id": "c_s106", "reasons": ["quota_trim"]}
+{"candidate_id": "c_s103_noisy", "reasons": ["noisy_quota_trim"]}
+{"candidate_id": "c_s107_noisy", "reasons": ["noisy_quota_trim"]}
+{"candidate_id": "c_s111_noisy", "reasons": ["noisy_quota_trim"]}
+{"candidate_id": "c_s115_noisy", "reasons": ["noisy_quota_trim"]}
+{"candidate_id": "c_s119_noisy", "reasons": ["noisy_quota_trim"]}
+{"candidate_id": "c_s033_noisy", "reasons": ["noisy_base_not_kept"]}
+{"candidate_id": "c_s036", "reasons": ["quota_trim"]}
+{"candidate_id": "c_s081", "reasons": ["quota_trim"]}
+{"candidate_id": "c_s033_noisy", "reasons": ["noisy_quota_trim"]}
+{"candidate_id": "c_s125", "reasons": ["quota_trim"]}
+{"candidate_id": "c_s129", "reasons": ["quota_trim"]}
+{"candidate_id": "c_s132", "reasons": ["quota_trim"]}
+{"candidate_id": "c_s131_noisy", "reasons": ["noisy_quota_trim"]}
+{"candidate_id": "c_s013_noisy", "reasons": ["noisy_base_not_kept"]}
+{"candidate_id": "c_s027", "reasons": ["quota_trim"]}
+{"candidate_id": "c_s029", "reasons": ["quota_trim"]}
+{"candidate_id": "c_s013_noisy", "reasons": ["noisy_quota_trim"]}
+{"candidate_id": "c_s040_noisy", "reasons": ["noisy_quota_trim"]}
+{"candidate_id": "c_s055_noisy", "reasons": ["noisy_quota_trim"]}
+{"candidate_id": "c_s064_noisy", "reasons": ["noisy_quota_trim"]}
+{"candidate_id": "c_s078_noisy", "reasons": ["noisy_quota_trim"]}
+{"candidate_id": "c_s091_noisy", "reasons": ["noisy_quota_trim"]}
+{"candidate_id": "c_s095_noisy", "reasons": ["noisy_quota_trim"]}
+{"candidate_id": "c_s147_noisy", "reasons": ["noisy_quota_trim"]}
+{"candidate_id": "c_s153", "reasons": ["quota_trim"]}
+{"candidate_id": "c_s163", "reasons": ["quota_trim"]}
+{"candidate_id": "c_s172", "reasons": ["quota_trim"]}
+{"candidate_id": "c_s183", "reasons": ["quota_trim"]}
+{"candidate_id": "c_s011", "reasons": ["quota_trim"]}
+{"candidate_id": "c_s037", "reasons": ["quota_trim"]}
+{"candidate_id": "c_s041", "reasons": ["quota_trim"]}
+{"candidate_id": "c_s067", "reasons": ["quota_trim"]}
+{"candidate_id": "c_s070", "reasons": ["quota_trim"]}
+{"candidate_id": "c_s070_noisy", "reasons": ["noisy_base_trimmed"]}
+{"candidate_id": "c_s072", "reasons": ["quota_trim"]}
+{"candidate_id": "c_s073", "reasons": ["quota_trim"]}
+{"candidate_id": "c_s083", "reasons": ["quota_trim"]}
+{"candidate_id": "c_s084", "reasons": ["quota_trim"]}
+{"candidate_id": "c_s084_noisy", "reasons": ["noisy_base_trimmed"]}
+{"candidate_id": "c_s085", "reasons": ["quota_trim"]}
+{"candidate_id": "c_s092", "reasons": ["quota_trim"]}
+{"candidate_id": "c_s100", "reasons": ["quota_trim"]}
+{"candidate_id": "c_s104", "reasons": ["quota_trim"]}
+{"candidate_id": "c_s108", "reasons": ["quota_trim"]}
+{"candidate_id": "c_s121", "reasons": ["quota_trim"]}
+{"candidate_id": "c_s123", "reasons": ["quota_trim"]}
+{"candidate_id": "c_s126", "reasons": ["quota_trim"]}
+{"candidate_id": "c_s134", "reasons": ["quota_trim"]}
+{"candidate_id": "c_s137", "reasons": ["quota_trim"]}
+{"candidate_id": "c_s154", "reasons": ["quota_trim"]}
+{"candidate_id": "c_s155", "reasons": ["quota_trim"]}
+{"candidate_id": "c_s156", "reasons": ["quota_trim"]}
+{"candidate_id": "c_s157", "reasons": ["quota_trim"]}
+{"candidate_id": "c_s164", "reasons": ["quota_trim"]}
+{"candidate_id": "c_s165", "reasons": ["quota_trim"]}
+{"candidate_id": "c_s166", "reasons": ["quota_trim"]}
+{"candidate_id": "c_s173", "reasons": ["quota_trim"]}
+{"candidate_id": "c_s174", "reasons": ["quota_trim"]}
+{"candidate_id": "c_s175", "reasons": ["quota_trim"]}
+{"candidate_id": "c_s184", "reasons": ["quota_trim"]}
+{"candidate_id": "c_s185", "reasons": ["quota_trim"]}
+{"candidate_id": "c_s186", "reasons": ["quota_trim"]}
+{"candidate_id": "c_s187", "reasons": ["quota_trim"]}

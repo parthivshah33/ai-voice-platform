@@ -1,0 +1,1033 @@
+===== URL https://support.zerodha.com/category/trading-and-markets/alerts-and-nudges/kite-error-messages/articles/kite-order-rejections
+TITLE: Why is my rejected order not displayed in the order book?
+SECTION support cluster 13
+[p0092] # Why is my rejected order not displayed in the order book?
+Zerodha has added an additional layer of order validation that rejects your order if it does not qualify for certain rules. This is done to enhance order processing speed on Kite. You cannot find such orders in the order book as Zerodha rejects them before they are sent to the exchanges. However, you can see the rejection reason in the order status notification. 
+**![](https://s3.ap-south-1.amazonaws.com/staticassets.zerodha.net/support-portal/2022/03/16/Article/8OBQV78T_order_status_notification.png)   
+**
+The orders are validated for the following rules: 
+  * **Freeze Quantity:** Validates F&O orders which are higher than freeze quantity. 
+  * **Intraday orders:** Validates intraday orders for stocks on NSE and BSE, which are not allowed for MIS/CO. The instruments allowed for intraday can be found on this list. 
+  * **Trigger Price:** Validates orders with trigger prices lower than LTP for buy orders and higher than LTP for sell orders. 
+  * **Market orders for Stock options:** Blocks market orders for stock options due to illiquidity. 
+  * **AMO orders:** Blocks AMO orders placed between 9:00 AM and 4:00 PM for EQ and CDS, 9:10 AM and 3:46 PM for FO. 
+  * **MCX far month contracts:** Blocks far month MCX contracts that are blocked due to illiquidity. 
+  * **Orders placed beyond circuit limits:** Blocks orders placed beyond circuit limits and price bands. 
+  * **Order quantity greater than 1,00,000 shares:** Blocks orders placed with a quantity greater than 1,00,000. 
+  * **Market order using AMO for Index options:** Blocks market orders in index options using AMO. You can place limit orders. 
+  * **Stocks in exchanges' watchlist for unsolicited SMS tips:** Buy orders are blocked in stocks that are in the exchanges' watchlist for unsolicited SMS tips circulation. Visit  to view NSE’s watchlist. 
+  * **Order placed outside the allowed range:** If the order is placed outside the allowed range for index options. 
+  * **Ban period:** If the order is placed for the instruments that are under the [ ban period. ](https://support.zerodha.com/category/trading-and-markets/trading-faqs/f-otrading/articles/why-do-futures-and-option-scrips-enter-ban-period-what-does-it-mean)
+  * **Far away strike price:** If the order is placed outside the [ theoretical price of the contracts. ](https://support.zerodha.com/category/trading-and-markets/trading-faqs/f-otrading/articles/why-do-futures-and-option-scrips-enter-ban-period-what-does-it-mean)
+
+===== URL https://support.zerodha.com/category/trading-and-markets/trading-faqs/general/articles/mis-not-allowed-on-certain-scrips
+TITLE: Why are intraday (MIS/CO) orders not allowed for some stocks?
+SECTION support cluster 13
+[p0108] # Why are intraday (MIS/CO) orders not allowed for some stocks?
+Zerodha may block intraday orders for any instrument based on its risk management policies.
+Zerodha blocks intraday (MIS/CO) orders for certain stocks due to regulatory or risk management reasons. When this happens, you can only place [ Longterm (CNC) ](https://support.zerodha.com/category/trading-and-markets/margin-leverage-and-product-and-order-types/articles/what-does-cnc-mis-and-nrml-mean) orders for those stocks. 
+Intraday orders provide leverage, allowing you to trade with more funds than your account balance. Zerodha restricts these orders for specific stocks to reduce potential risks and prevent situations where you cannot exit your position, which could lead to [ short delivery. ](https://support.zerodha.com/category/trading-and-markets/trading-faqs/general/articles/what-is-short-delivery-and-what-are-its-consequences)
+
+[p0109] ##  Reasons for blocking intraday orders 
+  * **Volatile markets or sudden movements:** Zerodha blocks intraday orders during high volatility periods to prevent losses beyond your available account funds and reduce credit risk. 
+  * **Low liquidity or volume:** You cannot place intraday orders for stocks with low liquidity or trading volume due to insufficient market depth for smooth order execution. 
+  * **Small circuit limit range:** Zerodha blocks intraday orders for stocks with narrow [ circuit limits ](https://support.zerodha.com/category/trading-and-markets/trading-faqs/articles/what-does-circuit-limits-i-e-price-bands-mean) to avoid excessive price fluctuations and potential market manipulation.   
+
+  * **High margin requirements:** Zerodha blocks intraday orders for stocks with high margin requirements to help you avoid [ margin penalties ](https://support.zerodha.com/category/trading-and-markets/margins/margin-reporting-and-margin-penalty/articles/i-saw-margin-penalty-entries-on-my-ledger-what-is-margin-penalty-and-why-have-i-been-charged) from inadequate margin coverage. 
+  * **Regulatory restrictions:** You cannot place intraday orders for stocks in special categories including [ Trade-to-Trade (T2T), ](https://support.zerodha.com/category/trading-and-markets/trading-faqs/general/articles/what-are-trade-to-trade-stocks) [ ](https://support.zerodha.com/category/trading-and-markets/trading-faqs/trading-categories-and-groups/articles/what-is-asm) [ Graded Surveillance Measures (GSM), ](https://support.zerodha.com/category/trading-and-markets/trading-faqs/trading-categories-and-groups/articles/what-does-gsm-mean) and the Unsolicited SMS category.
+
+===== URL https://support.zerodha.com/category/trading-and-markets/alerts-and-nudges/kite-error-messages/articles/p-zp-category-stocks
+TITLE: Why is "Purchases are blocked as CDSL doesn't allow credit" error displayed?
+SECTION support cluster 10
+[p0091] # Why is "Purchases are blocked as CDSL doesn't allow credit" error displayed?
+This rejection message is displayed when you buy P or ZP category stocks. These stocks are not listed on CDSL and cannot be delivered to your demat account. 
+P-category stocks are restricted from buying due to their illiquidity, infrequent trading, and concerns related to depository matters and high taxation. Zerodha (Depository participant) maintains all demat accounts with CDSL (Depository). Once you buy the shares, CDSL delivers them to your demat account. If CDSL does not list a security, Zerodha cannot credit the shares in your demat account, and buy orders are blocked. 
+![](https://s3.ap-south-1.amazonaws.com/staticassets.zerodha.net/support-portal/2022/03/29/Article/JASYZLSO_p_zp_category_1.png)
+
+===== URL https://support.zerodha.com/category/trading-and-markets/alerts-and-nudges/nudges/articles/disable-order-slicing-nudge
+TITLE: How to disable order slicing nudge?
+SECTION support cluster 18
+[p0093] # How to disable order slicing nudge?
+The [ order slicing nudge ](https://support.zerodha.com/category/trading-and-markets/alerts-and-nudges/kite-alerts/articles/order-slicing-nudge) is a notification that appears to inform you that your large order will be split into multiple smaller orders to comply with exchange freeze quantity limits. You can request to disable this nudge by [ creating a ticket. ](https://support.zerodha.com/contact-us?article=disable-order-slicing-nudge&category=kite-alerts) Your request will be processed within 3 working days. 
+Disabling the nudge will not affect the order slicing functionality. 
+Still need help?
+[Create a ticket](https://support.zerodha.com/contact-us?article=disable-order-slicing-nudge&category=nudges)
+
+===== URL https://support.zerodha.com/category/your-zerodha-account/account-modification-and-segment-addition/account-modification/articles/how-do-i-deactivate-f-o-on-my-account
+TITLE: How to deactivate F&O, Commodity, or Currency segment?
+SECTION support cluster 14
+[p0110] # How to deactivate F&O, Commodity, or Currency segment?
+You can deactivate your F&O (Futures and Options), Commodity, or Currency segment in two ways: 
+
+##  Temporary deactivation 
+You can temporarily disable your F&O segment using the [ Kill switch feature. ](https://support.zerodha.com/category/console/segments/killswitch/articles/what-is-the-kill-switch) This keeps your segment disabled until you choose to enable it again. Before you disable a segment, ensure you have no open orders or positions. Once you disable a segment, you can re-enable it only after 12 hours.
+
+[p0111] ##  Deactivation through account modification 
+You can deactivate your F&O segment by submitting an account modification form: 
+**For individual accounts:**
+  1. Fill the account modification form 
+  2. [ E-sign ](https://support.zerodha.com/category/your-zerodha-account/account-modification-and-segment-addition/account-modification/articles/esign-via-digilocker) the form. 
+  3. Submit the form by [ creating a ticket. ](https://support.zerodha.com/contact-us?article=how-do-i-deactivate-f-o-on-my-account&category=account-modification)
+
+
+**For non-individual accounts:**
+  1. Fill the account modification form   
+
+  2. Add your company seal and authorised signature. 
+  3. Send the hard copy to: 
+
+
+Zerodha Customer Support Centre   
+#192A, 4th Floor, Kalyani Vista   
+3rd Main Road, JP Nagar 4th Phase   
+Bengaluru 560076 
+Your F&O segment will be deactivated within 2 working days. Once  it is deactivated, you’ll need to complete the [ F&O activation process to activate it again ](https://support.zerodha.com/category/console/segments/segment-addition/articles/how-do-i-enable-trading-futures-and-options) [ . ](https://support.zerodha.com/category/console/segments/segment-addition/articles/how-do-i-enable-trading-futures-and-options) **  
+**
+
+[p0112] ##  Things to keep in mind 
+  * Once the GTT triggers, if you have disabled the segment, your orders will be rejected. The same applies to basket orders and SIPs that get triggered. 
+  * Even if you disable the segment, your demat account remains open with Zerodha. Hence, you will still be charged [ Account Maintenance Charge (AMC). ](https://support.zerodha.com/category/account-opening/charges-at-zerodha/articles/what-is-the-annual-maintenance-charge)
+
+===== URL https://support.zerodha.com/category/account-opening/nri-account-opening/pis-non-pis/articles/migrate-from-orbis-to-zerodha-s-non-pis
+TITLE: How to migrate from Orbis CP to Zerodha’s Non-PIS account?
+SECTION support cluster 7
+[p0318] # How to migrate from Orbis CP to Zerodha’s Non-PIS account?
+Need help? 
+You can switch from your existing CP code setup to the Non-PIS account to trade F&O without CP code restrictions. As per the the mandatory CP code requirement for NRIs has been removed, allowing you to access all trading segments directly through your NRO Non-PIS account.
+
+[p0319] ##  Before you begin 
+Complete these requirements before starting the migration: 
+  * Close all open positions in your CP code account 
+  * Withdraw all funds from your CP code account 
+  * Verify no pending settlements or obligations 
+
+
+
+##  Steps to migrate 
+  1. **Request CP code deactivation from Orbis:** Email and confirm that you have closed all positions and withdrawn all funds. Wait for Orbis to send deactivation confirmation. 
+  2. **Request migration from Zerodha:** Once Orbis confirms deactivation, share the confirmation email by [ creating a ticket. ](https://support.zerodha.com/contact-us?article=migrate-from-orbis-to-zerodha-s-non-pis&category=pis-non-pis)
+  3. **Complete migration:** After Zerodha receives your request, wait up to 3 working days for processing. You will receive confirmation from Zerodha when the migration is completed.
+
+[p0320] ##  After migration 
+Your Non-PIS account will allow you to: 
+  * Trade equity delivery, intraday, and BTST 
+  * [ Trade Futures & Options (F&O) ](https://support.zerodha.com/category/console/segments/segment-addition/articles/how-do-i-enable-trading-futures-and-options) directly 
+  * [ Pledge securities ](https://support.zerodha.com/category/console/portfolio/pledging/articles/how-do-i-pledge-my-shares-to-get-collateral-margin) for margin 
+  * Invest in mutual funds 
+
+
+**Did you know?** NRO Non-PIS accounts will pay reduced brokerage of 0.5% or ₹50 per executed order (whichever is lower) across all segments. 
+Still need help?
+[Create a ticket](https://support.zerodha.com/contact-us?article=migrate-from-orbis-to-zerodha-s-non-pis&category=pis-non-pis)
+
+===== URL https://support.zerodha.com/category/account-opening/nri-account-opening/pis-non-pis/articles/pis-account-mapping-to-zerodha-account
+TITLE: How can a PIS account be mapped with Zerodha?
+SECTION support cluster 12
+[p0323] # How can a PIS account be mapped with Zerodha?
+Need help? 
+The process to map your [ Portfolio Investment Scheme (PIS) ](https://support.zerodha.com/category/account-opening/nri-account-opening/pis-non-pis/articles/what-is-a-pis-letter-and-how-do-i-get-this-pis-letter) account with Zerodha varies by bank. Each bank requires specific documents and follows different procedures for broker mapping. As per the NRIs are allowed to hold only one Portfolio Investment Scheme (PIS) permission with a single bank at any given time. 
+Additionally, only one broker can be mapped to each PIS account. This means if you already have a PIS account mapped to another broker, you cannot directly map the same account to Zerodha. However, if you want to trade with multiple brokers, you can use a PIS extension account with select banks that offer this facility.
+
+[p0324] ##  What is a PIS extension account? 
+A PIS extension account is a solution for NRIs who want to trade with multiple brokers. Banks create a second PIS account under your name using the same PIS permission. This extension account functions as a separate PIS account, allowing you to map it to a different broker while keeping your original PIS account with your existing broker. 
+Banks that offer PIS extension accounts: 
+  * HDFC Bank 
+  * Axis Bank 
+  * IndusInd Bank 
+  * ICICI Bank 
+
+
+Banks that do not offer PIS extension accounts: 
+  * IDFC Bank 
+  * Yes Bank 
+  * Kotak Mahindra Bank 
+
+
+With IDFC and Yes Bank, you can only trade with one broker at a time and must switch completely if you want to change brokers.
+
+[p0325] ##  How to map PIS accounts by bank? 
+
+###  HDFC Bank 
+HDFC Bank requires the Debit authorisation and Sweep-in declaration to map Zerodha as a broker. These forms are part of the PIS account opening application form and HDFC requires the hard copy of the same. 
+  * **Debit authorisation:** Updates the bank's records with your registered broker. 
+  * **Sweep-in declaration:** Allows the bank to debit your NRE/NRO account if your PIS account lacks sufficient funds. 
+
+
+If you specified Zerodha during the account opening process, your account will automatically map to Zerodha. 
+For multiple brokers, contact your HDFC Bank PIS relationship manager to request a PIS extension, then submit the extension letter to Zerodha when opening your account. 
+You must also [ provide an e-Net/CBX form ](https://support.zerodha.com/category/account-opening/nri-account-opening/pis-non-pis/articles/hdfc-enet-form-cbx) to enable Zerodha to view your HDFC PIS account balance and update margin on Kite.
+
+[p0326] ###  Axis Bank 
+Create a ticket and upload a signed copy of the Letter of Authority (LOA) Zerodha will coordinate with the bank to complete the process 
+  * **If switching from another broker:** Provide a Revocation Letter along with LOA to remove your existing broker before mapping to Zerodha. 
+  * **If you want multiple brokers:** Contact your Axis Bank Relationship Manager (RM) to request a PIS extension account.
+
+[p0327] ###  IndusInd Bank 
+  * **If you mentioned Zerodha during PIS account opening:** Your account automatically maps to Zerodha once your Zerodha account activates. Your balance will reflect in Kite after 2 working days. 
+  * **If switching from another broker:** Send a scanned copy of the broker change form to map your PIS account with Zerodha. 
+  * **For multiple brokers:** Contact your IndusInd PIS Relationship Manager (RM) to open a PIS extension account, then submit the new account details to Zerodha during account opening.
+
+[p0328] ###  ICICI bank 
+  * **If you mentioned Zerodha during the PIS account opening:** Your account automatically maps to Zerodha once your Zerodha account activates. Your balance will reflect in Kite after 2 working days. 
+  * **For multiple brokers:** Contact your ICICI Bank Relationship Manager (RM) to request a PIS extension account, then submit the new account details to Zerodha during account opening.
+
+[p0329] ###  IDFC Bank 
+  * Your PIS account automatically maps to Zerodha after opening your Zerodha account. Funds will reflect in Kite after 2 working days. 
+  * **If switching from another broker:** Update the broker via IDFC First Bank Internet banking: _Investment Tab → Portfolio Investment Scheme → Broker Update → Broker Addition_
+  * **Multiple brokers:** Not supported. You can only trade with one broker at a time.
+
+[p0330] ###  Yes Bank 
+  * **If you mentioned Zerodha during PIS account opening:** Your account automatically maps to Zerodha. 
+  * **If switching brokers or didn't specify Zerodha:** Provide a debit instruction from your registered email at Yes Bank. Zerodha will coordinate with the bank to complete mapping. 
+  * **Multiple brokers:** Not supported. You can only trade with one broker at a time.
+
+[p0331] ##  How can I change the PIS account after opening a Zerodha account? 
+If the PIS account you provided is already linked to another broker, you will need a PIS extension account to trade. To update this extension account, please submit a hard copy or e-signed copy of the modification form along with a self-attested copy of the PIS extension letter. 
+Courier all the documents to the following address: 
+Zerodha Customer Support Centre   
+#192A, 4th Floor, Kalyani Vista   
+3rd Main Road, JP Nagar 4th Phase   
+Bengaluru 560076 
+For further assistance, contact the bank. 
+Still need help?
+[Create a ticket](https://support.zerodha.com/contact-us?article=pis-account-mapping-to-zerodha-account&category=pis-non-pis)
+
+===== URL https://support.zerodha.com/category/trading-and-markets/trading-faqs/general/articles/generate-cdsl-tpin
+TITLE: How to generate CDSL TPIN to authorise delivery sell transactions
+SECTION support cluster 1
+[p0104] # How to generate the CDSL TPIN required to authorise the CNC sell transactions?
+You can activate [ DDPI ](https://support.zerodha.com/category/account-opening/offline-account-opening/oq-offline-accounts/articles/demat-debit-and-pledge-instruction) for your Zerodha account to skip placing CDSL TPIN authorisation requests every time you place long-standing orders like [ GTT. ](https://support.zerodha.com/category/trading-and-markets/charts-and-orders/gtt/articles/what-is-the-good-till-triggered-gtt-feature)
+As per CDSL regulation, if you are a non-DDPI/POA customer, you must use [ CDSL TPIN ](https://support.zerodha.com/category/trading-and-markets/corporate-actions/general/articles/tpin-preauthorisation) and OTP to authorise the debit of securities from your [ demat account ](https://support.zerodha.com/category/account-opening/glossary/stock-markets/articles/what-is-a-demat-account#:~:text=Demat%20account%3A%20A%20demat%20account,investments%20after%20you%20purchase%20them.) for delivery sale transactions. 
+You can generate a new TPIN by following these steps:
+
+[p0105] ##  On Kite app 
+  1. Tap on _Portfolio._
+  2. Tap on the authorise icon. 
+  3. Tap on _Forgot CDSL TPIN?_
+
+
+![](https://s3.ap-south-1.amazonaws.com/staticassets.zerodha.net/support-portal/2023/12/12/Article/E0FPUHQY_authorise_sell.gif)   
+
+TPIN will be sent to the registered email and phone number. 
+
+##  Generate TPIN from CDSL website 
+To regenerate a new TPIN from CDSL website, follow these steps: 
+  1. Visit 
+  2. Enter your [ 16-digit demat ID ](https://support.zerodha.com/category/your-zerodha-account/dp-id-and-bank-details/dp-id-bo-id/articles/dp-name-dp-id-bo-id-and-demat-id) and PAN.   
+
+  3. Enter the captcha and tap on _Next._
+  4. Enter the OTP received on the registered email and number. 
+  5. Tap on _Next._
+  6. TPIN will be sent to the registered email and mobile number. 
+
+
+![](https://s3.ap-south-1.amazonaws.com/staticassets.zerodha.net/support-portal/2023/07/05/Article/U806Y3P3_generate_tpin.gif)
+
+[p0106] ##  Things to keep in mind 
+  * You can also set your preferred TPIN by visiting 
+  * For NRI accounts, CDSL sends the TPIN only to your registered email address. 
+
+
+[ Terms and conditions for demat consent  ](https://zerodha.com/tos/demat-consent)   
+
+Still need help?
+[Create a ticket](https://support.zerodha.com/contact-us?article=generate-cdsl-tpin&category=general)
+
+===== URL https://support.zerodha.com/category/account-opening/nri-account-opening/process-nri/articles/address-change-nri-account
+TITLE: How can I change the address linked to my NRI Zerodha account?
+SECTION support cluster 7
+[p0337] # How can I change the address linked to my NRI Zerodha account?
+Need help? 
+You can change the address registered with your [ NRI Zerodha account ](https://zerodha.com/open-account/nri/) only through an offline process, unlike resident individual accounts that you can change online.
+
+[p0338] ##  Important requirements 
+You are considered a Non-Resident Indian (NRI) if you are a citizen of India or a Person of Indian Origin (PIO) who resides outside India for more than 182 days. If you hold a resident individual account after becoming an NRI, you must convert it to an NRI-NRO account. 
+  * **ITD status:** NRIs and PIOs must ensure that their [ residential status ](https://support.zerodha.com/category/your-zerodha-account/your-profile/mail-queries/articles/nri-and-pio-pan-aadhar-linking) is marked as Non-resident on the ITD website before opening an account. 
+  * **Document notarisation:** If your KYC status is updated as Non-resident with the latest address, you only need self-attested copies. If not updated as a Non-resident with the latest address, you must [ notarise documents ](https://support.zerodha.com/category/account-opening/nri-account-opening/process-nri/articles/nri-proof-attestation-rupeeflo) through the Indian embassy, authorised officials of overseas branches of scheduled commercial banks registered in India, public notaries, court magistrates, judges, or the Indian embassy/consulate general in your country. The attesting authority should affix a _Verified with original_ stamp, name, designation, authority or employee code, signature and date. [ Create a ticket ](https://support.zerodha.com/contact-us?article=how-to-open-an-account-as-a-nri&category=process-nri) mentioning your PAN and date of birth to check your KYC status.
+
+[p0339] ##  Documents required for address change   
+  
+|  **Type of document**  |  **Requirements**  |  
+| --- | --- |  
+|  Account modification form   | 
+  * Account modification form   
+Sample copy 
+  * Ensure that the signature on the account modification forms matches the signature in the existing account. The signature in the existing account can be found by visiting [ console.zerodha.com/account/documents, ](https://console.zerodha.com/account/documents) selecting _Signature proof_ in the drop-down menu, and clicking on _E-mail to me._
+
+ |  
+|  Foreign Account Tax Compliance Act (FATCA) declaration   | 
+  * FATCA declaration   
+Sample FATCA form 
+  * TINs for countries can be found by visiting The common TINs are as follows: 
+    * USA: SSN, EIN or ITIN 
+    * Canada: SIN 
+    * UK: UTR or NINO 
+    * Singapore: NRIC or FIN 
+    * Australia: TFN   
+
+
+ |  
+|  Passport   | 
+  * Indian passport 
+    * Self-attested and notarised valid passport copy with the place of birth as India and a valid visa. 
+  * Foreign passport 
+    * Self-attested and notarised valid passport, visa and the PIO, OCI or resident card. 
+
+ |  
+|  Address proof   | 
+  * Self-attested and notarised copy of the Indian address proof if available. 
+  * Self-attested and notarised copy of the overseas address proof. The address proof can be any of the following: 
+    * Driving licence 
+    * Foreign passport 
+    * Utility bills 
+    * Bank statement 
+    * Banker's letter attested by the bank (on the bank's letterhead) 
+    * Rental agreement, or lease, or sale deed 
+    * Mariner’s declaration or certified copy of Continuous Discharge Certificate (CDC) in case of Merchant Navy NRIs 
+    * Resident permit card 
+    * Overseas Citizen of India (OCI) card 
+
+ |  
+|  PAN   | 
+  * Self-attested PAN copy. 
+
+ |
+
+[p0340] ##  Submission process 
+  1. Email soft copies of forms to for review. 
+  2. Make corrections if requested. 
+  3. Courier documents to: 
+
+
+Zerodha Customer Support Centre   
+#192A, 4th Floor, Kalyani Vista   
+3rd Main Road, JP Nagar 4th Phase   
+Bengaluru 560076 
+**Charges:** ₹25 + 18% GST, debited from your Zerodha account. 
+**Time taken:** Zerodha processes the request within 3 working days of receiving the documents and sends a confirmation email once the address change is completed.
+
+===== URL https://support.zerodha.com/category/trading-and-markets/kite-features/nudges/articles/what-is-nudge
+TITLE: What is Nudge?
+SECTION support cluster 18
+[p0017] # What is Nudge?
+Nudges are real-time alerts shown on Kite, our trading platform, that warn users of risks associated with a particular trade before they execute the trade. Nudge alerts show up on the order window. 
+Here are a few instances where a Nudge is displayed: 
+  * **For[ Trade to Trade (T2T) stocks. ](https://support.zerodha.com/category/trading-and-markets/corporate-actions/general/articles/what-are-trade-to-trade-stocks) **
+
+
+This nudge is displayed when trading in T2T stocks. Exchanges move stocks that are extremely speculative or are suspected of price manipulation to the Trade to Trade (T2T) segment. Intraday trades are not allowed in the T2T segment since all buy and sell transactions will be compulsorily delivered (T+1 settlement). 
+With delivery trades, the stocks sold are first debited from the demat account, and the stocks purchased are then credited to the demat account on T+1 day. 
+  * **For stocks circulated by unauthorised or unregistered entities via social media.**
+
+
+This nudge is displayed if stock tips are circulated to manipulate a stock's price. See  [ I am getting a lot of unsolicited stocks tips SMS messages ever since I opened a trading account, how do I stop these?  ](https://support.zerodha.com/category/your-zerodha-account/your-profile/general-profile-questions/articles/i-am-getting-a-lot-of-unsolicited-stocks-tips-sms-messages-ever-since-i-opened-a-trading-account-how) to know how to report such messages. 
+![](https://s3.ap-south-1.amazonaws.com/staticassets.zerodha.net/support-portal/2022/07/19/Article/PV85008Y_social_media_sms.png)   
+
+  * **For stocks undergoing corporate action such as bonus or stock split.**
+
+
+This nudge is displayed to inform the users that the sudden drop in the stock price is due to a corporate action and not because of a loss. 
+![](https://s3.ap-south-1.amazonaws.com/staticassets.zerodha.net/support-portal/2022/07/19/Article/961RYOQR_nudge-split.png)   
+
+  * **For stocks undergoing[ Insolvency Resolution Process (IRP). ](https://support.zerodha.com/category/trading-and-markets/corporate-actions/general/articles/irp-stage-insolvency-resolution-process-ibc) **
+
+
+This nudge is displayed for companies that are undergoing IRP, informing you about the risks of investing in such companies. There is a high chance of losing your entire investment if the shares are extinguished as part of the acquisition of the company. 
+![](https://s3.ap-south-1.amazonaws.com/staticassets.zerodha.net/support-portal/2022/07/19/Article/3KPCR6L9_nudge-Insolvency_bankruptcy.png)   
+
+  * **For illiquid stocks.**
+
+
+Stocks with market cap under ₹100 crores tend to be illiquid. They are also subject to price manipulation through pump and dump to move money illegally from one account to another. 
+![](https://s3.ap-south-1.amazonaws.com/staticassets.zerodha.net/support-portal/2022/07/19/Article/XL2Z2TXE_illiquid-nudge.png)   
+
+After you click on _Buy,_ you will receive a secondary prompt for this. 
+![](https://s3.ap-south-1.amazonaws.com/staticassets.zerodha.net/support-portal/2022/07/19/Article/L8B3B81Q_illiquid-nudge-2.png)   
+
+  * **For Rights entitlement (RE).**
+
+
+This nudge is displayed to educate you that REs are temporary listed rights which will lapse if not applied for, with the chances of losing your entire investment. Hence, trading REs can be risky. 
+![](https://s3.ap-south-1.amazonaws.com/staticassets.zerodha.net/support-portal/2022/07/19/Article/THBRJBT5_Rights_entitlement.png)   
+
+  * **For stocks to be suspended.**
+
+
+This nudge is displayed for stocks that are going to be [ suspended ](https://support.zerodha.com/category/trading-and-markets/trading-faqs/trading-categories-and-groups/articles/what-does-suspension-of-trading-in-a-stock-mean) by exchanges. Buying these stocks could result in losing your entire capital invested. The reasons for suspension can vary. 
+![](https://s3.ap-south-1.amazonaws.com/staticassets.zerodha.net/support-portal/2022/07/19/Article/28D74MTM_Suspended_stocks_nudge.png)
+
+===== URL https://support.zerodha.com/category/account-opening/nri-account-opening/pis-non-pis/articles/difference-between-pis-and-non-pis
+TITLE: What is the difference between a PIS and a NON-PIS account?
+SECTION support cluster 2
+[p0317] # What is the difference between a PIS and a NON-PIS account?
+Need help? 
+NRIs can invest in India through two routes: [ PIS ](https://support.zerodha.com/category/account-opening/nri-account-opening/pis-non-pis/articles/what-is-a-pis-letter-and-how-do-i-get-this-pis-letter) and Non-PIS. The differences between them are as follows:   
+|  **Portfolio Investment Scheme (PIS) account**  |  **Non-PIS (recommended)**  |  
+| --- | --- |  
+|  Investments can be made from both [ NRE and NRO bank accounts. ](https://support.zerodha.com/category/account-opening/nri-account-opening/process-nri/articles/what-are-nre-and-nro-accounts-and-is-it-mandatory-to-open-a-nri-account)  |  Only NRO accounts are supported.   |  
+|  The NRE or NRO account should be with a [ partner bank. ](https://support.zerodha.com/category/account-opening/nri-account-opening/pis-non-pis/articles/pis-account-mapping-to-zerodha-account)  |  NRO account can be with any bank.   |  
+|  A [ PIS permission letter ](https://support.zerodha.com/category/account-opening/nri-account-opening/pis-non-pis/articles/what-is-a-pis-letter-and-how-do-i-get-this-pis-letter) from RBI has to be obtained via the partner bank.   |  A PIS permission letter from RBI is not required.   |  
+|  Funds from the bank account have to be transferred to the PIS first. The bank conveys this information to Zerodha, after which the funds become available in the trading account. This can take up to one working day.   |  Funds for investing are transferred from the NRO account instantly to the trading account using net banking.   |  
+|  The bank deducts and pays TDS on short-term capital gains (20%) and long-term capital gains (12.5% above ₹1,25,000 per year).   |  Zerodha handles TDS on the account. There are no additional charges for collecting and reporting TDS.   |  
+|  Brokerage is 0.5% or ₹200 per executed order, whichever is lower.   
+ |  Brokerage is 0.5% or ₹50 per executed order, whichever is lower.   |  
+|  Banks charge up to ₹300 per contract note (per day of trading).   |  There are no charges for contract notes.   |  
+|  Banks charge an additional AMC (Annual Maintenance Charge) of up to ₹1,500 per year.   |  Standard AMC of ₹500 + 18% GST per year.   |  
+|  The global restrictions on maximum foreign or NRI shareholding in a company by RBI are applicable. For example, if HDFC Bank has hit the cap of maximum foreign shareholding, no new NRI PIS purchases will be allowed in the stock.   |  No restrictions.   |  
+|  BTST (Buy Today Sell Tomorrow) is not available.   |  BTST is available.   |  
+As an NRI, you can choose to open an NRO–Non-PIS account or an NRE–PIS account. However, there are certain [ trading restrictions applicable to NRIs. ](https://support.zerodha.com/category/account-opening/nri-account-opening/trading/articles/segments-in-which-nris-are-allowed-to-trade)
+
+===== URL https://support.zerodha.com/category/account-opening/nri-account-opening/pis-non-pis/articles/nri-funds-not-seen-on-trading-account
+TITLE: Why are funds added to the PIS account not reflected in the Zerodha account?
+SECTION support cluster 12
+[p0332] # Why are funds added to the PIS account not reflected in the Zerodha account?
+Need help? 
+Your PIS funds may not appear in Zerodha for these reasons: 
+  * Funds update one day after you add them to your PIS account, only during market hours. 
+  * Your PIS account may not be mapped to Zerodha. The [ process to map your PIS account with Zerodha varies by bank. ](https://support.zerodha.com/category/account-opening/nri-account-opening/pis-non-pis/articles/pis-account-mapping-to-zerodha-account)
+  * Funds transferred on bank holidays will be updated one working day after the next bank working day. For example, if you transfer funds on a Monday bank holiday, and Tuesday is the next working day, your funds will be updated on Wednesday.
+
+===== URL https://support.zerodha.com/category/your-zerodha-account/your-profile/ticket-creation/articles/how-do-i-create-a-ticket-at-zerodha
+TITLE: How can I create a ticket or raise a complaint at Zerodha?
+SECTION support cluster 1
+[p0200] # How can I create a ticket or raise a complaint at Zerodha? 
+To place an investor grievance complaint, see [ How to place an investor grievance complaint at Zerodha? ](https://support.zerodha.com/category/your-zerodha-account/your-profile/ticket-creation/articles/how-do-i-place-a-complaint-at-zerodha)
+You can submit queries or raise complaints by creating a ticket on Zerodha's support portal. 
+To create a ticket: 
+  1. Search for the appropriate article on [ support.zerodha.com. ](https://support.zerodha.com/)
+  2. Scroll to the bottom of the page and tap on _Create ticket._
+  3. Select Yes or No from the drop-down menu for the question _If you have a Zerodha account, we can help you more effectively. Would you like to log in?_
+  4. Log in with your Zerodha credentials or enter your email and OTP. 
+  5. Enter your query details under _Describe your issue in detail._
+  6. Tap on Choose file if you want to attach a file (maximum 6 files, each smaller than 5 MB). 
+  7. Tap on _Create ticket._
+
+
+![](https://s3.ap-south-1.amazonaws.com/staticassets.zerodha.net/support-portal/2025/07/28/Article/E0OFFZ3Q_RoVTMJ0DaTvdwFhT1753674645.gif)
+Zerodha will reply to your ticket within 2 working days. You can [ track your tickets on the support portal or via email. ](https://support.zerodha.com/category/your-zerodha-account/your-profile/ticket-creation/articles/track-complaints-or-tickets)
+
+===== URL https://support.zerodha.com/category/trading-and-markets/corporate-actions/general/articles/what-are-trade-to-trade-stocks
+TITLE: What are Trade to Trade or T2T stocks?
+SECTION support cluster 18
+[p0098] # What are Trade to Trade or T2T stocks?
+Trade to Trade (T2T) stocks are highly speculative stocks or those suspected of price manipulation that exchanges move to a special segment. You cannot trade these stocks intraday, as all buy and sell transactions require compulsory delivery.
+
+[p0099] ##  Key restrictions for T2T stocks 
+  * **No intraday trading allowed:** You must take delivery of all T2T stock purchases and cannot square off positions on the same day. When you sell and buy T2T stock on the same day, the [ new buy average will be the price of your latest purchase. ](https://support.zerodha.com/category/console/portfolio/console-holdings/articles/trade-to-trade-buy-average)
+  * **T+1 selling rule:** If you buy a T2T stock, you cannot sell it on the same day. You can only sell your T2T stocks on the next trading day (T+1 day).
+
+[p0100] ##  BTST trading limitations 
+When you sell [ T1 holdings (Buy Today Sell Tomorrow or BTST trades), ](https://support.zerodha.com/category/console/portfolio/holdings/articles/t1-holdings-proceeds) you cannot use the credit from these sales on the same day due to regulatory restrictions. This applies to all T1 holdings, not just T2T stocks. 
+For detailed information about these restrictions, you can review the regulatory guidelines and  [ What are the risks involved in BTST? ](https://support.zerodha.com/category/trading-and-markets/corporate-actions/general/articles/btst-risk)
+
+##  How to check if your stock is in T2T segment 
+You can find the series in which your stock currently trades by visiting the NSE and BSE websites. 
+![](https://s3.ap-south-1.amazonaws.com/staticassets.zerodha.net/support-portal/2022/01/14/Article/MA1D9P2K_one.png)   
+
+![](https://s3.ap-south-1.amazonaws.com/staticassets.zerodha.net/support-portal/2022/01/14/Article/FNNQJ371_two.png)
+
+===== URL https://smallcase.zerodha.com/
+TITLE: smallcase - Invest in ideas
+SECTION main cluster 19
+[p0052] [Skip to main content](https://smallcase.zerodha.com/#main-content)
+[Discover](https://smallcase.zerodha.com/discover)[Create](https://smallcase.zerodha.com/create)[Watchlist](https://smallcase.zerodha.com/watchlist)
+Stop picking stocks you don't understand
+
+# Invest in ideas with smallcases
+smallcases are modern investment products that help you build a diversified, low-cost & long term portfolio
+[Get Started](https://kite.zerodha.com/connect/login?api_key=12hpqpbfwnxyvud8&redirect_params=path%3D%252F%26params%3D)What is smallcase
+What is a smallcase?
+
+[p0053] ## A smallcase is a basket of stocks that reflects an idea
+For e.g., **Rising Rural Demand** smallcase benefits from growing rural consumption. You can invest in all the stocks in 1 click, track & manage your smallcase seamlessly & securely, with your Zerodha account.
+![](https://assets.smallcase.com/images/landing-pages/zerodha.png)
+smallcases are the best way to invest in equities
+
+[p0054] ## Portfolio investing, done right
+![](https://smallcase.zerodha.com/)
+
+## Diversify & lower your risks
+Investing in multiple stocks protects you against volatility in a specific stock, **making smallcases less riskier**
+![](https://smallcase.zerodha.com/0cbccfe248dbbab92b6d.svg)
+
+## Created by experts
+smallcases are created by India’s leading finance experts & **backed by solid research**
+![](https://smallcase.zerodha.com/c4951d9bf082400e461a.svg)
+
+[p0055] ## Stay in control
+**We don't hold your stocks. You do.** Earn dividends, view how each stock is performing & invest without lock-in periods
+Ideas you won't find anywhere else
+
+## Build your long term portfolio with smallcases
+![](https://smallcase.zerodha.com/3ef8233233d9b04830b3.png)
+
+### Timeless Asset Allocation
+Low risk investing with a smallcase of equity, fixed income & gold ETFs
+
+[p0056] ### A stable core for your portfolio
+A recession proof smallcase with stable returns, making Timeless Asset the right way to get started
+[Get Started](https://smallcase.zerodha.com/awi)
+![](https://smallcase.zerodha.com/)
+
+### Growth Investing Strategies
+Companies expected to exponentially grow their sales and profits
+
+### The best of growth and efficiency
+Invest in companies that are expected to outperform the market and their industry
+[Get Started](https://smallcase.zerodha.com/discover/all?count=11&investmentStrategies=growth)
+![](https://smallcase.zerodha.com/fdb0bf96cbc83205e1c1.png)
+
+[p0057] ### Theme or Model Based
+Choose from trending market themes & strategies that you believe in
+
+### High risk, high return
+Invest in ideas around you or strategies of celebrated investors based on fundamental or technical models
+[Get Started](https://smallcase.zerodha.com/discover/all?count=11&type=Model-based&type=Thematic)
+[Discover all smallcases](https://smallcase.zerodha.com/discover/all)
+Everything you need to invest
+
+[p0058] ## Simple, quick & delightful investing for you
+![](https://smallcase.zerodha.com/)Buy multiple stocks in 1 click
+Place orders for up to 50 stocks in 1 click as a smallcase and save time
+![](https://smallcase.zerodha.com/)Track smallcases anytime, anywhere
+Track & manage seamlessly with a real time index value, inclusive of corp. actions & dividends
+![](https://smallcase.zerodha.com/)Invest regularly with SIPs
+Invest in a disciplined manner by starting a SIP on your smallcase for every week, month or quarter
+![](https://smallcase.zerodha.com/)Create your own smallcase
+Be your own fund manager & invest in your ideas by creating a smallcase of up to 50 stocks
+![](https://smallcase.zerodha.com/)
+Sorry, your browser does not support embedded videos,
+![](https://smallcase.zerodha.com/)
+
+[p0059] ### Buy multiple stocks in 1 click
+Place orders for up to 50 stocks in 1 click as a smallcase and save time
+![](https://smallcase.zerodha.com/)
+Sorry, your browser does not support embedded videos,
+![](https://smallcase.zerodha.com/)
+
+### Track smallcases anytime, anywhere
+Track & manage seamlessly with a real time index value, inclusive of corp. actions & dividends
+![](https://smallcase.zerodha.com/)
+Sorry, your browser does not support embedded videos,
+![](https://smallcase.zerodha.com/)
+
+[p0060] ### Invest regularly with SIPs
+Invest in a disciplined manner by starting a SIP on your smallcase for every week, month or quarter
+![](https://smallcase.zerodha.com/)
+Sorry, your browser does not support embedded videos,
+![](https://smallcase.zerodha.com/)
+
+### Create your own smallcase
+Be your own fund manager & invest in your ideas by creating a smallcase of up to 50 stocks
+Don't take our word for it
+
+[p0061] ## Join a new wave of investors
+![](https://smallcase.zerodha.com/)![](https://smallcase.zerodha.com/)
+@smallcaseHQ has done a better job in declaring/ showing returns, fees more conspicuously!
+Harish N
+![](https://smallcase.zerodha.com/)![](https://smallcase.zerodha.com/)
+Take a bow! 🙏🏻 The ease at which you make equity investing happen - such a breath of fresh air!
+Aadil Bandukwala
+![](https://smallcase.zerodha.com/)![](https://smallcase.zerodha.com/)
+Dividend tracker in smallcases! It keeps getting better :)
+Aamna Khan
+![](https://smallcase.zerodha.com/)![](https://smallcase.zerodha.com/)
+Fallen in love with @smallcaseHQ - what a smooth, smooth product. Anybody else here using it?
+Tanmay Bhat
+![](https://smallcase.zerodha.com/)![](https://smallcase.zerodha.com/)
+@smallcaseHQ has done a better job in declaring/ showing returns, fees more conspicuously!
+Harish N
+![](https://smallcase.zerodha.com/)![](https://smallcase.zerodha.com/)
+I have been using @smallcaseHQ for last 2 months. And that's really something. I will recommend my other friends to use this. Thanks @smallcaseHQ. Doing a great job #investing
+Rahul Mondal
+![](https://smallcase.zerodha.com/)![](https://smallcase.zerodha.com/)
+Take a bow! 🙏🏻 The ease at which you make equity investing happen - such a breath of fresh air!
+Aadil Bandukwala
+![](https://smallcase.zerodha.com/)![](https://smallcase.zerodha.com/)
+Dividend tracker in smallcases! It keeps getting better :)
+Aamna Khan
+![](https://smallcase.zerodha.com/b537a88b56cc3b21b587.svg)
+
+[p0062] ## Become a better investor
+[Start Investing Today](https://kite.zerodha.com/connect/login?api_key=12hpqpbfwnxyvud8&redirect_params=path%3D%252F%26params%3D)
+![](https://smallcase.zerodha.com/1778d9d5bd4015273088.svg)
+
+## Frequently Asked Questions
+
+### Understanding smallcases
+What is a smallcase?
+A smallcase is a basket of exchange traded securities (like stocks & ETFs) to reflect a certain objective (ideas, themes, strategies). A smallcase has a minimum of 2 securities and a maximum of 50 securities.
+How is it different from stocks?
+Investing in a basket of stocks gives you diversification benefits that minimize stock-specific risk. Instead of picking stocks, you can invest in ideas you believe in with research-backed portfolios that are tied to relatable themes.
+What are the fees involved?
+You will be charged a flat fee of ₹100+GST for lumpsum investments (first buy & invest more orders) and ₹10+GST for SIP orders both capped at 1.5% of your investment amount. There are no charges for the Rebalance, Manage & Exit orders.
+
+[p0063] ### Investing in smallcases
+Which smallcase should I invest in?
+smallcases work best when used for long-term investing. So ideally, you should be investing in a smallcase whose theme/strategy you think will do well in long run. Additionally, you can use risk labels assigned to smallcases to find one that suits your risk appetite.
+How do I track my smallcases?
+When you invest in a smallcase, the index value is set to 100 on the day of investment - this helps you track the total returns without having to monitor each stock. You can also use the performance metrics to get a more detailed understanding of your smallcase.
+Can I add or remove stocks myself?
+With smallcases, you have complete flexiblity over your investments, so you can add or remove stocks anytime with the 'manage' option. However, please ensure that you don't sell any smallcase stocks directly on the trading platform.
+Are there any lock in periods?
+There are no lock-in periods, so you may sell your smallcases anytime. As a concept however, smallcases work best when used for long-term investing.
+
+[p0064] ### Do's and Don'ts
+Start an SIP to invest periodically
+Once you have invested in a smallcase, you can safeguard your investments from market volatility by starting SIP to invest more regularly. When your SIP instalment is due, you can confirm investing more in 2 clicks.
+Rebalance your smallcases regularly
+Rebalancing is the process of ensuring the constituents of the smallcase continue to be true to the underlying idea/strategy. You can apply rebalance updates to your smallcase in 2 clicks to ensure it is on track with the strategy.
+Do not sell stocks on broker platform
+To ensure that your smallcase constituents are in sync with your holdings, please refrain from selling smallcase stocks on the trading platform. Any sell orders placed directly on the trading platform won't reflect in your smallcase.
+Don't let emotion drive investment decisions
+You can assess how the theme that you have invested in is playing out and reap its benefits only when you stay invested for a long term. It's best to not base investment decisions on short-term fluctuations.
+
+===== URL https://support.zerodha.com/category/account-opening/nri-account-opening/pis-non-pis/articles/convert-nro-pis-account-to-nro-non-pis-account
+TITLE: What documents are required to convert an NRO PIS account to an NRO Non-PIS account?
+SECTION support cluster 7
+[p0313] # What documents are required to convert an NRO PIS account to an NRO Non-PIS account?
+Need help? 
+You need to [ create a ticket ](https://support.zerodha.com/contact-us?article=convert-nro-pis-account-to-nro-non-pis-account&category=pis-non-pis) with Zerodha and submit the following documents to convert your NRO PIS account to an NRO Non-PIS account.
+
+[p0314] ##  Required documents 
+
+###  Account modification form 
+  * Download and fill the account modification form 
+  * Mention your NRO PIS details under Existing details 
+  * Mention your NRO Non-PIS details under New details 
+  * Sign in the First/Sole Holder or Guardian (in case of minor) box 
+
+
+Refer to the sample copy for guidance on completing the form
+
+[p0315] ###  Tariff sheet 
+  * Download and fill the tariff sheet 
+  * Sign in the _Client Signature box_
+
+
+Refer to the sample copy for guidance on completing the form 
+
+##  Important instructions 
+  * Do not initiate any transactions until you receive the confirmation email 
+  * You can close your PIS account after Zerodha maps your NRO Non-PIS account 
+  * If you notice discrepancies in buy averages, you can [ update them manually. ](https://support.zerodha.com/category/console/portfolio/console-holdings/articles/how-to-update-buy-average)
+
+
+Zerodha will update your new account details within 3 working days. Once the conversion is complete, you will receive a confirmation email at your registered email address.
+
+===== URL https://support.zerodha.com/category/account-opening/charges-at-zerodha/articles/what-is-the-annual-maintenance-charge
+TITLE: Account Maintenance Charge (AMC): Explanation and slabs of charges
+SECTION support cluster 10
+[p0046] # What is Account Maintenance Charge (AMC)?
+AMC is free for the first year for all resident individual accounts opened on or after 1st June 2026. 
+Account Maintenance Charge (AMC), previously known as Annual Maintenance Charge, is the fee you pay to maintain your demat account with Zerodha. Zerodha charges AMC quarterly, i.e., every 91 days from your account opening date, and deducts it directly from your Zerodha account. AMC is posted in your [ funds statement. ](http://console.zerodha.com/funds/statement) You can also [ pay your AMC in advance ](https://support.zerodha.com/category/account-opening/resident-individual/ri-charges/articles/upfront-amc) for 1 to 5 years. 
+The first year AMC waiver applies only to the primary demat account. If you open a secondary demat account, applicable AMC charges will be levied on the secondary demat account from the date it is opened
+
+[p0047] ##  AMC charges for Basic Services Demat Account (BSDA) 
+Only resident individual and NRI accounts are eligible for [ Basic Services Demat Account (BSDA). ](https://support.zerodha.com/category/account-opening/online-account-opening/online-account-opening-process/articles/how-to-open-a-basic-service-demat-account-at-zerodha) The AMC for a BSDA is charged based on the value of the holdings and is as follows:
+
+[p0048] ###  Resident individual   
+|  Slab   |  Account value   |  AMC   |  
+| --- | --- | --- |  
+|  1   |  Up to ₹4,00,000   |  ₹0   |  
+|  2   |  ₹4,00,001 to ₹10,00,000   |  ₹25 per quarter + 18% GST   |  
+|  3   |  Above ₹10,00,000   |  ₹75 per quarter + 18% GST   |
+
+[p0049] ###  Non-Resident Individual (NRI)   
+|  Slab   |  Account value   |  AMC   |  
+| --- | --- | --- |  
+|  1   |  Up to ₹4,00,000   |  ₹0   |  
+|  2   |  ₹4,00,001 to ₹10,00,000   |  ₹25 per quarter + 18% GST   |  
+|  3   |  Above ₹10,00,000   |  ₹125 per quarter + 18% GST   |  
+Your account will not qualify as BSDA if your holding value exceeds ₹10,00,000.
+
+[p0050] ##  AMC charges for non-BSDA accounts   
+  
+|  **Type of account**  |  **Annual charges**  |  **Quarterly charges**  |  
+| --- | --- | --- |  
+|  Individual, HUF, and partnership firms   |  ₹300 + 18% GST   |  ₹75 + 18% GST   |  
+|  NRI   |  ₹500 + 18% GST   |  ₹125 + 18% GST   |  
+|  Corporates, i.e. LLPs and private & public companies   |  ₹1,000 + 18% GST   |  ₹250 + 18% GST   |  
+|  IL&FS demat (accounts opened before 15th Sep 2015)   |  ₹400 + 18% GST   |  ₹100 + 18% GST   |
+
+[p0051] ##  AMC charges for a secondary demat account 
+If you have a [ secondary demat account ](https://support.zerodha.com/category/account-opening/resident-individual/ri-online/articles/open-secondary-demat-account-zerodha#h_37719589687491755676369020) with Zerodha, you will be charged ₹300 + 18% GST annually (₹75 + 18% GST quarterly) for each account separately: 
+  * ₹300 + 18% GST for your primary account 
+  * ₹300 + 18% GST for your secondary account 
+
+
+Your accounts will not qualify as BSDA accounts when you have multiple demat accounts. BSDA criteria require you to have only one demat account. Even if your primary account has holdings worth ₹20,000 and your secondary account has holdings worth ₹40,000 (both under the ₹4 lakh BSDA limit individually), you will still pay regular AMC charges for both accounts instead of the reduced BSDA charges. 
+**Did you know?**
+  * There is no AMC for [ minor accounts at Zerodha. ](https://zerodha.com/open-account/minor/)
+  * You can [ refer friends and family ](https://zerodha.com/refer/) to open a Zerodha account and earn referral points, which can be used to pay AMC. The waiver for one year of AMC requires 900 reward points. 
+
+
+Still need help?
+[Create a ticket](https://support.zerodha.com/contact-us?article=what-is-the-annual-maintenance-charge&category=ri-charges)
+
+===== URL https://zerodha.com/products
+TITLE: Zerodha's Products: Our technology, trading and investment platforms
+SECTION main cluster 17
+[p0042] [Skip to main content](https://zerodha.com/products#content)
+
+# Zerodha Products
+Sleek, modern, and intuitive trading platforms 
+Check out our [investment offerings →](https://zerodha.com/investments)
+[ ![](https://zerodha.com/static/images/products-kite.png) ](https://zerodha.com/products/kite)
+
+## Kite
+Our ultra-fast flagship trading platform with streaming market data, advanced charts, an elegant UI, and more. Enjoy the Kite experience seamlessly on your Android and iOS devices. 
+[Try demo ](https://kite-demo.zerodha.com)
+[Learn more ](https://zerodha.com/products/kite)
+
+[p0043] ## Console
+The central dashboard for your Zerodha account. Gain insights into your trades and investments with in-depth reports and visualisations. 
+[Learn more ](https://zerodha.com/products/console)
+[ ![](https://zerodha.com/static/images/products-console.png) ](https://zerodha.com/products/console)
+[ ![](https://zerodha.com/static/images/products-coin.png) ](https://coin.zerodha.com)
+
+## Coin
+Buy direct mutual funds online, commission-free, delivered directly to your Demat account. Enjoy the investment experience on your Android and iOS devices. 
+[Coin ](https://coin.zerodha.com)
+
+[p0044] ## Kite Connect API
+Build powerful trading platforms and experiences with our super simple HTTP/JSON APIs. If you are a startup, build your investment app and showcase it to our clientbase. 
+[Kite Connect ](https://zerodha.com/products/api/)
+[ ![](https://zerodha.com/static/images/kite-trade/landing.svg) ](https://zerodha.com/products/api/)
+
+## Varsity mobile
+An easy to grasp, collection of stock market lessons with in-depth coverage and illustrations. Content is broken down into bite-size cards to help you learn on the go. 
+Want to know more about our technology stack? Check out the blog.
+
+## The Zerodha Universe
+Extend your trading and investment experience even further with our partner platforms 
+  
+  
+
+  
+  
+[ ![](https://zerodha.com/static/images/products/smallcase-logo.png)  
+Thematic investing platform   
+that helps you invest in diversified   
+baskets of stocks on ETFs. ](https://smallcase.zerodha.com)
+  
+  
+
+[Sign up for free](https://zerodha.com/open-account/)
+
+===== URL https://support.zerodha.com/category/account-opening/nri-account-opening/pis-non-pis/articles/what-is-a-pis-letter-and-how-do-i-get-this-pis-letter
+TITLE: What is PIS? How NRIs Can Get a PIS Permission Letter
+SECTION support cluster 2
+[p0334] # What is PIS and how to get PIS permission letter?
+Need help? 
+You can get a Portfolio Investment Scheme (PIS) permission letter through any RBI-authorised bank where you hold an NRE account. PIS allows you as an NRI to buy and sell shares of listed Indian companies on a repatriation basis.
+
+[p0335] ##  How to get PIS approval 
+You need to visit an RBI-authorised bank branch that provides PIS services. The bank will help you obtain PIS permission if you already hold an NRE account with them, or they will open a new NRE savings account for you. 
+Once you have your NRE account, the bank will: 
+  1. Open a separate PIS bank account for you 
+  2. Issue your PIS permission letter 
+
+
+You will use your PIS account specifically for all stock market investments, while your regular NRE account remains separate. To open an NRE account with Zerodha, you must have a PIS account with one of these banks and ensure that the [ PIS account is mapped with your Zerodha account: ](https://support.zerodha.com/category/account-opening/nri-account-opening/pis-non-pis/articles/pis-account-mapping-to-zerodha-account)
+  * IDFC First Bank 
+  * Yes Bank 
+  * Axis Bank 
+  * HDFC Bank 
+  * IndusInd Bank 
+  * ICICI Bank 
+  * Kotak Mahindra Bank 
+
+
+**For NRIs without PIS:** You can open an [ NRO Non-PIS account to invest through Zerodha. ](https://support.zerodha.com/category/account-opening/nri-account-opening/process-nri/articles/how-to-open-an-account-as-a-nri)
+
+[p0336] ##  Why is PIS required 
+The Reserve Bank of India (RBI) mandates PIS to ensure foreign investment in Indian companies stays within government-set limits. These limits exist for several reasons: 
+  * **Individual investment limits:** You cannot invest more than 5% in any single Indian company. This prevents any one foreign investor from gaining excessive control over Indian companies. 
+  * **Company-wise investment limits:** All NRIs combined cannot exceed certain investment percentages (10%, 24%, 30%, 40%, or 49%) in any company, depending on the company and business sector. This protects Indian companies from excessive foreign ownership. 
+  * **Sector-wise investment limits:** Different business sectors have varying foreign investment rules. For example, in defence companies, all foreign investors (including NRIs) cannot own more than 24% of the company together.
+
+===== URL https://support.zerodha.com/category/trading-and-markets/corporate-actions/general/articles/irp-stage-insolvency-resolution-process-ibc
+TITLE: What does IRP (Insolvency Resolution Process) mean?
+SECTION support cluster 13
+[p0096] # What does IRP (Insolvency Resolution Process) mean?
+As per Zerodha's policy, fresh buying is blocked in stocks under IRP stage 1 and above 
+IRP, or Corporate Insolvency Resolution Process, is a procedure established under the Insolvency and Bankruptcy Code, 2016. The IBC serves as India's bankruptcy legislation. 
+Financial creditors can initiate the insolvency resolution process when a corporate debtor defaults on repayment of creditors' dues. The creditor must file an application with the National Company Law Tribunal (NCLT) to start the resolution process. 
+Once the NCLT admits the application, the company's assets freeze for six months. During this period, the NCLT reviews revival options and decides the future course of action through debt resolution, corporate restructuring, or liquidation. This process happens in stages.
+
+[p0097] ##  Trading restrictions for IRP stocks 
+  * No intraday trading 
+  * No Buy Today Sell Tomorrow [ (BTST) ](https://support.zerodha.com/category/trading-and-markets/trading-faqs/general/articles/btst-meaning)
+  * 100% margins apply 
+  * Fresh buying blocked for stage 1 and above stocks   
+
+  * Exchanges apply additional surveillance mechanisms on IRP stocks 
+
+
+Check the
+
+===== URL https://zerodha.com/investments
+TITLE: Stock market investments instruments and financial products - mutual funds, bonds and more
+SECTION main cluster 19
+[p0127] [Skip to main content](https://zerodha.com/investments/#content)
+
+# Investments
+#####  Everything from equities and derivatives to mutual funds and fixed income 
+Check out our [technology offerings →](https://zerodha.com/products)
+![](https://zerodha.com/static/images/investments-head.png) ![](https://zerodha.com/static/images/play.png)
+![](https://zerodha.com/static/images/investments-stocks.png)
+
+## Stocks
+Trade stocks for delivery or intraday on over 5000 stocks listed on National Stock Exchange (NSE) and Bombay Stock exchange (BSE). 
+Available on
+[Kite→](https://kite.zerodha.com/ "Investment & trading platform")  
+[Console→](https://console.zerodha.com/ "Reporting platform")  
+[Smallcase→](https://smallcase.zerodha.com/ "Thematic investment platform")
+[StockReports+→](https://stockreports.zerodha.com/ "Comprehensive stock analysis")  
+  
+[Market overview→](https://stocks.zerodha.com "Market overview")
+
+[p0128] ## Direct mutual funds
+Invest in over 2000 direct mutual funds directly without a distributor. Save up to 1.5% in commissions every year. 
+Available on [Coin→](https://coin.zerodha.com/ "Direct mutual fund investment platform")
+![](https://zerodha.com/static/images/investments-mf.png)
+![](https://zerodha.com/static/images/investments-fo.png)
+
+## Futures & Options
+Trade metals, oil, and agri commodities on MCX and stock and index futures and options on NSE. 
+Available on
+[Kite→](https://kite.zerodha.com/ "Investment & trading platform")  
+[Margin calculator→](https://zerodha.com/margin-calculator/SPAN/ "Calculate margin requirements")
+
+[p0129] ## IPO
+Now apply online and invest in companies listing on the Indian exchanges with an IPO (Initial Public Offering) with your BHIM UPI app. [Read more](https://support.zerodha.com/category/console/ipo/ipo-application/articles/how-to-apply-for-ipos-and-how-to-stay-informed-of-new-ones)
+Available on
+[Kite→](https://kite.zerodha.com/bids/ipo "Reporting platform")
+[Upcoming IPOs→](https://zerodha.com/ipo)
+![](https://zerodha.com/static/images/ipo-products.png)
+![](https://zerodha.com/static/images/gift-illustration.png)
+
+## Gift stocks
+Introduce your friends and family to the habit of investing for the long term by gifting them stocks, ETFs, mutual funds and gold bonds. A gift that keeps on giving. 
+[Send a gift→](https://console.zerodha.com/gift)
+
+[p0130] ## Fixed income
+Invest in bonds with yields better than bank FDs guaranteed by the Government of India. 
+[Govt. securities→](https://kite.zerodha.com/bids/gsecs)
+Invest in Gold electronically and gain market returns + fixed 2.5% per year on the invested amount, guaranteed by the Government of India. 
+[Sovereign Gold Bond (SGB)→](https://kite.zerodha.com/bids/gsecs)
+![](https://zerodha.com/static/images/investments-income.png)
+
+## Open a Zerodha account
+Modern platforms and apps, ₹0 investments, and flat ₹20 intraday and F&O trades. 
+[Sign up for free](https://zerodha.com/open-account/)
+
+===== URL https://zerodha.com/products/api
+TITLE: Kite Connect APIs: Trading and investment HTTP APIs
+SECTION main cluster 17
+[p0038] [Skip to main content](https://zerodha.com/products/api#content)
+
+#  ![Kite Connect](https://zerodha.com/static/images/kite-trade/kite-connect-logo.svg)
+#####  Simple HTTP APIs for traders, developers, and platforms. Execute orders, manage portfolios, stream live market data and a lot more. 
+  
+
+  * **Traders** — manage and automate trading strategies, analyse markets.
+  * **Platforms** — build full fledged capital markets apps and products for millions of users.
+
+  
+
+Sign-up and get your API key instantly.  
+
+![](https://zerodha.com/static/images/kite-trade/landing.svg)
+
+[p0039] ##  Robust, Battle-tested, Pioneering 
+#####  Battle-tested in production for 10+ years, Kite Connect pioneered developer-centric APIs in the Indian markets. Trusted by tens of thousands of traders and dozens of companies. 
+  
+  
+  
+  
+
+![10+ million orders processed daily](https://zerodha.com/static/images/kite-trade/performance-1.svg)
+##### Orders processed daily
+![500+ million API requests per day](https://zerodha.com/static/images/kite-trade/performance-2.svg)
+##### API requests per day
+![100+ million live ticks per second](https://zerodha.com/static/images/kite-trade/performance-3.svg)
+##### Live market ticks per second
+  
+  
+  
+
+* * *
+![](https://zerodha.com/static/images/kite-trade/dev-trade.svg)
+
+[p0040] # Developer-first APIs
+#####  SDKs and API clients 
+  
+  
+  
+  
+
+* * *
+
+## Pricing
+#####  Start for free, scale as you grow. 
+![0 Rupee personal tier](https://zerodha.com/static/images/kite-trade/pricing-1.svg)
+
+### Personal (Free)
+  * Full fledged order, GTT, alerts management.
+  * Margin computation, portfolio management etc.
+
+
+![500 Rupees Connect tier](https://zerodha.com/static/images/kite-trade/pricing-2.svg)
+
+### Connect
+Full suite of APIs with realtime WebSocket streaming and historical candle data for ₹ 500 / month 
+  
+  
+
+* * *
+![](https://zerodha.com/static/images/kite-trade/business-trade.svg)
+
+[p0041] ## Are you a business?
+Kite Connect powers capital market products used by millions of people. Let 16+ million clients of Zerodha seamlessly access your platform. Drop us an e-mail at to know more. 
+  
+
+[ ![Smallcase logo](https://zerodha.com/static/images/products/smallcase-logo.png) ](https://smallcase.zerodha.com)
+#### Sign up and access APIs instantly
+
+===== URL https://support.zerodha.com/category/account-opening/nri-account-opening/process-nri/articles/what-is-the-procedure-for-a-foreign-national-to-open-an-account-at-zerodha
+TITLE: What is the procedure for a foreign national to open a trading account at Zerodha?
+SECTION support cluster 6
+[p0383] # What is the procedure for a foreign national to open a trading account at Zerodha?
+  * The brokerage charges for Institutional accounts (PMS/AIF/FPI) differ from the regular Non-Individual accounts. To open an institutional account, [ create a ticket. ](https://support.zerodha.com/contact-us?article=pms-account-opening&category=company)
+  * **OCI Cardholders:** OCI cardholders are not eligible to open a Foreign Portfolio Investment (FPI) account. However, they can [ open an NRI demat account ](https://zerodha.com/open-account/nri/) with Zerodha.    
+
+  * **Residents of Nepal or Bhutan:** Offline resident accounts may be opened upon receiving an e-FRRO letter. Details can be found at 
+
+
+You can open a Zerodha trading account for a SEBI-registered Individual-FPI (Foreign Portfolio Investor) account by submitting the required documents. You should have a demat account with a SEBI-licensed custodian. Your custodian handles KYC registration, which Zerodha fetches using your PAN to open an FPI trading account. If you do not have an Indian PAN and a custodian demat account yet, create a ticket or  email us at  and we will respond within 48 working hours.
+
+[p0384] ##  Documents required to open an FPI trading account   
+|  Type of document   |  Requirements   |  
+| --- | --- |  
+|  Application form   | 
+  * Application form   
+Sample form 
+
+ |  
+|  Foreign Account Tax Compliance Act (FATCA) declaration   | 
+  * FATCA declaration   
+Sample FATCA form   
+
+
+ |  
+|  Foreign Exchange Management Act (FEMA) declaration   | 
+  * FEMA declaration   
+Sample FEMA form 
+
+ |  
+|  Bank account proof   | 
+  * Self-attested bank statement of the FPI bank account. 
+
+ |  
+|  Income proof   | 
+  * Any one of the following self-attested income proof: 
+    * A Bank statement with the bank logo and seal in the name of the Zerodha account holder for the last six months. 
+    * Latest salary slip. 
+    * Latest ITR acknowledgement. 
+    * Latest Form 16. 
+    * Certificate of net worth. 
+    * Latest statement of demat holdings   
+
+
+ |  
+|  CP allotment letter from the exchange   | 
+  * Provide a copy of the CP allotment letter from the exchange. 
+
+ |  
+|  Client Master Report (CMR)   | 
+  * Provide a copy of the custodian's demat account CMR. 
+
+ |  
+|  SEBI certificate   | 
+  * Provide a copy of the SEBI certificate. 
+
+ |
+
+[p0385] ##  Submission process 
+The account opening charge is ₹500 for equity trading and demat accounts. 
+  1. Email soft copies to and for review. 
+  2. Make corrections if requested. 
+  3. Courier documents with ₹500 cheque payable to Zerodha Broking Limited to: 
+
+
+Zerodha Customer Support Centre   
+#192A, 4th Floor, Kalyani Vista   
+3rd Main Road, JP Nagar 4th Phase   
+Bengaluru 560076 
+**Processing time:** Up to 72 working hours 
+Foreign nationals living in blacklisted countries, as per the list, cannot open an account with Zerodha. Foreign nationals living in greylisted countries can open an account only after Zerodha's compliance team's approval.
+
+===== URL https://zerodha.com/products/kite
+TITLE: Kite: Zerodha's premier trading platform for all devices
+SECTION main cluster 17
+[p0184] [Skip to main content](https://zerodha.com/products/kite#content)
+![](https://zerodha.com/static/images/kite-icon.png)
+
+# Kite by Zerodha
+Kite is a sleek investment and trading platform built for modern times and sensibilities. Ground breaking innovations presented with excellent usability, investing in the stock markets has never been this easy. Really. 
+[Login to Kite](https://kite.zerodha.com) [Try demo ](https://kite-demo.zerodha.com)
+![](https://zerodha.com/static/images/kite3-dashboard.png)
+![](https://zerodha.com/static/images/img2.png)
+
+[p0185] ## Universal instrument search
+Search across 90,000+ stocks and F&O contracts across multiple exchanges instantly. Find your favorite stocks, bonds, metals, or derivatives, anything really, with absolutely zero latency. 
+
+## Sleek User Interface
+With a sleek and carefully designed UI, buying, selling, analysing, and managing your portfolio, everything's just a click away. Navigate the app seamlessly with intuitively designed keyboard shortcuts. 
+![](https://zerodha.com/static/images/img3.png)
+![](https://zerodha.com/static/images/img4.png)
+
+[p0186] ## 20 market depth or level 3 data
+Exclusive access to level 3 data, or 20 marketdepth. Level 3 data gives you deeper insights into market liquidity and allows you to develop sophisticated intraday trading strategies. 
+
+## Advanced charting
+Hundreds of indicators, studies, and tools on a powerful and customisable charting interface. Extensive historical data for stocks and F&O contracts. Nobody else offers as much data as we do. 
+![](https://zerodha.com/static/images/img6.png)
+![](https://zerodha.com/static/images/gtt.png)
+
+[p0187] ## GTT – Good Till Triggered orders
+Place single-leg triggers to enter or exit stock holdings until your price condition is met, along with simultaneously placing target and stoploss (OCO or One Cancels Other) for your stock holdings. 
+
+## Baskets
+Create, manage, and execute multi-stock baskets. Use real-time margins to build F&O strategies and spread orders. 
+![](https://zerodha.com/static/images/baskets.png)
+![](https://zerodha.com/static/images/kite-alerts.png)
+
+[p0188] ## Alerts
+Create powerful market alerts on the cloud for stocks, futures and options. 
+
+## Nudge
+The Nudge system proactively warns you of any risks associated with the trades you are about to take such as dubious stocks, illiquid instruments, significant corporate actions etc. 
+![](https://zerodha.com/static/images/nudge.png)
+[![](https://zerodha.com/static/images/ipo-products.png)](https://kite.zerodha.com/bids/ipo)
+
+[p0189] ## Apply for IPOs using UPI
+Now [apply online](https://kite.zerodha.com/bids/ipo) and invest in companies listing on the Indian exchanges with an IPO (Initial Public Offering) with your BHIM UPI app. [Read more.](https://support.zerodha.com/category/console/ipo/ipo-application/articles/how-to-apply-for-ipos-and-how-to-stay-informed-of-new-ones)
+
+## True P&L
+![](https://zerodha.com/static/images/kite-pnl.png)
+[Console](https://zerodha.com/products/console) crunches tens of billions of rows of historical trade breakdowns to keep track of corporate actions, splits, transfers, and more to compute the most accurate profit and loss statements (P&L) for your portfolio.
+
+[p0190] ## Kite mobile
+A clean, light, and fast app with an intuitive UI for all your investment and trading needs. 
+![](https://zerodha.com/static/images/kite-mobile.png)
+![](https://zerodha.com/static/images/img8.png)
+
+## Unlimited extensibility
+Kite is not just an app, but a complete ecosystem. Discover innovative investment apps that integrate seamlessly into your trading experience on Kite. Not enough? Build your own applications with [Kite Connect APIs](https://zerodha.com/products/api/). 
+
+## Open a Zerodha account
+Modern platforms and apps, ₹0 investments, and flat ₹20 intraday and F&O trades. 
+[Sign up for free](https://zerodha.com/open-account/)

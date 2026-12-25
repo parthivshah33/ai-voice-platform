@@ -1,0 +1,103 @@
+{
+ "c_s000": [
+  "edited: removed condition not present in the quote"
+ ],
+ "c_s013": [
+  "edited: dropped delivery/MF statement not asked by intraday brokerage query",
+  "edited: dropped delivery/MF statement not asked by intraday brokerage query"
+ ],
+ "c_s014": [
+  "edited: dropped disable-segment statement not asked",
+  "edited: dropped disable-segment statement not asked"
+ ],
+ "c_s015": [
+  "edited: quote no longer names the Kill switch, so statement unsupported"
+ ],
+ "c_s018": [
+  "edited: dropped AMC statement not asked"
+ ],
+ "c_s024": [
+  "edited: dropped brokerage statement not asked"
+ ],
+ "c_s029": [
+  "edited: quote supports only the PIS contract-note charge; statement also claims Non-PIS, and query asks brokerage"
+ ],
+ "c_s035": [
+  "edited: dropped minor-account AMC not asked",
+  "edited: dropped minor-account AMC not asked"
+ ],
+ "c_s041": [
+  "edited: dropped blacklist statement not asked"
+ ],
+ "c_s043": [
+  "edited: dropped rejection statement not asked"
+ ],
+ "c_s047": [
+  "edited: dropped charge-breakdown statement not asked"
+ ],
+ "c_s054": [
+  "edited: dropped processing-time statement not asked"
+ ],
+ "c_s057": [
+  "edited: dropped AMC statement not asked"
+ ],
+ "c_s070": [
+  "edited: dropped charges not asked",
+  "edited: dropped charges not asked"
+ ],
+ "c_s078": [
+  "edited: dropped call-and-trade charge not asked",
+  "edited: dropped call-and-trade charge not asked"
+ ],
+ "c_s083": [
+  "edited: dropped gift statement not asked"
+ ],
+ "c_s084": [
+  "edited: dropped NSE statement not asked",
+  "edited: dropped NSE statement not asked"
+ ],
+ "c_s085": [
+  "edited: dropped Kite description not asked"
+ ],
+ "c_s109": [
+  "edited: dropped referral-points statement not asked"
+ ],
+ "c_s113": [
+  "edited: dropped statement not asked"
+ ],
+ "c_s115": [
+  "edited: dropped dividend statement not asked",
+  "edited: dropped dividend statement not asked"
+ ],
+ "c_s117": [
+  "edited: dropped deactivation-time statement not asked",
+  "edited: dropped deactivation-time statement not asked"
+ ],
+ "c_s121": [
+  "edited: dropped statements not asked by bonus/split warning query"
+ ],
+ "c_s126": [
+  "edited: dropped upload statement not asked"
+ ],
+ "c_s127": [
+  "edited: dropped disable statement not asked"
+ ],
+ "c_s133": [
+  "edited: dropped ESM statement not needed for the Monday visibility question"
+ ],
+ "c_s134": [
+  "edited: dropped error-notification statement not asked"
+ ],
+ "c_s135": [
+  "edited: dropped collection statement not asked"
+ ],
+ "c_s138": [
+  "edited: dropped processing-time statement not asked by charges query"
+ ],
+ "c_s142": [
+  "edited: dropped partnership statement not asked"
+ ],
+ "c_s048": [
+  "edited: income-proof statement now lists accepted proofs; quote covers the first item only, reviewer should check"
+ ]
+}

@@ -1,0 +1,326 @@
+[
+ {
+  "candidate_id": "c_s003",
+  "old": "market order rejected no trades in instrument",
+  "new": "my market order got rejected saying there are no trades, what now",
+  "reason": "R2 rewrite"
+ },
+ {
+  "candidate_id": "c_s004",
+  "old": "What are Zerodha's DP details for moving shares from another broker?",
+  "new": "which depository details do I give my old broker to shift my shares here",
+  "reason": "R2 rewrite"
+ },
+ {
+  "candidate_id": "c_s021",
+  "old": "purchases blocked CDSL doesn't allow credit",
+  "new": "why are my buys blocked with a message that credit is not allowed",
+  "reason": "R2 rewrite"
+ },
+ {
+  "candidate_id": "c_s024",
+  "old": "What can I trade after moving from Orbis to a Zerodha Non-PIS account?",
+  "new": "after shifting from Orbis to a non PIS setup, which products can I use",
+  "reason": "R2 rewrite"
+ },
+ {
+  "candidate_id": "c_s025",
+  "old": "Can an NRI use one PIS account with two different brokers?",
+  "new": "can one NRI portfolio scheme account be linked with two brokers",
+  "reason": "R2 rewrite"
+ },
+ {
+  "candidate_id": "c_s033",
+  "old": "What is a smallcase?",
+  "new": "what exactly is a smallcase basket",
+  "reason": "R2 rewrite"
+ },
+ {
+  "candidate_id": "c_s034",
+  "old": "Which documents are needed to move from an NRO PIS account to an NRO Non-PIS account?",
+  "new": "which paperwork is required to switch from NRO PIS to NRO non PIS",
+  "reason": "R2 rewrite"
+ },
+ {
+  "candidate_id": "c_s042",
+  "old": "can I apply for an IPO through kite using UPI?",
+  "new": "can I bid for an IPO on kite and pay through UPI",
+  "reason": "R2 rewrite"
+ },
+ {
+  "candidate_id": "c_s043",
+  "old": "why do I need to submit the HDFC E-Net form, and how long does HDFC take to approve it?",
+  "new": "why must I send the HDFC E-Net form, and how many days does approval take",
+  "reason": "R2 rewrite"
+ },
+ {
+  "candidate_id": "c_s046",
+  "old": "Which documents do I need to open a Zerodha account online?",
+  "new": "which paperwork should I keep ready to open an account online",
+  "reason": "R2 rewrite"
+ },
+ {
+  "candidate_id": "c_s049",
+  "old": "when the KYC is already registered, what balance sheet and annexure do a trust and a company each have to submit?",
+  "new": "if KYC is already registered, what balance sheet and annexure must a trust and a company each send",
+  "reason": "R2 rewrite"
+ },
+ {
+  "candidate_id": "c_s050",
+  "old": "why is my kite balance lower than my PIS balance, how do I add money to non-PIS, and can NRIs do intraday?",
+  "new": "why is my kite balance smaller than my PIS balance, how do I add money to non-PIS, and can NRIs do intraday",
+  "reason": "R2 rewrite"
+ },
+ {
+  "candidate_id": "c_s051",
+  "old": "Why would Zerodha ask me to redo KYC, and what happens if I don't? Also, can NRIs trade intraday?",
+  "new": "why would Zerodha ask me to redo KYC, and what happens if I skip it? Also, can NRIs trade intraday?",
+  "reason": "R2 rewrite"
+ },
+ {
+  "candidate_id": "c_s052",
+  "old": "BSE transaction charges January 2027 change, delivery brokerage",
+  "new": "BSE transaction charges January 2027 revision, delivery brokerage",
+  "reason": "R2 rewrite"
+ },
+ {
+  "candidate_id": "c_s053",
+  "old": "What does impact cost tell me about a stock, how do I hedge shares I already own using futures, and what is earmarking?",
+  "new": "what does impact cost tell me about a stock, how do I hedge shares I already hold using futures, and what is earmarking?",
+  "reason": "R2 rewrite"
+ },
+ {
+  "candidate_id": "c_s055",
+  "old": "options brokerage, HUF equity delivery brokerage",
+  "new": "brokerage on options, and HUF equity delivery brokerage",
+  "reason": "R2 rewrite"
+ },
+ {
+  "candidate_id": "c_s058",
+  "old": "how often can I trade a GSM stage three stock, and how does the kite app code work on web login?",
+  "new": "how often can I trade a GSM stage three stock, and how does the kite app code behave on web login?",
+  "reason": "R2 rewrite"
+ },
+ {
+  "candidate_id": "c_s063",
+  "old": "so when I short a stock, do I have to buy it back the same day, and what exactly is a social stock exchange?",
+  "new": "so when I short a stock, do I have to buy it back the same day, and what really is a social stock exchange?",
+  "reason": "R2 rewrite"
+ },
+ {
+  "candidate_id": "c_s065",
+  "old": "Which documents are required to change a partner in a partnership account?",
+  "new": "which paperwork is required to replace a partner in a partnership account",
+  "reason": "R2 rewrite"
+ },
+ {
+  "candidate_id": "c_s066",
+  "old": "can I add a nominee to an HUF demat account?",
+  "new": "can a nominee be added for an HUF demat account",
+  "reason": "R2 rewrite"
+ },
+ {
+  "candidate_id": "c_s068",
+  "old": "What is an ancestral PAN for an HUF?",
+  "new": "what does ancestral PAN mean for an HUF",
+  "reason": "R2 rewrite"
+ },
+ {
+  "candidate_id": "c_s069",
+  "old": "Who is eligible to open an NRI demat account?",
+  "new": "who is allowed to open an NRI demat account",
+  "reason": "R2 rewrite"
+ },
+ {
+  "candidate_id": "c_s075",
+  "old": "can a company or partnership open a Zerodha account online?",
+  "new": "can a company or partnership sign up for a Zerodha account online",
+  "reason": "R2 rewrite"
+ },
+ {
+  "candidate_id": "c_s076",
+  "old": "HUF demat account tax benefits",
+  "new": "tax advantages of an HUF demat account",
+  "reason": "R2 rewrite"
+ },
+ {
+  "candidate_id": "c_s078",
+  "old": "What are the account opening and maintenance charges for a corporate account?",
+  "new": "what are the signup and yearly maintenance fees for a corporate account",
+  "reason": "R2 rewrite"
+ },
+ {
+  "candidate_id": "c_s079",
+  "old": "if I open an HUF account after the previous karta died, what extra document do I need?",
+  "new": "if I start an HUF account after the previous karta died, what extra document do I need?",
+  "reason": "R2 rewrite"
+ },
+ {
+  "candidate_id": "c_s080",
+  "old": "can a partnership firm have both trading and demat accounts in the firm's own name?",
+  "new": "can a partnership firm keep both trading and demat accounts in the firm own name",
+  "reason": "R2 rewrite"
+ },
+ {
+  "candidate_id": "c_s081",
+  "old": "what is an overseas corporate body, and can it invest in Indian shares?",
+  "new": "what is an overseas corporate body, and can it invest in Indian equities?",
+  "reason": "R2 rewrite"
+ },
+ {
+  "candidate_id": "c_s087",
+  "old": "where can I see why my order was rejected if it's not in the order book?",
+  "new": "where can I see why my order was rejected if it is missing from the order book?",
+  "reason": "R2 rewrite"
+ },
+ {
+  "candidate_id": "c_s099",
+  "old": "How do I move my holdings to Zerodha if my current broker is on NSDL?",
+  "new": "how do I shift my holdings to Zerodha if my current broker is on NSDL?",
+  "reason": "R2 rewrite"
+ },
+ {
+  "candidate_id": "c_s100",
+  "old": "where can I check if a stock I own has been suspended?",
+  "new": "where can I check if a stock I own has been halted?",
+  "reason": "R2 rewrite"
+ },
+ {
+  "candidate_id": "c_s103",
+  "old": "How can I change the price of an order that is still pending?",
+  "new": "how can I modify the price of an order that is still waiting?",
+  "reason": "R2 rewrite"
+ },
+ {
+  "candidate_id": "c_s104",
+  "old": "How can I apply for an IPO online?",
+  "new": "how can I bid for an IPO online?",
+  "reason": "R2 rewrite"
+ },
+ {
+  "candidate_id": "c_s108",
+  "old": "Which securities do the revised BSE equity cash transaction charges apply to?",
+  "new": "which securities do the revised BSE equity cash transaction charges cover?",
+  "reason": "R2 rewrite"
+ },
+ {
+  "candidate_id": "c_s111",
+  "old": "How do I short a stock?",
+  "new": "how do I sell a stock short?",
+  "reason": "R2 rewrite"
+ },
+ {
+  "candidate_id": "c_s112",
+  "old": "what does IRP mean for a company",
+  "new": "what does IRP mean for a company facing insolvency",
+  "reason": "R2 rewrite"
+ },
+ {
+  "candidate_id": "c_s114",
+  "old": "Which organisations can list on the social stock exchange?",
+  "new": "which organisations are allowed to list on the social stock exchange?",
+  "reason": "R2 rewrite"
+ },
+ {
+  "candidate_id": "c_s115",
+  "old": "how do I reactivate my dormant Zerodha account, and how long does it take?",
+  "new": "how do I wake up my dormant Zerodha account, and how long does it take?",
+  "reason": "R2 rewrite"
+ },
+ {
+  "candidate_id": "c_s116",
+  "old": "market order rejected try limit order",
+  "new": "market order got rejected, should I try a limit order",
+  "reason": "R2 rewrite"
+ },
+ {
+  "candidate_id": "c_s124",
+  "old": "why does kite say my large order will be split into smaller orders?",
+  "new": "why does kite warn that my large order will be split into smaller orders?",
+  "reason": "R2 rewrite"
+ },
+ {
+  "candidate_id": "c_s134",
+  "old": "when will I get my contract note",
+  "new": "when will I receive my contract note",
+  "reason": "R2 rewrite"
+ },
+ {
+  "candidate_id": "c_s135",
+  "old": "Personal data copy request",
+  "new": "can I get a copy of my personal data",
+  "reason": "R2 rewrite"
+ },
+ {
+  "candidate_id": "c_s141",
+  "old": "how is a HUF taxed on investments",
+  "new": "how is a HUF taxed on its investments",
+  "reason": "R2 rewrite"
+ },
+ {
+  "candidate_id": "c_s142",
+  "old": "notarising documents as an NRI",
+  "new": "getting documents notarised as an NRI",
+  "reason": "R2 rewrite"
+ },
+ {
+  "candidate_id": "c_s004_noisy",
+  "old": "what are zero dha DP details for moving shares from another broker",
+  "new": "which depository details do I give my old broker to shift my shares here",
+  "reason": "noisy regenerated after base rewrite"
+ },
+ {
+  "candidate_id": "c_s033_noisy",
+  "old": "what is a small case",
+  "new": "what exactly is a small case basket",
+  "reason": "noisy regenerated after base rewrite"
+ },
+ {
+  "candidate_id": "c_s042_noisy",
+  "old": "can I apply for IPO through kait using UPI",
+  "new": "can I bid for an IPO on kait and pay through UPI",
+  "reason": "noisy regenerated after base rewrite"
+ },
+ {
+  "candidate_id": "c_s055_noisy",
+  "old": "options brokarage, HUF equity delivery brokerage",
+  "new": "brokerage on options and HUF equity delivery brokarage",
+  "reason": "noisy regenerated after base rewrite"
+ },
+ {
+  "candidate_id": "c_s068_noisy",
+  "old": "what is an ancestral pan for HUF",
+  "new": "what does ancestral pan mean for HUF",
+  "reason": "noisy regenerated after base rewrite"
+ },
+ {
+  "candidate_id": "c_s078_noisy",
+  "old": "what are the account opening and maintainance charges for a corporate account",
+  "new": "what are the signup and yearly maintainance fees for a corporate account",
+  "reason": "noisy regenerated after base rewrite"
+ },
+ {
+  "candidate_id": "c_s099_noisy",
+  "old": "how do I move my holdings to zero dha if my current broker is on NSDL",
+  "new": "how do I shift my holdings to zero dha if my current broker is on NSDL",
+  "reason": "noisy regenerated after base rewrite"
+ },
+ {
+  "candidate_id": "c_s103_noisy",
+  "old": "how can I change the price of an order that is still pendng",
+  "new": "how can I modify the price of an order that is still waitng",
+  "reason": "noisy regenerated after base rewrite"
+ },
+ {
+  "candidate_id": "c_s111_noisy",
+  "old": "how do I short a stok",
+  "new": "how do I sell a stok short",
+  "reason": "noisy regenerated after base rewrite"
+ },
+ {
+  "candidate_id": "c_s115_noisy",
+  "old": "how do I reactivate my dormant zero dha account and how long does it take",
+  "new": "how do I wake up my dormant zero dha account and how long does it take",
+  "reason": "noisy regenerated after base rewrite"
+ }
+]

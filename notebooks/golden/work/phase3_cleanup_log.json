@@ -1,0 +1,485 @@
+[
+ {
+  "source_id": "s001",
+  "field": "query",
+  "old": "demat account meaning",
+  "new": "what does a demat account mean"
+ },
+ {
+  "source_id": "s105",
+  "field": "query",
+  "old": "impact cost meaning",
+  "new": "what does impact cost mean"
+ },
+ {
+  "source_id": "s112",
+  "field": "query",
+  "old": "IRP meaning",
+  "new": "what does IRP mean for a company"
+ },
+ {
+  "source_id": "s134",
+  "field": "query",
+  "old": "Contract note timing",
+  "new": "when will I get my contract note"
+ },
+ {
+  "source_id": "s136",
+  "field": "query",
+  "old": "Platform issues history",
+  "new": "where can I see past platform issues"
+ },
+ {
+  "source_id": "s138",
+  "field": "query",
+  "old": "NRI address update",
+  "new": "charges for updating my NRI address"
+ },
+ {
+  "source_id": "s141",
+  "field": "query",
+  "old": "HUF tax",
+  "new": "how is a HUF taxed on investments"
+ },
+ {
+  "source_id": "s050",
+  "field": "query",
+  "old": "why is my kite balance lower than my PIS balance, how do I add money to a non-PIS account, and can NRIs do intraday on NRE-PIS?",
+  "new": "why is my kite balance lower than my PIS balance, how do I add money to non-PIS, and can NRIs do intraday?"
+ },
+ {
+  "source_id": "s058",
+  "field": "query",
+  "old": "how often can I trade a stock under GSM stage three, and how does the kite app code work when I log in on the web?",
+  "new": "how often can I trade a GSM stage three stock, and how does the kite app code work on web login?"
+ },
+ {
+  "source_id": "s061",
+  "field": "query",
+  "old": "Which income proofs work for F&O when converting an NRI account to resident, how long is a net-worth certificate valid, and what is the fee for an NRI joint account?",
+  "new": "which income proofs work for F&O when converting NRI to resident, and what is the NRI joint account fee?"
+ },
+ {
+  "source_id": "s010",
+  "field": "statement[1]",
+  "old": "An HUF address change requires a non-individual KYC form with the seal and signature of the HUF and the photos of the Karta and co-parceners.",
+  "new": "An HUF address change requires a non-individual KYC form with the HUF seal and signature and photos of the Karta and co-parceners."
+ },
+ {
+  "source_id": "s015",
+  "field": "statement[1]",
+  "old": "A GTT order is rejected by the exchange if there are not enough holdings of the stock in the demat account.",
+  "new": "A GTT order is rejected if there are not enough holdings of the stock in the demat account."
+ },
+ {
+  "source_id": "s016",
+  "field": "statement[2]",
+  "old": "Selling shares from regular holdings on the same day as an MTF buy should be avoided to keep the MTF position unaffected.",
+  "new": "Selling shares from holdings on the same day as an MTF buy should be avoided to keep the MTF position."
+ },
+ {
+  "source_id": "s048",
+  "field": "statement[0]",
+  "old": "If an NRI submits documents physically in India or gets them notarised while visiting India, Zerodha requires proof of current physical presence in the country.",
+  "new": "If an NRI submits documents physically or gets them notarised while visiting India, Zerodha requires proof of physical presence."
+ },
+ {
+  "source_id": "s048",
+  "field": "statement[2]",
+  "old": "NRIs must submit income proof when opening an account because NRIs are classified as Clients of Special Category (CSC).",
+  "new": "NRIs must submit income proof when opening an account because NRIs are Clients of Special Category (CSC)."
+ },
+ {
+  "source_id": "s049",
+  "field": "statement[0]",
+  "old": "A trust with registered KYC must submit the latest two financial years' balance sheet copy with the seal and signature of the authorised signatory or trustee.",
+  "new": "A trust with registered KYC must submit the latest two years' balance sheet with the seal and signature of the authorised signatory or trustee."
+ },
+ {
+  "source_id": "s052",
+  "field": "statement[0]",
+  "old": "From January 1, 2027, BSE transaction charges in the equity cash segment are reduced from ₹375 to ₹300 per crore of turnover.",
+  "new": "From January 1, 2027, BSE equity cash transaction charges are reduced from ₹375 to ₹300 per crore of turnover."
+ },
+ {
+  "source_id": "s056",
+  "field": "statement[0]",
+  "old": "When futures trade cheaper than the corresponding spot, the futures are said to be trading at a discount to the spot.",
+  "new": "When futures trade cheaper than the spot, the futures are said to be trading at a discount."
+ },
+ {
+  "source_id": "s056",
+  "field": "statement[2]",
+  "old": "The order book keeps track of all the orders sent to the exchange, and the trade book tracks all the trades.",
+  "new": "The order book tracks all orders sent to the exchange, and the trade book tracks all trades."
+ },
+ {
+  "source_id": "s058",
+  "field": "statement[2]",
+  "old": "When logging in to Kite web, the second factor is the App Code that pops up on the logged-in Kite App on the mobile device.",
+  "new": "When logging in to Kite web, the second factor is the App Code shown on the logged-in Kite mobile app."
+ },
+ {
+  "source_id": "s059",
+  "field": "statement[0]",
+  "old": "An individual is identified as an ultimate beneficiary of a society if the individual has shareholding, capital or profits of 10% or more in the society.",
+  "new": "An individual is an ultimate beneficiary of a society if the individual has 10% or more of its shareholding, capital or profits."
+ },
+ {
+  "source_id": "s061",
+  "field": "statement[3]",
+  "old": "An NRI joint account requires a cheque in favour of Zerodha Broking Limited for ₹500 towards equity trading account opening charges.",
+  "new": "An NRI joint account requires a ₹500 cheque to Zerodha Broking Limited for equity trading account opening charges."
+ },
+ {
+  "source_id": "s065",
+  "field": "statement[1]",
+  "old": "Changing a partner requires the latest partnership deed with the partner's or authorised signatory's signature and the firm seal.",
+  "new": "Changing a partner requires the latest partnership deed signed by the partner or authorised signatory with the firm seal."
+ },
+ {
+  "source_id": "s080",
+  "field": "statement[1]",
+  "old": "The trading account can be opened in the partnership firm's or private trust's name, but the demat account is opened in the names of authorised individuals.",
+  "new": "The trading account can be in the partnership firm's or private trust's name, but the demat account is in authorised individuals' names."
+ },
+ {
+  "source_id": "s073",
+  "field": "statement[2]",
+  "old": "If the account has a negative balance, a brokerage of ₹40 per executed order is charged instead of ₹20 when placing an F&O order.",
+  "new": null,
+  "reason": "not asked by query"
+ },
+ {
+  "source_id": "s133",
+  "field": "query_type",
+  "old": null,
+  "new": "ambiguous_underspecified"
+ },
+ {
+  "source_id": "s135",
+  "field": "query_type",
+  "old": "factual_lookup",
+  "new": "ambiguous_underspecified"
+ },
+ {
+  "source_id": "s136",
+  "field": "query_type",
+  "old": "factual_lookup",
+  "new": "ambiguous_underspecified"
+ },
+ {
+  "source_id": "s138",
+  "field": "query_type",
+  "old": "numeric_policy",
+  "new": "ambiguous_underspecified"
+ },
+ {
+  "source_id": "s139",
+  "field": "query_type",
+  "old": "howto_procedure",
+  "new": "ambiguous_underspecified"
+ },
+ {
+  "source_id": "s141",
+  "field": "query_type",
+  "old": "factual_lookup",
+  "new": "ambiguous_underspecified"
+ },
+ {
+  "source_id": "s142",
+  "field": "query_type",
+  "old": "howto_procedure",
+  "new": "ambiguous_underspecified"
+ },
+ {
+  "source_id": "s090",
+  "field": "query_type",
+  "old": "numeric_policy",
+  "new": "ambiguous_underspecified"
+ },
+ {
+  "source_id": "s109",
+  "field": "query_type",
+  "old": "numeric_policy",
+  "new": "ambiguous_underspecified"
+ },
+ {
+  "source_id": "s044",
+  "field": "query_type",
+  "old": null,
+  "new": "ambiguous_underspecified"
+ },
+ {
+  "source_id": "s036",
+  "field": "query_type",
+  "old": null,
+  "new": "definition_concept"
+ },
+ {
+  "source_id": "s086",
+  "field": "query_type",
+  "old": "factual_lookup",
+  "new": "definition_concept"
+ },
+ {
+  "source_id": "s000",
+  "field": "query_type",
+  "old": null,
+  "new": "definition_concept"
+ },
+ {
+  "source_id": "s028",
+  "field": "query_type",
+  "old": "definition_concept",
+  "new": "definition_concept"
+ },
+ {
+  "source_id": "s094",
+  "field": "query_type",
+  "old": "factual_lookup",
+  "new": "howto_procedure"
+ },
+ {
+  "source_id": "s034",
+  "field": "query_type",
+  "old": null,
+  "new": "howto_procedure"
+ },
+ {
+  "source_id": "s046",
+  "field": "query_type",
+  "old": null,
+  "new": "howto_procedure"
+ },
+ {
+  "source_id": "s009",
+  "field": "query_type",
+  "old": "factual_lookup",
+  "new": "howto_procedure"
+ },
+ {
+  "source_id": "s079",
+  "field": "query_type",
+  "old": "factual_lookup",
+  "new": "howto_procedure"
+ },
+ {
+  "source_id": "s140",
+  "field": "query_type",
+  "old": null,
+  "new": "howto_procedure"
+ },
+ {
+  "source_id": "s019",
+  "field": "query_type",
+  "old": null,
+  "new": "troubleshooting"
+ },
+ {
+  "source_id": "s127",
+  "field": "query_type",
+  "old": null,
+  "new": "troubleshooting"
+ },
+ {
+  "source_id": "s010",
+  "field": "statement[0]",
+  "old": "An HUF address change requires an account modification form with the HUF seal and signature only on Column F.",
+  "new": "An HUF address change requires an account modification form sealed and signed only on Column F."
+ },
+ {
+  "source_id": "s010",
+  "field": "statement[1]",
+  "old": "An HUF address change requires a non-individual KYC form with the HUF seal and signature and photos of the Karta and co-parceners.",
+  "new": "An HUF address change requires a non-individual KYC form with the HUF seal, signature and photos of the Karta and co-parceners."
+ },
+ {
+  "source_id": "s010",
+  "field": "statement[2]",
+  "old": "An HUF address change requires the updated HUF address proof with the seal and signature.",
+  "new": "An HUF address change requires the updated HUF address proof, sealed and signed."
+ },
+ {
+  "source_id": "s010",
+  "field": "statement[3]",
+  "old": "An HUF address change requires the HUF PAN card copy with seal and signature.",
+  "new": "An HUF address change requires the sealed and signed HUF PAN card copy."
+ },
+ {
+  "source_id": "s016",
+  "field": "statement[0]",
+  "old": "At the end of the trading day, the system nets off an MTF buy position and a CNC sell order in the same stock.",
+  "new": "At day end, the system nets off an MTF buy and a CNC sell in the same stock."
+ },
+ {
+  "source_id": "s016",
+  "field": "statement[2]",
+  "old": "Selling shares from holdings on the same day as an MTF buy should be avoided to keep the MTF position.",
+  "new": "Selling holdings on the same day as an MTF buy should be avoided."
+ },
+ {
+  "source_id": "s048",
+  "field": "statement[0]",
+  "old": "If an NRI submits documents physically or gets them notarised while visiting India, Zerodha requires proof of physical presence.",
+  "new": "If an NRI submits documents physically or notarises them while visiting India, Zerodha requires proof of physical presence."
+ },
+ {
+  "source_id": "s048",
+  "field": "statement[1]",
+  "old": "Physical presence in India can be verified with a copy of the passport page displaying the latest immigration arrival stamp.",
+  "new": "Physical presence in India can be verified with the passport page showing the latest immigration arrival stamp."
+ },
+ {
+  "source_id": "s048",
+  "field": "statement[3]",
+  "old": "Once Zerodha receives the documents, closure of a non-individual account is completed within 48 working hours.",
+  "new": "Closure of a non-individual account is completed within 48 working hours of Zerodha receiving the documents."
+ },
+ {
+  "source_id": "s049",
+  "field": "statement[0]",
+  "old": "A trust with registered KYC must submit the latest two years' balance sheet with the seal and signature of the authorised signatory or trustee.",
+  "new": "A trust with registered KYC must submit the latest two years' balance sheet, sealed and signed by the authorised signatory or trustee."
+ },
+ {
+  "source_id": "s049",
+  "field": "statement[3]",
+  "old": "A company with registered KYC must submit a declaration for Memorandum of Association (MOA) and Articles of Association (AOA).",
+  "new": "A company with registered KYC must submit a declaration for its MOA and AOA."
+ },
+ {
+  "source_id": "s056",
+  "field": "statement[1]",
+  "old": "In the commodities world, futures trading at a discount to spot is referred to as backwardation.",
+  "new": "Futures trading at a discount to spot is called backwardation in commodities."
+ },
+ {
+  "source_id": "s056",
+  "field": "statement[3]",
+  "old": "As per Sebi, non-profit organizations (NPOs) and for-profit social enterprises (FPEs) can list on the social stock exchange.",
+  "new": "Non-profit organizations and for-profit social enterprises can list on the social stock exchange."
+ },
+ {
+  "source_id": "s058",
+  "field": "statement[0]",
+  "old": "Scrips under Graded Surveillance Measure (GSM) Stage III are permitted for trading only once a week.",
+  "new": "GSM Stage III scrips are permitted for trading only once a week."
+ },
+ {
+  "source_id": "s058",
+  "field": "statement[1]",
+  "old": "For GSM Stage III scrips, the buyer must deposit an Additional Surveillance Deposit (ASD) of 100% of the trade value.",
+  "new": "For GSM Stage III scrips, the buyer must deposit an Additional Surveillance Deposit of 100% of the trade value."
+ },
+ {
+  "source_id": "s058",
+  "field": "statement[2]",
+  "old": "When logging in to Kite web, the second factor is the App Code shown on the logged-in Kite mobile app.",
+  "new": "On Kite web login, the second factor is the App Code shown on the logged-in Kite mobile app."
+ },
+ {
+  "source_id": "s059",
+  "field": "statement[0]",
+  "old": "An individual is an ultimate beneficiary of a society if the individual has 10% or more of its shareholding, capital or profits.",
+  "new": "An individual is a society's ultimate beneficiary with 10% or more of its shareholding, capital or profits."
+ },
+ {
+  "source_id": "s059",
+  "field": "statement[1]",
+  "old": "If no individual is identified as the ultimate beneficiary, the senior managing official may be considered as the UBO.",
+  "new": "If no individual is identified as the ultimate beneficiary, the senior managing official may be the UBO."
+ },
+ {
+  "source_id": "s059",
+  "field": "statement[3]",
+  "old": "The DP charge for a society account is ₹13 (₹9.50 Zerodha charges + ₹3.50 CDSL charges) + 18% GST.",
+  "new": "The society account DP charge is ₹13 (₹9.50 Zerodha + ₹3.50 CDSL) + 18% GST."
+ },
+ {
+  "source_id": "s061",
+  "field": "statement[2]",
+  "old": "A net-worth certificate is valid for 90 days from the date of issue.",
+  "new": null,
+  "reason": "validity not asked after query shortening"
+ },
+ {
+  "source_id": "s061",
+  "field": "statement[1]",
+  "old": "Income proof for F&O can be a bank statement for the last six months with an average balance above ₹10,000.",
+  "new": "Income proof for F&O can be a six-month bank statement with an average balance above ₹10,000."
+ },
+ {
+  "source_id": "s065",
+  "field": "statement[1]",
+  "old": "Changing a partner requires the latest partnership deed signed by the partner or authorised signatory with the firm seal.",
+  "new": "Changing a partner requires the latest partnership deed signed by the partner or authorised signatory, with the firm seal."
+ },
+ {
+  "source_id": "s065",
+  "field": "statement[3]",
+  "old": "Changing a partner requires an account closure form with the existing partner's or authorised signatory's signature and the firm seal.",
+  "new": "Changing a partner requires an account closure form signed by the existing partner or authorised signatory, with the firm seal."
+ },
+ {
+  "source_id": "s065",
+  "field": "statement[0]",
+  "old": "Changing a partner in a partnership account requires an account modification form.",
+  "new": "Changing a partner requires an account modification form."
+ },
+ {
+  "source_id": "s010",
+  "field": "statement[0]",
+  "old": "An HUF address change requires an account modification form sealed and signed only on Column F.",
+  "new": "HUF address change needs an account modification form sealed and signed only on Column F."
+ },
+ {
+  "source_id": "s010",
+  "field": "statement[1]",
+  "old": "An HUF address change requires a non-individual KYC form with the HUF seal, signature and photos of the Karta and co-parceners.",
+  "new": "HUF address change needs a non-individual KYC form with the HUF seal, signature and photos of the Karta and co-parceners."
+ },
+ {
+  "source_id": "s010",
+  "field": "statement[2]",
+  "old": "An HUF address change requires the updated HUF address proof, sealed and signed.",
+  "new": "HUF address change needs the updated HUF address proof, sealed and signed."
+ },
+ {
+  "source_id": "s010",
+  "field": "statement[3]",
+  "old": "An HUF address change requires the sealed and signed HUF PAN card copy.",
+  "new": "HUF address change needs the sealed and signed HUF PAN card copy."
+ },
+ {
+  "source_id": "s049",
+  "field": "statement[0]",
+  "old": "A trust with registered KYC must submit the latest two years' balance sheet, sealed and signed by the authorised signatory or trustee.",
+  "new": "A trust with registered KYC must submit the latest two years' balance sheet, sealed and signed."
+ },
+ {
+  "source_id": "s049",
+  "field": "statement[1]",
+  "old": "A trust with registered KYC must submit Annexure 4 on the trust letterhead.",
+  "new": "A trust with registered KYC must submit Annexure 4 on trust letterhead."
+ },
+ {
+  "source_id": "s049",
+  "field": "statement[2]",
+  "old": "A company with registered KYC must submit a board resolution on the company letterhead.",
+  "new": "A company with registered KYC must submit a board resolution on company letterhead."
+ },
+ {
+  "source_id": "s048",
+  "field": "query",
+  "old": "For NRI accounts, when is an immigration proof needed, and which income proofs are accepted? Also, how long does closing a non-individual account take?",
+  "new": "For NRI accounts, when is an immigration proof needed, and which income proofs are accepted?"
+ },
+ {
+  "source_id": "s048",
+  "field": "statement[3]",
+  "old": "Closure of a non-individual account is completed within 48 working hours of Zerodha receiving the documents.",
+  "new": null,
+  "reason": "closure sub-question removed to satisfy 60-word cap"
+ }
+]

@@ -1,0 +1,539 @@
+##### s074 | numeric_policy | spoken_conversational | non_technical_senior_user
+== https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/company/articles/opc | Can a One-Person Company (OPC) open an account with Zerodha? | page passages: p0231-p0231
+[p0231] # Can a One-Person Company (OPC) open an account with Zerodha?
+No, you cannot open a One-Person Company (OPC) account with Zerodha. 
+As per Rule 3(6), Page No. 107 of the an OPC cannot carry out Non-Banking Financial Investment activities, including investment in securities. In line with these regulations, Zerodha does not allow the opening of OPC accounts.
+
+##### s075 | numeric_policy | spoken_conversational | new_prospect
+== https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/company/articles/non-individual-account | How to open a non-Individual account with Zerodha? | page passages: p0230-p0230
+[p0230] # How to open a non-Individual account with Zerodha?
+Non-individual accounts, except HUF accounts, can only be opened offline. Individual and HUF accounts can be opened online. 
+The documents required to open a non-individual account vary depending on the type of account:   
+  * **Company account:**  Documents required to open a corporate account 
+  * **Partnership firm:**  Documents required to open a partnership account 
+  * **Limited Liability Partnership (LLP):**  Documents required to open an account for Limited Liability Partnership (LLP)    
+  * **Trust:**  Documents required to open an account as a Trust 
+  * **Association of Persons (AOP):**  Documents required to open an Association of Persons account   
+Still need help?
+Create a ticket
+
+##### s076 | numeric_policy | short_keyword | existing_client_issue
+== https://zerodha.com/open-account/huf | Open a free HUF demat account online with Zerodha | page passages: p0131-p0143
+[p0143] ### What are the tax benefits of having a HUF demat account?
+A HUF is treated as a separate tax entity with its own PAN and gets its own basic exemption limit under the Income Tax Act. This means the income and capital gains from HUF investments are taxed separately from the individual members' income, effectively reducing the family's overall tax liability.
+
+##### s077 | numeric_policy | spoken_conversational | active_trader
+== https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/huf/articles/huf-faqs | FAQs on Hindu Undivided Family (HUF) demat account | page passages: p0274-p0284
+[p0279] ##  10. Can a female become the Karta of a HUF? 
+Yes, the eldest daughter can become the Karta of her father's HUF after the demise of the father. 
+##  11. Who can act as a Karta in the event of the decease of the present Karta? 
+The eldest child can act as a Karta in the event of the decease of a present Karta. The wife of the deceased Karta can only be a member of the HUF.
+[p0280] ##  12. Can a younger child act as a Karta in a HUF? 
+In the event of the current Karta's demise, if the eldest son or daughter declines to act as the Karta, the younger son or daughter may assume the role by submitting a signed and notarised legal agreement or declaration.
+
+##### s078 | numeric_policy | clean_written | long_term_investor_learner
+== https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/company/articles/what-is-the-brokerage-and-charges-for-trading-with-a-corporate-account-at-zerodha | What are the account opening, brokerage and other transactional charges applicable to a corporate account at Zerodha? | page passages: p0245-p0245
+[p0245] # What are the account opening, brokerage and other transactional charges applicable to a corporate account at Zerodha?
+The charges applicable for a corporate account are as follows:   
+|  **Type of charge**  |  **Amount**  |  
+| --- | --- |  
+|  Account opening charges   | 
+  * ₹500 
+ |  
+|  Account Maintenance Charge (AMC)   | 
+  * ₹250 + 18% GST every three months starting from the account opening date. 
+ |  
+|  Brokerage   | 
+  * Equity delivery: ₹20 per executed order or 0.1% of turnover, whichever is lower. 
+  * Equity intraday: ₹20 per executed order or 0.03% of turnover, whichever is lower. 
+  * Futures: ₹20 per executed order or 0.03% of turnover, whichever is lower. 
+  * Options: ₹20 per executed order.   
+ |  
+|  Depository Participant (DP) charge   | 
+  * ₹13 (₹9.50 Zerodha charges + ₹3.50 CDSL charges) + 18% GST. 
+ |  
+|  Account with a debit balance   | 
+  * If the Zerodha account has a negative balance, or if the collateral margin cash shortfall exceeds ₹5 lakhs,  a brokerage of ₹40 per executed order will be charged instead of ₹20  when placing an F&O order. Regulations require at least 50% of F&O margin to be in cash or cash equivalents, with the remaining 50% from pledged securities. 
+ |  
+|   Call and trade services   | 
+  * ₹50 per order placed by the dealer at Zerodha. 
+ |  
+Except for the equity delivery charge, the brokerage for a corporate account is the same as an individual account. However, account opening charges are higher due to higher compliance costs. To learn the various charges, see  List of all fees, charges, and taxes on trading and investing – Zerodha.
+
+##### s079 | numeric_policy | spoken_conversational | non_technical_senior_user
+== https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/huf/articles/huf-account-opening | How to open a HUF account at Zerodha online? | page passages: p0257-p0259
+[p0259] ##  Things to keep in mind 
+  * As per Central Depository Services Limited (CDSL) guidelines, the nomination facility is available only for individual demat accounts. Non-individual account holders cannot add a nominee. 
+  * If you are opening the HUF account after the previous Karta's death, provide a notarised death certificate copy with the HUF seal and signature. For the online process, you can merge this document with the HUF PAN and upload it together. 
+  * Guardians must sign on behalf of minor coparceners. 
+For assistance, call 080 4680 5727 or  create a ticket. 
+Still need help?
+Create a ticket
+
+##### s080 | numeric_policy | clean_written | new_prospect
+== https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/partnership/articles/trading-and-demat-account-in-their-partnership-firm-or-private-trust-s-name | Can a partnership firm or private trust open a trading and demat account in its own name? | page passages: p0311-p0311
+[p0311] # Can a partnership firm or private trust open a trading and demat account in its own name?
+You cannot open both trading and demat accounts entirely in a partnership firm's or private trust's own name. 
+According to CDSL operating guidelines while you can open the trading account in the partnership firm's or private trust's name, the demat account is opened in the names of authorised individuals. For partnership firms, the demat account is opened in the names of a minimum of two authorised partners. For private trusts, the demat account is opened in the names of authorised trustees. 
+Additionally, both the trading and demat accounts are registered with the partnership firm's or trust's PAN rather than the individual partners' or trustees' PAN. 
+Still need help?
+Create a ticket
+
+##### s081 | numeric_policy | spoken_conversational | existing_client_issue
+== https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/company/articles/can-an-overseas-corporate-body-i-e-ocbs-invest-shares-in-the-indian-market | What is an Overseas Corporate Body (OCB), and can it invest in the Indian markets? | page passages: p0203-p0203
+[p0203] # What is an Overseas Corporate Body (OCB), and can it invest in the Indian markets?
+An Overseas Corporate Body (OCB) is a company, partnership firm, society or any other corporate body owned directly or indirectly by a Non-Resident Indian. It also includes an overseas trust where not less than 60% beneficial interest is held by Non-Resident Indians directly or indirectly. Such ownership interest must be held by them and not in the capacity of a nominee. 
+OCBs cannot invest in the Indian markets as the
+
+##### s082 | numeric_policy | spoken_conversational | active_trader
+== https://smallcase.zerodha.com/ | smallcase - Invest in ideas | page passages: p0052-p0064
+[p0061] ## Join a new wave of investors
+@smallcaseHQ has done a better job in declaring/ showing returns, fees more conspicuously!
+Harish N
+Take a bow! 🙏🏻 The ease at which you make equity investing happen - such a breath of fresh air!
+Aadil Bandukwala
+Dividend tracker in smallcases! It keeps getting better :)
+Aamna Khan
+Fallen in love with @smallcaseHQ - what a smooth, smooth product. Anybody else here using it?
+Tanmay Bhat
+@smallcaseHQ has done a better job in declaring/ showing returns, fees more conspicuously!
+Harish N
+I have been using @smallcaseHQ for last 2 months. And that's really something. I will recommend my other friends to use this. Thanks @smallcaseHQ. Doing a great job #investing
+Rahul Mondal
+Take a bow! 🙏🏻 The ease at which you make equity investing happen - such a breath of fresh air!
+Aadil Bandukwala
+Dividend tracker in smallcases! It keeps getting better :)
+Aamna Khan
+
+##### s083 | howto_procedure | spoken_conversational | long_term_investor_learner
+== https://zerodha.com/products/console | Console by Zerodha: Tax ready reports, statement and analytics | page passages: p0180-p0183
+[p0181] ## In-depth breakdowns
+Complete history break down of your stocks by the trade from the day of acquisition. Understand your trades better with per-trade charge breakdowns showing brokerage, STT etc. 
+## True P&L
+Console crunches tens of billions of rows of historical trade breakdowns to keep track of corporate actions, splits, transfers, and more to compute the most accurate profit and loss statements (P&L) for your portfolio.
+[p0182] ## Tax-ready reports
+Tax-ready reports covering everything from capital gains to “grandfathering clause” for a full financial year ready to be submitted to your Chartered Accountant. 
+## Stock gifting
+Now gift stocks & ETFs to your friends and loved ones. Read more.
+[p0183] ## Tag and track your trading progress
+Tag the reason for taking a trade in the P&L statement or on the holdings / positions page, acting as your trading journal that will also display your performance. 
+## Consolidated family portfolio
+Add up to 10 family member portfolios (Zerodha accounts) and track the consolidated portfolio through one account. Read more. 
+## Open a Zerodha account
+Excellent platforms and apps · ₹0 investments and flat ₹20 intraday and F&O trades. 
+Sign up for free
+
+##### s084 | howto_procedure | spoken_conversational | non_technical_senior_user
+== https://zerodha.com/investments | Stock market investments instruments and financial products - mutual funds, bonds and more | page passages: p0127-p0130
+[p0127] Skip to main content
+# Investments
+#####  Everything from equities and derivatives to mutual funds and fixed income 
+Check out our technology offerings →
+## Stocks
+Trade stocks for delivery or intraday on over 5000 stocks listed on National Stock Exchange (NSE) and Bombay Stock exchange (BSE). 
+Available on
+Kite→  
+Console→  
+Smallcase→
+StockReports+→  
+Market overview→
+[p0128] ## Direct mutual funds
+Invest in over 2000 direct mutual funds directly without a distributor. Save up to 1.5% in commissions every year. 
+Available on Coin→
+## Futures & Options
+Trade metals, oil, and agri commodities on MCX and stock and index futures and options on NSE. 
+Available on
+Kite→  
+Margin calculator→
+
+##### s085 | howto_procedure | clean_written | new_prospect
+== https://zerodha.com/products | Zerodha's Products: Our technology, trading and investment platforms | page passages: p0042-p0044
+[p0042] Skip to main content
+# Zerodha Products
+Sleek, modern, and intuitive trading platforms 
+Check out our investment offerings →
+## Kite
+Our ultra-fast flagship trading platform with streaming market data, advanced charts, an elegant UI, and more. Enjoy the Kite experience seamlessly on your Android and iOS devices. 
+Try demo 
+Learn more
+[p0043] ## Console
+The central dashboard for your Zerodha account. Gain insights into your trades and investments with in-depth reports and visualisations. 
+Learn more 
+## Coin
+Buy direct mutual funds online, commission-free, delivered directly to your Demat account. Enjoy the investment experience on your Android and iOS devices. 
+Coin
+[p0044] ## Kite Connect API
+Build powerful trading platforms and experiences with our super simple HTTP/JSON APIs. If you are a startup, build your investment app and showcase it to our clientbase. 
+Kite Connect 
+## Varsity mobile
+An easy to grasp, collection of stock market lessons with in-depth coverage and illustrations. Content is broken down into bite-size cards to help you learn on the go. 
+Want to know more about our technology stack? Check out the blog.
+## The Zerodha Universe
+Extend your trading and investment experience even further with our partner platforms 
+Thematic investing platform   
+that helps you invest in diversified   
+baskets of stocks on ETFs. 
+Sign up for free
+
+##### s086 | howto_procedure | clean_written | existing_client_issue
+== https://zerodha.com/products/api | Kite Connect APIs: Trading and investment HTTP APIs | page passages: p0038-p0041
+[p0038] Skip to main content
+#  
+#####  Simple HTTP APIs for traders, developers, and platforms. Execute orders, manage portfolios, stream live market data and a lot more. 
+  * **Traders** — manage and automate trading strategies, analyse markets.
+  * **Platforms** — build full fledged capital markets apps and products for millions of users.
+Sign-up and get your API key instantly.
+[p0039] ##  Robust, Battle-tested, Pioneering 
+#####  Battle-tested in production for 10+ years, Kite Connect pioneered developer-centric APIs in the Indian markets. Trusted by tens of thousands of traders and dozens of companies. 
+##### Orders processed daily
+##### API requests per day
+##### Live market ticks per second
+* * *
+[p0040] # Developer-first APIs
+#####  SDKs and API clients 
+* * *
+## Pricing
+#####  Start for free, scale as you grow. 
+### Personal (Free)
+  * Full fledged order, GTT, alerts management.
+  * Margin computation, portfolio management etc.
+### Connect
+Full suite of APIs with realtime WebSocket streaming and historical candle data for ₹ 500 / month 
+* * *
+
+##### s087 | howto_procedure | spoken_conversational | active_trader
+== https://support.zerodha.com/category/trading-and-markets/alerts-and-nudges/kite-error-messages/articles/kite-order-rejections | Why is my rejected order not displayed in the order book? | page passages: p0092-p0092
+[p0092] # Why is my rejected order not displayed in the order book?
+Zerodha has added an additional layer of order validation that rejects your order if it does not qualify for certain rules. This is done to enhance order processing speed on Kite. You cannot find such orders in the order book as Zerodha rejects them before they are sent to the exchanges. However, you can see the rejection reason in the order status notification. 
+**   
+**
+The orders are validated for the following rules: 
+  * **Freeze Quantity:** Validates F&O orders which are higher than freeze quantity. 
+  * **Intraday orders:** Validates intraday orders for stocks on NSE and BSE, which are not allowed for MIS/CO. The instruments allowed for intraday can be found on this list. 
+  * **Trigger Price:** Validates orders with trigger prices lower than LTP for buy orders and higher than LTP for sell orders. 
+  * **Market orders for Stock options:** Blocks market orders for stock options due to illiquidity. 
+  * **AMO orders:** Blocks AMO orders placed between 9:00 AM and 4:00 PM for EQ and CDS, 9:10 AM and 3:46 PM for FO. 
+  * **MCX far month contracts:** Blocks far month MCX contracts that are blocked due to illiquidity. 
+  * **Orders placed beyond circuit limits:** Blocks orders placed beyond circuit limits and price bands. 
+  * **Order quantity greater than 1,00,000 shares:** Blocks orders placed with a quantity greater than 1,00,000. 
+  * **Market order using AMO for Index options:** Blocks market orders in index options using AMO. You can place limit orders. 
+  * **Stocks in exchanges' watchlist for unsolicited SMS tips:** Buy orders are blocked in stocks that are in the exchanges' watchlist for unsolicited SMS tips circulation. Visit  to view NSE’s watchlist. 
+  * **Order placed outside the allowed range:** If the order is placed outside the allowed range for index options. 
+  * **Ban period:** If the order is placed for the instruments that are under the  ban period. 
+  * **Far away strike price:** If the order is placed outside the  theoretical price of the contracts.
+
+##### s088 | howto_procedure | spoken_conversational | long_term_investor_learner
+== https://support.zerodha.com/category/account-opening/offline-account-opening/bsda/articles/how-to-open-a-basic-service-demat-account-at-zerodha | Basic Services Demat Account (BSDA): Explained along with charges | page passages: p0079-p0081
+[p0080] ##  Account Maintenance Charges (AMC) for BSDA 
+The  Account Maintenance Charge (AMC)  for BSDA is charged based on the value of your holdings. 
+###  Resident individual   
+|  Slab   |  Account value   |  AMC   |  
+| --- | --- | --- |  
+|  1   |  Up to ₹4,00,000   |  ₹0   |  
+|  2   |  ₹4,00,001 to ₹10,00,000   |  ₹25 per quarter + 18% GST   |  
+|  3   |  Above ₹10,00,000   |  ₹75 per quarter + 18% GST   |
+[p0081] ###  Non-Resident Individual (NRI)   
+|  Slab   |  Account value   |  AMC   |  
+| --- | --- | --- |  
+|  1   |  Up to ₹4,00,000   |  ₹0   |  
+|  2   |  ₹4,00,001 to ₹10,00,000   |  ₹25 per quarter + 18% GST   |  
+|  3   |  Above ₹10,00,000   |  ₹125 per quarter + 18% GST   |  
+You can also  pay your AMC in advance  for 1 to 5 years. 
+AMC is charged quarterly (i.e., every 91 days from your account opening date) and deducted from your Zerodha account. These charges are reflected in your funds statement, which you can access at  console.zerodha.com/funds/statement. 
+You can  open a Zerodha account online  for free.
+
+##### s089 | howto_procedure | spoken_conversational | non_technical_senior_user
+== https://zerodha.com/varsity/chapter/social-stock-exchanges-an-introduction | Social Stock Exchange Introduction: NPOs, FPEs & Impact Investing | page passages: p0422-p0428
+[p0422] ## **1.1 – Background**
+We often feel like helping the poor, the underprivileged, or the oppressed with whatever little we can afford. A common question we face is who to donate to. We mostly doubt the legitimacy of the NGOs (non-governmental organizations) around us. This is where a Social Stock Exchange (SSE) steps in. An SSE will act as a bridge between the less-informed but willing donors and legitimate organizations doing real social work.
+Hold on. Why are we discussing social organizations on Varsity? Because it will exist in the capital market, seek contributions from the participants in the capital market, and draw several parallels from the capital market. As market participants, we must know what SSEs are, what entities you can invest in, and what kind of returns you can expect. Therefore, we, Satya Sontanam and Vineet Rajani, are writing this module to introduce Social Stock Exchanges to the investment community. 
+Starting with Brazil in 2003, at least seven countries established a social stock exchange (SSE). Not all have survived. The Indian SSE structure will draw some of their features, learn from their experiences, and improve upon their construct.
+
+##### s090 | howto_procedure | short_keyword | new_prospect
+== https://zerodha.com/brokerage-calculator | Brokerage calculator | page passages: p0121-p0125
+[p0121] Skip to main content
+# Brokerage calculator
+### Equities - F&O
+##### Intraday equity
+BUY
+SELL
+QUANTITY
+NSE
+BSE
+Turnover 840000
+Zerodha charges 
+Brokerage 40
+Statutory charges * 
+STT total 110
+Exchange txn charge 25.79
+GST 11.99
+SEBI charges 0.84
+Stamp duty 12
+Total tax and charges 200.62
+Points to breakeven 0.5
+Net P&L 39799.38
++ Contract note
+##### Delivery equity
+BUY
+SELL
+QUANTITY
+NSE
+BSE
+Turnover 840000
+Zerodha charges 
+Brokerage 0
+Statutory charges * 
+STT total 840
+Exchange txn charge 25.79
+GST 4.79
+SEBI charges 0.84
+Stamp duty 60
+Total tax and charges 931.42
+Points to breakeven 2.33
+Net P&L 39068.58
++ Contract note
+##### F&O - Futures
+BUY
+SELL
+QUANTITY
+NSE
+BSE
+Turnover 840000
+Zerodha charges 
+Brokerage 40
+Statutory charges * 
+STT total 220
+Exchange txn charge 15.37
+GST 10.12
+SEBI charges 0.84
+Stamp duty 8
+Total tax and charges 294.33
+Points to breakeven 0.74
+Net P&L 39705.67
++ Contract note
+##### F&O - Options
+BUY
+SELL
+QUANTITY
+NSE
+BSE
+Turnover 84000
+Zerodha charges 
+Brokerage 40
+Statutory charges * 
+STT total 66
+Exchange txn charge 29.85
+GST 12.59
+SEBI charges 0.08
+Stamp duty 1
+Total tax and charges 149.52
+Points to breakeven 0.37
+Net P&L 3850.48
++ Contract note
+
+##### s091 | howto_procedure | clean_written | existing_client_issue
+== https://zerodha.com/ | Zerodha: Online brokerage platform for stock trading & investing | page passages: p0000-p0003
+[p0002] ### Do better with money
+With initiatives like Nudge and Kill Switch, we don't just facilitate transactions, but actively help you do better with your money. 
+  * Explore our products
+  * Try Kite demo 
+ Need more? Build your own trading and investing experience with Kite Connect, simple HTTP APIs to place orders, stream market data, manage your account, and more. Explore
+[p0003] ## Unbeatable pricing
+We pioneered the concept of discount broking and price transparency in India. Flat fees and no hidden charges. 
+Free account  
+opening
+Free equity delivery  
+and direct mutual funds
+Intraday and  
+F&O
+See pricing 
+## Free and open market education
+Varsity, the largest online stock market education book in the world covering everything from the basics to advanced trading. 
+Varsity 
+TradingQ&A, the most active trading and investment community in India for all your market related queries. 
+## Open a Zerodha account
+Modern platforms and apps, ₹0 investments, and flat ₹20 intraday and F&O trades. 
+Sign up for free
+
+##### s092 | howto_procedure | spoken_conversational | active_trader
+== https://support.zerodha.com/category/trading-and-markets/corporate-actions/general/articles/what-are-trade-to-trade-stocks | What are Trade to Trade or T2T stocks? | page passages: p0098-p0100
+[p0098] # What are Trade to Trade or T2T stocks?
+Trade to Trade (T2T) stocks are highly speculative stocks or those suspected of price manipulation that exchanges move to a special segment. You cannot trade these stocks intraday, as all buy and sell transactions require compulsory delivery.
+[p0099] ##  Key restrictions for T2T stocks 
+  * **No intraday trading allowed:** You must take delivery of all T2T stock purchases and cannot square off positions on the same day. When you sell and buy T2T stock on the same day, the  new buy average will be the price of your latest purchase. 
+  * **T+1 selling rule:** If you buy a T2T stock, you cannot sell it on the same day. You can only sell your T2T stocks on the next trading day (T+1 day).
+
+##### s093 | howto_procedure | clean_written | long_term_investor_learner
+== https://support.zerodha.com/category/trading-and-markets/trading-faqs/general/articles/generate-cdsl-tpin | How to generate CDSL TPIN to authorise delivery sell transactions | page passages: p0104-p0106
+[p0105] ##  On Kite app 
+  1. Tap on _Portfolio._
+  2. Tap on the authorise icon. 
+  3. Tap on _Forgot CDSL TPIN?_
+TPIN will be sent to the registered email and phone number. 
+##  Generate TPIN from CDSL website 
+To regenerate a new TPIN from CDSL website, follow these steps: 
+  1. Visit 
+  2. Enter your  16-digit demat ID  and PAN.   
+  3. Enter the captcha and tap on _Next._
+  4. Enter the OTP received on the registered email and number. 
+  5. Tap on _Next._
+  6. TPIN will be sent to the registered email and mobile number.
+[p0106] ##  Things to keep in mind 
+  * You can also set your preferred TPIN by visiting 
+  * For NRI accounts, CDSL sends the TPIN only to your registered email address. 
+ Terms and conditions for demat consent     
+Still need help?
+Create a ticket
+
+##### s094 | howto_procedure | spoken_conversational | non_technical_senior_user
+== https://zerodha.com/varsity/chapter/hedging-futures | What is Hedging in Stock Market? Hedging with Futures | page passages: p0401-p0409
+[p0404] ## **11.4 – Hedging a single stock position**
+We will first talk about hedging a single stock future as it is relatively simple and straight forward to implement. We will also understand its limitation and then proceed to understand how to hedge a portfolio of stocks.
+Imagine you have bought **400 shares of Infosys at Rs.1,320/- per share**. This works out to an investment of **Rs.528,000/-**. Clearly you are ‘**Long** ’ on Infosys in the spot market. After you initiated this position, you realize the quarterly results are expected soon. You are worried Infosys may announce a not so favorable set of numbers, as a result of which the stock price may decline considerably. To avoid making a loss in the spot market you decide to hedge the position.
+In order to hedge the position in spot, we simply have to enter a counter position in the futures market. Since the position in the spot is ‘**long** ’, we have to ‘**short** ’ in the futures market.
+Here are the short futures trade details –
+Short Futures @ **1322/-**
+Lot size = **400**
+Contract Value = **Rs.528,800/-**
+Now on one hand you are long on Infosys (in spot market) and on the other hand we are short on Infosys (in futures market), although at different prices. However the variation in price is not of concern as directionally we are ‘**neutral** ’. You will shortly understand what this means.
+After initiating this trade, let us arbitrarily imagine different price points for Infosys and see what will be the overall impact on the positions.  
+| Arbitrary Price  | Long Spot P&L  | Short Futures P&L  | Net P&L  |  
+| --- | --- | --- | --- |  
+| 1250  | 1250 – 1320 = –70  | 1322 – 1250 = +72  | -70 + 72 = +2  |  
+| 1325  | 1325 – 1320 = +5  | 1322 – 1325 = -3  | +5 – 3 = +2  |  
+| 1450  | 1450 – 1320 = +130  | 1322 – 1450 = -128  | +130 – 128 = +2  |  
+The point to note here is – irrespective of where the price is headed (whether it increases or decreases) the position will neither make money nor lose money. It is as if the overall position is frozen. In fact the position becomes indifferent to the market, which is why we say when a position is hedged it stays ‘neutral’ to the overall market condition. As I had mentioned earlier, hedging single stock positions is very straight forward with no complications. We can use the stock’s futures contract to hedge the position. But to use the stock’s futures position one must have the same number of shares as that of the lot size. If they vary, the P&L will vary and the position will no longer be perfectly hedged. This leads to a few important questions –
+  1. What if I have a position in a stock that does not have a futures contract? For example, not all listed stocks have a futures contract. Does that mean I cannot hedge a spot position in such a stock?
+  2. The example considered the spot position value was Rs.528,000/-, but what if I have relatively small positions – say Rs.50,000/- or Rs.100,000/-? Is it possible to hedge such positions?
+In fact the answer to both these questions is not really straight forward. We will understand how and why shortly. For now we will proceed to understand how we can hedge multiple spot positions (usually a portfolio). In order to do so, we first need to understand something called as “**Beta** ” of a stock.
+
+##### s095 | howto_procedure | clean_written | new_prospect
+== https://zerodha.com/charges | Zerodha brokerage charges, fees & taxes on trading and investing | page passages: p0018-p0027
+[p0020] ### F&O  
+|   | F&O - Futures  | F&O - Options  |  
+| --- | --- | --- |  
+| Brokerage  | 0.03% or Rs. 20/executed order whichever is lower  | Flat Rs. 20 per executed order  |  
+| STT/CTT  | 0.05% on the sell side  | 
+  * 0.15% of the intrinsic value on options that are bought and exercised 
+  * 0.15% on sell side (on premium) 
+ |  
+| Transaction charges  | NSE: 0.00183%  
+BSE: 0  | NSE: 0.03553% (on premium)  
+BSE: 0.0325% (on premium)  |  
+| GST  | 18% on (brokerage + SEBI charges + transaction charges)  | 18% on (brokerage + SEBI charges + transaction charges)  |  
+| SEBI charges  | ₹10 / crore  | ₹10 / crore  |  
+| Stamp charges  | 0.002% or ₹200 / crore on buy side  | 0.003% or ₹300 / crore on buy side  |
+
+##### s096 | howto_procedure | spoken_conversational | existing_client_issue
+== https://zerodha.com/varsity/chapter/futures-pricing | Futures Pricing Formula: Spot-Future Parity & Arbitrage | page passages: p0410-p0412
+[p0411] Not always does the futures trade richer than the spot. There could be instances – mainly owing to short term demand and supply imbalances, dividends, funding costs, or positioning – where the futures would trade cheaper than its corresponding spot. This situation is when the futures is said to be trading at a discount to the spot. In the commodities world, the same situation is referred to as **“backwardation”**.
+[p0412] ## **10.2 – Practical Application**
+Before we conclude this chapter, let us put the futures pricing formula to some practical use. Like I had mentioned earlier, futures pricing formula comes very handy when you aspire to trade employing quantitative trading techniques. Please note, the following discussion is only a preview window into the world of trading strategies. We will discuss all these things plus more in greater detail when we take up the module on “Trading Strategies”. Consider this situation –
+Wipro Spot = 204.30
+Rf – 5.2097%
+x = 30
+d = 0
+Given this, the futures should be trading at –
+Futures Price = 204.30 × [1 + 5.2097% (30/365)] – 0
+= 205.17 (approx)
+Accommodate for market charges, the futures should be trading in and around 205.20. Now what if instead the futures contract is trading at a drastically different price? Let’s say 212.00? Clearly there is a trade here. The difference between the spot and futures should ideally be about 0.90 points, but due to market imbalances the difference has shot up to 7.70 points. This is a spread that we can capture by deploying a trade.
+Here is how one can do this – since the futures contract is trading above its fair value, we term the futures market price as expensive relative to its fair value. Alternatively we can say, the spot is trading cheaper with respect to the futures.
+The thumb rule in any sort of ‘spread trade’ is to buy the cheaper asset and sell the expensive one. Hence going by this, we can sell Wipro Futures on one hand and simultaneously buy Wipro in the spot market. Let us plug in the numbers and see how this goes –
+Buy Wipro in Spot @ 204.30
+Sell Wipro in Futures @ 212.00
+Now we know that on the expiry day, both the spot and the futures converge into one single price. Let us assume a few random values at which the futures and the spot converge – 208, 198, 220 and identify what happens to the trade –  
+| Expiry Value  | Spot Trade P&L (Long)  | Futures Trade P&L (Short)  | Net P&L  |  
+| --- | --- | --- | --- |  
+| 208  | 208 – 204.30 = +3.70  | 212 – 208 = +4.00  | +7.70  |  
+| 198  | 198 – 204.30 = -6.30  | 212 – 198 = +14.00  | +7.70  |  
+| 220  | 220 – 204.30 = +15.70  | 212 – 220 = -8.00  | +7.70  |  
+As you can notice, once you have executed the trade at the expected price you have essentially locked in the spread. So irrespective of where the market goes by expiry, the spread remains captured, subject to execution costs and charges. Of course, it goes without saying that it makes sense to square off the positions just before the expiry of the futures contract. This would require you to sell Wipro in spot market and buy back Wipro in Futures market.
+This kind of trade between the futures and the spot to extract and profit from the spread is also called the **‘Cash & Carry Arbitrage’**.
+**10.3 – Calendar Spreads**
+The calendar spread is a simple extension of the cash & carry arbitrage. In a calendar spread, we attempt to extract and profit from the spread created between two futures contracts of the same underlying but with different expiries. Let us continue with the Wipro example and understand this better –
+Wipro Spot is trading at = 204.30
+Current month futures fair value (30 days to expiry) = 205.20
+Actual market value of current month futures = 212.00
+Mid month futures fair value (65 days to expiry) = 206.20
+Actual market value of mid month futures = 206.50
+From the above example, clearly the current month futures contract is trading way above its expected theoretical fair value. However the mid month contract is trading close to its actual fair value estimate. With these observations, I will make an assumption that the current month contract’s basis will eventually narrow down and the mid month contract will continue to trade close to its fair value.
+Now with respect to the mid month contract, the current month contract appears to be expensive. Hence we sell the expensive contract and buy the relatively cheaper one. Therefore the trade set up would require me to buy the mid month futures contract @ 206.50 and sell the current month contract @ 212.00.
+What do you think is the spread here? Well, the spread is the difference between the two future contracts i.e 212.00 – 206.50 = 5.50 points.
+The trade set up to capture the spread goes like this –
+Sell the current month futures @ 212.00
+Buy the mid month futures @ 206.50
+Do note – because you are buying and selling the same underlying futures of different expiries, the margins are greatly reduced as this is a hedged position.
+Now after initiating the trade, one has to wait for the current month’s futures to expire. Upon expiry, we know the current month futures and the spot will converge to a single price. Of course on a more practical note, it makes sense to unwind the trade just before the expiry.
+Let us arbitrarily take a few scenarios as below and see how the P&L pans out –  
+| Expiry Value  | Current month P&L (Short)  | Mid Month P&L (Long)  | Net P&L  |  
+| --- | --- | --- | --- |  
+| 204.00  | 212.00 – 204.00 = +8.00  | 204.00 – 206.50 = -2.50  | +5.50  |  
+| 210.00  | 212.00 – 210.00 = +2.00  | 210.00 – 206.50 = +3.50  | +5.50  |  
+| 218.00  | 212.00 – 218.00 = -6.00  | 218.00 – 206.50 = +11.50  | +5.50  |  
+Of course, do recall the critical assumption we have made here is that i.e. the mid month contract will stick close to its fair value. From my trading experience this happens most of the times.
+Most importantly please do bear in mind the discussion with respect to spreads in this chapter is just a sneak peek into the world of trading strategies. We will discuss these strategies in a separate module which would give you an in depth analysis on how one can professionally deploy these strategies.
+* * *
+Key takeaways from this chapter
+  1. The futures pricing formula states that: 
+Futures Price = Spot Price × [1 + Rf (x/365)] – d
+  2. The difference between futures and spot is called the basis or simply the spread.
+  3. The futures price as estimated by the pricing formula is called the “Theoretical fair value”.
+  4. The price at which the futures trade in the market is called the “market price”.
+  5. The theoretical fair value of futures and market value by and large should be around the same value. However there could be slight variance mainly due to the associated costs
+  6. If the futures is rich to spot then the futures is said to be at premium, else it is said to be at a discount.
+  7. In commodity parlance: 
+Premium = Contango
+Discount = Backwardation
+  8. Cash and carry is a spread where one can buy in the spot and sell in the futures.
+  9. Calendar spread is an extension of cash and carry where one buys a contract and simultaneously sells another contract (with a different expiry) but of the same underlying.
+
+##### s097 | howto_procedure | clean_written | active_trader
+== https://support.zerodha.com/category/your-zerodha-account/your-profile/general-profile-questions/articles/i-am-getting-a-lot-of-unsolicited-stocks-tips-sms-messages-ever-since-i-opened-a-trading-account-how | How can unsolicited stock tips SMS be stopped? | page passages: p0117-p0120
+[p0119] ##  How to report via TRAI DND 3.0 app 
+Download the TRAI DND 3.0 mobile app from The app allows you to report unsolicited calls and SMS with a simple one-click process from your call log. 
+##  Report to stock exchanges 
+The stock exchanges have also taken an interest in fixing the problem of unsolicited messages. You can report them on the on the exchange website.
+[p0120] ##  Zerodha's initiative 
+Zerodha has started an initiative at  fightstocktips.zerodha.com  to help stop this nuisance. Zerodha also warns you if a penny stock is potentially being used for a pump-and-dump scheme, as SMS is a common method for executing these scams. See  Beware of the Phishing Scam  for more information.
+
+##### s098 | howto_procedure | spoken_conversational | long_term_investor_learner
+== https://zerodha.com/open-account | Open a free demat and trading account online at Zerodha | page passages: p0028-p0037
+[p0033] ## FAQs
+### What is a Zerodha account
+A Zerodha account is a combined demat and trading account that allows investors to buy, sell, and hold securities digitally.
+### What documents are required to open a demat account?
+The following documents are required to open a Zerodha account online:
+  * PAN number
+  * Aadhaar Card (Linked with a phone number for OTP verification)
+  * Cancelled cheque or bank account statement (To link your bank account)
+  * Income proof (Required only if you wish to trade in Futures & options)
+[p0034] ### Is Zerodha account opening free?
+Yes, It is completely free.
+### Are there any AMC (Account Maintenance Charges) for a demat account?
+There is no AMC for the first year on all new resident individual accounts opened from June 1, 2026. From the second year, charges depend on the account type.  
+For Basic Services Demat Account (BSDA): Zero charges on holdings up to ₹4 lakh; ₹100/year between ₹4 lakh and ₹10 lakh.  
+For non-Basic Services Demat Account: ₹300 per year + GST.  
+To learn more about BSDA, Click here.
+
+##### s099 | howto_procedure | clean_written | non_technical_senior_user
+== https://support.zerodha.com/category/your-zerodha-account/transfer-of-shares-and-conversion-of-shares/transfer-securities/articles/refund-of-transfer-charges | How to get a refund on transfer charges when moving holdings to Zerodha? | page passages: p0113-p0116
+[p0116] ###  Online via CDSL Easiest 
+If both your current broker and Zerodha are on CDSL (Central Depository Services Limited), you can transfer your holdings online through Once you register, you can submit transfer instructions without any physical paperwork. 
+###  Offline via DIS slip 
+If your current broker is on NSDL (National Securities Depository Limited), submit a  Delivery Instruction Slip (DIS)  to your current broker with Zerodha's DP details. The transfer is usually processed within one to two working days. 
+Zerodha's DP details: 
+  * DP Name: Zerodha Broking Ltd 
+  * DP ID: 12081600/12081601/12081602 
+  * Client ID: Your 8-digit Zerodha client ID 
+For a step-by-step walkthrough, refer to  How to transfer stocks from another demat account to Zerodha. 
+Still need help?
+Create a ticket
+
+##### s100 | howto_procedure | spoken_conversational | new_prospect
+== https://support.zerodha.com/category/trading-and-markets/trading-faqs/trading-categories-and-groups/articles/what-does-suspension-of-trading-in-a-stock-mean | What happens when a stock is suspended? | page passages: p0107-p0107
+[p0107] # What happens when a stock is suspended?
+When exchanges suspend a stock, you cannot trade it and it disappears from your Kite holdings. However, you can still view suspended stocks in Console if you own them. 
+Exchanges suspend stocks for various reasons, including non-compliance with regulations. You can check the list of suspended stocks on the  BSE  and NSE  websites. 
+##  Possible outcomes 
+  * **If the company complies with regulations:** The exchange may revoke the suspension, and trading resumes. 
+  * **If the company closes permanently:** You will need to write off your shares as a loss.

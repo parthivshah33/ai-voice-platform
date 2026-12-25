@@ -1,0 +1,864 @@
+===== URL https://zerodha.com/varsity/chapter/social-stock-exchanges-an-introduction
+TITLE: Social Stock Exchange Introduction: NPOs, FPEs & Impact Investing
+SECTION varsity cluster 15
+[p0422] ## **1.1 – Background**
+We often feel like helping the poor, the underprivileged, or the oppressed with whatever little we can afford. A common question we face is who to donate to. We mostly doubt the legitimacy of the NGOs (non-governmental organizations) around us. This is where a Social Stock Exchange (SSE) steps in. An SSE will act as a bridge between the less-informed but willing donors and legitimate organizations doing real social work.
+Hold on. Why are we discussing social organizations on Varsity? Because it will exist in the capital market, seek contributions from the participants in the capital market, and draw several parallels from the capital market. As market participants, we must know what SSEs are, what entities you can invest in, and what kind of returns you can expect. Therefore, we, Satya Sontanam and Vineet Rajani, are writing this module to introduce Social Stock Exchanges to the investment community. 
+![](https://zerodha.com/varsity/wp-content/uploads/2023/12/SSE-1.png)
+Starting with Brazil in 2003, at least seven countries established a social stock exchange (SSE). Not all have survived. The Indian SSE structure will draw some of their features, learn from their experiences, and improve upon their construct.
+
+[p0423] ## **1.2 – What is a Social Stock Exchange?**
+A social stock exchange is a platform where social enterprises/organizations can raise funds from the public. Just like equity, commodities, derivatives, and small and medium-sized enterprises (SMEs), the social stock exchange will be a segment on the stock exchange. Both BSE and NSE have received approvals to run an SSE. Organizations listed on the SSE can be For-profit Social Enterprises (FPEs) and Not-for-profit Organizations (NPOs).
+
+[p0424] ## **1.3 – What is a social enterprise?**
+Organizations looking to register on the SSE must prove ‘social intent’. There is no legal definition of a social organization in India. SEBI has outlined 16 broad areas that represent social activity or intent. We will elaborate on the eligibility criteria of social enterprises in greater detail in the next chapter.
+The two types of social enterprises, NPOs and FPEs, draw some similarities with commercial entities. The table below compares the three types of entities.
+![](https://zerodha.com/varsity/wp-content/uploads/2023/12/SSE.png)
+> ZCZP, or Zero Coupon Zero Principal, is a new innovative security. When you buy a ZCZP, you essentially donate your money to the issuing social enterprise. The ZCZP security in your demat account is symbolic and cannot yield monetary returns. As an investor, you can participate whenever there is a new issue from a social enterprise.
+The government has recently extended tax exemption under section 80G of the Income Tax to the donations made to eligible Not-for-Profit Organizations (NPOs) through the Social Stock Exchange. In the third chapter of this module, we will elaborate on other fund-raising instruments that could be issued on the SSE in greater detail.
+Very few social enterprises in India function in a corporate structure. Their intent to list on the SSE will likely bring more structure to their functioning and reporting. However, their resources may be limited in understanding and carrying out the complete listing process and compliance obligations. Listing, in itself, could be an additional compliance burden on them. 
+A capacity-building fund is being set up under NABARD to educate social enterprises on how to use the SSE and create awareness among the donors / general public. Four organizations, NSE, BSE, NABARD, and SIDBI, have collectively contributed INR 10 Cr as initial capital for the fund.
+
+[p0425] ## **1.4 – The functioning of a social stock exchange**
+Just like you use a broker to trade in securities, you can use the same broker to buy instruments on SSEs. Because SSEs in India are a segment on commercial stock exchanges, they can use the readily available infrastructure of these exchanges. Therefore, it also becomes easier for the brokers to offer SSE instruments to their clients.
+How is being a segment of NSE or BSE better than being a standalone exchange? A standalone exchange will have to enroll brokers. Only a few brokers might be willing to do this, as it will require additional compliance, deposits, and management focus. Separate marketing efforts must also be employed to raise awareness about SSE. Further, it will be one more account for investors/donors to create and maintain.
+Being a segment on an existing commercial exchange means all existing brokers can, by default, offer SSE instruments. They won’t have to do any separate registration and compliance tasks. The broker can start offering these instruments on its website and app. So, they may not need to put too much effort into making investors/donors aware of the SSEs. Investors will discover SSEs as a segment more easily. They will be more accepting of the product as it will not require opening and maintaining a new account. 
+Other functionalities, such as how the SSE instruments will be displayed on exchange, the frequency of market trading hours, bid-ask spread, market depth, etc., are not known yet. Issues related to brokerage, stamp duty, and transaction charges are being ironed out. There might be many more once the exchanges begin offering the various SSE instruments.
+The securities you buy on an SSE will be stored in your demat account. ZCZP will be a peculiarity as it will have no returns or principal repayment. You are basically promised social returns on ZCZP, which may be difficult to quantify and standardize. The depositories are expected to carry ZCZPs at zero value as soon as they are credited to your demat account.
+Return reporting aside, the not-for-profit social enterprises are not expected to deliver monetary returns. The for-profit organizations will also have to prioritize social impact. The challenge here is measuring the social returns or impact of the work these organizations would do.
+The social enterprises listed on the SSEs in foreign countries have reported output measures like the number of people reached or the extent of geography covered. However, they have struggled to quantify the impact of their work. For example, when the goal is to educate marginalized communities about personal finance, you can tell how many people attended your workshops. What you cannot tell is how many of these people started managing their personal finances better after your workshops. 
+This challenge is understandable because every social enterprise is looking to solve different social, climatic, or economic problems. Even in our example of personal finance education, it is difficult to follow up with the audience. Also, what are the exact metrics that you want to follow up on? These metrics will vary in every organization. The scale of operations and the level of impact each social enterprise intends to achieve will also vary.
+SEBI has taken a step in this direction by requiring social enterprises to publish their Impact Score Card annually. The Impact Score Card must include details on the extent of the target social segment served, the intensity of impact on the median individual, and dimensions of income, social equity, and diversity.
+
+[p0426] ## **1.5 – Regulations**
+The Securities & Exchange Board of India (SEBI) will regulate the social stock exchanges in India. It has also established disclosure requirements for the social enterprises listed on SSEs.
+SEBI requires NPOs on social stock exchanges to publish an Annual Impact Report (AIR) every year, detailing the impact of their work. They will also have to publish a statement of utilization of funds periodically. The AIR will have to be audited by a Social Impact Assessor. Chartered Accountants, Company Secretaries, and Cost Accountants could act as Social Impact Assessors upon attaining certain certifications and meeting the eligibility requirements.
+SSEs will be required to constitute an SSE Governing Council () to oversee its functioning. SGCs will have at least seven members, with at least one from each of the following categories.
+  1.     1. Philanthropic and social sectors, including public/private sector donors
+    2. NPOs
+    3. Information Repositories
+    4. Social Impact Investors
+    5. Social audit profession / self-regulatory organization for social auditors
+    6. Capacity building fund
+    7. Stock exchange
+
+[p0427] ## **1.6 – Figuring out**
+As per the recent Economic Survey, 51 NPOs are registered on the BSE, and 50 (11 undergoing renewal) are registered on the NSE as of April 2024,. Nine NPOs have raised funds on SSE, amounting to a total of ₹ 12.4 crore. These projects span social projects in education, livelihood generation, skill development, etc.
+The SSE is a new set-up. The challenges and collateral benefits or pitfalls may only be known as more social enterprises get listed and use the variety of fund-raising avenues available to them. The regulator and the exchanges will keep monitoring and adjusting their policies to streamline the processes. Therefore, our knowledge about SSEs will also evolve and refine over time.
+In the next chapter, we will discuss what kind of social organizations can list on SSEs and what are the eligibility requirements.
+
+[p0428] ### **Key Takeaways**
+  *     * A social stock exchange (SSE) will act as a bridge between donors and legitimate organizations doing real social work.
+    * Organizations listed on SSE can be for-profit-organizations (FPEs) and not-for-profit-organizations (NPOs)
+    * NPOs will have to register on SSEs before raising funds because fundraising might be a repetitive activity for them rather than just a one-time IPO-like affair.
+    * NPOs are expected to raise funds using primarily Zero Coupon Zero Principal (ZCZP) securities.
+    * FPEs will raise funds using equity and debt, similar to commercial entities.
+    * A capacity-building fund is being set up to educate social enterprises on how to use the SSE and to create awareness among the donors / general public.
+    * Social enterprises will have to publish an Annual Impact Report detailing the impact of their social work.
+
+
+  
+  
+
+[Chapters](https://zerodha.com/varsity/module/social-stock-exchanges-sses/) [Next →](https://zerodha.com/varsity/chapter/who-can-raise-funds-on-sse/)
+* * *
+
+===== URL https://support.zerodha.com/category/account-opening/nri-account-opening/process-nri/articles/what-are-nre-and-nro-accounts-and-is-it-mandatory-to-open-a-nri-account
+TITLE: NRE vs NRO bank account: differences explained
+SECTION support cluster 2
+[p0373] # What is the difference between an NRE and NRO bank account?
+Need help? 
+A Non-Resident Indian (NRI) cannot open a regular savings bank account in their name in India, and can only either open a  Non-Resident External Account (NRE) bank account or a Non-Resident Ordinary Account (NRO) bank account.  Continuing to use the savings account in the home country can attract hefty penalties as per the Foreign Exchange Management Act (FEMA) guidelines under RBI. 
+The differences between an NRE and NRO bank account are as follows:   
+|  **Basis**  |  **NRE bank account**  |  **NRO bank account**  |  
+| --- | --- | --- |  
+|  Uses   |  Park or transfer foreign earnings with complete repatriability back to the foreign country.   |  Manage the income earned in India.   |  
+|  Repatriability   |  Can repatriate both principal and interest.¹   |  Can repatriate the entire interest amount, but the principal amount can be repatriated only within the set limits.²   |  
+|  Joint account   |  Can be opened only if all the account holders are NRIs.   |  Can be opened by an NRI along with an Indian citizen or another NRI.   |  
+|  Deposits and withdrawals   |  Only foreign currency deposits are allowed. Withdrawals are allowed only in Indian currency.   |  Can deposit in foreign as well as Indian currency and withdraw in Indian currency, subject to applicable TDS.   |  
+|  Taxability   |  Interest earned is tax-free.   |  Interest earned is taxed at 30.9% (30% tax rate + education cess and surcharge if any).   |  
+|  Inter transfer   |  Funds cannot be transferred from an NRO account to an NRE account.   |  Funds can be transferred from an NRE account to an NRO account.   |  
+NRIs can invest in India through two routes: [ PIS and Non-PIS. ](https://support.zerodha.com/category/account-opening/nri-account-opening/pis-non-pis/articles/difference-between-pis-and-non-pis) For trading in Futures and Options (F&O), an NRO bank account should be linked to the trading and demat account. An NRE bank account can be used to open an NRE PIS account, and an NRO bank account can be used to open an NRO non-PIS account with Zerodha.
+
+[p0374] ##  Notes 
+¹You can convert funds in your NRE account into foreign currency and transfer them back to your foreign account along with the interest earned. This ability of money to be moved from a foreign country to your home country is called repatriability. In your NRE bank account, you can repatriate both the principal and the interest earned. You can transfer foreign currency from your foreign bank account, which gets converted to INR when you deposit it into your NRE account. 
+²NRO has restricted repatriation, where you can repatriate principal and interest only up to $1 million per year.
+
+===== URL https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/company/articles/change-director-partner-or-authorised-person
+TITLE: What documents are required to change a director, partner or authorised person in a corporate, partnership or LLP account?
+SECTION support cluster 8
+[p0206] # What documents are required to change a director, partner or authorised person in a corporate, partnership or LLP account?
+The following documents are required to change the director, partner, or authorised signatory in a corporate, partnership, or Limited liability partnership (LLP) accounts: 
+Table of contents 
+  * [ Corporate ](https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/company/articles/change-director-partner-or-authorised-person#H1)
+  * [ Partnership ](https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/company/articles/change-director-partner-or-authorised-person#H2)
+  * [ Limited liability partnership (LLP) ](https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/company/articles/change-director-partner-or-authorised-person#H3)
+
+[p0207] ##  Corporate 
+The table below shows the documents required to change the director in a corporate account:   
+|  **Type of document**  |  **Requirements**  |  
+| --- | --- |  
+|  Account modification form   |  Account modification form   
+
+  * Details: Change of director or authorised signatory. 
+  * Type of change: Modification. 
+  * Existing details: Signature of the current director or authorised signatory. 
+  * New details: Signature of the new director or authorised signatory. 
+  * Signature of the new director or authorised signatory in the F box. 
+
+ |  
+|  Non-individual KYC form   | 
+  * Non-individual KYC form  with the new director's or authorised signatory's seal and signature. 
+
+ |  
+|  Annexure A   | 
+  * Annexure A on the company letterhead with the director's or authorised signatory's seal and signature. 
+
+ |  
+|  Form 32 or DIR 12   | 
+  * Form 32 or DIR 12 of the new director. 
+
+ |  
+|  Individual KYC form   | 
+  * An individual KYC form signed by the new director or authorised signatory without the stamp on the individual KYC form and supporting documents. If the KYC of the director or authorised signatory is registered, the form and documents are not required. 
+
+ |  
+|  PAN   | 
+  * A self-attested PAN copy of the new director or authorised signatory. 
+  * An additional self-attested PAN copy of the new director or authorised signatory with the company seal.   
+
+
+ |  
+|  Address proof   | 
+  * A self-attested address proof copy of the new director or authorised signatory. 
+  * An additional self-attested address proof copy of the new director or authorised signatory with the company seal. If an Aadhaar is being submitted as proof, ensure a [ masked Aadhaar ](https://support.zerodha.com/category/account-opening/online-account-opening/aadhaar-queries/articles/masked-aadhar) is submitted. 
+
+ |  
+|  Balance sheet   | 
+  * A copy of the balance sheet of the latest two financial years with the company seal and the director's or authorised signatory's signature. 
+
+ |  
+|  Ultimate Beneficial Owner (UBO)   | 
+  * A copy of the Ultimate Beneficial Owner annexure (PDF) with signature on the 3rd page if the new director, authorised signatory or shareholder has a shareholding, capital or profits of 10% or more in the company. 
+
+ |  
+|  Minutes of the Meeting   | 
+  * A copy of the Minutes of the Meeting for appointing a new director or authorised signatory. 
+
+ |  
+|  List of directors   | 
+  * List of directors on the company letterhead with the signature of the director or authorised signatory and the company seal. 
+
+ |  
+|  Latest shareholding pattern   | 
+  * The latest shareholding pattern on the company letterhead with the whole-time director's or individual promoters' signature and the company seal. 
+
+ |  
+|  Board resolution   | 
+  * Board resolution on the company letterhead with the director's or authorised signatory's signature and the company seal. 
+
+ |  
+|  Ministry of Corporate Affairs (MCA)   | 
+  * Ministry of Corporate Affairs (MCA) copy with the director's or authorised signatory's signature and the company seal. 
+
+ |
+
+[p0208] ##  Partnership 
+The table below shows the documents required to change the partner in a partnership account:   
+  
+|  **Type of document**  |  **Requirements**  |  
+| --- | --- |  
+|  Account modification form   |  Account modification form   
+
+  * Details: Change of director or authorised signatory. 
+  * Type of change: Modification. 
+  * Existing details: Signature of the current director or authorised signatory. 
+  * New details: Signature of the new director or authorised signatory. 
+  * Signature of the new director or authorised signatory in the F box. 
+
+ |  
+|  Non-individual KYC form   | 
+  * Non-individual KYC form  with the new partner's or authorised signatory's seal and signature. 
+
+ |  
+|  Annexure A   | 
+  * Annexure A on the firm letterhead with the  partner  's or authorised signatory's seal and signature. 
+
+ |  
+|  Latest partnership deed   | 
+  * Latest partnership deed with the partner’s or the authorised signatory’s signature and the firm seal. 
+
+ |  
+|  Individual KYC form   | 
+  * An individual KYC form signed by the new partner or authorised signatory without the stamp on the individual KYC form and supporting documents. If the KYC of the partner or authorised signatory is registered, the form and documents are not required. 
+
+ |  
+|  PAN   | 
+  * A self-attested PAN copy of the new partner or authorised signatory. 
+  * An additional self-attested PAN copy of the new partner or authorised signatory with the firm seal.   
+
+
+ |  
+|  Address proof   | 
+  * A self-attested address proof copy of the new partner or authorised signatory. 
+  * An additional self-attested address proof copy of the new partner or authorised signatory with the firm seal. If an Aadhaar is being submitted as proof, ensure a [ masked Aadhaar ](https://support.zerodha.com/category/account-opening/online-account-opening/aadhaar-queries/articles/masked-aadhar) is submitted.   
+
+
+ |  
+|  Partnership address proof   | 
+  * Address proof of the partnership firm attested by the new authorised signatory with the partnership firm's seal. 
+
+ |  
+|  Balance sheet   | 
+  * A copy of the balance sheet of the latest two financial years with the firm seal and the partner's or authorised signatory's signature. 
+
+ |  
+|  Ultimate Beneficial Owner (UBO)   | 
+  * A copy of the Ultimate Beneficial Owner (UBO) annexure with signature on the 3rd page if the new partner, authorised signatory or shareholder has a shareholding, capital or profits of 10% or more in the firm. 
+
+ |  
+|  Annexure 4   | 
+  * Annexure 4 on the firm letterhead with the partner’s or authorised signatory's signature and the firm seal. 
+
+ |  
+|  Authority letter   | 
+  * Authority letter on the firm letterhead with the partner’s or authorised signatory's signature and the firm seal. 
+
+ |  
+|  Account closure form   | 
+  * Account closure form with the existing partner’s or authorised signatory's signature and the firm seal. 
+
+ |  
+|  Non-individual demat application form   | 
+  * Non-individual demat application form to open the new demat account. 
+
+ |
+
+[p0209] ##  Limited liability partnership (LLP) 
+The table below shows the documents required to change the partner in an LLP account:   
+  
+|  **Type of document**  |  **Requirements**  |  
+| --- | --- |  
+|  Account modification form   |  Account modification form   
+
+  * Details: Change of director or authorised signatory. 
+  * Type of change: Modification. 
+  * Existing details: Signature of the current director or authorised signatory. 
+  * New details: Signature of the new director or authorised signatory. 
+  * Signature of the new director or authorised signatory in the F box. 
+
+ |  
+|  Non-individual KYC form   | 
+  * Non-individual KYC form  with the new partner's or authorised signatory's seal and signature. 
+
+ |  
+|  Annexure A   | 
+  * Annexure A on the firm letterhead with the  partner  's or authorised signatory's seal and signature. 
+
+ |  
+|  Latest LLP agreement   | 
+  * Latest LLP agreement with the partner’s or the authorised signatory’s signature and the LLP seal. 
+
+ |  
+|  Individual KYC form   | 
+  * An individual KYC form signed by the new partner or authorised signatory without the stamp on the individual KYC form and supporting documents. If the KYC of the partner or authorised signatory is registered, the form and documents are not required. 
+
+ |  
+|  PAN   | 
+  * A self-attested PAN copy of the new partner or authorised signatory. 
+  * An additional self-attested PAN copy of the new partner or authorised signatory with the firm seal. 
+
+ |  
+|  Address proof   | 
+  * A self-attested address proof copy of the new partner or authorised signatory. 
+  * An additional self-attested address proof copy of the new partner or authorised signatory with the company seal. If an Aadhaar is being submitted as proof, ensure a [ masked Aadhaar ](https://support.zerodha.com/category/account-opening/online-account-opening/aadhaar-queries/articles/masked-aadhar) is submitted. 
+
+ |  
+|  Balance sheet   | 
+  * A copy of the balance sheet of the latest two financial years with the LLP seal and the partner's or authorised signatory's signature. 
+
+ |  
+|  Ultimate Beneficial Owner (UBO)   | 
+  * A copy of the Ultimate Beneficial Owner (UBO) annexure with signature on the 3rd page if the new partner, authorised signatory or shareholder has a shareholding, capital or profits of 10% or more in the LLP. 
+
+ |  
+|  Latest shareholding pattern   | 
+  * The latest shareholding pattern on the LLP letterhead with the whole-time partner's or individual promoters' signature and the LLP seal. 
+
+ |  
+|  Board resolution   | 
+  * Board resolution on the LLP letterhead with the partner’s or authorised signatory's signature and the LLP seal. 
+
+ |  
+|  Ministry of Corporate Affairs (MCA)   | 
+  * Ministry of Corporate Affairs (MCA) copy with the partner's or authorised signatory's signature and the LLP seal. 
+
+ |
+
+[p0210] ##  Submission process 
+  1. Email soft copies of all forms to for review. 
+  2. Make corrections if requested. 
+  3. Courier documents to: 
+
+
+Zerodha Customer Support Centre   
+#192A, 4th Floor, Kalyani Vista   
+3rd Main Road, JP Nagar 4th Phase   
+Bengaluru 560076 
+**Modification charges:** ₹25 + 18% GST, debited from your Zerodha account.   
+**Time taken:** Zerodha processes the request within 3 working days of receiving the documents. 
+Still need help?
+[Create a ticket](https://support.zerodha.com/contact-us?article=change-director-partner-or-authorised-person&category=company)
+
+===== URL https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/huf/articles/huf-account-opening-offline
+TITLE: How to open a HUF account at Zerodha offline?
+SECTION support cluster 9
+[p0263] # How to open a HUF account at Zerodha offline?
+You can open an [ HUF account at Zerodha entirely online. ](https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/huf/articles/huf-account-opening) However, if the Karta's Aadhaar isn't linked to their mobile number, or if the Karta is an NRI, the account can be opened offline by submitting the required documents to Zerodha and completing IPV. 
+The offline account opening charge for HUF is ₹500. For other charges, refer to the [ HUF charges guide. ](https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/huf/articles/what-is-the-brokerage-and-charges-to-open-huf-accounts-at-zerodha) To learn more, refer to [ Hindu Undivided Family (HUF) FAQs. ](https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/huf/articles/huf-faqs)
+
+[p0264] ##  Required documents 
+
+###  Application form 
+  * Equity application form 
+  * Sample equity form Sample CKYC form 
+  * Refer to the signature guidelines to learn how to sign all the forms. 
+
+
+
+###  HUF declaration and annexure 
+  * Declaration and Annexures Sample form
+
+[p0265] ###  PAN 
+  * A PAN card copy of the HUF with HUF seal and signature. 
+  * A PAN card copy of the Karta with HUF seal and signature. 
+  * Self-attested PAN card copy of the Karta. 
+  * Self-attested Copy of the coparcener's or member's PAN card.
+
+[p0266] ###  Address proof 
+  * Address proof of the HUF with seal and signature. You can use the latest transaction copy of the HUF bank statement or passbook. 
+  * Address proof of the Karta with the HUF seal and signature. 
+  * Self-attested address proof of the Karta. Accepted documents: Aadhaar, driving licence, voter ID, or passport. If you submit Aadhaar as proof, ensure you submit a [ masked Aadhaar. ](https://support.zerodha.com/category/account-opening/resident-individual/ri-online/articles/masked-aadhar)
+
+[p0267] ###  Bank account proof 
+Submit any one of the following for the HUF bank account: 
+  * A cancelled cheque with the HUF name printed. 
+  * A bank statement or passbook copy with the bank logo/seal, account number, MICR, and IFSC code clearly visible.
+
+[p0268] ###  Income proof 
+To activate the F&O and commodity segment, submit any one of the following: 
+  * The latest six-month bank statement or passbook of the HUF account. 
+  * The latest year's audited profit and loss statement. 
+  * The latest year's Income Tax Return (ITR) acknowledgement. 
+  * Net-worth certificate from a chartered accountant with the UDIN number specified. 
+  * DP holding statement of the entity.
+
+[p0269] ###  Currency Declaration 
+To enable the Currency Derivative Segment (CDS), you need to submit the RBI declaration form along with your account opening documents. **  
+**
+
+###  If the Karta is female 
+  * Self-declaration form 
+  * No Objection Certificate (NOC) signed by the co-parceners or members. 
+  * Undertaking by Karta and Coparceners of HUF
+
+[p0270] ###  Karta is an NRI 
+  * Notarised copy of Karta’s PAN card with HUF seal and signature 
+  * Overseas address proof of Karta with HUF seal and signature (The address proof can be any of the following: Driving licence, foreign passport, utility bills, a bank statement, banker letter attested by the bank (on the bank's letterhead) rental agreement, lease or sale deed. Mariner’s declaration or certified copy of Continuous Discharge Certificate (CDC) in case of Merchant Navy NRIs.) 
+  * In case of an Indian passport, a self-attested and notarised copy of a valid passport with an HUF seal, with the place of birth as India and a valid visa. 
+  * In case of a foreign passport, a self-attested and notarised copy of a valid passport with an HUF seal, visa and the PIO, OCI or resident card. 
+  * FATCA declaration with HUF seal 
+  * FEMA declaration with HUF seal
+
+[p0271] ###  Non-individual account declaration form 
+If the Karta has a resident Zerodha account and would like to use the same contact details for the HUF account, submit the non-individual account declaration form Sample copy 
+
+###  In-Person Verification (IPV) 
+The Karta must complete IPV to verify identity and documents. You can do this in two ways: 
+  * Online IPV: Visit [ signup.zerodha.com/ipv. ](https://signup.zerodha.com/ipv) Enable your camera and show the 4-digit OTP displayed on screen, ensuring it is clearly visible. 
+  * Offline IPV: Visit a Zerodha branch office, or request a Zerodha representative to visit your office or residence.
+
+[p0272] ###  Submitting documents 
+  1. Email soft copies of all documents to Zerodha will review them and send you a confirmation email once verified. 
+  2. After receiving the confirmation email, courier the physical documents along with a ₹500 cheque payable to Zerodha Broking Limited to: 
+
+
+Zerodha Customer Support Centre   
+#192A, 4th Floor, Kalyani Vista   
+3rd Main Road, JP Nagar 4th Phase   
+Bengaluru 560076 
+Your account will be opened within 5 working days after Zerodha receives your documents.
+
+[p0273] ##  Things to keep in mind 
+  * As per Central Depository Services Limited (CDSL) guidelines, the nomination facility is available only for individual demat accounts. Non-individual account holders cannot add a nominee. 
+  * If you are opening the HUF account after the previous Karta's death, provide a notarised death certificate copy with the HUF seal and signature. For the online process, you can merge this document with the HUF PAN and upload it together. 
+  * Guardians must sign on behalf of minor coparceners. 
+
+
+For assistance, call 080 4680 5727 or create a ticket. 
+Still need help?
+[Create a ticket](https://support.zerodha.com/contact-us?article=huf-account-opening-offline&category=huf)
+
+===== URL https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/company/articles/non-individualcommodityaccount
+TITLE: How to open a non-individual commodity account if an equity account already exists?
+SECTION support cluster 1
+[p0228] # How to open a non-individual commodity account if an equity account already exists?
+To open a non-individual commodity account when an equity account already exists, the following documents must be submitted: 
+
+##  Documents required 
+  * **Segment addition form:** Segment addition form signed by the authorised person/Karta. Sample copy 
+  * **Income proof:** Any one of the following: 
+    * Latest six months' bank statement or passbook 
+    * Latest year audited profit and loss statement 
+    * Latest year's Income Tax Return (ITR) acknowledgement 
+    * Net-worth certificate from Chartered Accountant (CA) with UDIN number specified 
+    * DP holding statement of the entity
+
+[p0229] ##  Submission process 
+  1. Email soft copy of forms to for review. 
+  2. Make corrections if requested. 
+  3. Courier documents to: 
+
+
+Zerodha Customer Support Centre   
+#192A, 4th Floor, Kalyani Vista   
+3rd Main Road, JP Nagar 4th Phase   
+Bengaluru 560076 
+**Processing time:** Up to 5 working days
+
+===== URL https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/huf/articles/ancestral-pan
+TITLE: What is an ancestral PAN for an HUF?
+SECTION support cluster 9
+[p0249] # What is an ancestral PAN?
+Need help? 
+An ancestral PAN is issued to a Hindu Undivided Family (HUF) that spans multiple generations and holds inherited assets. You need this PAN to identify your multi-generational family unit for tax purposes.
+
+[p0250] ##  Understanding ancestral HUF 
+An ancestral HUF comes into existence through inheritance from ancestors and holds property or assets passed down over generations. This differs from a newly created HUF, which an individual forms with their spouse and children. 
+
+##  Key differences between ancestral and created HUFs   
+|    
+ |  Ancestral HUF   |  Created HUF   |  
+| --- | --- | --- |  
+|  Formation   |  Automatic via inheritance   |  Via deed with pooled assets   |  
+|  PAN date   |  “Ancestral” or 01/01/0001   |  Specific deed date   |  
+|  Property source   |  Inherited (up to 3 generations)   |  Gifts, wills, contributions   |  
+|  Deed requirement   |  No new deed of declaration needed   |  Must have a deed of declaration on stamp paper   |  
+|  Documentation   |  Needs formalisation through PAN application for tax purposes   |  Must specify all members and the source of the corpus in the deed   |  
+|  Tax implications   |  Avoids clubbing provisions if property transfers directly through inheritance   |  Subject to clubbing provisions depending on the source of assets   |  
+Still need help?
+[Create a ticket](https://support.zerodha.com/contact-us?article=ancestral-pan&category=huf)
+
+===== URL https://zerodha.com/open-account/nri
+TITLE: Open NRI demat & trading account online with Zerodha
+SECTION main cluster 7
+[p0165] [Skip to main content](https://zerodha.com/open-account/nri/#content)
+
+# Open an NRI demat account
+Start investing in Indian markets from anywhere in the world. With transparent pricing, fast & secure trading platforms, and support for both PIS and Non-PIS accounts. Trusted by 50,000+ NRIs. 
+[ Signup ](https://signup.zerodha.com/nri/email/verify)
+![nri landing image](https://zerodha.com/static/images/nri-landing.svg)
+![nri benefits image](https://zerodha.com/static/images/nri-benefits.svg)
+
+[p0166] ##  Benefits of an NRI demat and trading account 
+
+### Transparent charges 
+The account opening fee is ₹500.   
+The brokerage for equity delivery trades is 0.5% of the transaction value or ₹50 (whichever is lower) for Non-PIS accounts, and 0.5% or ₹200 (whichever is lower) for PIS accounts [view all NRI charges.](https://support.zerodha.com/category/account-opening/nri-account-opening/nri-charges/articles/what-are-the-charges-for-nri-accounts)
+
+[p0167] ### Access to Indian markets
+Trade equities, IPO, mutual funds, G-sec, and F&O. Both PIS and Non-PIS accounts available.
+  
+
+
+### Access to all platforms
+Use Kite, Console, Coin, and free access to Zerodha's partner tools. Same features as resident Indians.
+
+[p0168] ### Dedicated NRI support
+Get access to our dedicated NRI support team if you have any questions.
+  
+
+
+##  How to open an NRI demat account online 
+![Steps to open an NRI account](https://zerodha.com/static/images/nri-page-play-button.svg)
+01
+Apply online
+Choose PIS or Non-PIS, fill in your details and upload soft copies of your documents.
+02
+Complete video verification
+Join a live video call right after you submit. No appointment needed. Our team is available 24x7.
+03
+eSign and start investing
+After we verify your documents, sign with an Aadhaar OTP.
+[Read detailed step-by-step guide -> ](https://support.zerodha.com/category/account-opening/nri-account-opening/process-nri/articles/how-to-open-an-account-as-a-nri)
+
+[p0169] ##  NRE, NRO, PIS and Non-PIS accounts 
+PIS
+Non-PIS
+Account types
+NRE   
+Park or transfer foreign earnings with full repatriability of principal and interest 
+NRO   
+Manage income earned in India & abroad. Only interest is fully repatriable. Principal is limited to $1 million per FY 
+PIS (Portfolio Investment Scheme)
+Requires PIS letter from RBI via the supported banks
+Not required
+Banks Supported
+HDFC, ICICI, IndusInd, IDFC First, Yes Bank, Axis and Kotak Mahindra
+Any Indian bank
+Charges
+  * Equity brokerage: 0.5% or ₹200 per executed order, whichever is lower
+  * AMC: ₹500 + GST per year
+
+
+  * Equity brokerage: 0.5% or ₹50 per executed order, whichever is lower
+  * AMC: ₹500 + GST per year
+
+
+Supported segments
+  * ![enabled](https://zerodha.com/static/images/checkbox.svg) Equity 
+  * ![enabled](https://zerodha.com/static/images/checkbox.svg) Mutual Funds 
+  * ![enabled](https://zerodha.com/static/images/checkbox.svg) IPO 
+  * ![enabled](https://zerodha.com/static/images/checkbox.svg) ETF 
+  * ![disabled](https://zerodha.com/static/images/red-cross.svg) Futures and Options 
+  * ![disabled](https://zerodha.com/static/images/red-cross.svg) Buy Today Sell Tomorrow (BTST) 
+  * ![disabled](https://zerodha.com/static/images/red-cross.svg) Intraday 
+  * ![disabled](https://zerodha.com/static/images/red-cross.svg) Currency & Commodity 
+
+
+  * ![enabled](https://zerodha.com/static/images/checkbox.svg) Equity 
+  * ![enabled](https://zerodha.com/static/images/checkbox.svg) Mutual Funds 
+  * ![enabled](https://zerodha.com/static/images/checkbox.svg) IPO 
+  * ![enabled](https://zerodha.com/static/images/checkbox.svg) ETF 
+  * ![enabled](https://zerodha.com/static/images/checkbox.svg) Futures and Options 
+  * ![enabled](https://zerodha.com/static/images/checkbox.svg) Buy Today Sell Tomorrow (BTST) 
+  * ![enabled](https://zerodha.com/static/images/checkbox.svg) Intraday 
+  * ![disabled](https://zerodha.com/static/images/red-cross.svg) Currency & Commodity 
+
+
+Tax on interest earned
+Tax free
+TDS of 31.2%   
+(including cess & surcharge)
+
+[p0170] ## NRI services: tax filing, advisory and insurance
+Explore NRI-focused solutions built to handle all your needs
+![The Financialist](https://zerodha.com/static/images/nri-partner-financialist.png)
+
+### Compliance & Advisory
+Need expert help with FEMA regulations, setting up complex holdings, or navigating inheritance/repatriation laws?
+![Rupeeflo](https://zerodha.com/static/images/nri-partner-rupeeflo.svg)
+
+### Accounts, Investments & Wealth
+Open an investment account paperless with e-notarization and e-signing. Send money to India at Google rates, track wealth & get personalised insights, and invest in GIFT City.
+![Quicko](https://zerodha.com/static/images/nri-partner-quicko.png)
+
+[p0171] ### Tax Filing
+File your annual ITR, claim tax refunds, or calculate capital gains across multiple Indian asset classes.
+![Ditto](https://zerodha.com/static/images/nri-partner-ditto.png)
+
+### Term Insurance
+Wherever you are, your family deserves financial security. Ditto's IRDAI-certified advisors curate a personalized term plan tailored to your NRI life.
+![Knowledge Hub](https://zerodha.com/static/images/nri-knowledge-hub.svg)
+
+[p0172] ## NRI investing guides
+Explore comprehensive resources to help you invest with confidence
+[How NRIs can open a Zerodha account](https://support.zerodha.com/category/account-opening/nri-account-opening/process-nri/articles/how-to-open-an-account-as-a-nri)
+[Browse NRI account Support topics](https://support.zerodha.com/category/account-opening/nri-account-opening)
+[Read blog posts on NRI investing](https://zerodha.com/z-connect/tag/nri)
+
+## FAQs
+
+### What is an NRI demat account, and who is eligible?
+An NRI demat account lets you hold and trade Indian shares, mutual funds and IPOs while you live abroad. You can open one if you are an Indian citizen or a Person of Indian Origin (PIO) living outside India for more than 182 days.
+
+[p0173] ### Can an NRI demat account be opened online?
+Yes. You can apply, complete video verification and eSign fully online. Most applicants do not need to courier anything. If you live in an FATF grey-listed country, you can apply online but must print, sign and courier the forms to us.
+
+[p0174] ### What documents are required to open a Zerodha account as an NRI?
+You'll need your passport and visa, PAN card, NRE or NRO bank proof, overseas address proof, income proof, a photo and your signature. For an NRE-PIS account, you also need a PIS letter from a partner bank. See the full [list of documents required for an NRI account](https://support.zerodha.com/category/account-opening/nri-account-opening/process-nri/articles/documents-required-for-nri).
+
+[p0175] ### What is a PIS letter?
+Portfolio Investment Scheme (PIS) is a scheme of the Reserve Bank of India under which NRIs can purchase or sell shares of listed Indian companies. To open a NRE account in Zerodha, NRIs must have a PIS account with any one of the following banks: IDFC First, Yes bank, Axis, HDFC, ICICI, IndusInd, Kotak Mahindra Bank.
+
+[p0176] ### Can NRIs open a joint demat account with Zerodha?
+Yes, NRIs can open a joint demat account, but both holders must be NRIs and linked to the same PIS account if it's an NRE-based account.
+
+### When are notarised documents required to open an NRI account?
+Notarisation is not required in most cases. If your Aadhaar is linked to an active mobile number or email, you do not need to notarise your documents. However, if you do not have access to Aadhaar, your KYC is not registered as Non-Resident, or you want to change your existing KYC details, you must submit [documents attested](https://support.zerodha.com/category/account-opening/nri-account-opening/process-nri/articles/nri-proof-attestation) by a public notary, the Indian embassy or consulate general, an authorised official of an overseas branch of a scheduled commercial bank registered in India, or a court magistrate or judge.
+
+[p0177] ### How long does it take to open an NRI Zerodha account online?
+If you apply online and complete eSign, your account is opened within 24 hours. If you need to courier your signed forms, it takes longer, because we start processing your application only after we receive the forms.
+
+[p0178] ### Are there countries from which NRIs cannot open an account with Zerodha?
+Regulations don't permit us to open accounts for residents of FATF high-risk (blacklisted) countries. If you live in an FATF grey-listed country, regulations don't permit eSign. You can still apply online, but you must print the pre-filled application form before the eSign stage, sign it, and courier it with your supporting documents to Zerodha.
+
+[p0179] ### What happens if I return to India permanently?
+You'll need to convert your NRI demat account to a resident account by submitting the required documents.
+
+### Can NRIs do Stock and ETF SIPs?
+Yes, NRIs have access to Stock and ETF SIPs on Kite for investing in stocks.
+
+===== URL https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/llp/articles/charges-llp
+TITLE: What are the account opening, brokerage and other transactional charges for a Limited Liability Partnership (LLP) account at Zerodha?
+SECTION support cluster 0
+[p0287] # What are the account opening, brokerage and other transactional charges for a Limited Liability Partnership (LLP) account at Zerodha?
+The charges applicable for an LLP account are as follows:   
+|  **Type of charge**  |  **Amount**  |  
+| --- | --- |  
+|  Account opening charges   | 
+  * ₹500 
+
+ |  
+|  Account Maintenance Charge (AMC)   | 
+  * ₹250 + 18% GST every three months starting from the account opening date. 
+
+ |  
+|  Brokerage   | 
+  * Equity delivery: ₹20 per executed order or 0.1% of turnover, whichever is lower. 
+  * Equity intraday: ₹20 per executed order or 0.03% of turnover, whichever is lower. 
+  * Futures: ₹20 per executed order or 0.03% of turnover, whichever is lower. 
+  * Options: ₹20 per executed order. 
+
+ |  
+|  Depository Participant (DP) charge   | 
+  * ₹13 (₹9.50 Zerodha charges + ₹3.50 CDSL charges) + 18% GST. 
+
+ |  
+|  Account with a debit balance   | 
+  * If the Zerodha account has a negative balance, or if the collateral margin cash shortfall exceeds ₹5 lakhs, [ a brokerage of ₹40 per executed order will be charged instead of ₹20 ](https://support.zerodha.com/category/trading-and-markets/trading-faqs/f-otrading/articles/40rs-brokerage) when placing an F&O order. Regulations require at least 50% of F&O margin to be in cash or cash equivalents, with the remaining 50% from pledged securities. 
+
+ |  
+|  [ Call and trade services ](https://support.zerodha.com/category/account-opening/resident-individual/ri-charges/articles/auto-square-off)  | 
+  * ₹50 + 18% GST per order placed by the dealer at Zerodha. 
+
+ |  
+Except for the equity delivery charge, the brokerage for an LLP account is the same as an individual account. However, account opening charges are higher due to higher compliance costs. To learn the various charges, see [ List of all fees, charges, and taxes on trading and investing – Zerodha. ](https://zerodha.com/charges/#tab-equities)
+
+===== URL https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/huf/articles/death-of-the-karta
+TITLE: Procedure to replace the Karta in a Zerodha HUF account after death
+SECTION support cluster 9
+[p0260] # What is the procedure to replace Karta after previous Karta's death in a HUF account?
+Need help? 
+Upon the death of the Karta, the new Karta and co-parceners/members must submit the following documents: 
+
+##  Documents required for Karta replacement   
+|  Document type   |  Requirements   |  
+| --- | --- |  
+|  **Non-individual KYC form**  |  Non-individual KYC form with HUF seal and signature, plus photos of the Karta and co-parceners   |  
+|  **Account modification form**  |  Account modification form with HUF seal and signature only on Column F   |  
+|  **Successor certificate**  |  Successor certificate with HUF seal, signatures of the present Karta and major co-parcener/members   |  
+|  **HUF declaration**  |  HUF declaration and annexures with HUF seal and signature   |  
+|  **HUF PAN card**  |  PAN card copy of the HUF with seal and signature   |  
+|  **HUF address proof**  |  Address proof of the HUF with seal and signature (latest bank statement or passbook transaction copy)   |  
+|  **Present Karta's PAN**  |  Self-attested PAN card copy of the present Karta   |  
+|  **Present Karta's address proof**  |  Self-attested address proof copy of Karta: [ Aadhaar (masked), ](https://support.zerodha.com/category/account-opening/online-account-opening/aadhaar-queries/articles/masked-aadhar) driving licence, voter ID or passport.   |  
+|  **Present Karta's documents with HUF seal**  |  PAN card and address proof copies of the present Karta with HUF seal and signature   |  
+|  **Co-parceners' PAN cards**  |  Self-attested PAN card copies of co-parceners/members   |  
+|  **Death certificate**  |  Notarised death certificate of the previous Karta with HUF seal and signature   |  
+|  **DDPI**  |  Demat Debit and Pledge Instruction with HUF seal and signature of major co-parceners   |
+
+[p0261] ##  If the new Karta is female 
+You must submit the following additional documents if the new Karta is female: 
+  * Self-declaration form 
+  * No Objection Certificate (NOC) signed by the co-parceners or members. 
+  * Undertaking by Karta and Coparceners of HUF
+
+[p0262] ##  Submission process 
+  1. Download sample copies of documents for reference 
+  2. Email soft copies of all forms to for review 
+  3. Make corrections if requested 
+  4. Courier documents to: 
+
+
+Zerodha Customer Support Centre   
+#192A, 4th Floor, Kalyani Vista   
+3rd Main Road, JP Nagar 4th Phase   
+Bengaluru 560076 
+Still need help?
+[Create a ticket](https://support.zerodha.com/contact-us?article=death-of-the-karta&category=huf)
+
+===== URL https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/company/articles/trading-account-for-pms-aif-fpi
+TITLE: How to open a trading account for PMS/AIF/FPI in Zerodha?
+SECTION support cluster 0
+[p0234] # How to open a trading account for PMS/AIF/FPI in Zerodha?
+You can open a Zerodha trading account for a SEBI-registered PMS (Portfolio Management Service), AIF (Alternative Investment Fund), or FPI (Foreign Portfolio Investor) account by submitting the required documents. Institutional accounts have different brokerage charges compared to regular non-individual accounts. The account opening charge is ₹500.
+
+[p0235] ##  Documents required 
+Your custodian handles KYC for PMS/AIF/FPI accounts. Zerodha fetches the KYC information from custodians using your PAN. 
+You need to submit the following documents: 
+  1. Trading application form The authorised signatory or managing partner must sign and affix the company seal. You can refer to the sample equity form for guidance. 
+  2. Balance sheet: Submit a copy of your company's balance sheet for the last two financial years. The authorised signatory must sign and seal all pages. If your company is new, submit a net worth certificate instead. You must provide this document annually. 
+  3. FATCA declaration The authorised signatory must sign and seal the form. Sample FATCA form 
+  4. Shareholding pattern and board resolution Submit the latest shareholding pattern and board resolution on the company letterhead. The authorised signatory must sign and seal the documents. Sample annexures 
+  5. Ultimate Beneficial Owner (UBO) declaration If an individual holds more than 10% of the shareholding, capital, or profits in your company, they must identify as the ultimate beneficiary and submit a UBO declaration. 
+  6. CP allotment letter from the Exchange: Your custodian will provide this document. 
+  7. SEBI certificate: Your custodian will provide this document. 
+  8. CMR copy of demat account: Your custodian will provide the pool account details. 
+  9. Proof of bank account: Your custodian will provide a bank statement, cancelled cheque leaf, or bank letter for the FPI account. 
+  10. If the company is newly incorporated, a net-worth certificate from a chartered accountant (CA) must be provided. It must also have the UDIN number. 
+  11. Master declaration 
+  12. Any of the following income proof to activate the F&O and commodity segment: 
+
+
+  *     * The latest six months' bank statement or passbook of the company account. 
+    * The latest year's audited profit and loss statement. 
+    * Latest year Income Tax Return (ITR) acknowledgement. 
+    * Net-worth certificate from the chartered accountant with the UDIN number specified. 
+    * DP holding statement of the entity.
+
+[p0236] ##  Submission 
+  1. Email soft copies of all forms to 
+  2. Zerodha will review your forms and notify you of any corrections needed. 
+  3. After completing the review, courier the physical documents and a cheque of ₹500 in favour of Zerodha Broking Limited to: 
+
+
+Zerodha Customer Support Centre   
+#192A, 4th Floor, Kalyani Vista   
+3rd Main Road, JP Nagar 4th Phase   
+Bengaluru 560076 
+Your account will be opened within 3 working days after Zerodha receives your documents. 
+For queries, [ create a ticket ](https://support.zerodha.com/contact-us?article=trading-account-for-pms-aif-fpi&category=company) or write to 
+Still need help?
+[Create a ticket](https://support.zerodha.com/contact-us?article=trading-account-for-pms-aif-fpi&category=company)
+
+===== URL https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/partnership/articles/what-is-the-brokerage-and-charges-to-open-a-partnership-account-at-zerodha
+TITLE: What are the account opening, brokerage and other transactional charges applicable to a partnership account at Zerodha?
+SECTION support cluster 0
+[p0312] # What are the account opening, brokerage and other transactional charges applicable to a partnership account at Zerodha?
+The charges applicable for a partnership account are as follows: 
+
+##  Charges structure   
+|  **Type of charge**  |  **Amount**  |  
+| --- | --- |  
+|  Account opening charges   | 
+  * ₹500 
+
+ |  
+|  Account Maintenance Charge (AMC)   | 
+  * ₹75 + 18% GST every three months starting from the account opening date. 
+
+ |  
+|  Brokerage   | 
+  * Equity delivery: ₹20 per executed order or 0.1% of turnover, whichever is lower. 
+  * Equity intraday: ₹20 per executed order or 0.03% of turnover, whichever is lower. 
+  * Futures: ₹20 per executed order or 0.03% of turnover, whichever is lower. 
+  * Options: ₹20 per executed order. 
+
+ |  
+|  Depository Participant (DP) charge   | 
+  * ₹13 (₹9.50 Zerodha charges + ₹3.50 CDSL charges) + 18% GST. 
+
+ |  
+|  Account with a debit balance   | 
+  * If the Zerodha account has a negative balance, or if the collateral margin cash shortfall exceeds ₹5 lakhs, [ a brokerage of ₹40 per executed order will be charged instead of ₹20 ](https://support.zerodha.com/category/trading-and-markets/trading-faqs/f-otrading/articles/40rs-brokerage) when placing an F&O order. Regulations require at least 50% of F&O margin to be in cash or cash equivalents, with the remaining 50% from pledged securities. 
+
+ |  
+|  Call and Trade services   | 
+  * ₹50 per order placed by the dealer at Zerodha. 
+
+ |  
+**Did you know?** Except for the equity delivery charge, the brokerage for an HUF account is the same as that for an individual account. However, account opening charges are higher due to higher compliance costs. To know more about applicable charges, visit [ List of all fees, charges, and taxes on trading and investing – Zerodha. ](https://zerodha.com/charges/#tab-equities)
+
+===== URL https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/company/articles/opc
+TITLE: Can a One-Person Company (OPC) open an account with Zerodha?
+SECTION support cluster 6
+[p0231] # Can a One-Person Company (OPC) open an account with Zerodha?
+No, you cannot open a One-Person Company (OPC) account with Zerodha. 
+As per Rule 3(6), Page No. 107 of the an OPC cannot carry out Non-Banking Financial Investment activities, including investment in securities. In line with these regulations, Zerodha does not allow the opening of OPC accounts.
+
+===== URL https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/company/articles/non-individual-account
+TITLE: How to open a non-Individual account with Zerodha?
+SECTION support cluster 9
+[p0230] # How to open a non-Individual account with Zerodha?
+Non-individual accounts, except HUF accounts, can only be opened offline. Individual and HUF accounts can be opened online. 
+The documents required to open a non-individual account vary depending on the type of account:   
+
+  * **Company account:** [ Documents required to open a corporate account ](https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/company/articles/what-are-the-documents-required-to-open-a-corporate-account)
+  * **Partnership firm:** [ Documents required to open a partnership account ](https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/partnership/articles/what-are-the-documents-required-to-open-a-partnership-or-llp-account)
+  * **Limited Liability Partnership (LLP):** [ Documents required to open an account for Limited Liability Partnership (LLP) ](https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/llp/articles/documents-for-llp)   
+
+  * **Trust:** [ Documents required to open an account as a Trust ](https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/company/articles/trust-account)
+  * **Association of Persons (AOP):** [ Documents required to open an Association of Persons account ](https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/partnership/articles/documents-required-to-open-an-association-of-persons-aop-account) [ ](https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/partnership/articles/documents-required-to-open-an-association-of-persons-aop-account)
+
+
+Still need help?
+[Create a ticket](https://support.zerodha.com/contact-us?article=non-individual-account&category=company)
+
+===== URL https://zerodha.com/open-account/huf
+TITLE: Open a free HUF demat account online with Zerodha
+SECTION main cluster 9
+[p0131] [Skip to main content](https://zerodha.com/open-account/huf/#content)
+
+# Open a free HUF demat account online
+Get a demat and trading account for your Hindu Undivided Family (HUF). Invest in stocks, mutual funds, IPOs, futures and options (F&O), and bonds as a separate legal entity for tax-saving purposes. 
+[ Signup ](https://signup.zerodha.com/huf/email/verify)
+![HUF account illustration](https://zerodha.com/static/images/huf-landing.svg)
+
+[p0132] ## Benefits of a HUF demat account
+![Tax advantages](https://zerodha.com/static/images/huf-feature-tax.svg)
+
+### Tax advantages
+A HUF receives its own tax benefits and exemption limit, helping reduce your family's overall tax burden.
+![Collective wealth management](https://zerodha.com/static/images/huf-feature-wealth.svg)
+
+### Collective wealth management
+Manage and own family assets and investments collectively under one account.
+![Access to all segments](https://zerodha.com/static/images/huf-feature-segments.svg)
+
+[p0133] ### Access to all segments
+Invest in all market segments, including equities, IPOs, and futures and options, with a single login.
+![Dedicated Support](https://zerodha.com/static/images/huf-feature-support.svg)
+
+### Dedicated support
+Get dedicated support for any queries you have about your account.
+
+## How to open a HUF demat account online
+![Steps to open a HUF account](https://zerodha.com/static/images/huf-page-play-button.svg)
+01
+Apply online
+Start your HUF account application and enter the HUF PAN.
+02
+Add Karta details
+Provide the Karta's PAN, Aadhaar and basic information for verification.
+03
+Link bank & submit
+Add the HUF's bank account and complete the online form submission.
+[View detailed step-by-step guide ->](https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/huf/articles/huf-account-opening)
+
+[p0134] ## HUF demat account charges
+Online account opening charges
+Free
+Account Maintenance Charge (AMC)
+₹75 + 18% GST every three months starting from the account opening date.
+Brokerage
+₹20 per order across equity delivery, intraday, Futures, and Options. [View all HUF account charges](https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/huf/articles/what-is-the-brokerage-and-charges-to-open-huf-accounts-at-zerodha)
+
+[p0135] ## FAQs
+
+### What is a HUF demat account?
+A HUF demat and trading account is opened in the name of a Hindu Undivided Family (HUF). It allows the family to invest collectively using the HUF's PAN, bank account, and tax identity.
+
+[p0136] ### Who can open a HUF demat account?
+The Karta (head) of a Hindu Undivided Family can open a HUF demat account. The HUF must have its own PAN card, and the Karta must provide their personal PAN and Aadhaar for verification.
+
+[p0137] ### Can the HUF demat account opening process be completed fully online?
+Yes, the HUF demat account opening process can be completed fully online on Zerodha. You'll need the HUF PAN, Karta's PAN and Aadhaar, and the HUF's bank account details to complete the application.
+
+[p0138] ### What are the charges involved in opening and maintaining a HUF demat account with Zerodha?
+Account opening is free. The Account Maintenance Charge (AMC) is ₹75 + 18% GST every three months. Brokerage is ₹20 per order across equity delivery, intraday, Futures, and Options. [View all HUF account charges](https://support.zerodha.com/category/account-opening/company-partnership-and-huf-account-opening/huf/articles/what-is-the-brokerage-and-charges-to-open-huf-accounts-at-zerodha).
+
+[p0139] ### How long does it typically take to activate an HUF demat account?
+Once all the details are submitted and verified, it typically takes 24-48 hours to activate the HUF demat account. The account details need to be registered with the exchanges and depositories.
+
+[p0140] ### What is the difference between an individual and a HUF demat account?
+An individual demat account is held in a person's name, while a HUF demat account is held in the name of the Hindu Undivided Family. The HUF is treated as a separate legal and tax entity with its own PAN, allowing the family to benefit from an additional set of tax deductions and exemptions.
+
+[p0141] ### Can I have both a HUF and individual demat account?
+Yes, the Karta can have both an individual demat account and a HUF demat account. Since the HUF is a separate legal entity with its own PAN, the investments and tax liabilities are treated independently.
+
+[p0142] ### Can an HUF demat account be used to apply for IPOs?
+Yes, a HUF demat account can be used to apply for IPOs. Since the HUF is a separate entity, it gives the family an additional chance of IPO allotment beyond individual applications.
+
+[p0143] ### What are the tax benefits of having a HUF demat account?
+A HUF is treated as a separate tax entity with its own PAN and gets its own basic exemption limit under the Income Tax Act. This means the income and capital gains from HUF investments are taxed separately from the individual members' income, effectively reducing the family's overall tax liability.

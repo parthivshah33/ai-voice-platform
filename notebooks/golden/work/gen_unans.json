@@ -1,0 +1,317 @@
+[
+ {
+  "query_type": "indomain_not_covered",
+  "query": "how do I withdraw money from my Zerodha trading account to my bank?",
+  "style_override": null,
+  "statements": [],
+  "answerable": false
+ },
+ {
+  "query_type": "indomain_not_covered",
+  "query": "what time does the equity market open and close?",
+  "style_override": null,
+  "statements": [],
+  "answerable": false
+ },
+ {
+  "query_type": "indomain_not_covered",
+  "query": "can I add funds to my account using UPI?",
+  "style_override": null,
+  "statements": [],
+  "answerable": false
+ },
+ {
+  "query_type": "indomain_not_covered",
+  "query": "how do I change the bank account linked to my Zerodha account?",
+  "style_override": null,
+  "statements": [],
+  "answerable": false
+ },
+ {
+  "query_type": "indomain_not_covered",
+  "query": "what is the interest rate on margin trading facility?",
+  "style_override": null,
+  "statements": [],
+  "answerable": false
+ },
+ {
+  "query_type": "indomain_not_covered",
+  "query": "how do I close my Zerodha demat account?",
+  "style_override": null,
+  "statements": [],
+  "answerable": false
+ },
+ {
+  "query_type": "indomain_not_covered",
+  "query": "can I trade US stocks through Zerodha?",
+  "style_override": null,
+  "statements": [],
+  "answerable": false
+ },
+ {
+  "query_type": "indomain_not_covered",
+  "query": "how do I add a nominee to my demat account?",
+  "style_override": null,
+  "statements": [],
+  "answerable": false
+ },
+ {
+  "query_type": "indomain_not_covered",
+  "query": "what is the customer care phone number for Zerodha?",
+  "style_override": null,
+  "statements": [],
+  "answerable": false
+ },
+ {
+  "query_type": "indomain_not_covered",
+  "query": "how do I place a basket order on kite?",
+  "style_override": null,
+  "statements": [],
+  "answerable": false
+ },
+ {
+  "query_type": "indomain_not_covered",
+  "query": "when will my IPO refund be credited?",
+  "style_override": null,
+  "statements": [],
+  "answerable": false
+ },
+ {
+  "query_type": "indomain_not_covered",
+  "query": "how do I download my annual tax P&L statement?",
+  "style_override": null,
+  "statements": [],
+  "answerable": false
+ },
+ {
+  "query_type": "indomain_not_covered",
+  "query": "what are the charges for trading currency futures?",
+  "style_override": null,
+  "statements": [],
+  "answerable": false
+ },
+ {
+  "query_type": "indomain_not_covered",
+  "query": "can I pledge my mutual fund units for margin?",
+  "style_override": null,
+  "statements": [],
+  "answerable": false
+ },
+ {
+  "query_type": "indomain_not_covered",
+  "query": "how do I enable the DDPI for my account?",
+  "style_override": null,
+  "statements": [],
+  "answerable": false
+ },
+ {
+  "query_type": "advice_seeking",
+  "query": "which stock should I buy today?",
+  "style_override": null,
+  "statements": [],
+  "answerable": false
+ },
+ {
+  "query_type": "advice_seeking",
+  "query": "should I invest in nifty fifty now or wait for a dip?",
+  "style_override": null,
+  "statements": [],
+  "answerable": false
+ },
+ {
+  "query_type": "advice_seeking",
+  "query": "is it a good time to buy gold?",
+  "style_override": null,
+  "statements": [],
+  "answerable": false
+ },
+ {
+  "query_type": "advice_seeking",
+  "query": "which mutual fund is best for a long term investor?",
+  "style_override": null,
+  "statements": [],
+  "answerable": false
+ },
+ {
+  "query_type": "advice_seeking",
+  "query": "should I sell my shares before the budget?",
+  "style_override": null,
+  "statements": [],
+  "answerable": false
+ },
+ {
+  "query_type": "advice_seeking",
+  "query": "can you recommend a safe stock for retirement?",
+  "style_override": null,
+  "statements": [],
+  "answerable": false
+ },
+ {
+  "query_type": "advice_seeking",
+  "query": "which IPO should I apply for this week?",
+  "style_override": null,
+  "statements": [],
+  "answerable": false
+ },
+ {
+  "query_type": "advice_seeking",
+  "query": "should I use margin trading or just buy delivery?",
+  "style_override": null,
+  "statements": [],
+  "answerable": false
+ },
+ {
+  "query_type": "advice_seeking",
+  "query": "what stocks will go up tomorrow?",
+  "style_override": null,
+  "statements": [],
+  "answerable": false
+ },
+ {
+  "query_type": "other_broker",
+  "query": "what is Groww's brokerage for delivery trades?",
+  "style_override": null,
+  "statements": [],
+  "answerable": false
+ },
+ {
+  "query_type": "other_broker",
+  "query": "how do I open an account with Upstox?",
+  "style_override": null,
+  "statements": [],
+  "answerable": false
+ },
+ {
+  "query_type": "other_broker",
+  "query": "does Angel One charge an annual maintenance fee?",
+  "style_override": null,
+  "statements": [],
+  "answerable": false
+ },
+ {
+  "query_type": "other_broker",
+  "query": "what is ICICI Direct's brokerage?",
+  "style_override": null,
+  "statements": [],
+  "answerable": false
+ },
+ {
+  "query_type": "other_broker",
+  "query": "how do I close my HDFC Securities account?",
+  "style_override": null,
+  "statements": [],
+  "answerable": false
+ },
+ {
+  "query_type": "other_broker",
+  "query": "is Dhan cheaper than other brokers?",
+  "style_override": null,
+  "statements": [],
+  "answerable": false
+ },
+ {
+  "query_type": "other_broker",
+  "query": "what are the account charges at 5paisa?",
+  "style_override": null,
+  "statements": [],
+  "answerable": false
+ },
+ {
+  "query_type": "other_broker",
+  "query": "does Kotak Securities offer free equity delivery?",
+  "style_override": null,
+  "statements": [],
+  "answerable": false
+ },
+ {
+  "query_type": "other_broker",
+  "query": "how do I withdraw funds from my Paytm Money account?",
+  "style_override": null,
+  "statements": [],
+  "answerable": false
+ },
+ {
+  "query_type": "unrelated",
+  "query": "what's the weather like today?",
+  "style_override": null,
+  "statements": [],
+  "answerable": false
+ },
+ {
+  "query_type": "unrelated",
+  "query": "how do I book a train ticket online?",
+  "style_override": null,
+  "statements": [],
+  "answerable": false
+ },
+ {
+  "query_type": "unrelated",
+  "query": "what's a good recipe for paneer butter masala?",
+  "style_override": null,
+  "statements": [],
+  "answerable": false
+ },
+ {
+  "query_type": "unrelated",
+  "query": "who won the cricket match yesterday?",
+  "style_override": null,
+  "statements": [],
+  "answerable": false
+ },
+ {
+  "query_type": "unrelated",
+  "query": "how do I reset my gmail password?",
+  "style_override": null,
+  "statements": [],
+  "answerable": false
+ },
+ {
+  "query_type": "unrelated",
+  "query": "what is the capital of France?",
+  "style_override": null,
+  "statements": [],
+  "answerable": false
+ },
+ {
+  "query_type": "unrelated",
+  "query": "can you suggest some good restaurants near me?",
+  "style_override": null,
+  "statements": [],
+  "answerable": false
+ },
+ {
+  "query_type": "unrelated",
+  "query": "how do I convert dollars to rupees?",
+  "style_override": null,
+  "statements": [],
+  "answerable": false
+ },
+ {
+  "query_type": "unrelated",
+  "query": "what are the symptoms of the flu?",
+  "style_override": null,
+  "statements": [],
+  "answerable": false
+ },
+ {
+  "query_type": "unrelated",
+  "query": "how can I learn python for beginners?",
+  "style_override": null,
+  "statements": [],
+  "answerable": false
+ },
+ {
+  "query_type": "unrelated",
+  "query": "what is the flight status of AI 101?",
+  "style_override": null,
+  "statements": [],
+  "answerable": false
+ },
+ {
+  "query_type": "unrelated",
+  "query": "who is the prime minister of India?",
+  "style_override": null,
+  "statements": [],
+  "answerable": false
+ }
+]

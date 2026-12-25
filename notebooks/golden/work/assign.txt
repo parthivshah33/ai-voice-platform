@@ -1,0 +1,143 @@
+s000 definition_concept spoken_conversational new_prospect | S:trading-and-markets/trading-faqs/trading-categories-and-groups/articles/what-does-suspension-of-trading-in-a-stock-mean | p0107
+s001 definition_concept short_keyword existing_client_issue | S:account-opening/glossary/stock-markets/articles/what-is-a-demat-account | p0078
+s002 definition_concept clean_written active_trader | S:account-opening/offline-account-opening/bsda/articles/how-to-open-a-basic-service-demat-account-at-zerodha | p0080
+s003 definition_concept short_keyword long_term_investor_learner | S:trading-and-markets/alerts-and-nudges/kite-error-messages/articles/market-order-rejected-fno | p0090
+s004 definition_concept clean_written non_technical_senior_user | S:your-zerodha-account/transfer-of-shares-and-conversion-of-shares/transfer-securities/articles/refund-of-transfer-charges | p0116
+s005 definition_concept clean_written new_prospect | S:account-opening/nri-account-opening/pis-non-pis/articles/pis-account-yes-bank-change | p0333
+s006 definition_concept clean_written existing_client_issue | S:account-opening/nri-account-opening/process-nri/articles/nri-notarised-documents | p0365
+s007 definition_concept clean_written active_trader | S:console/ledger/articles/interest-charges | p0083
+s008 definition_concept clean_written long_term_investor_learner | S:account-opening/company-partnership-and-huf-account-opening/partnership/articles/documents-required-to-open-an-association-of-persons-aop-account | p0301
+s009 definition_concept short_keyword non_technical_senior_user | S:account-opening/company-partnership-and-huf-account-opening/llp/articles/documents-for-llp | p0292
+s010 definition_concept clean_written new_prospect | S:account-opening/company-partnership-and-huf-account-opening/huf/articles/what-is-the-procedure-to-change-the-address-for-a-huf-account | p0286
+s011 definition_concept spoken_conversational existing_client_issue | S:account-opening/company-partnership-and-huf-account-opening/huf/articles/add-a-co-parcener | p0248
+s012 definition_concept clean_written active_trader | S:account-opening/company-partnership-and-huf-account-opening/company/articles/what-will-be-the-leverage-given-to-a-company-account | p0246
+s013 definition_concept short_keyword long_term_investor_learner | zerodha.com/ | p0002
+s014 definition_concept clean_written non_technical_senior_user | S:console/segments/segment-addition/articles/segments-enabled | p0089
+s015 definition_concept spoken_conversational new_prospect | S:trading-and-markets/charts-and-orders/gtt/articles/why-was-my-sell-gtt-order-rejected | p0094
+s016 definition_concept clean_written existing_client_issue | S:trading-and-markets/margins/margin-trading-facility/articles/selling-holdings-with-open-buy-mtf-position | p0103
+s017 definition_concept short_keyword active_trader | S:your-zerodha-account/your-profile/general-profile-questions/articles/i-am-getting-a-lot-of-unsolicited-stocks-tips-sms-messages-ever-since-i-opened-a-trading-account-how | p0120
+s018 definition_concept spoken_conversational long_term_investor_learner | S:console/profile/killswitch/articles/what-is-the-kill-switch | p0008
+s019 definition_concept clean_written non_technical_senior_user | S:trading-and-markets/alerts-and-nudges/kite-error-messages/articles/kite-order-rejections | p0092
+s020 definition_concept clean_written new_prospect | S:trading-and-markets/trading-faqs/general/articles/mis-not-allowed-on-certain-scrips | p0109
+s021 factual_lookup short_keyword existing_client_issue | S:trading-and-markets/alerts-and-nudges/kite-error-messages/articles/p-zp-category-stocks | p0091
+s022 factual_lookup spoken_conversational active_trader | S:trading-and-markets/alerts-and-nudges/nudges/articles/disable-order-slicing-nudge | p0093
+s023 factual_lookup spoken_conversational long_term_investor_learner | S:your-zerodha-account/account-modification-and-segment-addition/account-modification/articles/how-do-i-deactivate-f-o-on-my-account | p0112
+s024 factual_lookup clean_written non_technical_senior_user | S:account-opening/nri-account-opening/pis-non-pis/articles/migrate-from-orbis-to-zerodha-s-non-pis | p0320
+s025 factual_lookup clean_written new_prospect | S:account-opening/nri-account-opening/pis-non-pis/articles/pis-account-mapping-to-zerodha-account | p0323
+s026 factual_lookup spoken_conversational existing_client_issue | S:trading-and-markets/trading-faqs/general/articles/generate-cdsl-tpin | p0106
+s027 factual_lookup short_keyword active_trader | S:account-opening/nri-account-opening/process-nri/articles/address-change-nri-account | p0340
+s028 factual_lookup spoken_conversational long_term_investor_learner | S:trading-and-markets/kite-features/nudges/articles/what-is-nudge | p0017
+s029 factual_lookup clean_written non_technical_senior_user | S:account-opening/nri-account-opening/pis-non-pis/articles/difference-between-pis-and-non-pis | p0317
+s030 factual_lookup spoken_conversational new_prospect | S:account-opening/nri-account-opening/pis-non-pis/articles/nri-funds-not-seen-on-trading-account | p0332
+s031 factual_lookup spoken_conversational existing_client_issue | S:your-zerodha-account/your-profile/ticket-creation/articles/how-do-i-create-a-ticket-at-zerodha | p0200
+s032 factual_lookup spoken_conversational active_trader | S:trading-and-markets/corporate-actions/general/articles/what-are-trade-to-trade-stocks | p0098
+s033 factual_lookup clean_written long_term_investor_learner | smallcase.zerodha.com/ | p0061
+s034 factual_lookup clean_written non_technical_senior_user | S:account-opening/nri-account-opening/pis-non-pis/articles/convert-nro-pis-account-to-nro-non-pis-account | p0314
+s035 factual_lookup clean_written new_prospect | S:account-opening/charges-at-zerodha/articles/what-is-the-annual-maintenance-charge | p0050
+s036 factual_lookup spoken_conversational existing_client_issue | zerodha.com/products | p0043
+s037 factual_lookup spoken_conversational active_trader | S:account-opening/nri-account-opening/pis-non-pis/articles/what-is-a-pis-letter-and-how-do-i-get-this-pis-letter | p0336
+s038 factual_lookup clean_written long_term_investor_learner | S:trading-and-markets/corporate-actions/general/articles/irp-stage-insolvency-resolution-process-ibc | p0096
+s039 factual_lookup spoken_conversational non_technical_senior_user | zerodha.com/investments | p0127
+s040 factual_lookup spoken_conversational new_prospect | zerodha.com/products/api | p0039
+s041 factual_lookup clean_written existing_client_issue | S:account-opening/nri-account-opening/process-nri/articles/what-is-the-procedure-for-a-foreign-national-to-open-an-account-at-zerodha | p0385
+s042 factual_lookup spoken_conversational active_trader | zerodha.com/products/kite | p0189
+s043 factual_lookup spoken_conversational long_term_investor_learner | S:account-opening/nri-account-opening/pis-non-pis/articles/hdfc-enet-form-cbx | p0316
+s044 factual_lookup short_keyword non_technical_senior_user | S:account-opening/nri-account-opening/process-nri/articles/nri-proof-attestation-rupeeflo | p0375
+s045 factual_lookup spoken_conversational new_prospect | S:account-opening/nri-account-opening/process-nri/articles/convert-resident-account-to-nri-account | p0352
+s046 factual_lookup clean_written existing_client_issue | zerodha.com/open-account | p0033
+s047 multi_fact clean_written active_trader | zerodha.com/open-account/minor + zerodha.com/products/console | p0150,p0182
+s048 multi_fact clean_written long_term_investor_learner | S:account-opening/nri-account-opening/process-nri/articles/immigration-document-for-nri + S:account-opening/company-partnership-and-huf-account-opening/company/articles/process-to-close-a-non-individual-zerodha-account + S:account-opening/nri-account-opening/process-nri/articles/documents-required-for-nri | p0363,p0233,p0360
+s049 multi_fact spoken_conversational non_technical_senior_user | S:account-opening/company-partnership-and-huf-account-opening/company/articles/trust-account + S:account-opening/company-partnership-and-huf-account-opening/company/articles/how-to-open-a-corporate-account-for-a-private-or-public-company | p0240,p0223
+s050 multi_fact spoken_conversational new_prospect | S:account-opening/nri-account-opening/pis-non-pis/articles/mismatch-between-the-pis-account-balance-and-what-is-updated-on-kite + S:account-opening/nri-account-opening/trading/articles/what-is-the-trading-process-and-rules-for-nri-accounts + S:account-opening/nri-account-opening/trading/articles/segments-in-which-nris-are-allowed-to-trade | p0321,p0386,p0380
+s051 multi_fact clean_written existing_client_issue | account.zerodha.com/account + S:account-opening/nri-account-opening/process-nri/articles/can-nri-account-be-opened-online | p0045,p0342
+s052 multi_fact short_keyword active_trader | zerodha.com/marketintel/bulletin/465704/revision-in-bse-transaction-charges-from-january-1-2027 + zerodha.com/brokerage-calculator | p0202,p0121
+s053 multi_fact clean_written long_term_investor_learner | zerodha.com/varsity/chapter/nifty-futures + zerodha.com/varsity/chapter/hedging-futures + zerodha.com/varsity/chapter/clearing-and-settlement-process | p0419,p0404,p0416
+s054 multi_fact clean_written non_technical_senior_user | S:account-opening/company-partnership-and-huf-account-opening/huf/articles/coparcener-signature-change + S:account-opening/company-partnership-and-huf-account-opening/partnership/articles/how-to-open-a-partnership-account | p0256,p0307
+s055 multi_fact short_keyword new_prospect | zerodha.com/charges + S:account-opening/company-partnership-and-huf-account-opening/huf/articles/what-is-the-brokerage-and-charges-to-open-huf-accounts-at-zerodha | p0020,p0285
+s056 multi_fact short_keyword existing_client_issue | zerodha.com/varsity/chapter/futures-pricing + zerodha.com/varsity/chapter/the-trading-terminal + zerodha.com/varsity/chapter/who-can-raise-funds-on-sse | p0411,p0434,p0438
+s057 multi_fact spoken_conversational active_trader | S:account-opening/company-partnership-and-huf-account-opening/company/articles/charges-trust-account + S:account-opening/company-partnership-and-huf-account-opening/huf/articles/change-karta-or-coparcener-s-name-in-huf | p0205,p0252
+s058 multi_fact spoken_conversational long_term_investor_learner | zerodha.com/marketintel/bulletin/464477/surveillance-measure-on-scrips-december-2026 + zerodha.com/z-connect/tradezerodha/kite/two-factor-authentication-2fa | p0201,p0443
+s059 multi_fact spoken_conversational non_technical_senior_user | S:account-opening/company-partnership-and-huf-account-opening/company/articles/documents-required-for-society-account + S:account-opening/company-partnership-and-huf-account-opening/company/articles/charges-society-account | p0215,p0204
+s060 multi_fact clean_written new_prospect | zerodha.com/terms-and-conditions + zerodha.com/about/philosophy | p0193,p0016
+s061 multi_fact clean_written existing_client_issue | S:account-opening/nri-account-opening/process-nri/articles/convert-nri-to-resident-account + S:account-opening/nri-account-opening/process-nri/articles/validity-of-nri-and-non-individual-account-opening-documents + S:account-opening/nri-account-opening/process-nri/articles/can-nris-open-a-joint-demat-account | p0344,p0369,p0351
+s062 multi_fact clean_written active_trader | zerodha.com/privacy-policy + zerodha.com/marketintel/disclosures | p0157,p0126
+s063 multi_fact spoken_conversational long_term_investor_learner | zerodha.com/varsity/chapter/commonly-used-jargons + zerodha.com/varsity/chapter/social-stock-exchanges-an-introduction | p0399,p0422
+s064 numeric_policy spoken_conversational non_technical_senior_user | S:account-opening/nri-account-opening/process-nri/articles/what-are-nre-and-nro-accounts-and-is-it-mandatory-to-open-a-nri-account | p0373
+s065 numeric_policy clean_written new_prospect | S:account-opening/company-partnership-and-huf-account-opening/company/articles/change-director-partner-or-authorised-person | p0208
+s066 numeric_policy spoken_conversational existing_client_issue | S:account-opening/company-partnership-and-huf-account-opening/huf/articles/huf-account-opening-offline | p0273
+s067 numeric_policy spoken_conversational active_trader | S:account-opening/company-partnership-and-huf-account-opening/company/articles/non-individualcommodityaccount | p0229
+s068 numeric_policy clean_written long_term_investor_learner | S:account-opening/company-partnership-and-huf-account-opening/huf/articles/ancestral-pan | p0249
+s069 numeric_policy clean_written non_technical_senior_user | zerodha.com/open-account/nri | p0172
+s070 numeric_policy spoken_conversational new_prospect | S:account-opening/company-partnership-and-huf-account-opening/llp/articles/charges-llp | p0287
+s071 numeric_policy spoken_conversational existing_client_issue | S:account-opening/company-partnership-and-huf-account-opening/huf/articles/death-of-the-karta | p0262
+s072 numeric_policy clean_written active_trader | S:account-opening/company-partnership-and-huf-account-opening/company/articles/trading-account-for-pms-aif-fpi | p0236
+s073 numeric_policy clean_written long_term_investor_learner | S:account-opening/company-partnership-and-huf-account-opening/partnership/articles/what-is-the-brokerage-and-charges-to-open-a-partnership-account-at-zerodha | p0312
+s074 numeric_policy spoken_conversational non_technical_senior_user | S:account-opening/company-partnership-and-huf-account-opening/company/articles/opc | p0231
+s075 numeric_policy spoken_conversational new_prospect | S:account-opening/company-partnership-and-huf-account-opening/company/articles/non-individual-account | p0230
+s076 numeric_policy short_keyword existing_client_issue | zerodha.com/open-account/huf | p0143
+s077 numeric_policy spoken_conversational active_trader | S:account-opening/company-partnership-and-huf-account-opening/huf/articles/huf-faqs | p0279
+s078 numeric_policy clean_written long_term_investor_learner | S:account-opening/company-partnership-and-huf-account-opening/company/articles/what-is-the-brokerage-and-charges-for-trading-with-a-corporate-account-at-zerodha | p0245
+s079 numeric_policy spoken_conversational non_technical_senior_user | S:account-opening/company-partnership-and-huf-account-opening/huf/articles/huf-account-opening | p0259
+s080 numeric_policy clean_written new_prospect | S:account-opening/company-partnership-and-huf-account-opening/partnership/articles/trading-and-demat-account-in-their-partnership-firm-or-private-trust-s-name | p0311
+s081 numeric_policy spoken_conversational existing_client_issue | S:account-opening/company-partnership-and-huf-account-opening/company/articles/can-an-overseas-corporate-body-i-e-ocbs-invest-shares-in-the-indian-market | p0203
+s082 numeric_policy spoken_conversational active_trader | smallcase.zerodha.com/ | p0061
+s083 howto_procedure spoken_conversational long_term_investor_learner | zerodha.com/products/console | p0182
+s084 howto_procedure spoken_conversational non_technical_senior_user | zerodha.com/investments | p0127
+s085 howto_procedure clean_written new_prospect | zerodha.com/products | p0043
+s086 howto_procedure clean_written existing_client_issue | zerodha.com/products/api | p0039
+s087 howto_procedure spoken_conversational active_trader | S:trading-and-markets/alerts-and-nudges/kite-error-messages/articles/kite-order-rejections | p0092
+s088 howto_procedure spoken_conversational long_term_investor_learner | S:account-opening/offline-account-opening/bsda/articles/how-to-open-a-basic-service-demat-account-at-zerodha | p0080
+s089 howto_procedure spoken_conversational non_technical_senior_user | zerodha.com/varsity/chapter/social-stock-exchanges-an-introduction | p0422
+s090 howto_procedure short_keyword new_prospect | zerodha.com/brokerage-calculator | p0121
+s091 howto_procedure clean_written existing_client_issue | zerodha.com/ | p0002
+s092 howto_procedure spoken_conversational active_trader | S:trading-and-markets/corporate-actions/general/articles/what-are-trade-to-trade-stocks | p0098
+s093 howto_procedure clean_written long_term_investor_learner | S:trading-and-markets/trading-faqs/general/articles/generate-cdsl-tpin | p0106
+s094 howto_procedure spoken_conversational non_technical_senior_user | zerodha.com/varsity/chapter/hedging-futures | p0404
+s095 howto_procedure clean_written new_prospect | zerodha.com/charges | p0020
+s096 howto_procedure spoken_conversational existing_client_issue | zerodha.com/varsity/chapter/futures-pricing | p0411
+s097 howto_procedure clean_written active_trader | S:your-zerodha-account/your-profile/general-profile-questions/articles/i-am-getting-a-lot-of-unsolicited-stocks-tips-sms-messages-ever-since-i-opened-a-trading-account-how | p0120
+s098 howto_procedure spoken_conversational long_term_investor_learner | zerodha.com/open-account | p0033
+s099 howto_procedure clean_written non_technical_senior_user | S:your-zerodha-account/transfer-of-shares-and-conversion-of-shares/transfer-securities/articles/refund-of-transfer-charges | p0116
+s100 howto_procedure spoken_conversational new_prospect | S:trading-and-markets/trading-faqs/trading-categories-and-groups/articles/what-does-suspension-of-trading-in-a-stock-mean | p0107
+s101 howto_procedure clean_written existing_client_issue | S:trading-and-markets/charts-and-orders/gtt/articles/why-was-my-sell-gtt-order-rejected | p0094
+s102 howto_procedure clean_written active_trader | S:console/ledger/articles/interest-charges | p0083
+s103 howto_procedure clean_written long_term_investor_learner | zerodha.com/varsity/chapter/the-trading-terminal | p0434
+s104 howto_procedure clean_written non_technical_senior_user | zerodha.com/products/kite | p0189
+s105 howto_procedure short_keyword new_prospect | zerodha.com/varsity/chapter/nifty-futures | p0419
+s106 howto_procedure spoken_conversational existing_client_issue | S:trading-and-markets/margins/margin-trading-facility/articles/selling-holdings-with-open-buy-mtf-position | p0103
+s107 howto_procedure spoken_conversational active_trader | zerodha.com/z-connect/tradezerodha/kite/two-factor-authentication-2fa | p0443
+s108 howto_procedure clean_written long_term_investor_learner | zerodha.com/marketintel/bulletin/465704/revision-in-bse-transaction-charges-from-january-1-2027 | p0202
+s109 howto_procedure short_keyword non_technical_senior_user | S:account-opening/charges-at-zerodha/articles/what-is-the-annual-maintenance-charge | p0050
+s110 howto_procedure spoken_conversational new_prospect | zerodha.com/varsity/chapter/clearing-and-settlement-process | p0416
+s111 howto_procedure clean_written existing_client_issue | zerodha.com/varsity/chapter/commonly-used-jargons | p0399
+s112 howto_procedure short_keyword active_trader | S:trading-and-markets/corporate-actions/general/articles/irp-stage-insolvency-resolution-process-ibc | p0096
+s113 howto_procedure clean_written long_term_investor_learner | zerodha.com/open-account/minor | p0150
+s114 howto_procedure clean_written non_technical_senior_user | zerodha.com/varsity/chapter/who-can-raise-funds-on-sse | p0438
+s115 howto_procedure spoken_conversational new_prospect | account.zerodha.com/account | p0045
+s116 troubleshooting short_keyword existing_client_issue | S:trading-and-markets/alerts-and-nudges/kite-error-messages/articles/market-order-rejected-fno | p0090
+s117 troubleshooting clean_written active_trader | S:your-zerodha-account/account-modification-and-segment-addition/account-modification/articles/how-do-i-deactivate-f-o-on-my-account | p0112
+s118 troubleshooting spoken_conversational long_term_investor_learner | S:account-opening/glossary/stock-markets/articles/what-is-a-demat-account | p0078
+s119 troubleshooting spoken_conversational non_technical_senior_user | S:console/profile/killswitch/articles/what-is-the-kill-switch | p0008
+s120 troubleshooting spoken_conversational new_prospect | S:trading-and-markets/trading-faqs/general/articles/mis-not-allowed-on-certain-scrips | p0109
+s121 troubleshooting spoken_conversational existing_client_issue | S:trading-and-markets/kite-features/nudges/articles/what-is-nudge | p0017
+s122 troubleshooting spoken_conversational active_trader | S:trading-and-markets/alerts-and-nudges/kite-error-messages/articles/p-zp-category-stocks | p0091
+s123 troubleshooting clean_written long_term_investor_learner | S:your-zerodha-account/your-profile/ticket-creation/articles/how-do-i-create-a-ticket-at-zerodha | p0200
+s124 troubleshooting spoken_conversational non_technical_senior_user | S:trading-and-markets/alerts-and-nudges/nudges/articles/disable-order-slicing-nudge | p0093
+s125 troubleshooting spoken_conversational new_prospect | zerodha.com/open-account/nri | p0172
+s126 troubleshooting spoken_conversational existing_client_issue | S:account-opening/nri-account-opening/process-nri/articles/documents-required-for-nri | p0360
+s127 troubleshooting clean_written active_trader | S:console/segments/segment-addition/articles/segments-enabled | p0089
+s128 troubleshooting spoken_conversational long_term_investor_learner | S:account-opening/nri-account-opening/pis-non-pis/articles/pis-account-mapping-to-zerodha-account | p0323
+s129 troubleshooting clean_written non_technical_senior_user | S:account-opening/nri-account-opening/process-nri/articles/what-are-nre-and-nro-accounts-and-is-it-mandatory-to-open-a-nri-account | p0373
+s130 troubleshooting short_keyword new_prospect | S:account-opening/nri-account-opening/process-nri/articles/nri-notarised-documents | p0365
+s131 troubleshooting clean_written existing_client_issue | S:account-opening/nri-account-opening/process-nri/articles/what-is-the-procedure-for-a-foreign-national-to-open-an-account-at-zerodha | p0385
+s132 troubleshooting clean_written active_trader | S:account-opening/nri-account-opening/pis-non-pis/articles/hdfc-enet-form-cbx | p0316
+s133 ambiguous_underspecified spoken_conversational long_term_investor_learner | zerodha.com/marketintel/bulletin/464477/surveillance-measure-on-scrips-december-2026 | p0201
+s134 ambiguous_underspecified clean_written non_technical_senior_user | zerodha.com/terms-and-conditions | p0193
+s135 ambiguous_underspecified clean_written new_prospect | zerodha.com/privacy-policy | p0157
+s136 ambiguous_underspecified clean_written existing_client_issue | zerodha.com/marketintel/disclosures | p0126
+s137 ambiguous_underspecified clean_written active_trader | zerodha.com/about/philosophy | p0016
+s138 ambiguous_underspecified spoken_conversational long_term_investor_learner | S:account-opening/nri-account-opening/process-nri/articles/address-change-nri-account | p0340
+s139 ambiguous_underspecified clean_written non_technical_senior_user | S:account-opening/nri-account-opening/process-nri/articles/convert-nri-to-resident-account | p0344
+s140 ambiguous_underspecified spoken_conversational new_prospect | S:account-opening/nri-account-opening/process-nri/articles/immigration-document-for-nri | p0363
+s141 ambiguous_underspecified clean_written existing_client_issue | zerodha.com/open-account/huf | p0143
+s142 ambiguous_underspecified spoken_conversational active_trader | S:account-opening/nri-account-opening/process-nri/articles/nri-proof-attestation-rupeeflo | p0375

@@ -1,0 +1,210 @@
+## mai c17 https://zerodha.com/ | Zerodha: Online brokerage platform for stock trading & investing
+   p0000(63) ; p0001(54) No spam or gimmicks; p0002(61) Do better with money; p0003(100) Unbeatable pricing
+## sup c14 S:console/profile/killswitch/articles/what-is-the-kill-switch | What is Kill switch?
+   p0004(44) What is Kill switch?; p0005(73) How to disable a segment; p0006(74) How to disable a segment on the Kite app; p0007(55) How to enable a segment; p0008(58) Things to keep in mind
+## mai c19 https://zerodha.com/about/philosophy | Product and business philosophies
+   p0009(159) ; p0010(225) Practices; p0011(45) No third party trackers; p0012(73) No annoying user "engagement" spam; p0013(40) No unnecessary cross-selling; p0014(67) No gate-keeping; p0015(64) Transparency; p0016(76) But ...
+## sup c18 S:trading-and-markets/kite-features/nudges/articles/what-is-nudge | What is Nudge?
+   p0017(405) What is Nudge?
+## mai c0 https://zerodha.com/charges | Zerodha brokerage charges, fees & taxes on trading and investing
+   p0018(60) ; p0019(252) Free direct MF; p0020(143) F&O; p0021(113) Currency; p0022(123) Commodity; p0023(82) US Equity; p0024(59) Charges for account opening; p0025(103) Demat AMC (Annual Maintenance Charge); p0026(64) Charges for optional value added services; p0027(813) Charges explained
+## mai c10 https://zerodha.com/open-account | Open a free demat and trading account online at Zerodha
+   p0028(91) ; p0029(48) Investment options with Zerodha demat account; p0030(49) Steps to open a demat account with Zerodha; p0031(52) Best investing experience; p0032(58) Explore different account types; p0033(89) FAQs; p0034(90) Is Zerodha account opening free?; p0035(61) Can I open a demat account without a bank acc; p0036(71) What is a Basic Services Demat Account (BSDA); p0037(55) Can I open a demat and trading account using 
+## mai c17 https://zerodha.com/products/api | Kite Connect APIs: Trading and investment HTTP APIs
+   p0038(58) ; p0039(49) Robust, Battle-tested, Pioneering; p0040(59) Developer-first APIs; p0041(41) Are you a business?
+## mai c17 https://zerodha.com/products | Zerodha's Products: Our technology, trading and investment platforms
+   p0042(52) ; p0043(48) Console; p0044(110) Kite Connect API
+## mai c7 https://account.zerodha.com/account | Manage and update your Zerodha account details
+   p0045(369) 
+## sup c10 S:account-opening/charges-at-zerodha/articles/what-is-the-annual-maintenance-charge | Account Maintenance Charge (AMC): Explanation and slabs of charges
+   p0046(125) What is Account Maintenance Charge (AMC)?; p0047(41) AMC charges for Basic Services Demat Account ; p0048(54) Resident individual; p0049(68) Non-Resident Individual (NRI); p0050(94) AMC charges for non-BSDA accounts; p0051(171) AMC charges for a secondary demat account
+## mai c19 https://smallcase.zerodha.com/ | smallcase - Invest in ideas
+   p0052(41) ; p0053(54) A smallcase is a basket of stocks that reflec; p0054(44) Portfolio investing, done right; p0055(55) Stay in control; p0056(60) A stable core for your portfolio; p0057(47) Theme or Model Based; p0058(103) Simple, quick & delightful investing for you; p0059(60) Buy multiple stocks in 1 click; p0060(61) Invest regularly with SIPs; p0061(152) Join a new wave of investors; p0062(142) Become a better investor; p0063(181) Investing in smallcases; p0064(175) Do's and Don'ts
+## sup c10 S:account-opening/glossary/stock-markets/articles/what-is-a-demat-account | What is a demat account?: Meaning, Benefits & Process
+   p0065(77) What is a demat account?; p0066(178) When were demat accounts introduced?; p0067(65) How do demat accounts work?; p0068(64) Benefits of a demat account; p0069(57) Investment flexibility; p0070(63) Hassle-free payouts; p0071(48) Common questions about demat accounts; p0072(44) Do I need a lot of money to open a demat acco; p0073(59) What is a Basic Services Demat Account (BSDA); p0074(54) Resident individual; p0075(68) Non-Resident Individual (NRI); p0076(128) How are demat and trading accounts different ; p0077(40) Can I only keep shares in my demat account?; p0078(81) How to open a demat account
+## sup c10 S:account-opening/offline-account-opening/bsda/articles/how-to-open-a-basic-service-demat-account-at-zerodha | Basic Services Demat Account (BSDA): Explained along with charges
+   p0079(154) What is a Basic Services Demat Account (BSDA); p0080(77) Account Maintenance Charges (AMC) for BSDA; p0081(110) Non-Resident Individual (NRI)
+## sup c0 S:console/ledger/articles/interest-charges | What does "Delayed payment charges" entry on the funds statement mean?
+   p0082(40) What does "Delayed payment charges" entry on ; p0083(78) Negative balance in your Zerodha account; p0084(73) Over-utilisation of non-cash equivalent colla; p0085(62) Interest on collateral margin from Additional; p0086(81) Margin shortfall; p0087(63) How charges appear on your funds statement; p0088(101) When charges do not apply
+## sup c14 S:console/segments/segment-addition/articles/segments-enabled | How to check the active segments in my Zerodha account?
+   p0089(81) How to check the active segments in my Zerodh
+## sup c13 S:trading-and-markets/alerts-and-nudges/kite-error-messages/articles/market-order-rejected-fno | Why is the error "The market order was rejected since there are no tra
+   p0090(136) Why is the error "The market order was reject
+## sup c10 S:trading-and-markets/alerts-and-nudges/kite-error-messages/articles/p-zp-category-stocks | Why is "Purchases are blocked as CDSL doesn't allow credit" error disp
+   p0091(105) Why is "Purchases are blocked as CDSL doesn't
+## sup c13 S:trading-and-markets/alerts-and-nudges/kite-error-messages/articles/kite-order-rejections | Why is my rejected order not displayed in the order book?
+   p0092(338) Why is my rejected order not displayed in the
+## sup c18 S:trading-and-markets/alerts-and-nudges/nudges/articles/disable-order-slicing-nudge | How to disable order slicing nudge?
+   p0093(73) How to disable order slicing nudge?
+## sup c14 S:trading-and-markets/charts-and-orders/gtt/articles/why-was-my-sell-gtt-order-rejected | Why was the sell Good Till Triggered (GTT) order rejected?
+   p0094(176) Why was the sell Good Till Triggered (GTT) or; p0095(85) Things to keep in mind
+## sup c13 S:trading-and-markets/corporate-actions/general/articles/irp-stage-insolvency-resolution-process-ibc | What does IRP (Insolvency Resolution Process) mean?
+   p0096(124) What does IRP (Insolvency Resolution Process); p0097(42) Trading restrictions for IRP stocks
+## sup c18 S:trading-and-markets/corporate-actions/general/articles/what-are-trade-to-trade-stocks | What are Trade to Trade or T2T stocks?
+   p0098(46) What are Trade to Trade or T2T stocks?; p0099(84) Key restrictions for T2T stocks; p0100(91) BTST trading limitations
+## sup c18 S:trading-and-markets/margins/margin-trading-facility/articles/selling-holdings-with-open-buy-mtf-position | Why is a nudge displayed mentioning: "Selling this stock will affect y
+   p0101(131) Why is a nudge displayed mentioning: "Selling; p0102(101) How transaction netting affects your MTF posi; p0103(48) How to maintain your MTF position
+## sup c1 S:trading-and-markets/trading-faqs/general/articles/generate-cdsl-tpin | How to generate CDSL TPIN to authorise delivery sell transactions
+   p0104(78) How to generate the CDSL TPIN required to aut; p0105(93) On Kite app; p0106(42) Things to keep in mind
+## sup c13 S:trading-and-markets/trading-faqs/trading-categories-and-groups/articles/what-does-suspension-of-trading-in-a-stock-mean | What happens when a stock is suspended?
+   p0107(97) What happens when a stock is suspended?
+## sup c13 S:trading-and-markets/trading-faqs/general/articles/mis-not-allowed-on-certain-scrips | Why are intraday (MIS/CO) orders not allowed for some stocks?
+   p0108(94) Why are intraday (MIS/CO) orders not allowed ; p0109(132) Reasons for blocking intraday orders
+## sup c14 S:your-zerodha-account/account-modification-and-segment-addition/account-modification/articles/how-do-i-deactivate-f-o-on-my-account | How to deactivate F&O, Commodity, or Currency segment?
+   p0110(77) How to deactivate F&O, Commodity, or Currency; p0111(108) Deactivation through account modification; p0112(57) Things to keep in mind
+## sup c0 S:your-zerodha-account/transfer-of-shares-and-conversion-of-shares/transfer-securities/articles/refund-of-transfer-charges | How to get a refund on transfer charges when moving holdings to Zerodh
+   p0113(160) How to get a refund on transfer charges when ; p0114(64) How to claim the refund; p0115(131) How to transfer your holdings to Zerodha; p0116(122) Online via CDSL Easiest
+## sup c18 S:your-zerodha-account/your-profile/general-profile-questions/articles/i-am-getting-a-lot-of-unsolicited-stocks-tips-sms-messages-ever-since-i-opened-a-trading-account-how | How can unsolicited stock tips SMS be stopped?
+   p0117(51) How can unsolicited stock tips SMS be stopped; p0118(41) How to report via SMS; p0119(66) How to report via TRAI DND 3.0 app; p0120(50) Zerodha's initiative
+## mai c0 https://zerodha.com/brokerage-calculator | Brokerage calculator
+   p0121(201) ; p0122(326) Currency; p0123(179) Commodities; p0124(59) MTF ![](https://zerodha.com/static/images/ext; p0125(262) Open a Zerodha account
+## mai c13 https://zerodha.com/marketintel/disclosures | Zerodha transparency discloures
+   p0126(1212) Disclosures
+## mai c19 https://zerodha.com/investments | Stock market investments instruments and financial products - mutual f
+   p0127(55) ; p0128(52) Direct mutual funds; p0129(68) IPO; p0130(69) Fixed income
+## mai c9 https://zerodha.com/open-account/huf | Open a free HUF demat account online with Zerodha
+   p0131(45) ; p0132(42) Benefits of a HUF demat account; p0133(92) Access to all segments; p0134(43) HUF demat account charges; p0135(42) FAQs; p0136(42) Who can open a HUF demat account?; p0137(45) Can the HUF demat account opening process be ; p0138(50) What are the charges involved in opening and ; p0139(44) How long does it typically take to activate a; p0140(67) What is the difference between an individual ; p0141(46) Can I have both a HUF and individual demat ac; p0142(44) Can an HUF demat account be used to apply for; p0143(62) What are the tax benefits of having a HUF dem
+## mai c10 https://zerodha.com/open-account/minor | Open minor demat account online for free with Zerodha
+   p0144(58) ; p0145(42) Benefits of a minor demat account; p0146(40) Invest in everything; p0147(47) How to open a minor demat account online; p0148(65) Financial education resources for kids; p0149(50) Can a minor invest in mutual funds?; p0150(62) What are the tax implications for a minor dem; p0151(90) Can I open a Zerodha account for all my kids ; p0152(43) What investments are allowed in a minor demat; p0153(43) What investments or activities are restricted; p0154(49) What happens when a minor turns 18 years old?
+## mai c1 https://zerodha.com/privacy-policy | Privacy Policy
+   p0155(337) ; p0156(97) Scope of this Policy; p0157(405) Collection and use of your personal informati; p0158(431) Aadhaar user consent policy; p0159(244) Collection and use of your non-personal infor; p0160(224) Disclosure and transfer of collected informat; p0161(517) Privacy Statement as per EU-GDPR; p0162(195) Security; p0163(132) Correction/Updating or Access to Personal Inf; p0164(113) Subject to Change
+## mai c7 https://zerodha.com/open-account/nri | Open NRI demat & trading account online with Zerodha
+   p0165(41) ; p0166(52) Benefits of an NRI demat and trading account; p0167(40) Access to Indian markets; p0168(85) Dedicated NRI support; p0169(180) NRE, NRO, PIS and Non-PIS accounts; p0170(67) NRI services: tax filing, advisory and insura; p0171(43) Tax Filing; p0172(88) NRI investing guides; p0173(50) Can an NRI demat account be opened online?; p0174(61) What documents are required to open a Zerodha; p0175(62) What is a PIS letter?; p0176(135) Can NRIs open a joint demat account with Zero; p0177(50) How long does it take to open an NRI Zerodha ; p0178(67) Are there countries from which NRIs cannot op; p0179(49) What happens if I return to India permanently
+## mai c1 https://zerodha.com/products/console | Console by Zerodha: Tax ready reports, statement and analytics
+   p0180(41) ; p0181(67) In-depth breakdowns; p0182(42) Tax-ready reports; p0183(82) Tag and track your trading progress
+## mai c17 https://zerodha.com/products/kite | Kite: Zerodha's premier trading platform for all devices
+   p0184(45) ; p0185(61) Universal instrument search; p0186(69) 20 market depth or level 3 data; p0187(56) GTT – Good Till Triggered orders; p0188(44) Alerts; p0189(68) Apply for IPOs using UPI; p0190(78) Kite mobile
+## mai c13 https://zerodha.com/terms-and-conditions | Terms and Conditions
+   p0191(1108) Terms and conditions; p0192(1065) ; p0193(1086) ; p0194(1102) ; p0195(1080) ; p0196(999) ; p0197(1075) ; p0198(1037) ; p0199(849) 
+## sup c1 S:your-zerodha-account/your-profile/ticket-creation/articles/how-do-i-create-a-ticket-at-zerodha | How can I create a ticket or raise a complaint at Zerodha?
+   p0200(170) How can I create a ticket or raise a complain
+## mai c17 https://zerodha.com/marketintel/bulletin/464477/surveillance-measure-on-scrips-december-2026 | Surveillance measure on scrips - December 2026
+   p0201(368) 
+## mai c0 https://zerodha.com/marketintel/bulletin/465704/revision-in-bse-transaction-charges-from-january-1-2027 | Revision in BSE transaction charges from January 1, 2027
+   p0202(206) 
+## sup c6 S:account-opening/company-partnership-and-huf-account-opening/company/articles/can-an-overseas-corporate-body-i-e-ocbs-invest-shares-in-the-indian-market | What is an Overseas Corporate Body (OCB), and can it invest in the Ind
+   p0203(86) What is an Overseas Corporate Body (OCB), and
+## sup c0 S:account-opening/company-partnership-and-huf-account-opening/company/articles/charges-society-account | What are the account opening, brokerage and other transactional charge
+   p0204(287) What are the account opening, brokerage and o
+## sup c0 S:account-opening/company-partnership-and-huf-account-opening/company/articles/charges-trust-account | What are the account opening, brokerage and other transactional charge
+   p0205(287) What are the account opening, brokerage and o
+## sup c8 S:account-opening/company-partnership-and-huf-account-opening/company/articles/change-director-partner-or-authorised-person | What documents are required to change a director, partner or authorise
+   p0206(55) What documents are required to change a direc; p0207(476) Corporate; p0208(464) Partnership; p0209(433) Limited liability partnership (LLP); p0210(71) Submission process
+## sup c8 S:account-opening/company-partnership-and-huf-account-opening/company/articles/documents-required-for-society-account | What are the documents required to open a society account?
+   p0211(69) What are the documents required to open a soc; p0212(98) If your society and authorised signatory KYC ; p0213(415) Fatca declaration; p0214(91) Account opening annexures; p0215(216) Ultimate Beneficial Owner (UBO); p0216(90) If your society and authorised signatory KYC ; p0217(194) FATCA Declaration; p0218(60) Account opening annexures; p0219(99) Submission process
+## sup c8 S:account-opening/company-partnership-and-huf-account-opening/company/articles/how-to-open-a-corporate-account-for-a-private-or-public-company | What are the documents required to open a corporate account?
+   p0220(113) What are the documents required to open a cor; p0221(40) Table of contents; p0222(630) KYC of the company and the directors are not ; p0223(355) KYC of the company and the directors are regi; p0224(202) A director is an NRI; p0225(222) Ultimate Beneficial Owner (UBO); p0226(112) In-person Verification (IPV); p0227(163) Submission process
+## sup c1 S:account-opening/company-partnership-and-huf-account-opening/company/articles/non-individualcommodityaccount | How to open a non-individual commodity account if an equity account al
+   p0228(99) How to open a non-individual commodity accoun; p0229(46) Submission process
+## sup c9 S:account-opening/company-partnership-and-huf-account-opening/company/articles/non-individual-account | How to open a non-Individual account with Zerodha?
+   p0230(109) How to open a non-Individual account with Zer
+## sup c6 S:account-opening/company-partnership-and-huf-account-opening/company/articles/opc | Can a One-Person Company (OPC) open an account with Zerodha?
+   p0231(58) Can a One-Person Company (OPC) open an accoun
+## sup c7 S:account-opening/company-partnership-and-huf-account-opening/company/articles/process-to-close-a-non-individual-zerodha-account | What is the process to close a non-individual Zerodha account?
+   p0232(247) What is the process to close a non-individual; p0233(91) Things to keep in mind
+## sup c0 S:account-opening/company-partnership-and-huf-account-opening/company/articles/trading-account-for-pms-aif-fpi | How to open a trading account for PMS/AIF/FPI in Zerodha?
+   p0234(57) How to open a trading account for PMS/AIF/FPI; p0235(325) Documents required; p0236(90) Submission
+## sup c8 S:account-opening/company-partnership-and-huf-account-opening/company/articles/trust-account | What documents are required to open an account for a trust at Zerodha?
+   p0237(93) What documents are required to open an accoun; p0238(41) Table of contents; p0239(580) KYC of the trust and the trustees are not reg; p0240(341) KYC of the trust and the trustees are registe; p0241(180) If the Trustee is an NRI; p0242(222) Ultimate Beneficial Owner (UBO); p0243(65) In-Person Verification (IPV); p0244(160) Submission process
+## sup c0 S:account-opening/company-partnership-and-huf-account-opening/company/articles/what-is-the-brokerage-and-charges-for-trading-with-a-corporate-account-at-zerodha | What are the account opening, brokerage and other transactional charge
+   p0245(272) What are the account opening, brokerage and o
+## sup c17 S:account-opening/company-partnership-and-huf-account-opening/company/articles/what-will-be-the-leverage-given-to-a-company-account | Will Zerodha offer higher leverage if a corporate account is held with
+   p0246(88) Will Zerodha offer higher leverage if a corpo
+## sup c9 S:account-opening/company-partnership-and-huf-account-opening/huf/articles/add-a-co-parcener | Documents required to add a co-parcener to a Zerodha HUF account
+   p0247(191) What documents are required to add a co-parce; p0248(53) Submission process
+## sup c9 S:account-opening/company-partnership-and-huf-account-opening/huf/articles/ancestral-pan | What is an ancestral PAN for an HUF?
+   p0249(40) What is an ancestral PAN?; p0250(179) Understanding ancestral HUF
+## sup c9 S:account-opening/company-partnership-and-huf-account-opening/huf/articles/change-karta-or-coparcener-s-name-in-huf | How to change the Karta's or coparcener's name in a HUF Zerodha accoun
+   p0251(88) How to change the Karta's or coparcener's nam; p0252(146) Required documents; p0253(151) Additional documents for specific name change; p0254(121) How to submit your documents
+## sup c9 S:account-opening/company-partnership-and-huf-account-opening/huf/articles/coparcener-signature-change | What is the procedure for changing the co-parcener’s signature in a HU
+   p0255(103) What is the procedure for changing the co-par; p0256(89) Submission process
+## sup c9 S:account-opening/company-partnership-and-huf-account-opening/huf/articles/huf-account-opening | How to open a HUF account at Zerodha online?
+   p0257(93) How to open an HUF account at Zerodha online?; p0258(264) Online process; p0259(99) Things to keep in mind
+## sup c9 S:account-opening/company-partnership-and-huf-account-opening/huf/articles/death-of-the-karta | Procedure to replace the Karta in a Zerodha HUF account after death
+   p0260(265) What is the procedure to replace Karta after ; p0261(42) If the new Karta is female; p0262(54) Submission process
+## sup c9 S:account-opening/company-partnership-and-huf-account-opening/huf/articles/huf-account-opening-offline | How to open a HUF account at Zerodha offline?
+   p0263(82) How to open a HUF account at Zerodha offline?; p0264(42) Required documents; p0265(46) PAN; p0266(67) Address proof; p0267(43) Bank account proof; p0268(65) Income proof; p0269(54) Currency Declaration; p0270(149) Karta is an NRI; p0271(95) Non-individual account declaration form; p0272(76) Submitting documents; p0273(99) Things to keep in mind
+## sup c9 S:account-opening/company-partnership-and-huf-account-opening/huf/articles/huf-faqs | FAQs on Hindu Undivided Family (HUF) demat account
+   p0274(64) Hindu Undivided Family (HUF) FAQs; p0275(76) 3. Who can be a co-parcener in a HUF?; p0276(52) 4. How many co-parceners are required to open; p0277(64) 6. Who can become a co-parcener in a HUF?; p0278(79) 8. Can a husband and wife open a HUF trading ; p0279(79) 10. Can a female become the Karta of a HUF?; p0280(52) 12. Can a younger child act as a Karta in a H; p0281(77) 13. Can the Karta's siblings become co-parcen; p0282(46) 15. Can a minor son or daughter become the Ka; p0283(61) 16. Can the HUF account continue to exist if ; p0284(40) 17. What documents are required if the wife (
+## sup c0 S:account-opening/company-partnership-and-huf-account-opening/huf/articles/what-is-the-brokerage-and-charges-to-open-huf-accounts-at-zerodha | Charges for a Hindu Undivided Family (HUF) account at Zerodha
+   p0285(293) What are the account opening, brokerage, and 
+## sup c9 S:account-opening/company-partnership-and-huf-account-opening/huf/articles/what-is-the-procedure-to-change-the-address-for-a-huf-account | How to change the address for a Zerodha HUF account?
+   p0286(181) How to change the address for a Zerodha HUF a
+## sup c0 S:account-opening/company-partnership-and-huf-account-opening/llp/articles/charges-llp | What are the account opening, brokerage and other transactional charge
+   p0287(277) What are the account opening, brokerage and o
+## sup c8 S:account-opening/company-partnership-and-huf-account-opening/llp/articles/documents-for-llp | What documents are required to open an account for Limited Liability P
+   p0288(150) What documents are required to open an accoun; p0289(43) Table of contents; p0290(597) KYC of the LLP and the partners are not regis; p0291(337) KYC of the LLP and the partners are registere; p0292(480) One partner in the LLP is a company; p0293(47) KYC of the company is registered; p0294(218) Ultimate Beneficial Owner (UBO); p0295(217) In-Person Verification (IPV)
+## sup c8 S:account-opening/company-partnership-and-huf-account-opening/partnership/articles/documents-required-to-open-an-association-of-persons-aop-account | What are the documents required to open an Association of Persons (AOP
+   p0296(109) What are the documents required to open an As; p0297(90) If the AOP and the directors' KYC are NOT reg; p0298(438) FATCA Declaration; p0299(104) Ultimate Beneficial Owner (UBO); p0300(99) Sample copy and signature guidelines; p0301(218) If the AOP and the members' KYC are registere; p0302(128) Submission process
+## sup c8 S:account-opening/company-partnership-and-huf-account-opening/partnership/articles/how-to-open-a-partnership-account | What are the documents required to open a partnership account?
+   p0303(92) What are the documents required to open a par; p0304(88) If KYC of partnership firm and partners is NO; p0305(556) FATCA Declaration; p0306(99) Sample copy and signature guidelines; p0307(504) Ultimate Beneficial Owner (UBO); p0308(89) If KYC of partnership firm and partners IS re; p0309(238) FATCA Declaration; p0310(246) Account opening annexures
+## sup c10 S:account-opening/company-partnership-and-huf-account-opening/partnership/articles/trading-and-demat-account-in-their-partnership-firm-or-private-trust-s-name | Can a partnership firm or private trust open a trading and demat accou
+   p0311(129) Can a partnership firm or private trust open 
+## sup c0 S:account-opening/company-partnership-and-huf-account-opening/partnership/articles/what-is-the-brokerage-and-charges-to-open-a-partnership-account-at-zerodha | What are the account opening, brokerage and other transactional charge
+   p0312(281) What are the account opening, brokerage and o
+## sup c7 S:account-opening/nri-account-opening/pis-non-pis/articles/convert-nro-pis-account-to-nro-non-pis-account | What documents are required to convert an NRO PIS account to an NRO No
+   p0313(42) What documents are required to convert an NRO; p0314(57) Required documents; p0315(97) Tariff sheet
+## sup c12 S:account-opening/nri-account-opening/pis-non-pis/articles/hdfc-enet-form-cbx | How to fill the E-Net form (CBX) to update your PIS account balance in
+   p0316(207) How to fill the E-Net form (CBX) to update yo
+## sup c2 S:account-opening/nri-account-opening/pis-non-pis/articles/difference-between-pis-and-non-pis | What is the difference between a PIS and a NON-PIS account?
+   p0317(366) What is the difference between a PIS and a NO
+## sup c7 S:account-opening/nri-account-opening/pis-non-pis/articles/migrate-from-orbis-to-zerodha-s-non-pis | How to migrate from Orbis CP to Zerodha’s Non-PIS account?
+   p0318(59) How to migrate from Orbis CP to Zerodha’s Non; p0319(112) Before you begin; p0320(63) After migration
+## sup c12 S:account-opening/nri-account-opening/pis-non-pis/articles/mismatch-between-the-pis-account-balance-and-what-is-updated-on-kite | Why is there a mismatch between PIS account balance and Kite balance?
+   p0321(52) Why is there a mismatch between PIS account b; p0322(100) What Zerodha deducts from your PIS balance
+## sup c12 S:account-opening/nri-account-opening/pis-non-pis/articles/pis-account-mapping-to-zerodha-account | How can a PIS account be mapped with Zerodha?
+   p0323(118) How can a PIS account be mapped with Zerodha?; p0324(126) What is a PIS extension account?; p0325(139) How to map PIS accounts by bank?; p0326(68) Axis Bank; p0327(83) IndusInd Bank; p0328(62) ICICI bank; p0329(67) IDFC Bank; p0330(61) Yes Bank; p0331(99) How can I change the PIS account after openin
+## sup c12 S:account-opening/nri-account-opening/pis-non-pis/articles/nri-funds-not-seen-on-trading-account | Why are funds added to the PIS account not reflected in the Zerodha ac
+   p0332(110) Why are funds added to the PIS account not re
+## sup c7 S:account-opening/nri-account-opening/pis-non-pis/articles/pis-account-yes-bank-change | How to change PIS account linked with Zerodha?
+   p0333(186) How to change PIS account linked with Zerodha
+## sup c2 S:account-opening/nri-account-opening/pis-non-pis/articles/what-is-a-pis-letter-and-how-do-i-get-this-pis-letter | What is PIS? How NRIs Can Get a PIS Permission Letter
+   p0334(52) What is PIS and how to get PIS permission let; p0335(157) How to get PIS approval; p0336(125) Why is PIS required
+## sup c7 S:account-opening/nri-account-opening/process-nri/articles/address-change-nri-account | How can I change the address linked to my NRI Zerodha account?
+   p0337(40) How can I change the address linked to my NRI; p0338(173) Important requirements; p0339(270) Documents required for address change; p0340(74) Submission process
+## sup c7 S:account-opening/nri-account-opening/process-nri/articles/can-nri-account-be-opened-online | How to open an NRI demat account online?
+   p0341(362) How to open an NRI demat account online?; p0342(160) Things to keep in mind
+## sup c7 S:account-opening/nri-account-opening/process-nri/articles/convert-nri-to-resident-account | Convert NRI account to resident: steps & documents.
+   p0343(127) How to convert an NRI demat account to a resi; p0344(113) Required documents; p0345(109) Income proof for F&O; p0346(64) Name or signature mismatch; p0347(151) Steps to convert your account
+## sup c7 S:account-opening/nri-account-opening/process-nri/articles/can-nris-open-a-joint-demat-account | Can NRIs open a joint demat account?
+   p0348(96) Can NRIs open a joint demat account?; p0349(237) If the KYC status of the NRI second holder is; p0350(99) If the KYC status of the NRI second holder is; p0351(154) In-Person Verification (IPV)
+## sup c7 S:account-opening/nri-account-opening/process-nri/articles/convert-resident-account-to-nri-account | Convert resident account to NRI: steps & documents.
+   p0352(142) How to convert a resident demat account to an; p0353(260) Required documents; p0354(52) Name or signature mismatch; p0355(84) Notarisation and KYC status; p0356(53) Tax Identification Numbers (TINs); p0357(122) Steps to convert your account; p0358(74) Opening a new NRI account instead; p0359(110) Things to keep in mind
+## sup c7 S:account-opening/nri-account-opening/process-nri/articles/documents-required-for-nri | What documents are required to open a Zerodha account as an NRI?
+   p0360(65) What documents are required to open a Zerodha; p0361(334) Documents required; p0362(294) Things to keep in mind
+## sup c7 S:account-opening/nri-account-opening/process-nri/articles/immigration-document-for-nri | Why do I need to submit an immigration document while opening an NRI a
+   p0363(148) Why do I need to submit an immigration docume
+## sup c7 S:account-opening/nri-account-opening/process-nri/articles/nri-notarised-documents | When are notarised documents required to open an NRI account?
+   p0364(75) When are notarised documents required to open; p0365(56) Check your KYC status; p0366(128) How to notarise your documents
+## sup c7 S:account-opening/nri-account-opening/process-nri/articles/validity-of-nri-and-non-individual-account-opening-documents | What is the validity period for documents required to open NRI and non
+   p0367(44) What is the validity period for documents req; p0368(136) Address proof documents; p0369(100) Income proof documents; p0370(69) Bank proof documents; p0371(42) Notary/Competent authority attestation; p0372(67) Application form validity
+## sup c2 S:account-opening/nri-account-opening/process-nri/articles/what-are-nre-and-nro-accounts-and-is-it-mandatory-to-open-a-nri-account | NRE vs NRO bank account: differences explained
+   p0373(342) What is the difference between an NRE and NRO; p0374(100) Notes
+## sup c7 S:account-opening/nri-account-opening/process-nri/articles/nri-proof-attestation-rupeeflo | How can NRIs attest or notarise their documents online via Rupeeflo?
+   p0375(115) How can NRIs attest or notarise their documen; p0376(94) If your country is not listed; p0377(132) How to attest or notarise documents; p0378(145) Rupeeflo app
+## sup c2 S:account-opening/nri-account-opening/trading/articles/segments-in-which-nris-are-allowed-to-trade | What are the trading restrictions for NRIs?
+   p0379(43) What are the trading restrictions for NRIs?; p0380(105) Trading restrictions by account type; p0381(50) Mutual fund restrictions; p0382(113) Sovereign Gold Bonds (SGBs)
+## sup c6 S:account-opening/nri-account-opening/process-nri/articles/what-is-the-procedure-for-a-foreign-national-to-open-an-account-at-zerodha | What is the procedure for a foreign national to open a trading account
+   p0383(162) What is the procedure for a foreign national ; p0384(188) Documents required to open an FPI trading acc; p0385(97) Submission process
+## sup c12 S:account-opening/nri-account-opening/trading/articles/what-is-the-trading-process-and-rules-for-nri-accounts | How can NRIs add money to their Zerodha account?
+   p0386(91) How can NRIs add money to their Zerodha accou; p0387(143) NRO Non- PIS
+## mai c10 https://zerodha.com/open-account?c=ZMPVAR | Open a free demat and trading account online at Zerodha
+   p0388(91) ; p0389(48) Investment options with Zerodha demat account; p0390(49) Steps to open a demat account with Zerodha; p0391(52) Best investing experience; p0392(58) Explore different account types; p0393(89) FAQs; p0394(90) Is Zerodha account opening free?; p0395(61) Can I open a demat account without a bank acc; p0396(71) What is a Basic Services Demat Account (BSDA); p0397(55) Can I open a demat and trading account using 
+## var c5 https://zerodha.com/varsity/chapter/commonly-used-jargons | Stock Market Jargons explained: Key terms for beginners
+   p0398(1118) ; p0399(379) ; p0400(639) 
+## var c5 https://zerodha.com/varsity/chapter/hedging-futures | What is Hedging in Stock Market? Hedging with Futures
+   p0401(563) ![M4-Ch11-title](http://zerodha.com/varsity/w; p0402(403) 11.2 – Hedge – But why?; p0403(703) 11.3 – Risk; p0404(610) 11.4 – Hedging a single stock position; p0405(590) 11.5 – Understanding Beta (β); p0406(152) 11.6 – Calculating beta in MS Excel; p0407(324) 11.7 – Hedging a stock Portfolio; p0408(961) ; p0409(318) Key takeaways from this chapter
+## var c5 https://zerodha.com/varsity/chapter/futures-pricing | Futures Pricing Formula: Spot-Future Parity & Arbitrage
+   p0410(1186) 10.1 – The Pricing Formula; p0411(69) ; p0412(1248) 10.2 – Practical Application
+## var c13 https://zerodha.com/varsity/chapter/clearing-and-settlement-process | Clearing and Settlement Process in Stock Markets
+   p0413(153) 10.1 – Market structure; p0414(573) 10.2 – What happens when you buy a stock?; p0415(234) 10.3 – What happens when you sell a stock?; p0416(232) 10.4 – What is earmarking?; p0417(124) Key takeaways from this chapter
+## var c5 https://zerodha.com/varsity/chapter/nifty-futures | Nifty Futures Trading: Benefits, Liquidity & Impact Cost
+   p0418(479) 9.1 – Basics of the Index Futures; p0419(367) 9.2 – Impact Cost; p0420(563) 9.3 – Why trading Nifty makes sense; p0421(196) Key takeaways from this chapter
+## var c15 https://zerodha.com/varsity/chapter/social-stock-exchanges-an-introduction | Social Stock Exchange Introduction: NPOs, FPEs & Impact Investing
+   p0422(190) 1.1 – Background; p0423(74) 1.2 – What is a Social Stock Exchange?; p0424(296) 1.3 – What is a social enterprise?; p0425(583) 1.4 – The functioning of a social stock excha; p0426(170) 1.5 – Regulations; p0427(142) 1.6 – Figuring out; p0428(143) Key Takeaways
+## var c13 https://zerodha.com/varsity/chapter/the-trading-terminal | Trading Terminal Guide: Market Watch, Orders & Bid
+   p0429(189) 9.1 – Trading Terminal; p0430(110) [![Ch-9-title](http://zerodha.com/varsity/wp-; p0431(172) 9.2 – The login process; p0432(500) 9.3 – The Market watch; p0433(907) 9.4 – Buying stock through the trading termin; p0434(696) 9.5 – The order book and Trade book; p0435(698) 9.6 – The Bid and Offer Price; p0436(121) 9.7 – Conclusion; p0437(276) Key takeaways from this chapter
+## var c15 https://zerodha.com/varsity/chapter/who-can-raise-funds-on-sse | SSE Eligibility Criteria: Who Can Raise Funds on Social Exchange
+   p0438(248) 2.1 – Introduction; p0439(471) 2.2 – Social Enterprise; p0440(299) 2.3 – NPO vs FPE; p0441(86) Key takeaways:
+## mai c17 https://zerodha.com/z-connect/tradezerodha/kite/two-factor-authentication-2fa | Two factor authentication (2FA) – Z-Connect by Zerodha
+   p0442(184) ; p0443(203) The new Kite App Code; p0444(111) External TOTP; p0445(279) How external TOTP / Kite mobile App Code is b; p0446(268) Cyberfrauds
