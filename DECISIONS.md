@@ -23,3 +23,5 @@ Chronological index. Full narratives live in `docs/adr/`.
 | 2026-12-25 | A17 | Maintain `docs/adr/` as decisions land. DECIDED. | [0001](docs/adr/0001-record-architecture-decisions.md) |
 | 2026-12-25 | — | Canonical golden copy is `evals/golden/`; `notebooks/golden/` stays until removal is approved. Assumption: owner will approve later. | [0013](docs/adr/0013-canonical-golden-dataset.md) |
 | 2026-12-25 | — | Owner kept working-tree deletions of `AGENT_PROJECT_CONTEXT.md`, `embedding_gpu.py`, `golden_dataset_muse/`, and `skills-lock.json`. `check_gpu.py` was ported from git history. | — |
+| 2026-12-25 | Phase 1 | Ingestion CLI ports notebook crawl/chunk/BGE upsert. Hugging Face parity: 1009 chunk ids and min cosine 0.99955 vs the existing cache. New outputs go under `data/`. | [0014](docs/adr/0014-block-unsafe-crawl-urls.md) |
+| 2026-12-25 | A4 follow-up | Live Qdrant `tenant_id` index now uses `is_tenant=true`. Collection was not dropped. | [0004](docs/adr/0004-shared-collection-tenant-filter.md) |

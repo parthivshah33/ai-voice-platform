@@ -1,6 +1,6 @@
 # Agent notes
 
-Current phase: Phase 1 ingestion, after Phase 0 folder structure.
+Current phase: Phase 1 ingestion is implemented. Stop and wait for owner approval before Phase 2.
 
 Read first:
 

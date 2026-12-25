@@ -17,3 +17,5 @@ Also deferred:
 
 - Remove `notebooks/golden/` after owner approval.
 - DeepEval runners, retrieval experiments, generation, voice, API, and dashboard.
+- Compare a `fit_markdown` chunk variant in Phase 2 if needed.
+- Full OpenAI production ingest after the owner provides `OPENAI_API_KEY`.

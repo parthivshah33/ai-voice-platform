@@ -4,7 +4,7 @@ A multi-tenant voice agent that answers as a company's representative, using onl
 
 ## Current status
 
-Phase 0 prepared the repo layout. Phase 1 adds CLI ingestion.
+Phase 1 ingestion is available from the CLI. Retrieval and evals are Phase 2.
 
 ## Run locally
 

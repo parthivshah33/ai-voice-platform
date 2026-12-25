@@ -43,3 +43,4 @@ This folder records why the system looks the way it does. Format follows Michael
 | [0011](0011-cli-first-operation.md) | CLI-first operation | Accepted | 2026-12-25 | A14 |
 | [0012](0012-one-config-file-per-component.md) | One config file per component | Accepted | 2026-12-25 | A15 |
 | [0013](0013-canonical-golden-dataset.md) | Canonical golden dataset location | Accepted | 2026-12-25 | — |
+| [0014](0014-block-unsafe-crawl-urls.md) | Block unsafe crawl URLs | Accepted | 2026-12-25 | Phase 1 |
