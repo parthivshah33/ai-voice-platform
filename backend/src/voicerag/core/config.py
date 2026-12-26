@@ -2,12 +2,12 @@
 from __future__ import annotations
 
 import os
-from dataclasses import dataclass
 from pathlib import Path
 from typing import Any
 
 import yaml
 from dotenv import load_dotenv
+from pydantic import BaseModel, ConfigDict
 
 from voicerag.core.errors import ConfigError
 from voicerag.core.paths import config_dir, repo_root
@@ -48,9 +48,10 @@ def qdrant_url() -> str:
     return os.getenv("QDRANT_URL", "http://localhost:6333")
 
 
-@dataclass(frozen=True)
-class IngestionConfig:
+class IngestionConfig(BaseModel):
     """Crawl, chunk, and upsert knobs."""
+
+    model_config = ConfigDict(frozen=True)
 
     max_depth: int
     max_pages_per_seed: int
@@ -60,6 +61,9 @@ class IngestionConfig:
     pruning_min_word_threshold: int
     excluded_tags: list[str]
     tracking_params: list[str]
+    skip_path_segments: list[str]
+    skip_query_params: list[str]
+    skip_extensions: list[str]
     markdown_fields: list[str]
     chunk_tokens: int
     chunk_overlap: int
@@ -72,9 +76,10 @@ class IngestionConfig:
     hnsw_ef_construct: int
 
 
-@dataclass(frozen=True)
-class TenantConfig:
+class TenantConfig(BaseModel):
     """Tenant site settings."""
+
+    model_config = ConfigDict(frozen=True)
 
     tenant_id: str
     site_url: str
@@ -83,9 +88,10 @@ class TenantConfig:
     allow_hosts: list[str]
 
 
-@dataclass(frozen=True)
-class EmbeddingProviderConfig:
+class EmbeddingProviderConfig(BaseModel):
     """One embedding backend."""
+
+    model_config = ConfigDict(frozen=True)
 
     provider: str
     model_id: str
@@ -98,6 +104,83 @@ class EmbeddingProviderConfig:
     max_seq_length: int | None = None
     device: str | None = None
     normalize: bool = True
+
+
+class RetrievalConfig(BaseModel):
+    """Dense search and confidence-gate knobs."""
+
+    model_config = ConfigDict(frozen=True)
+
+    top_k: int
+    fetch_k: int
+    mmr_enabled: bool
+    mmr_lambda: float
+    reranker_enabled: bool
+    reranker_model_id: str
+    confidence_threshold: float | None
+
+
+class JudgeConfig(BaseModel):
+    """DeepEval judge LLM settings."""
+
+    model_config = ConfigDict(frozen=True)
+
+    provider: str
+    model_id: str
+    api_base_url: str
+
+
+class GoldenColumnMap(BaseModel):
+    """Maps canonical eval field names to golden-file column names."""
+
+    model_config = ConfigDict(frozen=True)
+
+    golden_id: str
+    tenant_id: str
+    input: str
+    expected_output: str
+    answerable: str
+    split: str
+    query_type: str
+    style: str
+    statements: str
+
+
+class GoldenStatementColumnMap(BaseModel):
+    """Maps canonical statement fields to golden statement keys."""
+
+    model_config = ConfigDict(frozen=True)
+
+    text: str
+    quote: str
+    url: str
+
+
+class GoldenSourceConfig(BaseModel):
+    """Golden dataset location and column map."""
+
+    model_config = ConfigDict(frozen=True)
+
+    path: str
+    format: str
+    columns: GoldenColumnMap
+    statement_columns: GoldenStatementColumnMap
+    crawl_path: str
+    crawl_markdown_field: str
+    manifest_path: str
+
+
+class EvalsConfig(BaseModel):
+    """Eval split, metrics, judge, and golden mapping."""
+
+    model_config = ConfigDict(frozen=True)
+
+    judge: JudgeConfig
+    split: str
+    metrics: list[str]
+    bootstrap_samples: int
+    deepeval_version: str
+    golden: GoldenSourceConfig
 
 
 def load_ingestion_config() -> IngestionConfig:
@@ -115,6 +198,9 @@ def load_ingestion_config() -> IngestionConfig:
         pruning_min_word_threshold=int(crawl["pruning_min_word_threshold"]),
         excluded_tags=list(crawl["excluded_tags"]),
         tracking_params=list(crawl["tracking_params"]),
+        skip_path_segments=list(crawl["skip_path_segments"]),
+        skip_query_params=list(crawl["skip_query_params"]),
+        skip_extensions=list(crawl["skip_extensions"]),
         markdown_fields=list(chunk["markdown_fields"]),
         chunk_tokens=int(chunk["chunk_tokens"]),
         chunk_overlap=int(chunk["chunk_overlap"]),
@@ -159,4 +245,62 @@ def load_embedding_config(provider: str | None = None) -> EmbeddingProviderConfi
         max_seq_length=int(block["max_seq_length"]) if block.get("max_seq_length") else None,
         device=str(block["device"]) if block.get("device") else None,
         normalize=bool(block.get("normalize", True)),
+    )
+
+
+def load_retrieval_config() -> RetrievalConfig:
+    """Load dense-search settings from `retrieval.yaml`."""
+    data = _read_yaml(config_dir() / "retrieval.yaml")
+    threshold = data.get("confidence_threshold")
+    return RetrievalConfig(
+        top_k=int(data["top_k"]),
+        fetch_k=int(data.get("fetch_k") or data["top_k"]),
+        mmr_enabled=bool(data.get("mmr_enabled", False)),
+        mmr_lambda=float(data.get("mmr_lambda", 0.6)),
+        reranker_enabled=bool(data.get("reranker_enabled", False)),
+        reranker_model_id=str(data.get("reranker_model_id") or ""),
+        confidence_threshold=None if threshold is None else float(threshold),
+    )
+
+
+def load_evals_config() -> EvalsConfig:
+    """Load eval judge, split, metrics, and golden column mapping."""
+    data = _read_yaml(config_dir() / "evals.yaml")
+    judge = data["judge"]
+    golden = data["golden"]
+    columns = golden["columns"]
+    statement_columns = golden["statement_columns"]
+    return EvalsConfig(
+        judge=JudgeConfig(
+            provider=str(judge["provider"]),
+            model_id=str(judge["model_id"]),
+            api_base_url=str(judge["api_base_url"]),
+        ),
+        split=str(data["split"]),
+        metrics=list(data["metrics"]),
+        bootstrap_samples=int(data["bootstrap_samples"]),
+        deepeval_version=str(data["deepeval_version"]),
+        golden=GoldenSourceConfig(
+            path=str(golden["path"]),
+            format=str(golden["format"]),
+            columns=GoldenColumnMap(
+                golden_id=str(columns["golden_id"]),
+                tenant_id=str(columns["tenant_id"]),
+                input=str(columns["input"]),
+                expected_output=str(columns["expected_output"]),
+                answerable=str(columns["answerable"]),
+                split=str(columns["split"]),
+                query_type=str(columns["query_type"]),
+                style=str(columns["style"]),
+                statements=str(columns["statements"]),
+            ),
+            statement_columns=GoldenStatementColumnMap(
+                text=str(statement_columns["text"]),
+                quote=str(statement_columns["quote"]),
+                url=str(statement_columns["url"]),
+            ),
+            crawl_path=str(golden["crawl_path"]),
+            crawl_markdown_field=str(golden.get("crawl_markdown_field") or "raw_markdown"),
+            manifest_path=str(golden.get("manifest_path") or "evals/golden/MANIFEST.json"),
+        ),
     )

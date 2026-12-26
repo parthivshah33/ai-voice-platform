@@ -5,6 +5,8 @@ import ipaddress
 import socket
 from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
 
+from voicerag.core.config import IngestionConfig
+
 TRACKING_PARAMS = {"gclid", "dclid", "fbclid", "msclkid", "mc_cid", "mc_eid"}
 BLOCKED_HOSTS = {"localhost", "metadata.google.internal"}
 
@@ -43,6 +45,34 @@ def _is_blocked_ip(value: str) -> bool:
         or address.is_unspecified
         or str(address) == "169.254.169.254"
     )
+
+
+def _url_extension(url: str) -> str:
+    path = urlsplit(url.strip()).path
+    filename = path.rsplit("/", 1)[-1]
+    if "." not in filename:
+        return ""
+    return filename.rpartition(".")[-1].lower()
+
+
+def is_crawlable_url(url: str, config: IngestionConfig) -> bool:
+    """Return True when a discovered URL looks like an HTML page worth fetching."""
+    parts = urlsplit(url.strip())
+    if parts.scheme not in {"http", "https"}:
+        return False
+    extension = _url_extension(url)
+    skip_extensions = {item.lower().lstrip(".") for item in config.skip_extensions}
+    if extension and extension in skip_extensions:
+        return False
+    skip_segments = {item.lower() for item in config.skip_path_segments}
+    segments = [segment.lower() for segment in parts.path.split("/") if segment]
+    if any(segment in skip_segments for segment in segments):
+        return False
+    skip_query = {item.lower() for item in config.skip_query_params}
+    query_keys = {key.lower() for key, _value in parse_qsl(parts.query, keep_blank_values=True)}
+    if query_keys & skip_query:
+        return False
+    return True
 
 
 def is_safe_url(url: str) -> bool:

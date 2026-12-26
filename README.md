@@ -4,14 +4,15 @@ A multi-tenant voice agent that answers as a company's representative, using onl
 
 ## Current status
 
-Phase 1 ingestion is available from the CLI. Retrieval and evals are Phase 2.
+Phase 1 ingestion is available from the CLI. Phase 2 retrieval and eval code is in place; live eval runs are still owner-triggered. See [docs/phase-2.md](docs/phase-2.md).
 
 ## Run locally
 
 ```powershell
 python -m pip install -e backend
 docker compose up -d
-python -m voicerag.ingestion --tenant zerodha --from-crawl notebooks/zerodha_crawled_pages.jsonl --variant raw_markdown
+python -m voicerag.ingestion --tenant zerodha
+python -m voicerag.retrieval --tenant zerodha --query "delivery brokerage"
 ```
 
 Qdrant listens on `http://localhost:6333`. Copy `.env.example` to `.env` and fill in secrets.

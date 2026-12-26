@@ -1,4 +1,4 @@
-"""CLI: python -m voicerag.ingestion --tenant zerodha --from-crawl <path> --variant <name>."""
+"""CLI: python -m voicerag.ingestion --tenant <id> [--from-crawl <path>] [--variant <name>]."""
 from __future__ import annotations
 
 import argparse
@@ -6,19 +6,38 @@ import asyncio
 from pathlib import Path
 
 from voicerag.core.config import load_embedding_config, load_ingestion_config, load_tenant_config
-from voicerag.core.paths import repo_root
-from voicerag.ingestion.crawler import crawl_website
-from voicerag.ingestion.pipeline import ingest_pages, load_pages, write_jsonl
+from voicerag.ingestion.pipeline import (
+    crawl_and_ingest,
+    ingest_from_crawl,
+    purge_tenant_artifacts,
+    purge_vector_store,
+    tenant_output_dir,
+)
 
 
 def build_parser() -> argparse.ArgumentParser:
-    parser = argparse.ArgumentParser(description="Ingest a tenant website into Qdrant.")
-    parser.add_argument("--tenant", required=True, help="Tenant id, for example zerodha")
-    parser.add_argument("--from-crawl", dest="from_crawl", help="Existing crawl JSONL path")
+    parser = argparse.ArgumentParser(
+        description="Crawl a tenant website, then chunk, embed, and upsert into Qdrant."
+    )
+    parser.add_argument("--tenant", required=True, help="Tenant id from backend/config/tenants/<tenant>.yaml")
+    parser.add_argument(
+        "--from-crawl",
+        dest="from_crawl",
+        help="Skip crawling and ingest from an existing crawl JSONL path",
+    )
     parser.add_argument("--variant", default="raw_markdown", help="Markdown field to chunk")
-    parser.add_argument("--crawl", action="store_true", help="Crawl the tenant site into data/")
     parser.add_argument("--max-pages", type=int, default=None, help="Optional crawl page cap per seed")
-    parser.add_argument("--output-dir", default=None, help="Directory for new crawl/chunk/cache outputs")
+    parser.add_argument("--output-dir", default=None, help="Directory for crawl/chunk/cache outputs")
+    parser.add_argument(
+        "--purge",
+        action="store_true",
+        help="Delete this tenant's local artifacts and the active Qdrant collection before running",
+    )
+    parser.add_argument(
+        "--purge-only",
+        action="store_true",
+        help="Delete local artifacts and the active Qdrant collection, then exit",
+    )
     return parser
 
 
@@ -27,25 +46,42 @@ def main(argv: list[str] | None = None) -> None:
     tenant = load_tenant_config(args.tenant)
     ingestion = load_ingestion_config()
     embedding = load_embedding_config()
-    output_dir = Path(args.output_dir) if args.output_dir else repo_root() / "data" / args.tenant
+    output_dir = Path(args.output_dir) if args.output_dir else tenant_output_dir(args.tenant)
     print(
         f"tenant={tenant.tenant_id} provider={embedding.provider} "
         f"collection={embedding.collection_name} variant={args.variant} "
         f"chunk_tokens={ingestion.chunk_tokens} overlap={ingestion.chunk_overlap}"
     )
 
-    if args.from_crawl:
-        crawl_path = Path(args.from_crawl)
-        pages = load_pages(crawl_path)
-    elif args.crawl:
-        pages = asyncio.run(crawl_website(tenant, ingestion, max_pages_per_seed=args.max_pages))
-        crawl_path = output_dir / "crawled_pages.jsonl"
-        write_jsonl(crawl_path, pages)
-        print(f"Wrote crawl to {crawl_path}")
-    else:
-        raise SystemExit("Provide --from-crawl <path> or --crawl")
+    if args.purge or args.purge_only:
+        removed = purge_tenant_artifacts(args.tenant, output_dir=output_dir)
+        for path in removed:
+            print(f"Removed local artifact: {path}")
+        dropped = purge_vector_store()
+        for name in dropped:
+            print(f"Dropped Qdrant collection: {name}")
+        if not removed and not dropped:
+            print("Nothing to purge locally or in Qdrant.")
+        if args.purge_only:
+            return
 
-    ingest_pages(args.tenant, pages, variant=args.variant, output_dir=output_dir)
+    if args.from_crawl:
+        ingest_from_crawl(
+            args.tenant,
+            Path(args.from_crawl),
+            variant=args.variant,
+            output_dir=output_dir,
+        )
+        return
+
+    asyncio.run(
+        crawl_and_ingest(
+            args.tenant,
+            variant=args.variant,
+            output_dir=output_dir,
+            max_pages_per_seed=args.max_pages,
+        )
+    )
 
 
 if __name__ == "__main__":

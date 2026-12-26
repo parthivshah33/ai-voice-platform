@@ -1,0 +1,2 @@
+# Pin matches backend/config/evals.yaml and pyproject optional extra `eval`.
+deepeval==4.3.7

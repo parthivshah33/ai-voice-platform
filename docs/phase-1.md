@@ -4,20 +4,30 @@ Phase 1 turns a tenant crawl into searchable vectors from the CLI. No frontend o
 
 ## Command
 
+Default: crawl the tenant site, then chunk, embed, and upsert in one command:
+
+```powershell
+python -m voicerag.ingestion --tenant zerodha --variant raw_markdown
+```
+
+Replay an existing crawl without crawling again:
+
 ```powershell
 python -m voicerag.ingestion --tenant zerodha --from-crawl notebooks/zerodha_crawled_pages.jsonl --variant raw_markdown
 ```
 
-A live crawl writes a new JSONL under `data/` and does not overwrite the eval corpus:
+Fresh local and vector state before a full re-run:
 
 ```powershell
-python -m voicerag.ingestion --tenant zerodha --crawl --max-pages 4 --variant raw_markdown
+python -m voicerag.ingestion --tenant zerodha --purge-only
+docker compose up -d
+python -m voicerag.ingestion --tenant zerodha
 ```
 
 ## Request flow
 
 1. `__main__.py` loads tenant YAML, `ingestion.yaml`, `embeddings.yaml`, and `.env`.
-2. Pages come from `--from-crawl` or from `crawler.py`.
+2. Pages come from `--from-crawl` or from `crawler.py`. The crawler is tenant-agnostic: tenant YAML supplies seeds and allow-listed hosts, and `ingestion.yaml` supplies generic skip rules.
 3. `cleaner.py` keeps `raw_markdown` first, strips support chrome and Varsity comments, then unwraps markdown.
 4. `chunker.py` splits on headings, merges tiny sections, splits long sections, and dedups per canonical URL.
 5. `embedder.py` embeds `context + "\n" + text`. Hugging Face is the default. OpenAI is selected only by `EMBEDDING_PROVIDER=openai`.

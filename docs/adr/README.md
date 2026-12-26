@@ -28,19 +28,21 @@ This folder records why the system looks the way it does. Format follows Michael
 
 ## Index
 
-| Number | Title | Status | Date | Plan IDs |
-| --- | --- | --- | --- | --- |
-| [0001](0001-record-architecture-decisions.md) | Record architecture decisions | Accepted | 2026-12-25 | A17 |
-| [0002](0002-one-modular-package.md) | One modular package | Accepted | 2026-12-25 | A1 |
-| [0003](0003-qdrant-in-docker.md) | Qdrant server in Docker | Accepted | 2026-12-25 | A3 |
-| [0004](0004-shared-collection-tenant-filter.md) | Shared collection with tenant filter | Accepted | 2026-12-25 | A4 |
-| [0005](0005-embedding-provider-switch.md) | Embedding provider switch | Accepted | 2026-12-25 | A5 |
-| [0006](0006-agno-for-generation-only.md) | Agno for generation only | Accepted | 2026-12-25 | A6 |
-| [0007](0007-retrieve-then-one-llm-call.md) | Retrieve first, then one LLM call | Accepted | 2026-12-25 | A7 |
-| [0008](0008-fastapi-async.md) | FastAPI async runtime | Accepted | 2026-12-25 | A9 |
-| [0009](0009-cli-remains-after-dashboard.md) | CLI remains after the dashboard | Accepted | 2026-12-25 | A10 |
-| [0010](0010-deepeval-openrouter-judge.md) | DeepEval with OpenRouter judge | Accepted | 2026-12-25 | A13, A16 |
-| [0011](0011-cli-first-operation.md) | CLI-first operation | Accepted | 2026-12-25 | A14 |
-| [0012](0012-one-config-file-per-component.md) | One config file per component | Accepted | 2026-12-25 | A15 |
-| [0013](0013-canonical-golden-dataset.md) | Canonical golden dataset location | Accepted | 2026-12-25 | — |
-| [0014](0014-block-unsafe-crawl-urls.md) | Block unsafe crawl URLs | Accepted | 2026-12-25 | Phase 1 |
+| Number                                          | Title                                | Status   | Date       | Plan IDs |
+| ----------------------------------------------- | ------------------------------------ | -------- | ---------- | -------- |
+| [0001](0001-record-architecture-decisions.md)   | Record architecture decisions        | Accepted | 2026-12-25 | A17      |
+| [0002](0002-one-modular-package.md)             | One modular package                  | Accepted | 2026-12-25 | A1       |
+| [0003](0003-qdrant-in-docker.md)                | Qdrant server in Docker              | Accepted | 2026-12-25 | A3       |
+| [0004](0004-shared-collection-tenant-filter.md) | Shared collection with tenant filter | Accepted | 2026-12-25 | A4       |
+| [0005](0005-embedding-provider-switch.md)       | Embedding provider switch            | Accepted | 2026-12-25 | A5       |
+| [0006](0006-agno-for-generation-only.md)        | Agno for generation only             | Accepted | 2026-12-25 | A6       |
+| [0007](0007-retrieve-then-one-llm-call.md)      | Retrieve first, then one LLM call    | Accepted | 2026-12-25 | A7       |
+| [0008](0008-fastapi-async.md)                   | FastAPI async runtime                | Accepted | 2026-12-25 | A9       |
+| [0009](0009-cli-remains-after-dashboard.md)     | CLI remains after the dashboard      | Accepted | 2026-12-25 | A10      |
+| [0010](0010-deepeval-openrouter-judge.md)       | DeepEval with OpenRouter judge       | Accepted | 2026-12-25 | A13, A16 |
+| [0011](0011-cli-first-operation.md)             | CLI-first operation                  | Accepted | 2026-12-25 | A14      |
+| [0012](0012-one-config-file-per-component.md)   | One config file per component        | Accepted | 2026-12-25 | A15      |
+| [0013](0013-canonical-golden-dataset.md)        | Canonical golden dataset location    | Accepted | 2026-12-25 | —        |
+| [0014](0014-block-unsafe-crawl-urls.md)         | Block unsafe crawl URLs              | Accepted | 2026-12-25 | Phase 1  |
+| [0015](0015-generic-tenant-crawler.md)          | Generic tenant crawler               | Accepted | 2026-12-26 | Phase 1  |
+| [0016](0016-configurable-golden-column-map.md)  | Configurable golden column map       | Accepted | 2026-12-26 | Phase 2  |

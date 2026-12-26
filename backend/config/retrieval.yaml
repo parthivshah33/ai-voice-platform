@@ -1,5 +1,6 @@
 # Reference: notebooks/zerodha_embeddings_qdrant.ipynb (search cells)
-# Filled with notebook starting values. Phase 2 will tune these after evals.
+# Phase 2 uses dense top-k search plus the confidence gate.
+# MMR and reranker keys stay here for later work; retrieval ignores them for now.
 
 top_k: 20
 fetch_k: 20

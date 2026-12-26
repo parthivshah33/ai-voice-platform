@@ -1,5 +1,6 @@
 # Reference: Voice RAG Agent — Development Plan.md, decisions A13 and A16.
 # DeepEval judge is separate from the answer LLM in generation.yaml.
+# Golden column names are mapped here so a schema change is a YAML edit.
 
 judge:
   provider: openrouter
@@ -8,7 +9,29 @@ judge:
 
 split: dev
 metrics:
-  - quote_recall
   - contextual_recall
   - contextual_precision
+  - contextual_relevancy
 bootstrap_samples: 1000
+deepeval_version: "4.3.7"
+
+golden:
+  path: evals/golden/queries.jsonl
+  format: jsonl
+  crawl_path: notebooks/zerodha_crawled_pages.jsonl
+  crawl_markdown_field: raw_markdown
+  manifest_path: evals/golden/MANIFEST.json
+  columns:
+    golden_id: golden_id
+    tenant_id: tenant_id
+    input: input
+    expected_output: expected_output
+    answerable: answerable
+    split: split
+    query_type: query_type
+    style: style
+    statements: statements
+  statement_columns:
+    text: text
+    quote: quote
+    url: url

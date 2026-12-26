@@ -1,7 +1,8 @@
-"""Turn crawled pages into tenant vectors."""
+"""Crawl tenant sites and turn pages into searchable vectors."""
 from __future__ import annotations
 
 import json
+import shutil
 from pathlib import Path
 
 import numpy as np
@@ -13,10 +14,12 @@ from voicerag.core.config import (
     load_tenant_config,
     qdrant_url,
 )
+from voicerag.core.errors import VoiceragError
 from voicerag.core.paths import repo_root
 from voicerag.infra.embedder import get_embedder
-from voicerag.infra.vector_store import replace_tenant_chunks, tenant_count
+from voicerag.infra.vector_store import delete_collection, replace_tenant_chunks, tenant_count
 from voicerag.ingestion.chunker import chunk_pages
+from voicerag.ingestion.crawler import crawl_website
 
 
 def load_pages(path: Path) -> list[dict]:
@@ -37,6 +40,50 @@ def write_jsonl(path: Path, rows: list[dict]) -> None:
             handle.write(json.dumps(row, ensure_ascii=False) + "\n")
 
 
+def tenant_output_dir(tenant_id: str, output_dir: Path | None = None) -> Path:
+    """Return the directory used for one tenant's crawl and ingest artifacts."""
+    return output_dir or (repo_root() / "data" / tenant_id)
+
+
+def purge_tenant_artifacts(tenant_id: str, output_dir: Path | None = None) -> list[str]:
+    """Remove local crawl, chunk, and embedding files for one tenant."""
+    removed: list[str] = []
+    root = repo_root() / "data"
+    targets = [tenant_output_dir(tenant_id, output_dir)]
+    for pattern in (f"{tenant_id}_*.jsonl", f"*{tenant_id}*.jsonl"):
+        targets.extend(root.glob(pattern))
+    seen: set[Path] = set()
+    for target in targets:
+        if target in seen:
+            continue
+        seen.add(target)
+        if not target.exists():
+            continue
+        if target.is_dir():
+            shutil.rmtree(target)
+        else:
+            target.unlink()
+        removed.append(str(target))
+    return removed
+
+
+def purge_vector_store(collection: str | None = None) -> list[str]:
+    """Drop ingestion collections from Qdrant. Uses the active embedding collection by default."""
+    embedding = load_embedding_config()
+    names = [collection or embedding.collection_name]
+    dropped: list[str] = []
+    client = QdrantClient(url=qdrant_url(), timeout=60)
+    try:
+        for name in names:
+            if delete_collection(client, name):
+                dropped.append(name)
+    except Exception as exc:
+        raise VoiceragError(f"Could not reach Qdrant at {qdrant_url()}: {exc}") from exc
+    finally:
+        client.close()
+    return dropped
+
+
 def document_text(chunk: dict) -> str:
     """Match the notebook: embed context and text together."""
     context = chunk.get("context") or ""
@@ -54,7 +101,7 @@ def ingest_pages(
     ingestion = load_ingestion_config()
     tenant = load_tenant_config(tenant_id)
     embedding = load_embedding_config()
-    output_dir = output_dir or (repo_root() / "data" / tenant_id)
+    output_dir = tenant_output_dir(tenant_id, output_dir)
     chunks = chunk_pages(pages, tenant.tenant_id, ingestion, variant=variant)
     if not chunks:
         raise RuntimeError("Chunker produced no chunks")
@@ -101,6 +148,38 @@ def ingest_pages(
         return summary
     finally:
         client.close()
+
+
+async def crawl_and_ingest(
+    tenant_id: str,
+    variant: str | None = "raw_markdown",
+    output_dir: Path | None = None,
+    max_pages_per_seed: int | None = None,
+) -> dict:
+    """Crawl a tenant website, save JSONL under data/, then chunk, embed, and upsert."""
+    tenant = load_tenant_config(tenant_id)
+    ingestion = load_ingestion_config()
+    output_dir = tenant_output_dir(tenant_id, output_dir)
+    pages = await crawl_website(tenant, ingestion, max_pages_per_seed=max_pages_per_seed)
+    crawl_path = output_dir / "crawled_pages.jsonl"
+    write_jsonl(crawl_path, pages)
+    print(f"Wrote crawl to {crawl_path}")
+    summary = ingest_pages(tenant_id, pages, variant=variant, output_dir=output_dir)
+    summary["crawl_path"] = str(crawl_path)
+    return summary
+
+
+def ingest_from_crawl(
+    tenant_id: str,
+    crawl_path: Path,
+    variant: str | None = "raw_markdown",
+    output_dir: Path | None = None,
+) -> dict:
+    """Chunk, embed, and upsert from an existing crawl JSONL."""
+    pages = load_pages(crawl_path)
+    summary = ingest_pages(tenant_id, pages, variant=variant, output_dir=output_dir)
+    summary["crawl_path"] = str(crawl_path)
+    return summary
 
 
 def tenant_point_count(tenant_id: str) -> int:

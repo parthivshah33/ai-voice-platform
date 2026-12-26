@@ -1,5 +1,6 @@
 # Reference: notebooks/crawler.ipynb and notebooks/zerodha_chunking.ipynb
-# Also read: backend/config/tenants/zerodha.yaml
+# Also read: backend/config/tenants/<tenant>.yaml
+# Crawler skip lists below are generic. Tenant seeds and hosts stay in the tenant YAML.
 
 crawl:
   max_depth: 3
@@ -10,6 +11,60 @@ crawl:
   pruning_min_word_threshold: 15
   excluded_tags: [nav, footer, header, aside, script, style, noscript]
   tracking_params: [gclid, dclid, fbclid, msclkid, mc_cid, mc_eid]
+  # Generic skips for any website. Tune here later; do not hard-code tenant paths in crawler.py.
+  skip_path_segments:
+    - login
+    - logout
+    - signin
+    - sign-in
+    - signup
+    - sign-up
+    - register
+    - oauth
+    - sso
+    - cart
+    - checkout
+    - basket
+    - wp-admin
+    - wp-login.php
+    - xmlrpc.php
+    - feed
+    - rss
+    - atom
+  skip_query_params: [replytocom, PHPSESSID, jsessionid, sessionid]
+  skip_extensions:
+    - pdf
+    - zip
+    - rar
+    - 7z
+    - gz
+    - tar
+    - exe
+    - dmg
+    - iso
+    - doc
+    - docx
+    - xls
+    - xlsx
+    - ppt
+    - pptx
+    - csv
+    - mp3
+    - mp4
+    - avi
+    - mov
+    - wmv
+    - jpg
+    - jpeg
+    - png
+    - gif
+    - svg
+    - webp
+    - ico
+    - woff
+    - woff2
+    - ttf
+    - eot
 
 chunk:
   markdown_fields: [raw_markdown, markdown, fit_markdown]

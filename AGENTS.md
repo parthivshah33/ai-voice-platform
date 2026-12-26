@@ -1,12 +1,13 @@
 # Agent notes
 
-Current phase: Phase 1 ingestion is implemented. Stop and wait for owner approval before Phase 2.
+Current phase: Phase 2 retrieval and eval **code** is implemented. Live retrieval smoke, DeepEval runs, k/threshold sweeps, and the retrieval-stack ADR wait for the owner. Stop and wait before Phase 3.
 
 Read first:
 
 - [Voice RAG Agent — Development Plan.md](Voice%20RAG%20Agent%20%E2%80%94%20Development%20Plan.md) — source of truth. This plan wins if older notes disagree.
 - [DECISIONS.md](DECISIONS.md) — chronological decision index.
 - [docs/adr/README.md](docs/adr/README.md) — architecture decision records (plan section 3.8).
+- [docs/phase-2.md](docs/phase-2.md) — how to run retrieval and evals when ready.
 
 Working rules:
 

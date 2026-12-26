@@ -1,5 +1,6 @@
 # Reference: notebooks/crawler.ipynb
-# Tenant overrides for Zerodha. Collection suffix follows the active embedding model slug.
+# Tenant overrides for this client. Seeds and allow_hosts are data, not crawler branches.
+# Collection suffix follows the active embedding model slug.
 
 tenant_id: zerodha
 site_url: https://zerodha.com/

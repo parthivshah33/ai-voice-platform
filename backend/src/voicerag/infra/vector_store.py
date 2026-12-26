@@ -16,6 +16,14 @@ def tenant_filter(tenant: str) -> models.Filter:
     )
 
 
+def delete_collection(client, collection: str) -> bool:
+    """Drop a collection when it exists."""
+    if not client.collection_exists(collection):
+        return False
+    client.delete_collection(collection_name=collection)
+    return True
+
+
 def tenant_count(client, collection, tenant) -> int:
     """Count points that belong to one tenant."""
     if not client.collection_exists(collection):
@@ -164,6 +172,28 @@ def delete_stale_tenant_points(client, collection: str, tenant: str, keep_ids: s
     if stale:
         client.delete(collection_name=collection, points_selector=models.PointIdsList(points=stale), wait=True)
     return len(stale)
+
+
+def search_tenant(
+    client,
+    collection: str,
+    tenant: str,
+    query_vector,
+    top_k: int,
+    score_threshold: float | None = None,
+):
+    """Return the nearest tenant points for one query vector."""
+    vector = query_vector.tolist() if hasattr(query_vector, "tolist") else list(query_vector)
+    result = client.query_points(
+        collection_name=collection,
+        query=vector,
+        query_filter=tenant_filter(tenant),
+        limit=top_k,
+        score_threshold=score_threshold,
+        with_payload=True,
+        with_vectors=False,
+    )
+    return list(result.points)
 
 
 def replace_tenant_chunks(

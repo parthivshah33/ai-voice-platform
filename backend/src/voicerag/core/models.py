@@ -19,3 +19,18 @@ class Chunk(BaseModel):
     text: str
     tokens: int
     chunk_index: int
+
+
+class ScoredChunk(BaseModel):
+    """One retrieved chunk and its similarity score."""
+
+    chunk: Chunk
+    score: float
+
+
+class RetrievalResult(BaseModel):
+    """Top-k tenant chunks for one query, plus the confidence gate."""
+
+    query: str
+    chunks: list[ScoredChunk]
+    is_confident: bool
