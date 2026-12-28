@@ -36,6 +36,69 @@ def test_case_fields(
     }
 
 
+def generation_metrics_for_record(record: GoldenRecord, configured: list[str]) -> list[str]:
+    """Choose generation metrics. Unanswerable rows use custom refusal metrics only."""
+    if not record.answerable or not record.expected_output:
+        return []
+    allowed = {"faithfulness", "answer_relevancy", "correctness"}
+    return [name for name in configured if name in allowed]
+
+
+def build_generation_metric(name: str, judge, criteria: str = "") -> Any:
+    """Instantiate one DeepEval generation metric in score-only mode."""
+    from deepeval.metrics import AnswerRelevancyMetric, FaithfulnessMetric, GEval
+    from deepeval.test_case import LLMTestCaseParams
+
+    if name == "faithfulness":
+        return FaithfulnessMetric(model=judge, include_reason=True, threshold=None)
+    if name == "answer_relevancy":
+        return AnswerRelevancyMetric(model=judge, include_reason=True, threshold=None)
+    if name == "correctness":
+        return GEval(
+            name="Correctness",
+            criteria=criteria,
+            evaluation_params=[
+                LLMTestCaseParams.INPUT,
+                LLMTestCaseParams.ACTUAL_OUTPUT,
+                LLMTestCaseParams.EXPECTED_OUTPUT,
+            ],
+            model=judge,
+            threshold=None,
+        )
+    raise ValueError(f"Unsupported generation metric: {name}")
+
+
+def measure_generation_metrics(
+    record: GoldenRecord,
+    result: RetrievalResult,
+    actual_output: str,
+    metric_names: list[str],
+    *,
+    judge=None,
+    criteria: str = "",
+    metric_factory: Callable[[str, Any], Any] | None = None,
+    test_case_factory: Callable[[dict[str, Any]], Any] | None = None,
+) -> dict[str, dict[str, Any]]:
+    """Score one generated answer with the selected DeepEval metrics."""
+    fields = test_case_fields(record, result, actual_output=actual_output)
+    if test_case_factory is None:
+        from deepeval.test_case import LLMTestCase
+
+        test_case = LLMTestCase(**fields)
+    else:
+        test_case = test_case_factory(fields)
+    factory = metric_factory or (lambda name, active_judge: build_generation_metric(name, active_judge, criteria))
+    scores: dict[str, dict[str, Any]] = {}
+    for name in metric_names:
+        metric = factory(name, judge)
+        metric.measure(test_case)
+        scores[name] = {
+            "score": None if metric.score is None else float(metric.score),
+            "reason": getattr(metric, "reason", None),
+        }
+    return scores
+
+
 def metrics_for_record(record: GoldenRecord, configured: list[str]) -> list[str]:
     """Choose DeepEval metrics: recall/precision need an answerable expected output."""
     selected: list[str] = []

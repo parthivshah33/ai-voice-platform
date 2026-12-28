@@ -19,7 +19,13 @@ Also deferred:
 - Run Phase 2 retrieval smoke, DeepEval baselines, k/threshold sweeps, and the test split.
 - MMR and reranker experiments.
 - `quote_recall@k` and nDCG@k.
-- Generation, voice, API, and dashboard.
+- Run generation evals after the owner has LLM credits and asks for a run.
+- Approve draft GEval criteria and `evals/generation/behaviour.jsonl` before the first generation eval run.
+- Choose the answer LLM and write that ADR.
+- Optional agentic RAG, if the owner later chooses it. That would supersede A7.
+- Optional agno-managed session history behind the `Turn` / `answer()` seams.
+- A fuller voice agent.
+- Voice, API, and dashboard.
 - Compare a `fit_markdown` chunk variant if needed.
 - Fine-tune generic crawler skip lists and page budgets after more client sites are onboarded.
 - Replace tenant-specific cleaner rules (`support` host checks, Varsity comment cuts) with generic markdown chrome stripping.

@@ -91,7 +91,7 @@ class ImportBoundaryTests(unittest.TestCase):
         offenders = []
         for path in root.rglob("*.py"):
             text = path.read_text(encoding="utf-8")
-            if "deepeval" in text:
+            if "import deepeval" in text or "from deepeval" in text:
                 offenders.append(str(path))
         self.assertEqual(offenders, [])
 

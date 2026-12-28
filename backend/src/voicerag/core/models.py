@@ -1,5 +1,5 @@
 """Shared data contracts used by ingestion and later pipeline stages."""
-from typing import NewType
+from typing import Literal, NewType
 
 from pydantic import BaseModel, Field
 
@@ -34,3 +34,10 @@ class RetrievalResult(BaseModel):
     query: str
     chunks: list[ScoredChunk]
     is_confident: bool
+
+
+class Turn(BaseModel):
+    """One caller-owned chat turn."""
+
+    role: Literal["user", "assistant"]
+    text: str

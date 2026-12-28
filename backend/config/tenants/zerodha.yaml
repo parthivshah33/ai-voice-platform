@@ -3,6 +3,7 @@
 # Collection suffix follows the active embedding model slug.
 
 tenant_id: zerodha
+display_name: Zerodha
 site_url: https://zerodha.com/
 seed_urls:
   - https://zerodha.com/
@@ -14,3 +15,8 @@ allow_hosts:
   - www.zerodha.com
   - support.zerodha.com
   - account.zerodha.com
+policy_lines:
+  - Do not give investment advice or recommend buying or selling securities.
+  - Do not discuss other companies' products or services.
+  - If the website text does not cover the question, say you do not know.
+

@@ -77,15 +77,17 @@ class IngestionConfig(BaseModel):
 
 
 class TenantConfig(BaseModel):
-    """Tenant site settings."""
+    """Tenant site settings and prompt data."""
 
     model_config = ConfigDict(frozen=True)
 
     tenant_id: str
+    display_name: str
     site_url: str
     seed_urls: list[str]
     collection_suffix: str
     allow_hosts: list[str]
+    policy_lines: list[str]
 
 
 class EmbeddingProviderConfig(BaseModel):
@@ -104,6 +106,21 @@ class EmbeddingProviderConfig(BaseModel):
     max_seq_length: int | None = None
     device: str | None = None
     normalize: bool = True
+
+
+class GenerationConfig(BaseModel):
+    """Answer-LLM knobs loaded from generation.yaml."""
+
+    model_config = ConfigDict(frozen=True)
+
+    provider: str
+    model_id: str | None
+    base_url: str
+    api_key_env: str
+    temperature: float
+    max_tokens: int
+    history_turns: int
+    refusal_text: str
 
 
 class RetrievalConfig(BaseModel):
@@ -178,6 +195,8 @@ class EvalsConfig(BaseModel):
     judge: JudgeConfig
     split: str
     metrics: list[str]
+    generation_metrics: list[str]
+    geval_correctness_criteria: str
     bootstrap_samples: int
     deepeval_version: str
     golden: GoldenSourceConfig
@@ -217,12 +236,20 @@ def load_ingestion_config() -> IngestionConfig:
 def load_tenant_config(tenant_id: str) -> TenantConfig:
     """Load tenant overrides from `backend/config/tenants/<tenant>.yaml`."""
     data = _read_yaml(config_dir() / "tenants" / f"{tenant_id}.yaml")
+    display_name = str(data.get("display_name") or "").strip()
+    policy_lines = [str(line).strip() for line in (data.get("policy_lines") or []) if str(line).strip()]
+    if not display_name:
+        raise ConfigError(f"Tenant {tenant_id} is missing display_name")
+    if not policy_lines:
+        raise ConfigError(f"Tenant {tenant_id} is missing policy_lines")
     return TenantConfig(
         tenant_id=str(data["tenant_id"]),
+        display_name=display_name,
         site_url=str(data["site_url"]),
         seed_urls=list(data["seed_urls"]),
         collection_suffix=str(data["collection_suffix"]),
         allow_hosts=list(data.get("allow_hosts") or []),
+        policy_lines=policy_lines,
     )
 
 
@@ -246,6 +273,34 @@ def load_embedding_config(provider: str | None = None) -> EmbeddingProviderConfi
         device=str(block["device"]) if block.get("device") else None,
         normalize=bool(block.get("normalize", True)),
     )
+
+
+def load_generation_config() -> GenerationConfig:
+    """Load answer-LLM settings from `generation.yaml`."""
+    data = _read_yaml(config_dir() / "generation.yaml")
+    model_id = data.get("model_id")
+    return GenerationConfig(
+        provider=str(data["provider"]),
+        model_id=None if model_id in (None, "") else str(model_id),
+        base_url=str(data["base_url"]),
+        api_key_env=str(data["api_key_env"]),
+        temperature=float(data["temperature"]),
+        max_tokens=int(data["max_tokens"]),
+        history_turns=int(data["history_turns"]),
+        refusal_text=str(data["refusal_text"]),
+    )
+
+
+def require_generation_runtime(config: GenerationConfig | None = None) -> tuple[GenerationConfig, str]:
+    """Return generation config and API key, or raise if a real LLM call cannot run."""
+    load_environment()
+    generation = config or load_generation_config()
+    if not generation.model_id:
+        raise ConfigError("generation.yaml model_id is required for a real answer LLM call")
+    api_key = os.getenv(generation.api_key_env, "").strip()
+    if not api_key:
+        raise ConfigError(f"{generation.api_key_env} is required for generation provider {generation.provider}")
+    return generation, api_key
 
 
 def load_retrieval_config() -> RetrievalConfig:
@@ -278,6 +333,8 @@ def load_evals_config() -> EvalsConfig:
         ),
         split=str(data["split"]),
         metrics=list(data["metrics"]),
+        generation_metrics=list(data.get("generation_metrics") or []),
+        geval_correctness_criteria=str(data.get("geval_correctness_criteria") or ""),
         bootstrap_samples=int(data["bootstrap_samples"]),
         deepeval_version=str(data["deepeval_version"]),
         golden=GoldenSourceConfig(

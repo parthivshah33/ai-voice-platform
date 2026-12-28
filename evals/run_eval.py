@@ -9,9 +9,10 @@ from evals.bootstrap import ensure_import_paths, repo_root
 
 ensure_import_paths()
 
+from evals.generation.run_eval import run_generation_eval
 from evals.golden_loader import load_goldens
 from evals.retrieval.run_eval import run_retrieval_eval
-from voicerag.core.config import load_evals_config, load_retrieval_config
+from voicerag.core.config import load_evals_config, load_generation_config, load_retrieval_config
 
 
 def build_parser() -> argparse.ArgumentParser:
@@ -55,24 +56,38 @@ def write_calibration_sheet(limit: int = 30) -> None:
     print(f"wrote {path}")
 
 
-def main(argv: list[str] | None = None) -> None:
-    args = build_parser().parse_args(argv)
-    if args.stage != "retrieval":
-        raise SystemExit("Phase 2 implements --stage retrieval only. Generation evals are Phase 3.")
+async def _run_stage(args: argparse.Namespace) -> None:
     retrieval = load_retrieval_config()
     evals = load_evals_config()
+    generation = load_generation_config()
     print(
-        f"stage=retrieval split={args.split or evals.split} top_k={retrieval.top_k} "
-        f"judge={evals.judge.model_id} deepeval={evals.deepeval_version} "
-        f"skip_deepeval={args.skip_deepeval}"
+        f"stage={args.stage} split={args.split or evals.split} top_k={retrieval.top_k} "
+        f"judge={evals.judge.model_id} answer_model={generation.model_id} "
+        f"deepeval={evals.deepeval_version} skip_deepeval={args.skip_deepeval}"
     )
-    summary = asyncio.run(
-        run_retrieval_eval(split=args.split, limit=args.limit, skip_deepeval=args.skip_deepeval)
-    )
-    print(f"run_id={summary['run_id']} results={summary['directory']}")
-    print(summary["metrics"])
+    if args.stage in {"retrieval", "full"}:
+        summary = await run_retrieval_eval(
+            split=args.split,
+            limit=args.limit,
+            skip_deepeval=args.skip_deepeval,
+        )
+        print(f"retrieval_run_id={summary['run_id']} results={summary['directory']}")
+        print(summary["metrics"])
+    if args.stage in {"generation", "full"}:
+        summary = await run_generation_eval(
+            split=args.split,
+            limit=args.limit,
+            skip_deepeval=args.skip_deepeval,
+        )
+        print(f"generation_run_id={summary['run_id']} results={summary['directory']}")
+        print(summary["metrics"])
     if args.write_calibration:
         write_calibration_sheet()
+
+
+def main(argv: list[str] | None = None) -> None:
+    args = build_parser().parse_args(argv)
+    asyncio.run(_run_stage(args))
 
 
 if __name__ == "__main__":

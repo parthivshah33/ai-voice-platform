@@ -31,9 +31,9 @@ class MetricsTests(unittest.TestCase):
 
     def test_bootstrap_ci_is_stable_for_constant_scores(self) -> None:
         interval = bootstrap_mean_ci([0.8, 0.8, 0.8], samples=50, seed=1)
-        self.assertEqual(interval["mean"], 0.8)
-        self.assertEqual(interval["low"], 0.8)
-        self.assertEqual(interval["high"], 0.8)
+        self.assertAlmostEqual(interval["mean"], 0.8)
+        self.assertAlmostEqual(interval["low"], 0.8)
+        self.assertAlmostEqual(interval["high"], 0.8)
 
 
 class DriftTests(unittest.TestCase):

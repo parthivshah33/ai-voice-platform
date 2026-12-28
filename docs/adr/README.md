@@ -46,3 +46,4 @@ This folder records why the system looks the way it does. Format follows Michael
 | [0014](0014-block-unsafe-crawl-urls.md)         | Block unsafe crawl URLs              | Accepted | 2026-12-25 | Phase 1  |
 | [0015](0015-generic-tenant-crawler.md)          | Generic tenant crawler               | Accepted | 2026-12-26 | Phase 1  |
 | [0016](0016-configurable-golden-column-map.md)  | Configurable golden column map       | Accepted | 2026-12-26 | Phase 2  |
+| [0017](0017-openai-compatible-answer-llm.md)    | OpenAI-compatible answer LLM         | Accepted | 2026-12-28 | A6, A7, A11, Phase 3 |
