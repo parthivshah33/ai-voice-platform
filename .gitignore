@@ -32,4 +32,10 @@ qdrant_data/
 # Local copies of notebooks with outputs
 .local-notebooks/
 
+.deepeval/
 notebooks/data/.deepeval/
+
+# Eval run outputs (keep directory placeholder)
+evals/results/*
+!evals/results/.gitkeep
+evals/results/*.log
