@@ -11,6 +11,7 @@ from voicerag.generation.answer import answer
 def _config() -> GenerationConfig:
     return GenerationConfig(
         provider="openrouter",
+        client="openai_like",
         model_id="test-model",
         base_url="https://openrouter.ai/api/v1",
         api_key_env="OPENROUTER_API_KEY",

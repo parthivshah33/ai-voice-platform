@@ -33,6 +33,12 @@ def write_jsonl(path: Path, rows: list[dict]) -> None:
             handle.write(json.dumps(row, ensure_ascii=False) + "\n")
 
 
+def append_jsonl(path: Path, row: dict) -> None:
+    """Append one JSONL row and close the file so it survives an interruption."""
+    with path.open("a", encoding="utf-8") as handle:
+        handle.write(json.dumps(row, ensure_ascii=False) + "\n")
+
+
 def write_run_bundle(run_id: str, config: dict, metrics: dict, per_query: list[dict]) -> Path:
     """Write config.json, metrics.json, and per_query.jsonl for one run."""
     directory = run_dir(run_id)

@@ -1,6 +1,6 @@
 # Agent notes
 
-Current phase: Phase 3 generation **code** is implemented. The owner judges answers by running the generation CLI. Generation eval runs wait for owner credits. Stop and wait before Phase 4.
+Current phase: Phase 3 generation **code** is implemented. The owner judges answers by running the generation CLI. OpenAI prepaid credit and usage caps are in [docs/owner-openai.md](docs/owner-openai.md). Generation eval runs only when the owner asks. Stop and wait before Phase 4.
 
 Read first:
 
@@ -9,6 +9,8 @@ Read first:
 - [docs/adr/README.md](docs/adr/README.md) — architecture decision records (plan section 3.8).
 - [docs/phase-3.md](docs/phase-3.md) — how to run the generation CLI. Read this when asked to run or change generation.
 - [docs/phase-2.md](docs/phase-2.md) — how to run retrieval and evals when the owner asks.
+- [docs/owner-openai.md](docs/owner-openai.md) — OpenAI billing and `gpt-6-luna` for generation and eval judge.
+- [backend/config/llm.yaml](backend/config/llm.yaml) — generation and eval provider/model mapping. `APP_ENV=production` forces OpenAI for those two tasks.
 
 Working rules:
 

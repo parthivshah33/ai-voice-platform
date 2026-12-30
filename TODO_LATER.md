@@ -19,9 +19,12 @@ Also deferred:
 - Run Phase 2 retrieval smoke, DeepEval baselines, k/threshold sweeps, and the test split.
 - MMR and reranker experiments.
 - `quote_recall@k` and nDCG@k.
-- Run generation evals after the owner has LLM credits and asks for a run.
-- Approve draft GEval criteria and `evals/generation/behaviour.jsonl` before the first generation eval run.
+- Run generation evals when the owner asks (OpenAI prepaid credit; see `docs/owner-openai.md` for caps).
+- Approve the draft GEval correctness rubric in `evals.yaml` and `evals/generation/behaviour.jsonl` before the first generation eval run.
+- Set per-metric `thresholds` in `evals.yaml` after the baseline.
+- Recognize reworded refusals in generation evals, add a runner for `behaviour.jsonl`, and spot-check scores with a different judge model.
 - Choose the answer LLM and write that ADR.
+- Apply `llm.yaml` resilience: honor timeout, retry transient 429/5xx up to `max_retries`, then use the fallback provider/model if set. Production fallback, if enabled, must also be OpenAI.
 - Optional agentic RAG, if the owner later chooses it. That would supersede A7.
 - Optional agno-managed session history behind the `Turn` / `answer()` seams.
 - A fuller voice agent.
@@ -29,5 +32,8 @@ Also deferred:
 - Compare a `fit_markdown` chunk variant if needed.
 - Fine-tune generic crawler skip lists and page budgets after more client sites are onboarded.
 - Replace tenant-specific cleaner rules (`support` host checks, Varsity comment cuts) with generic markdown chrome stripping.
-- Full OpenAI production ingest after the owner provides `OPENAI_API_KEY`.
+- Full OpenAI production ingest when the owner switches `EMBEDDING_PROVIDER=openai` (`OPENAI_API_KEY` is set; see `docs/owner-openai.md`).
+- Gemini ingest when the owner switches `EMBEDDING_PROVIDER=gemini` (new collection; do not mix with BGE or OpenAI vectors).
 - Judge calibration sheet (`evals/golden/judge_calibration.csv`) after the owner runs retrieval evals.
+- Restore a quote drift check from the full golden backup at `d:\Preparation\golden-dataset-full-backup-20261230`.
+- Detect when a client's website documents change.

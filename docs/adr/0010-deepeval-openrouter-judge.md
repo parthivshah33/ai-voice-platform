@@ -1,6 +1,6 @@
 # 0010. DeepEval with OpenRouter judge
 
-- Status: Accepted
+- Status: Superseded by 0018
 - Date: 2026-12-25
 - Plan ref: A13, A16
 

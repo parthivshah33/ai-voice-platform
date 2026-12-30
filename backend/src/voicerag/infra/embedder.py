@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import os
+from functools import lru_cache
 from typing import Protocol
 
 import numpy as np
@@ -93,21 +94,88 @@ class OpenAIEmbedder:
             vectors.extend(item.embedding for item in ordered)
         array = np.asarray(vectors, dtype="float32")
         if self.config.normalize:
-            norms = np.linalg.norm(array, axis=1, keepdims=True)
-            norms[norms == 0] = 1
-            array = array / norms
+            array = _normalize_rows(array)
         return array
 
 
-def get_embedder(provider: str | None = None) -> HuggingFaceEmbedder | OpenAIEmbedder:
+def _normalize_rows(array: np.ndarray) -> np.ndarray:
+    norms = np.linalg.norm(array, axis=1, keepdims=True)
+    norms[norms == 0] = 1
+    return array / norms
+
+
+class GeminiEmbedder:
+    """Gemini embeddings API backend."""
+
+    def __init__(self, config: EmbeddingProviderConfig, client=None) -> None:
+        load_environment()
+        api_key = os.getenv("GEMINI_API_KEY")
+        if client is None and not api_key:
+            raise RuntimeError("GEMINI_API_KEY is required when EMBEDDING_PROVIDER=gemini")
+        if client is None:
+            from google import genai
+
+            client = genai.Client(api_key=api_key)
+        self.client = client
+        self.config = config
+        self.dimensions = config.dimensions
+        self.collection_name = config.collection_name
+
+    def embed_documents(self, texts: list[str]) -> np.ndarray:
+        return self._embed(texts, task_type="RETRIEVAL_DOCUMENT")
+
+    def embed_query(self, text: str) -> np.ndarray:
+        return self._embed([text], task_type="RETRIEVAL_QUERY")[0]
+
+    def _embed(self, texts: list[str], *, task_type: str) -> np.ndarray:
+        from google.genai.types import Content, EmbedContentConfig, Part
+
+        vectors: list[list[float]] = []
+        batch_size = self.config.batch_size
+        model_id = self.config.model_id.removeprefix("models/")
+        embedding_2 = model_id.startswith("gemini-embedding-2")
+        options = {"output_dimensionality": self.config.dimensions}
+        if not embedding_2:
+            options["task_type"] = task_type
+        embed_config = EmbedContentConfig(**options)
+        for start in range(0, len(texts), batch_size):
+            batch = texts[start : start + batch_size]
+            if embedding_2:
+                prefix = self.config.query_prefix if task_type == "RETRIEVAL_QUERY" else self.config.document_prefix
+                # Separate Content objects produce one vector per text with Embedding 2.
+                contents = [Content(parts=[Part(text=f"{prefix}{text}")]) for text in batch]
+            else:
+                contents = batch
+            response = self.client.models.embed_content(
+                model=self.config.model_id,
+                contents=contents,
+                config=embed_config,
+            )
+            if len(response.embeddings or []) != len(batch):
+                raise RuntimeError("Gemini returned an unexpected number of embeddings")
+            vectors.extend(list(item.values) for item in response.embeddings)
+        array = np.asarray(vectors, dtype="float32")
+        if self.config.normalize or self.config.dimensions != 3072:
+            array = _normalize_rows(array)
+        return array
+
+
+@lru_cache(maxsize=1)
+def _huggingface_embedder(config: EmbeddingProviderConfig) -> HuggingFaceEmbedder:
+    return HuggingFaceEmbedder(config)
+
+
+def get_embedder(provider: str | None = None) -> HuggingFaceEmbedder | OpenAIEmbedder | GeminiEmbedder:
     """Build the embedder named by EMBEDDING_PROVIDER."""
     load_environment()
     if provider is None:
         provider = os.getenv("EMBEDDING_PROVIDER", "huggingface")
     provider = provider.strip().lower()
-    if provider not in {"huggingface", "openai"}:
+    if provider not in {"huggingface", "openai", "gemini"}:
         raise ValueError(f"Unknown embedding provider: {provider}")
     config = load_embedding_config(provider)
     if provider == "huggingface":
-        return HuggingFaceEmbedder(config)
-    return OpenAIEmbedder(config)
+        return _huggingface_embedder(config)
+    if provider == "openai":
+        return OpenAIEmbedder(config)
+    return GeminiEmbedder(config)

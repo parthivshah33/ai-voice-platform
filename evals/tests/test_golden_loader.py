@@ -1,5 +1,4 @@
 """Golden column-map loader."""
-import json
 import tempfile
 import unittest
 from pathlib import Path
@@ -8,8 +7,9 @@ from evals.bootstrap import ensure_import_paths
 
 ensure_import_paths()
 
-from evals.golden_loader import GoldenSchemaError, load_goldens, map_golden_row, read_golden_rows
+from evals.golden_loader import GoldenSchemaError, load_goldens, map_golden_row, read_golden_rows, select_goldens
 from voicerag.core.config import load_evals_config
+from voicerag.core.errors import ConfigError
 
 
 CURRENT_ROW = {
@@ -18,20 +18,23 @@ CURRENT_ROW = {
     "input": "delivery brokerage calculator zero",
     "expected_output": "Equity delivery is free.",
     "answerable": True,
-    "statements": [{"text": "Equity delivery is free.", "quote": "absolutely free", "url": "https://zerodha.com/charges"}],
-    "query_type": "factual_lookup",
-    "style": "short_keyword",
     "split": "dev",
 }
+
+KEPT_FIELDS = {"golden_id", "tenant_id", "input", "expected_output", "answerable", "split"}
 
 
 class GoldenLoaderTests(unittest.TestCase):
     def test_current_queries_jsonl_keys_load(self) -> None:
         records = load_goldens(split="all")
-        self.assertEqual(len(records), 150)
+        self.assertEqual(len(records), 100)
         first = next(record for record in records if record.golden_id == "g0001")
         self.assertEqual(first.input, "which stock should I buy today?")
         self.assertFalse(first.answerable)
+        self.assertEqual(set(records[0].model_dump()), KEPT_FIELDS)
+        dropped = {"g0009", "g0010", "g0138"}
+        loaded_ids = {record.golden_id for record in records}
+        self.assertTrue(dropped.isdisjoint(loaded_ids))
 
     def test_renamed_query_column_loads_after_yaml_map_change(self) -> None:
         config = load_evals_config()
@@ -53,20 +56,30 @@ class GoldenLoaderTests(unittest.TestCase):
         self.assertIn("queries.jsonl", message)
         self.assertIn("input", message)
 
-    def test_csv_rows_load_with_json_statements(self) -> None:
+    def test_csv_rows_load_six_columns(self) -> None:
         config = load_evals_config()
         with tempfile.TemporaryDirectory() as tmp:
             path = Path(tmp) / "goldens.csv"
             path.write_text(
-                "golden_id,tenant_id,input,expected_output,answerable,split,query_type,style,statements\n"
-                'g1,zerodha,hello,world,true,dev,factual_lookup,clean_written,"[{""text"":""world"",""quote"":""world"",""url"":""https://example.com""}]"\n',
+                "golden_id,tenant_id,input,expected_output,answerable,split\n"
+                "g1,zerodha,hello,world,true,dev\n",
                 encoding="utf-8",
             )
             rows = read_golden_rows(path, "csv")
             record = map_golden_row(rows[0], config.golden, path)
         self.assertEqual(record.golden_id, "g1")
         self.assertTrue(record.answerable)
-        self.assertEqual(record.statements[0].quote, "world")
+        self.assertEqual(record.expected_output, "world")
+        self.assertEqual(set(record.model_dump()), KEPT_FIELDS)
+
+    def test_select_goldens_sample_is_reproducible_with_seed(self) -> None:
+        records = load_goldens(split="all")
+        first = select_goldens(records, sample=5, seed=7)
+        second = select_goldens(records, sample=5, seed=7)
+        self.assertEqual(len(first), 5)
+        self.assertEqual([row.golden_id for row in first], [row.golden_id for row in second])
+        with self.assertRaises(ConfigError):
+            select_goldens(records, limit=5, sample=5)
 
 
 if __name__ == "__main__":

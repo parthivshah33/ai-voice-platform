@@ -1,33 +1,62 @@
 # Reference: Voice RAG Agent — Development Plan.md, decisions A13 and A16.
-# DeepEval judge is separate from the answer LLM in generation.yaml.
+# DeepEval judge is the eval task in llm.yaml. It stays a different model from generation.
+# OpenAI account caps and prepaid credit: docs/owner-openai.md
 # Golden column names are mapped here so a schema change is a YAML edit.
 
-judge:
-  provider: openrouter
-  model_id: z-ai/glm-5.3:free
-  api_base_url: https://openrouter.ai/api/v1
-
 split: dev
+# Gemini free-tier pacing for DeepEval judge calls.
+gemini_requests_per_minute: 12
 metrics:
   - contextual_recall
   - contextual_precision
-  - contextual_relevancy
+  # - contextual_relevancy
 generation_metrics:
   - faithfulness
   - answer_relevancy
   - correctness
-# Draft GEval criteria for owner review. Not accepted until the owner says so.
-geval_correctness_criteria: >
-  The actual answer should cover the same facts as the expected output.
-  Extra unsupported facts, contradictions, or a refusal on an answerable
-  question should score poorly. Spoken style is allowed.
+# Pass mark per question, from 0 to 1. null reports scores only.
+# For correctness, 0.75 passes "Mostly correct" and above.
+thresholds:
+  contextual_recall: null
+  contextual_precision: null
+  contextual_relevancy: null
+  faithfulness: null
+  answer_relevancy: null
+  correctness: null
+# One shared correctness rubric for every tenant. DeepEval maps 0-4 onto 0-1.
+# Draft for owner review. Not accepted until the owner says so.
+geval_correctness:
+  evaluation_steps:
+    - "Identify each part of the Input, looking past typos and fragments."
+    - "Mark as essential the Expected Output facts needed to answer each part, including conditions that change the answer. For a broad topic, use its main points. All other facts are optional."
+    - "Compare meaning only. Accept paraphrase, spoken forms and equivalent values. Ignore tone and length."
+    - "Find missing essential facts and any statement that contradicts the Expected Output. Ignore consistent extra details."
+    - "Pick one rubric level, choosing the lowest if several fit."
+  rubric:
+    - score_range: [0, 0]
+      expected_outcome: "No usable answer. The reply declines, says it does not know, only asks a question back, is off topic, or gets the main point wrong."
+    - score_range: [1, 1]
+      expected_outcome: "Misleading or mostly missing. Some content is right, but a wrong essential fact could lead the user to a wrong belief or action, or fewer than half of the essential facts are present."
+    - score_range: [2, 2]
+      expected_outcome: "Partly correct. Nothing essential is wrong and at least half of the essential facts are present, but a whole part of the Input is unanswered or an important essential fact is missing."
+    - score_range: [3, 3]
+      expected_outcome: "Mostly correct. Every part of the Input is answered correctly and the user could act on it, but one lesser essential detail is missing, imprecise or slightly off, or a minor optional detail is stated wrongly."
+    - score_range: [4, 4]
+      expected_outcome: "Fully correct. Every essential fact is present and accurate."
+generation_eval:
+  # Count claims that the retrieved text does not support as unfaithful.
+  penalize_ambiguous_claims: true
+  # Flag answers longer than this many words (about 40 seconds of speech).
+  max_answer_words: 100
+  # Stop the run and keep partial results after this many errors in a row.
+  max_consecutive_errors: 3
 bootstrap_samples: 1000
 deepeval_version: "4.3.7"
 
 golden:
   path: evals/golden/queries.jsonl
   format: jsonl
-  crawl_path: notebooks/zerodha_crawled_pages.jsonl
+  crawl_path: data/zerodha/crawled_pages.jsonl
   crawl_markdown_field: raw_markdown
   manifest_path: evals/golden/MANIFEST.json
   columns:
@@ -37,10 +66,3 @@ golden:
     expected_output: expected_output
     answerable: answerable
     split: split
-    query_type: query_type
-    style: style
-    statements: statements
-  statement_columns:
-    text: text
-    quote: quote
-    url: url

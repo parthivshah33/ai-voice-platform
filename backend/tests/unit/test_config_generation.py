@@ -1,19 +1,24 @@
 """Generation and tenant prompt config loaders."""
+import os
 import unittest
+from unittest.mock import patch
 
 from voicerag.core.config import load_generation_config, load_tenant_config
 from voicerag.core.errors import ConfigError
 
 
 class GenerationConfigTests(unittest.TestCase):
-    def test_generation_yaml_loads_openai_compatible_switch_fields(self) -> None:
-        config = load_generation_config()
-        self.assertEqual(config.provider, "openrouter")
-        self.assertIsNone(config.model_id)
-        self.assertEqual(config.base_url, "https://openrouter.ai/api/v1")
-        self.assertEqual(config.api_key_env, "OPENROUTER_API_KEY")
+    def test_generation_yaml_loads_knobs_and_resolved_openai_task(self) -> None:
+        with patch.dict(os.environ, {"APP_ENV": "development"}, clear=False):
+            config = load_generation_config()
+        self.assertEqual(config.provider, "openai")
+        self.assertEqual(config.client, "openai_like")
+        self.assertEqual(config.model_id, "gpt-6-luna")
+        self.assertEqual(config.reasoning_effort, "low")
+        self.assertEqual(config.base_url, "https://api.openai.com/v1")
+        self.assertEqual(config.api_key_env, "OPENAI_API_KEY")
         self.assertEqual(config.temperature, 0.2)
-        self.assertEqual(config.max_tokens, 256)
+        self.assertEqual(config.max_tokens, 2048)
         self.assertEqual(config.history_turns, 4)
         self.assertEqual(config.refusal_text, "I don't know.")
 
@@ -26,7 +31,6 @@ class GenerationConfigTests(unittest.TestCase):
     def test_tenant_yaml_requires_display_name_and_policy_lines(self) -> None:
         from pathlib import Path
         from tempfile import TemporaryDirectory
-        from unittest.mock import patch
 
         with TemporaryDirectory() as tmp:
             root = Path(tmp)
@@ -50,23 +54,13 @@ class GenerationConfigTests(unittest.TestCase):
 
 
 class GenerationRuntimeConfigTests(unittest.TestCase):
-    def test_missing_model_id_fails_only_when_runtime_is_required(self) -> None:
-        from voicerag.core.config import require_generation_runtime
-
-        config = load_generation_config()
-        self.assertIsNone(config.model_id)
-        with self.assertRaises(ConfigError):
-            require_generation_runtime(config)
-
     def test_missing_api_key_fails_when_runtime_is_required(self) -> None:
-        import os
-        from unittest.mock import patch
-
         from voicerag.core.config import GenerationConfig, require_generation_runtime
 
         config = GenerationConfig(
             provider="openai",
-            model_id="gpt-4o-mini",
+            client="openai_like",
+            model_id="gpt-6-luna",
             base_url="https://api.openai.com/v1",
             api_key_env="OPENAI_API_KEY",
             temperature=0.2,

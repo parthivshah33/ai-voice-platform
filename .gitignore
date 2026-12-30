@@ -1,5 +1,5 @@
 # Python environments and caches
-.venv/
+backend/.venv/
 .venv-gpu/
 venv/
 __pycache__/
@@ -13,8 +13,8 @@ __pycache__/
 # Model downloads and generated data
 .hf-cache/
 .cache/
-notebooks/zerodha_chunks.jsonl
-notebooks/zerodha_crawled_pages.jsonl
+notebooks/data/zerodha_chunks.jsonl
+notebooks/data/zerodha_crawled_pages.jsonl
 notebooks/qdrant_data/
 qdrant_data/
 /data/
@@ -31,3 +31,5 @@ qdrant_data/
 
 # Local copies of notebooks with outputs
 .local-notebooks/
+
+notebooks/data/.deepeval/

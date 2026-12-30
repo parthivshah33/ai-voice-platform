@@ -25,7 +25,7 @@ Put the skip lists in `backend/config/ingestion.yaml` so later crawler tuning do
 
 - Adding a tenant means adding `backend/config/tenants/<tenant>.yaml`, without crawler code changes.
 - A homepage seed no longer hard-codes one client's documentation path. Overlapping seeds are handled by the generic subtree rule.
-- `notebooks/crawler.ipynb` loads tenant YAML and calls the same package crawler.
+- `../../notebooks/rag pipelines notebooks/crawler.ipynb` loads tenant YAML and calls the same package crawler.
 - Cleaner rules that still mention one tenant's support host or comment threads are outside this crawler change.
 
 ## Alternatives considered

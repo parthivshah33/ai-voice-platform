@@ -1,6 +1,8 @@
 # Reference: notebooks/zerodha_embeddings_qdrant.ipynb (huggingface)
-# Production OpenAI defaults: Voice RAG Agent — Development Plan.md, decision A5.
+# Hugging Face local embedder: backend/pyproject.toml pins torch 2.14.1+cu130 on Windows/Linux (NVIDIA GPU).
+# Switch embedders with EMBEDDING_PROVIDER. APP_ENV does not override embeddings.
 # Never mix providers in one Qdrant collection. Collection name and vector size follow the active provider.
+# A provider switch needs a full re-embed into that provider's collection.
 
 huggingface:
   model_id: BAAI/bge-base-en-v1.5
@@ -22,3 +24,14 @@ openai:
   query_prefix: ""
   document_prefix: ""
   collection_name: chunks__text_embedding_3_small
+
+gemini:
+  model_id: gemini-embedding-2
+  dimensions: 768
+  distance: cosine
+  batch_size: 16
+  # Gemini Embedding 2 uses text instructions for question answering.
+  # Embedding 001 uses task_type instead and ignores these prefixes.
+  query_prefix: "task: question answering | query: "
+  document_prefix: "title: none | text: "
+  collection_name: chunks__gemini_embedding_2_768_qa

@@ -13,7 +13,7 @@ python -m voicerag.ingestion --tenant zerodha --variant raw_markdown
 Replay an existing crawl without crawling again:
 
 ```powershell
-python -m voicerag.ingestion --tenant zerodha --from-crawl notebooks/zerodha_crawled_pages.jsonl --variant raw_markdown
+python -m voicerag.ingestion --tenant zerodha --from-crawl data/zerodha/crawled_pages.jsonl --variant raw_markdown
 ```
 
 Fresh local and vector state before a full re-run:
@@ -30,7 +30,7 @@ python -m voicerag.ingestion --tenant zerodha
 2. Pages come from `--from-crawl` or from `crawler.py`. The crawler is tenant-agnostic: tenant YAML supplies seeds and allow-listed hosts, and `ingestion.yaml` supplies generic skip rules.
 3. `cleaner.py` keeps `raw_markdown` first, strips support chrome and Varsity comments, then unwraps markdown.
 4. `chunker.py` splits on headings, merges tiny sections, splits long sections, and dedups per canonical URL.
-5. `embedder.py` embeds `context + "\n" + text`. Hugging Face is the default. OpenAI is selected only by `EMBEDDING_PROVIDER=openai`.
+5. `embedder.py` embeds `context + "\n" + text`. Hugging Face is the default. `EMBEDDING_PROVIDER` may be `huggingface`, `openai`, or `gemini`. `APP_ENV` does not change the embedder.
 6. `vector_store.replace_tenant_chunks()` upserts this tenant, then deletes that tenant's stale points.
 
 ## Outputs

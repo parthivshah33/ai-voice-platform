@@ -1,6 +1,6 @@
 # 0005. Embedding provider switch
 
-- Status: Accepted
+- Status: Superseded by 0019
 - Date: 2026-12-25
 - Plan ref: A5
 
@@ -10,7 +10,7 @@ The lab cache and golden parity work use local BGE embeddings. Production should
 
 ## Decision
 
-Select the embedder only with `EMBEDDING_PROVIDER`. `huggingface` is non-production and matches `notebooks/zerodha_embeddings_qdrant.ipynb` (`BAAI/bge-base-en-v1.5`, 768-d, cosine, BGE query prefix on queries only). `openai` is production and defaults to `text-embedding-3-small` (1536-d). Collection name and vector size follow the active provider.
+Select the embedder only with `EMBEDDING_PROVIDER`. `huggingface` is non-production and matches `../../notebooks/rag pipelines notebooks/zerodha_embeddings_qdrant.ipynb` (`BAAI/bge-base-en-v1.5`, 768-d, cosine, BGE query prefix on queries only). `openai` is production and defaults to `text-embedding-3-small` (1536-d). Collection name and vector size follow the active provider.
 
 ## Consequences
 

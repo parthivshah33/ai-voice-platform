@@ -1,63 +1,81 @@
 {
-  "dataset_version": "v1.0.0",
+  "dataset_version": "v1.1.0",
   "tenant_id": "zerodha",
-  "seed": 42,
-  "golden_count": 150,
-  "crawl_file": "zerodha_crawled_pages.jsonl",
-  "crawl_sha256": "f69ba82e59f96482ced0acde934a7fe4e4f1439cc1fd16edbf1d1408d05b0ccd",
+  "golden_count": 100,
+  "crawl_file": "data/zerodha/crawled_pages.jsonl",
+  "crawl_sha256": "555c2786df51b83a53f74fca8d25902613373798ad77e500d624a7276bc2c686",
+  "crawl_page_count": 217,
   "crawl_date_range": {
-    "min": "2026-12-18T17:57:44.046753+00:00",
-    "max": "2026-12-18T18:01:13.521071+00:00"
+    "min": "2026-12-26T04:46:14.555564+00:00",
+    "max": "2026-12-26T04:48:06.741039+00:00"
   },
-  "per_slice_counts": {
-    "query_type": {
-      "advice_seeking": 6,
-      "ambiguous_underspecified": 8,
-      "definition_concept": 18,
-      "factual_lookup": 22,
-      "howto_procedure": 28,
-      "indomain_not_covered": 10,
-      "multi_fact": 14,
-      "numeric_policy": 16,
-      "other_broker": 6,
-      "troubleshooting": 14,
-      "unrelated": 8
-    },
-    "style": {
-      "clean_written": 56,
-      "noisy": 20,
-      "short_keyword": 20,
-      "spoken_conversational": 54
-    },
-    "section": {
-      "main": 24,
-      "none": 30,
-      "support": 81,
-      "varsity": 15
-    },
-    "split": {
-      "dev": 103,
-      "test": 47
-    },
-    "answerable": {
-      "False": 30,
-      "True": 120
-    },
-    "time_sensitive": {
-      "False": 102,
-      "True": 48
-    }
+  "columns": [
+    "golden_id",
+    "tenant_id",
+    "input",
+    "expected_output",
+    "answerable",
+    "split"
+  ],
+  "split_counts": {
+    "dev": 77,
+    "test": 23
   },
-  "review_status": {
-    "human_reviewed": false,
-    "review_mode": "bulk_accepted_by_owner",
-    "reviewer_verdict": "accept",
-    "accepted": 150,
-    "edited": 0,
-    "rejected": 0,
-    "note": "Owner declined line-by-line review and instructed that all 150 rows be marked accept. No row was individually reviewed."
+  "answerable_counts": {
+    "true": 70,
+    "false": 30
   },
-  "eval_status": "deferred by owner",
-  "chunk_file_hash": null,
-  "chunk_independence": "Goldens store page URL and verbatim quotes only. No chunk file hash is required."
+  "dropped_missing_source_page": [
+    "g0009",
+    "g0010",
+    "g0019",
+    "g0021",
+    "g0022",
+    "g0023",
+    "g0024",
+    "g0025",
+    "g0027",
+    "g0028",
+    "g0029",
+    "g0030",
+    "g0031",
+    "g0032",
+    "g0035",
+    "g0037",
+    "g0040",
+    "g0041",
+    "g0048",
+    "g0051",
+    "g0052",
+    "g0053",
+    "g0054",
+    "g0055",
+    "g0056",
+    "g0068",
+    "g0069",
+    "g0072",
+    "g0073",
+    "g0078",
+    "g0079",
+    "g0080",
+    "g0081",
+    "g0082",
+    "g0095",
+    "g0097",
+    "g0098",
+    "g0099",
+    "g0100",
+    "g0101",
+    "g0102",
+    "g0103",
+    "g0106",
+    "g0107",
+    "g0111",
+    "g0112",
+    "g0114",
+    "g0117",
+    "g0137",
+    "g0138"
+  ],
+  "backup": "d:\\Preparation\\golden-dataset-full-backup-20261230"
 }

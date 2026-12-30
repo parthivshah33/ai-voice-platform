@@ -10,7 +10,8 @@ from voicerag.generation.llm import AgnoStreamer, build_model
 def _config(**overrides) -> GenerationConfig:
     payload = dict(
         provider="openrouter",
-        model_id="openai/gpt-4o-mini",
+        client="openai_like",
+        model_id="z-ai/glm-5.3:free",
         base_url="https://openrouter.ai/api/v1",
         api_key_env="OPENROUTER_API_KEY",
         temperature=0.2,
@@ -23,22 +24,22 @@ def _config(**overrides) -> GenerationConfig:
 
 
 class LlmFactoryTests(unittest.TestCase):
-    def test_openrouter_openai_and_custom_hosts_all_build_openai_like(self) -> None:
+    def test_groq_openai_and_openrouter_build_openai_like(self) -> None:
         from agno.models.openai.like import OpenAILike
 
         cases = [
             _config(),
             _config(
                 provider="openai",
-                model_id="gpt-4o-mini",
+                model_id="gpt-6-luna",
                 base_url="https://api.openai.com/v1",
                 api_key_env="OPENAI_API_KEY",
             ),
             _config(
-                provider="openai_compatible",
-                model_id="local-model",
-                base_url="http://localhost:11434/v1",
-                api_key_env="GENERATION_API_KEY",
+                provider="groq",
+                model_id="qwen/qwen3-32b",
+                base_url="https://api.groq.com/openai/v1",
+                api_key_env="GROQ_API_KEY",
             ),
         ]
         for config in cases:
@@ -46,6 +47,21 @@ class LlmFactoryTests(unittest.TestCase):
             self.assertIsInstance(model, OpenAILike)
             self.assertEqual(model.id, config.model_id)
             self.assertEqual(str(model.base_url), config.base_url)
+
+    def test_gemini_provider_builds_native_gemini_client(self) -> None:
+        from agno.models.google import Gemini
+
+        config = _config(
+            provider="gemini",
+            client="gemini",
+            model_id="gemini-3.7-flash",
+            base_url=None,
+            api_key_env="GEMINI_API_KEY",
+        )
+        model = build_model(config, api_key="gemini-test-key")
+        self.assertIsInstance(model, Gemini)
+        self.assertEqual(model.id, "gemini-3.7-flash")
+        self.assertEqual(model.api_key, "gemini-test-key")
 
 
 class FakeAgent:

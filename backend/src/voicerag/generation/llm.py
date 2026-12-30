@@ -1,4 +1,4 @@
-"""OpenAI-compatible answer LLM adapter. The only generation module that imports agno."""
+"""Answer LLM adapter. The only generation module that imports agno."""
 from __future__ import annotations
 
 from collections.abc import AsyncIterator
@@ -16,15 +16,25 @@ class TokenStreamer(Protocol):
 
 
 def build_model(config: GenerationConfig, api_key: str):
-    """Build an agno OpenAILike model from generation config."""
+    """Build an agno model from the resolved generation task."""
+    if config.client == "gemini":
+        from agno.models.google import Gemini
+
+        return Gemini(
+            id=config.model_id or "not-provided",
+            api_key=api_key,
+            temperature=config.temperature,
+            max_output_tokens=config.max_tokens,
+        )
     from agno.models.openai.like import OpenAILike
 
     return OpenAILike(
         id=config.model_id or "not-provided",
         api_key=api_key,
         base_url=config.base_url,
-        temperature=config.temperature,
-        max_tokens=config.max_tokens,
+        temperature=None if config.reasoning_effort else config.temperature,
+        reasoning_effort=config.reasoning_effort,
+        **({"max_completion_tokens": config.max_tokens} if config.reasoning_effort else {"max_tokens": config.max_tokens}),
     )
 
 

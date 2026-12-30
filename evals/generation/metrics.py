@@ -1,7 +1,9 @@
 """Custom generation measurements that DeepEval does not provide."""
 from __future__ import annotations
 
-from typing import Iterable
+from typing import Any, Iterable
+
+from evals.metrics import percentile
 
 
 def normalize_answer(text: str) -> str:
@@ -37,12 +39,22 @@ def answerable_rows(items: list[dict]) -> list[dict]:
     return [row for row in items if row["answerable"]]
 
 
-def length_and_latency(rows: Iterable[dict]) -> dict[str, float | None]:
-    """Summarize answer length and time to first token."""
+def answer_length_fields(answer: str, max_answer_words: int) -> dict[str, int | bool]:
+    """Count words and flag an answer that is too long to speak comfortably."""
+    words = len(answer.split())
+    return {"answer_words": words, "too_long": words > max_answer_words}
+
+
+def length_and_latency(rows: Iterable[dict]) -> dict[str, Any]:
+    """Summarize answer length and time to first token for generated answers."""
     items = list(rows)
     lengths = [float(row["answer_length"]) for row in items]
-    ttft = [float(row["ttft_ms"]) for row in items if row.get("ttft_ms") is not None]
+    ttft = [float(row["ttft_ms"]) for row in items if row.get("ttft_ms") is not None and not row.get("llm_skipped")]
+    long_answers = sum(1 for row in items if row.get("too_long"))
     return {
         "mean_answer_length": (sum(lengths) / len(lengths)) if lengths else None,
         "mean_ttft_ms": (sum(ttft) / len(ttft)) if ttft else None,
+        "p50_ttft_ms": percentile(ttft, 50),
+        "p95_ttft_ms": percentile(ttft, 95),
+        "long_answers": {"count": long_answers, "rate": (long_answers / len(items)) if items else 0.0},
     }

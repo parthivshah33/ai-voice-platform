@@ -3,11 +3,11 @@ from __future__ import annotations
 
 import os
 from pathlib import Path
-from typing import Any
+from typing import Annotated, Any
 
 import yaml
 from dotenv import load_dotenv
-from pydantic import BaseModel, ConfigDict
+from pydantic import BaseModel, ConfigDict, Field, StringConstraints, ValidationError, field_validator, model_validator
 
 from voicerag.core.errors import ConfigError
 from voicerag.core.paths import config_dir, repo_root
@@ -37,9 +37,18 @@ def embedding_provider() -> str:
     """Return the active embedding provider from the environment."""
     load_environment()
     provider = os.getenv("EMBEDDING_PROVIDER", "huggingface").strip().lower()
-    if provider not in {"huggingface", "openai"}:
-        raise ConfigError("EMBEDDING_PROVIDER must be huggingface or openai")
+    if provider not in {"huggingface", "openai", "gemini"}:
+        raise ConfigError("EMBEDDING_PROVIDER must be huggingface, openai, or gemini")
     return provider
+
+
+def app_env() -> str:
+    """Return development or production. Missing APP_ENV means development."""
+    load_environment()
+    value = os.getenv("APP_ENV", "development").strip().lower() or "development"
+    if value not in {"development", "production"}:
+        raise ConfigError("APP_ENV must be development or production")
+    return value
 
 
 def qdrant_url() -> str:
@@ -108,19 +117,70 @@ class EmbeddingProviderConfig(BaseModel):
     normalize: bool = True
 
 
-class GenerationConfig(BaseModel):
-    """Answer-LLM knobs loaded from generation.yaml."""
+class LlmProviderConfig(BaseModel):
+    """One LLM host from llm.yaml."""
 
     model_config = ConfigDict(frozen=True)
 
+    name: str
+    client: str
+    api_key_env: str
+    base_url: str | None = None
+
+
+class LlmTaskConfig(BaseModel):
+    """Resolved provider and model for one task."""
+
+    model_config = ConfigDict(frozen=True)
+    reasoning_effort: str | None = None
+
+    task: str
     provider: str
+    client: str
+    model_id: str
+    api_key_env: str
+    base_url: str | None = None
+    timeout_seconds: float
+    max_retries: int
+    retry_backoff_seconds: float
+    fallback_provider: str | None = None
+    fallback_model_id: str | None = None
+
+
+class LlmConfig(BaseModel):
+    """Providers, task maps, production lock, and resilience stubs."""
+
+    model_config = ConfigDict(frozen=True)
+
+    providers: dict[str, LlmProviderConfig]
+    tasks: dict[str, dict[str, str]]
+    production: dict[str, dict[str, str]]
+    timeout_seconds: float
+    max_retries: int
+    retry_backoff_seconds: float
+    fallback: dict[str, dict[str, str | None]]
+
+
+class GenerationConfig(BaseModel):
+    """Resolved answer-LLM task plus generation.yaml knobs."""
+
+    model_config = ConfigDict(frozen=True)
+    reasoning_effort: str | None = None
+
+    provider: str
+    client: str
     model_id: str | None
-    base_url: str
+    base_url: str | None
     api_key_env: str
     temperature: float
     max_tokens: int
     history_turns: int
     refusal_text: str
+    timeout_seconds: float = 30
+    max_retries: int = 0
+    retry_backoff_seconds: float = 1
+    fallback_provider: str | None = None
+    fallback_model_id: str | None = None
 
 
 class RetrievalConfig(BaseModel):
@@ -138,13 +198,21 @@ class RetrievalConfig(BaseModel):
 
 
 class JudgeConfig(BaseModel):
-    """DeepEval judge LLM settings."""
+    """Resolved DeepEval judge settings from the eval task."""
 
     model_config = ConfigDict(frozen=True)
+    reasoning_effort: str | None = None
 
     provider: str
+    client: str
     model_id: str
-    api_base_url: str
+    api_key_env: str
+    api_base_url: str | None = None
+    timeout_seconds: float = 30
+    max_retries: int = 0
+    retry_backoff_seconds: float = 1
+    fallback_provider: str | None = None
+    fallback_model_id: str | None = None
 
 
 class GoldenColumnMap(BaseModel):
@@ -158,19 +226,6 @@ class GoldenColumnMap(BaseModel):
     expected_output: str
     answerable: str
     split: str
-    query_type: str
-    style: str
-    statements: str
-
-
-class GoldenStatementColumnMap(BaseModel):
-    """Maps canonical statement fields to golden statement keys."""
-
-    model_config = ConfigDict(frozen=True)
-
-    text: str
-    quote: str
-    url: str
 
 
 class GoldenSourceConfig(BaseModel):
@@ -181,10 +236,69 @@ class GoldenSourceConfig(BaseModel):
     path: str
     format: str
     columns: GoldenColumnMap
-    statement_columns: GoldenStatementColumnMap
     crawl_path: str
     crawl_markdown_field: str
     manifest_path: str
+
+
+EVAL_METRIC_NAMES = frozenset(
+    {
+        "contextual_recall",
+        "contextual_precision",
+        "contextual_relevancy",
+        "faithfulness",
+        "answer_relevancy",
+        "correctness",
+    }
+)
+
+NonEmptyText = Annotated[str, StringConstraints(strip_whitespace=True, min_length=1)]
+
+
+class RubricLevel(BaseModel):
+    """One GEval rubric level. Ranges are inclusive integers from 0 to 10."""
+
+    model_config = ConfigDict(frozen=True, extra="forbid")
+
+    score_range: tuple[int, int]
+    expected_outcome: NonEmptyText
+
+    @field_validator("score_range")
+    @classmethod
+    def _check_range(cls, value: tuple[int, int]) -> tuple[int, int]:
+        start, end = value
+        if not 0 <= start <= end <= 10:
+            raise ValueError(f"score_range {list(value)} must be ordered and within 0 to 10")
+        return value
+
+
+class GEvalConfig(BaseModel):
+    """Fixed GEval evaluation steps and rubric."""
+
+    model_config = ConfigDict(frozen=True, extra="forbid")
+
+    evaluation_steps: list[NonEmptyText] = Field(min_length=1)
+    rubric: list[RubricLevel] = Field(min_length=1)
+
+    @field_validator("rubric")
+    @classmethod
+    def _check_levels(cls, levels: list[RubricLevel]) -> list[RubricLevel]:
+        for previous, current in zip(levels, levels[1:]):
+            if current.score_range[0] != previous.score_range[1] + 1:
+                raise ValueError("rubric levels must be in ascending order with no gaps or overlaps")
+        if levels[0].score_range[0] == levels[-1].score_range[1]:
+            raise ValueError("rubric must cover at least two distinct scores")
+        return levels
+
+
+class GenerationEvalConfig(BaseModel):
+    """Scoring and reporting knobs for generation evals."""
+
+    model_config = ConfigDict(frozen=True, extra="forbid")
+
+    penalize_ambiguous_claims: bool = True
+    max_answer_words: int = Field(default=100, ge=1)
+    max_consecutive_errors: int = Field(default=3, ge=1)
 
 
 class EvalsConfig(BaseModel):
@@ -193,13 +307,30 @@ class EvalsConfig(BaseModel):
     model_config = ConfigDict(frozen=True)
 
     judge: JudgeConfig
+    gemini_requests_per_minute: int = 12
     split: str
     metrics: list[str]
     generation_metrics: list[str]
-    geval_correctness_criteria: str
+    thresholds: dict[str, Annotated[float, Field(ge=0, le=1)] | None] = Field(default_factory=dict)
+    geval_correctness: GEvalConfig | None = None
+    generation_eval: GenerationEvalConfig = Field(default_factory=GenerationEvalConfig)
     bootstrap_samples: int
     deepeval_version: str
     golden: GoldenSourceConfig
+
+    @field_validator("thresholds")
+    @classmethod
+    def _check_threshold_names(cls, value: dict[str, float | None]) -> dict[str, float | None]:
+        unknown = sorted(set(value) - EVAL_METRIC_NAMES)
+        if unknown:
+            raise ValueError(f"unknown metric in thresholds: {', '.join(unknown)}")
+        return value
+
+    @model_validator(mode="after")
+    def _check_correctness_rubric(self) -> "EvalsConfig":
+        if "correctness" in self.generation_metrics and self.geval_correctness is None:
+            raise ValueError("geval_correctness is required when correctness is a generation metric")
+        return self
 
 
 def load_ingestion_config() -> IngestionConfig:
@@ -275,19 +406,100 @@ def load_embedding_config(provider: str | None = None) -> EmbeddingProviderConfi
     )
 
 
+def _optional_text(value: Any) -> str | None:
+    if value in (None, "", "null"):
+        return None
+    return str(value)
+
+
+def load_llm_config() -> LlmConfig:
+    """Load provider, task, production, and resilience settings from `llm.yaml`."""
+    data = _read_yaml(config_dir() / "llm.yaml")
+    providers: dict[str, LlmProviderConfig] = {}
+    for name, block in (data.get("providers") or {}).items():
+        client = str(block.get("client") or "").strip()
+        if client not in {"openai_like", "gemini"}:
+            raise ConfigError(f"llm.yaml provider {name} client must be openai_like or gemini")
+        providers[str(name)] = LlmProviderConfig(
+            name=str(name),
+            client=client,
+            api_key_env=str(block["api_key_env"]),
+            base_url=_optional_text(block.get("base_url")),
+        )
+    resilience = data.get("resilience") or {}
+    fallback_raw = resilience.get("fallback") or {}
+    fallback: dict[str, dict[str, str | None]] = {}
+    for task_name, block in fallback_raw.items():
+        fallback[str(task_name)] = {
+            "provider": _optional_text((block or {}).get("provider")),
+            "model_id": _optional_text((block or {}).get("model_id")),
+        }
+    return LlmConfig(
+        providers=providers,
+        tasks={str(name): dict(block) for name, block in (data.get("tasks") or {}).items()},
+        production={str(name): dict(block) for name, block in (data.get("production") or {}).items()},
+        timeout_seconds=float(resilience.get("timeout_seconds", 30)),
+        max_retries=int(resilience.get("max_retries", 0)),
+        retry_backoff_seconds=float(resilience.get("retry_backoff_seconds", 1)),
+        fallback=fallback,
+    )
+
+
+def resolve_llm_task(task: str) -> LlmTaskConfig:
+    """Resolve provider and model for generation or eval, applying the production lock."""
+    if task not in {"generation", "eval"}:
+        raise ConfigError(f"Unknown LLM task: {task}")
+    llm = load_llm_config()
+    mapping = llm.production.get(task) if app_env() == "production" else llm.tasks.get(task)
+    if not mapping:
+        source = "production" if app_env() == "production" else "tasks"
+        raise ConfigError(f"llm.yaml {source} is missing task {task}")
+    provider_name = str(mapping.get("provider") or "").strip()
+    model_id = str(mapping.get("model_id") or "").strip()
+    if not provider_name or not model_id:
+        raise ConfigError(f"llm.yaml task {task} needs provider and model_id")
+    if app_env() == "production" and provider_name != "openai":
+        raise ConfigError(f"APP_ENV=production requires openai for task {task}")
+    provider = llm.providers.get(provider_name)
+    if provider is None:
+        raise ConfigError(f"Unknown LLM provider: {provider_name}")
+    fallback = llm.fallback.get(task) or {}
+    return LlmTaskConfig(
+        task=task,
+        reasoning_effort=mapping.get("reasoning_effort"),
+        provider=provider.name,
+        client=provider.client,
+        model_id=model_id,
+        api_key_env=provider.api_key_env,
+        base_url=provider.base_url,
+        timeout_seconds=llm.timeout_seconds,
+        max_retries=llm.max_retries,
+        retry_backoff_seconds=llm.retry_backoff_seconds,
+        fallback_provider=fallback.get("provider"),
+        fallback_model_id=fallback.get("model_id"),
+    )
+
+
 def load_generation_config() -> GenerationConfig:
-    """Load answer-LLM settings from `generation.yaml`."""
+    """Load the resolved generation task and knobs from `generation.yaml`."""
     data = _read_yaml(config_dir() / "generation.yaml")
-    model_id = data.get("model_id")
+    task = resolve_llm_task("generation")
     return GenerationConfig(
-        provider=str(data["provider"]),
-        model_id=None if model_id in (None, "") else str(model_id),
-        base_url=str(data["base_url"]),
-        api_key_env=str(data["api_key_env"]),
+        reasoning_effort=task.reasoning_effort,
+        provider=task.provider,
+        client=task.client,
+        model_id=task.model_id,
+        base_url=task.base_url,
+        api_key_env=task.api_key_env,
         temperature=float(data["temperature"]),
         max_tokens=int(data["max_tokens"]),
         history_turns=int(data["history_turns"]),
         refusal_text=str(data["refusal_text"]),
+        timeout_seconds=task.timeout_seconds,
+        max_retries=task.max_retries,
+        retry_backoff_seconds=task.retry_backoff_seconds,
+        fallback_provider=task.fallback_provider,
+        fallback_model_id=task.fallback_model_id,
     )
 
 
@@ -296,11 +508,21 @@ def require_generation_runtime(config: GenerationConfig | None = None) -> tuple[
     load_environment()
     generation = config or load_generation_config()
     if not generation.model_id:
-        raise ConfigError("generation.yaml model_id is required for a real answer LLM call")
+        raise ConfigError("llm.yaml generation model_id is required for a real answer LLM call")
     api_key = os.getenv(generation.api_key_env, "").strip()
     if not api_key:
         raise ConfigError(f"{generation.api_key_env} is required for generation provider {generation.provider}")
     return generation, api_key
+
+
+def require_eval_runtime(task: LlmTaskConfig | None = None) -> tuple[LlmTaskConfig, str]:
+    """Return the eval judge task and API key, or raise if a judge call cannot run."""
+    load_environment()
+    judge = task or resolve_llm_task("eval")
+    api_key = os.getenv(judge.api_key_env, "").strip()
+    if not api_key:
+        raise ConfigError(f"{judge.api_key_env} is required for eval provider {judge.provider}")
+    return judge, api_key
 
 
 def load_retrieval_config() -> RetrievalConfig:
@@ -321,20 +543,39 @@ def load_retrieval_config() -> RetrievalConfig:
 def load_evals_config() -> EvalsConfig:
     """Load eval judge, split, metrics, and golden column mapping."""
     data = _read_yaml(config_dir() / "evals.yaml")
-    judge = data["judge"]
+    judge = resolve_llm_task("eval")
     golden = data["golden"]
     columns = golden["columns"]
-    statement_columns = golden["statement_columns"]
+    try:
+        return _build_evals_config(data, judge, golden, columns)
+    except ValidationError as error:
+        raise ConfigError(f"Invalid evals.yaml: {error}") from error
+
+
+def _build_evals_config(
+    data: dict[str, Any], judge: LlmTaskConfig, golden: dict[str, Any], columns: dict[str, Any]
+) -> EvalsConfig:
     return EvalsConfig(
+        gemini_requests_per_minute=int(data.get("gemini_requests_per_minute", 12)),
         judge=JudgeConfig(
-            provider=str(judge["provider"]),
-            model_id=str(judge["model_id"]),
-            api_base_url=str(judge["api_base_url"]),
+            reasoning_effort=judge.reasoning_effort,
+            provider=judge.provider,
+            client=judge.client,
+            model_id=judge.model_id,
+            api_key_env=judge.api_key_env,
+            api_base_url=judge.base_url,
+            timeout_seconds=judge.timeout_seconds,
+            max_retries=judge.max_retries,
+            retry_backoff_seconds=judge.retry_backoff_seconds,
+            fallback_provider=judge.fallback_provider,
+            fallback_model_id=judge.fallback_model_id,
         ),
         split=str(data["split"]),
         metrics=list(data["metrics"]),
         generation_metrics=list(data.get("generation_metrics") or []),
-        geval_correctness_criteria=str(data.get("geval_correctness_criteria") or ""),
+        thresholds=data.get("thresholds") or {},
+        geval_correctness=data.get("geval_correctness"),
+        generation_eval=data.get("generation_eval") or {},
         bootstrap_samples=int(data["bootstrap_samples"]),
         deepeval_version=str(data["deepeval_version"]),
         golden=GoldenSourceConfig(
@@ -347,14 +588,6 @@ def load_evals_config() -> EvalsConfig:
                 expected_output=str(columns["expected_output"]),
                 answerable=str(columns["answerable"]),
                 split=str(columns["split"]),
-                query_type=str(columns["query_type"]),
-                style=str(columns["style"]),
-                statements=str(columns["statements"]),
-            ),
-            statement_columns=GoldenStatementColumnMap(
-                text=str(statement_columns["text"]),
-                quote=str(statement_columns["quote"]),
-                url=str(statement_columns["url"]),
             ),
             crawl_path=str(golden["crawl_path"]),
             crawl_markdown_field=str(golden.get("crawl_markdown_field") or "raw_markdown"),

@@ -11,7 +11,7 @@ TENANT_ID = "zerodha"
 
 if __name__ == "__main__":
     repo_root = Path(__file__).resolve().parents[2]
-    directory = repo_root / "notebooks"
+    directory = repo_root / "notebooks" / "data"
     client = QdrantClient(url="http://localhost:6333", timeout=60)
     try:
         ensure_collection(

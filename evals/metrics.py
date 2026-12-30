@@ -71,3 +71,34 @@ def bootstrap_mean_ci(
         "high": means[high_index],
         "samples": samples,
     }
+
+
+def aggregate_deepeval(per_query: Iterable[dict], bootstrap_samples: int) -> dict[str, dict]:
+    """Summarize each DeepEval metric, adding pass counts when a threshold was set."""
+    grouped: dict[str, list[dict]] = {}
+    for row in per_query:
+        for name, payload in row["metrics"].items():
+            if payload.get("score") is None:
+                continue
+            grouped.setdefault(name, []).append(payload)
+    summary = {}
+    for name, payloads in grouped.items():
+        values = [float(payload["score"]) for payload in payloads]
+        entry = {
+            "mean": sum(values) / len(values),
+            "count": len(values),
+            "bootstrap": bootstrap_mean_ci(values, bootstrap_samples),
+        }
+        threshold = payloads[0].get("threshold")
+        if threshold is not None:
+            passed = sum(1 for payload in payloads if payload.get("passed"))
+            entry.update(
+                {
+                    "threshold": threshold,
+                    "passed": passed,
+                    "failed": len(values) - passed,
+                    "pass_rate": passed / len(values),
+                }
+            )
+        summary[name] = entry
+    return summary

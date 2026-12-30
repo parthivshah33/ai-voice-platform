@@ -1,18 +1,9 @@
 # Reference: notebooks/generator.ipynb (Groq + agno OpenAILike trials).
-# Answer LLM is OPEN (plan A11). Fill model_id before the first CLI run.
-# Switch providers by editing provider, model_id, base_url, and api_key_env.
-# Groq: provider=openai_compatible, base_url=https://api.groq.com/openai/v1, api_key_env=GROQ_API_KEY
-# Groq fallback if openai/gpt-oss-120b hits the free-tier RPM cap: qwen/qwen3.8-27b
-# OpenRouter: provider=openrouter, base_url=https://openrouter.ai/api/v1, api_key_env=OPENROUTER_API_KEY
-# OpenAI: provider=openai, base_url=https://api.openai.com/v1, api_key_env=OPENAI_API_KEY
-# Other OpenAI-compatible host: provider=openai_compatible, custom base_url, api_key_env=GENERATION_API_KEY
-# The DeepEval judge stays in evals.yaml and is a different model from this answer LLM.
+# Provider and model for the answer LLM live in llm.yaml (task: generation).
+# APP_ENV=production forces the production OpenAI generation block in llm.yaml.
+# The DeepEval judge is the eval task in llm.yaml and is a different model.
 
-provider: openai_compatible
-model_id: openai/gpt-oss-120b
-base_url: https://api.groq.com/openai/v1
-api_key_env: GROQ_API_KEY
 temperature: 0.2
-max_tokens: 256
+max_tokens: 2048
 history_turns: 4
 refusal_text: I don't know.

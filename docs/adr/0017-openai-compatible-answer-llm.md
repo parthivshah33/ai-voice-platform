@@ -1,6 +1,6 @@
 # 0017. OpenAI-compatible answer LLM
 
-- Status: Accepted
+- Status: Superseded by 0018
 - Date: 2026-12-28
 - Plan ref: A6, A7, A11, Phase 3
 

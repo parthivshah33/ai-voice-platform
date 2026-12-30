@@ -1,0 +1,55 @@
+# LLM providers and task mapping. Secrets stay in .env.
+# Switch a task by editing tasks.<task>.provider and model_id.
+# APP_ENV=production ignores tasks.* and uses the production.* OpenAI blocks.
+# Groq free quota is about 10 RPM per model; use it for testing.
+# OpenRouter may rate-limit. OpenAI billing and free daily caps: docs/owner-openai.md
+# Resilience fields are loaded but not applied yet (see TODO_LATER.md).
+
+providers:
+  groq:
+    client: openai_like
+    base_url: https://api.groq.com/openai/v1
+    api_key_env: GROQ_API_KEY
+  openai:
+    client: openai_like
+    base_url: https://api.openai.com/v1
+    api_key_env: OPENAI_API_KEY
+  openrouter:
+    client: openai_like
+    base_url: https://openrouter.ai/api/v1
+    api_key_env: OPENROUTER_API_KEY
+  gemini:
+    client: gemini
+    api_key_env: GEMINI_API_KEY
+
+tasks:
+  generation:
+    provider: openai
+    model_id: gpt-6-luna
+    reasoning_effort: low
+  eval:
+    provider: openai
+    model_id: gpt-6-luna
+    reasoning_effort: low
+
+production:
+  generation:
+    provider: openai
+    model_id: gpt-6-luna
+    reasoning_effort: low
+  eval:
+    provider: openai
+    model_id: gpt-6-luna
+    reasoning_effort: low
+
+resilience:
+  timeout_seconds: 30
+  max_retries: 0
+  retry_backoff_seconds: 1
+  fallback:
+    generation:
+      provider: null
+      model_id: null
+    eval:
+      provider: null
+      model_id: null

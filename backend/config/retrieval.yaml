@@ -2,8 +2,8 @@
 # Phase 2 uses dense top-k search plus the confidence gate.
 # MMR and reranker keys stay here for later work; retrieval ignores them for now.
 
-top_k: 20
-fetch_k: 20
+top_k: 5
+fetch_k: 5
 mmr_enabled: false
 mmr_lambda: 0.6
 reranker_enabled: false

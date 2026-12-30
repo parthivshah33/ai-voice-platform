@@ -3,10 +3,11 @@ from __future__ import annotations
 
 import csv
 import json
+import random
 from pathlib import Path
 from typing import Any
 
-from pydantic import BaseModel, Field
+from pydantic import BaseModel
 
 from evals.bootstrap import ensure_import_paths, repo_root
 
@@ -20,14 +21,6 @@ class GoldenSchemaError(ConfigError):
     """Raised when a golden file is missing a mapped column."""
 
 
-class GoldenStatement(BaseModel):
-    """One grounded statement from a golden row."""
-
-    text: str | None = None
-    quote: str | None = None
-    url: str | None = None
-
-
 class GoldenRecord(BaseModel):
     """Canonical golden fields used by eval code."""
 
@@ -37,9 +30,6 @@ class GoldenRecord(BaseModel):
     expected_output: str | None = None
     answerable: bool
     split: str
-    query_type: str | None = None
-    style: str | None = None
-    statements: list[GoldenStatement] = Field(default_factory=list)
 
 
 def resolve_repo_path(path: str) -> Path:
@@ -72,34 +62,6 @@ def _as_bool(value: Any) -> bool:
         if lowered in {"false", "0", "no", ""}:
             return False
     return bool(value)
-
-
-def _as_statements(value: Any, source: GoldenSourceConfig, path: Path) -> list[GoldenStatement]:
-    if value in (None, ""):
-        return []
-    if isinstance(value, str):
-        value = json.loads(value)
-    if not isinstance(value, list):
-        raise GoldenSchemaError(f"{path}: mapped statements column must be a list")
-    statements: list[GoldenStatement] = []
-    mapping = source.statement_columns
-    for item in value:
-        if not isinstance(item, dict):
-            raise GoldenSchemaError(f"{path}: each statement must be a mapping")
-        statements.append(
-            GoldenStatement(
-                text=_optional_str(lookup_mapped(item, mapping.text, path=path, canonical="statements.text")),
-                quote=_optional_str(lookup_mapped(item, mapping.quote, path=path, canonical="statements.quote")),
-                url=_optional_str(lookup_mapped(item, mapping.url, path=path, canonical="statements.url")),
-            )
-        )
-    return statements
-
-
-def _optional_str(value: Any) -> str | None:
-    if value is None:
-        return None
-    return str(value)
 
 
 def read_golden_rows(path: Path, fmt: str) -> list[dict[str, Any]]:
@@ -135,13 +97,6 @@ def map_golden_row(row: dict[str, Any], source: GoldenSourceConfig, path: Path) 
         expected_output=None if expected in (None, "") else str(expected),
         answerable=_as_bool(lookup_mapped(row, columns.answerable, path=path, canonical="answerable")),
         split=str(lookup_mapped(row, columns.split, path=path, canonical="split")),
-        query_type=_optional_str(lookup_mapped(row, columns.query_type, path=path, canonical="query_type")),
-        style=_optional_str(lookup_mapped(row, columns.style, path=path, canonical="style")),
-        statements=_as_statements(
-            lookup_mapped(row, columns.statements, path=path, canonical="statements"),
-            source,
-            path,
-        ),
     )
 
 
@@ -161,3 +116,26 @@ def load_goldens(
     if wanted in {"", "all", "*"}:
         return records
     return [record for record in records if record.split == wanted]
+
+
+def select_goldens(
+    records: list[GoldenRecord],
+    *,
+    limit: int | None = None,
+    sample: int | None = None,
+    seed: int | None = None,
+) -> list[GoldenRecord]:
+    """Take the first N goldens, or a random sample of N goldens."""
+    if limit is not None and sample is not None:
+        raise ConfigError("Use either --limit or --sample, not both")
+    if sample is not None:
+        if sample < 1:
+            raise ConfigError("--sample must be at least 1")
+        count = min(sample, len(records))
+        rng = random.Random(seed)
+        return rng.sample(records, count)
+    if limit is not None:
+        if limit < 1:
+            raise ConfigError("--limit must be at least 1")
+        return records[:limit]
+    return records
