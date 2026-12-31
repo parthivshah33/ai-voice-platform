@@ -23,6 +23,8 @@ Qdrant listens on `http://localhost:6333`. Copy `.env.example` to `.env` and fil
 
 For a local text chat with the RAG agent, see [docs/chat-ui.md](docs/chat-ui.md).
 
+For the visitor voice widget, start the voice server and the Next.js app, then open [http://localhost:3000/demo](http://localhost:3000/demo). See [docs/widget.md](docs/widget.md).
+
 ## Docs
 
 - Development plan: [Voice RAG Agent — Development Plan.md](Voice%20RAG%20Agent%20%E2%80%94%20Development%20Plan.md)
@@ -30,4 +32,4 @@ For a local text chat with the RAG agent, see [docs/chat-ui.md](docs/chat-ui.md)
 - Decision index: [DECISIONS.md](DECISIONS.md)
 - Agent notes: [AGENTS.md](AGENTS.md)
 
-Until Phase 6, use the CLI. The dashboard is a later client of the same code.
+Until Phase 6, use the CLI. The operator dashboard is a later client of the same code. The visitor widget is a separate client-facing surface.

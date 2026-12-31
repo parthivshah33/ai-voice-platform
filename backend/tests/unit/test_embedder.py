@@ -7,7 +7,13 @@ from unittest.mock import patch
 import numpy as np
 
 from voicerag.core.config import EmbeddingProviderConfig, load_embedding_config
-from voicerag.infra.embedder import GeminiEmbedder, HuggingFaceEmbedder, OpenAIEmbedder, get_embedder
+from voicerag.infra.embedder import (
+    GeminiEmbedder,
+    HuggingFaceEmbedder,
+    OpenAIEmbedder,
+    _openai_embedder,
+    get_embedder,
+)
 
 
 def _gemini_config() -> EmbeddingProviderConfig:
@@ -22,6 +28,45 @@ def _gemini_config() -> EmbeddingProviderConfig:
         collection_name="chunks__gemini_embedding_2_768",
         normalize=True,
     )
+
+
+def _openai_config(**overrides) -> EmbeddingProviderConfig:
+    values = dict(
+        provider="openai",
+        model_id="text-embedding-3-small",
+        dimensions=1536,
+        distance="cosine",
+        batch_size=2,
+        query_prefix="",
+        document_prefix="",
+        collection_name="chunks__text_embedding_3_small",
+        normalize=True,
+    )
+    values.update(overrides)
+    return EmbeddingProviderConfig(**values)
+
+
+class FakeOpenAIEmbeddings:
+    def __init__(self) -> None:
+        self.calls: list[dict] = []
+
+    def create(self, model, input, dimensions=None):
+        texts = list(input)
+        self.calls.append({"model": model, "input": texts, "dimensions": dimensions})
+        data = []
+        for index, text in enumerate(texts):
+            vector = [0.0] * 1536
+            vector[0] = 3.0
+            vector[1] = 4.0
+            vector[2] = float(len(text))
+            data.append(SimpleNamespace(index=index, embedding=vector))
+        data.reverse()
+        return SimpleNamespace(data=data)
+
+
+class FakeOpenAIClient:
+    def __init__(self) -> None:
+        self.embeddings = FakeOpenAIEmbeddings()
 
 
 class FakeGeminiModels:
@@ -40,6 +85,10 @@ class FakeGeminiClient:
 
 
 class EmbedderSwitchTests(unittest.TestCase):
+    def setUp(self) -> None:
+        _openai_embedder.cache_clear()
+        self.addCleanup(_openai_embedder.cache_clear)
+
     def test_huggingface_provider_selects_local_backend(self) -> None:
         with patch.dict(os.environ, {"EMBEDDING_PROVIDER": "huggingface"}, clear=False):
             embedder = get_embedder()
@@ -57,6 +106,22 @@ class EmbedderSwitchTests(unittest.TestCase):
         self.assertIsInstance(embedder, OpenAIEmbedder)
         self.assertEqual(embedder.dimensions, 1536)
         self.assertEqual(embedder.collection_name, "chunks__text_embedding_3_small")
+
+    def test_openai_provider_reuses_one_embedder(self) -> None:
+        with patch.dict(
+            os.environ,
+            {"EMBEDDING_PROVIDER": "openai", "OPENAI_API_KEY": "test-key"},
+            clear=False,
+        ):
+            with patch("voicerag.infra.embedder.OpenAIEmbedder") as constructed:
+                constructed.side_effect = lambda config: SimpleNamespace(
+                    dimensions=config.dimensions,
+                    collection_name=config.collection_name,
+                )
+                first = get_embedder()
+                second = get_embedder()
+        constructed.assert_called_once()
+        self.assertIs(first, second)
 
     def test_gemini_provider_selects_gemini_backend(self) -> None:
         with patch.dict(
@@ -82,6 +147,36 @@ class EmbedderSwitchTests(unittest.TestCase):
         with patch.dict(os.environ, {"EMBEDDING_PROVIDER": "other"}, clear=False):
             with self.assertRaises(ValueError):
                 get_embedder()
+
+
+class OpenAIEmbedderTests(unittest.TestCase):
+    def test_batches_documents_and_restores_index_order(self) -> None:
+        client = FakeOpenAIClient()
+        embedder = OpenAIEmbedder(_openai_config(), client=client)
+        documents = embedder.embed_documents(["alpha", "beta", "gamma"])
+        self.assertEqual(documents.shape, (3, 1536))
+        self.assertEqual(len(client.embeddings.calls), 2)
+        self.assertEqual(client.embeddings.calls[0]["input"], ["alpha", "beta"])
+        self.assertEqual(client.embeddings.calls[1]["input"], ["gamma"])
+        self.assertEqual(client.embeddings.calls[0]["model"], "text-embedding-3-small")
+        self.assertEqual(client.embeddings.calls[0]["dimensions"], 1536)
+        self.assertGreater(float(documents[0][2]), float(documents[1][2]))
+        self.assertAlmostEqual(float(np.linalg.norm(documents[0])), 1.0, places=5)
+
+    def test_query_uses_configured_dimensions(self) -> None:
+        client = FakeOpenAIClient()
+        embedder = OpenAIEmbedder(_openai_config(), client=client)
+        query = embedder.embed_query("find alpha")
+        self.assertEqual(query.shape, (1536,))
+        self.assertEqual(client.embeddings.calls[0]["input"], ["find alpha"])
+        self.assertEqual(client.embeddings.calls[0]["dimensions"], 1536)
+        self.assertAlmostEqual(float(np.linalg.norm(query)), 1.0, places=5)
+
+    def test_missing_api_key_raises(self) -> None:
+        with patch.dict(os.environ, {"OPENAI_API_KEY": ""}, clear=False):
+            with self.assertRaises(RuntimeError) as raised:
+                OpenAIEmbedder(_openai_config())
+        self.assertIn("OPENAI_API_KEY", str(raised.exception))
 
 
 class GeminiEmbedderTests(unittest.TestCase):

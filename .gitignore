@@ -20,6 +20,11 @@ qdrant_data/
 /data/
 *.npy
 
+# Next.js widget
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+
 # Local configuration and credentials
 .env
 .env.*

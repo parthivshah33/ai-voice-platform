@@ -90,7 +90,11 @@ class OpenAIEmbedder:
         batch_size = self.config.batch_size
         for start in range(0, len(texts), batch_size):
             batch = texts[start : start + batch_size]
-            response = self.client.embeddings.create(model=self.config.model_id, input=batch)
+            response = self.client.embeddings.create(
+                model=self.config.model_id,
+                input=batch,
+                dimensions=self.config.dimensions,
+            )
             ordered = sorted(response.data, key=lambda item: item.index)
             vectors.extend(item.embedding for item in ordered)
         array = np.asarray(vectors, dtype="float32")
@@ -169,8 +173,13 @@ def _huggingface_embedder(config: EmbeddingProviderConfig) -> HuggingFaceEmbedde
     return HuggingFaceEmbedder(config)
 
 
+@lru_cache(maxsize=1)
+def _openai_embedder(config: EmbeddingProviderConfig) -> OpenAIEmbedder:
+    return OpenAIEmbedder(config)
+
+
 def get_embedder(provider: str | None = None) -> HuggingFaceEmbedder | OpenAIEmbedder | GeminiEmbedder:
-    """Reuse the local model for the active configuration or build an API embedder."""
+    """Reuse the local model or OpenAI client for the active configuration."""
     load_environment()
     if provider is None:
         provider = os.getenv("EMBEDDING_PROVIDER", "huggingface")
@@ -183,5 +192,6 @@ def get_embedder(provider: str | None = None) -> HuggingFaceEmbedder | OpenAIEmb
         with _model_load_lock:
             return _huggingface_embedder(config)
     if provider == "openai":
-        return OpenAIEmbedder(config)
+        with _model_load_lock:
+            return _openai_embedder(config)
     return GeminiEmbedder(config)

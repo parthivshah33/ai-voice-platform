@@ -12,6 +12,7 @@ from pipecat.frames.frames import (
 )
 from pipecat.pipeline.pipeline import Pipeline
 from pipecat.pipeline.worker import PipelineWorker
+from pipecat.processors.frameworks.rtvi import RTVIFunctionCallReportLevel, RTVIObserverParams
 from pipecat.processors.aggregators.llm_context import LLMContext
 from pipecat.processors.aggregators.llm_response_universal import LLMUserAggregator, LLMUserAggregatorParams
 from pipecat.processors.frame_processor import FrameProcessor
@@ -23,6 +24,22 @@ from pipecat.workers.runner import WorkerRunner
 
 from voicerag.agent.conversation import Conversation
 from voicerag.core.config import VoiceConfig, load_agent_config, load_guardrails_config, load_voice_config
+
+
+def client_rtvi_params() -> RTVIObserverParams:
+    """Keep transcripts and speaking state. Hide metrics, traces, and tool payloads."""
+    return RTVIObserverParams(
+        bot_output_enabled=True,
+        bot_speaking_enabled=True,
+        user_speaking_enabled=True,
+        user_transcription_enabled=True,
+        user_input_enabled=True,
+        metrics_enabled=False,
+        bot_llm_enabled=False,
+        user_llm_enabled=False,
+        llm_raw_text_enabled=False,
+        function_call_report_level={"*": RTVIFunctionCallReportLevel.NONE},
+    )
 
 
 class SpeechTiming(FrameProcessor):
@@ -213,7 +230,11 @@ async def run_call(connection, session, key, *, fixed=False):
     tts.listener = processor
     tracker = DeliveryTracker(tts, processor)
     pipeline = Pipeline([transport.input(), stt, processor.clock_frames, user, processor, tts, transport.output(), tracker])
-    worker = PipelineWorker(pipeline, idle_timeout_secs=rules.idle_seconds)
+    worker = PipelineWorker(
+        pipeline,
+        idle_timeout_secs=rules.idle_seconds,
+        rtvi_observer_params=client_rtvi_params(),
+    )
 
     @user.event_handler("on_user_turn_started")
     async def started(*_):

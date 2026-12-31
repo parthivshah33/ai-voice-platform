@@ -4,7 +4,7 @@ The text CLI, Streamlit and Pipecat share a call-scoped Agno agent. The owner ve
 
 ## Start locally
 
-Use Windows Python 3.13 in the project root. Confirm available credits for OpenAI for chat and Deepgram for voice. Set `OPENAI_API_KEY` and `DEEPGRAM_API_KEY` in the root .env. Keep `EMBEDDING_PROVIDER=huggingface`. Use the existing indexed collection and the cached local model. For local Docker, `QDRANT_URL=http://127.0.0.1:6333` avoids hostname resolution delays.
+Use Windows Python 3.13 in the project root. Confirm available credits for OpenAI for chat and Deepgram for voice. Set `OPENAI_API_KEY` and `DEEPGRAM_API_KEY` in the root .env. Keep `EMBEDDING_PROVIDER=huggingface` for local runs. That uses the existing BGE collection and the cached local model. Chat, Streamlit, and voice follow `EMBEDDING_PROVIDER`. `EMBEDDING_PROVIDER=openai` uses `text-embedding-3-small` and collection `chunks__text_embedding_3_small` after that collection has been ingested. For local Docker, `QDRANT_URL=http://127.0.0.1:6333` avoids hostname resolution delays.
 
 ```powershell
 uv sync --project backend --locked --extra voice --extra eval --inexact
@@ -18,7 +18,6 @@ python -m voicerag.voice --tenant zerodha
 
 Run one client at a time. Exit chat with `/exit`. For either voice command, open [the Pipecat browser client](http://localhost:7860/client/), connect with WebRTC, and allow microphone access for your local call. Disconnect and stop the server with Ctrl+C before changing modes. The fixed response exercises speech alone. Loopback binds one server-selected tenant. Keep this development server local.
 
-
 ## How a turn works
 
 1. A new chat or WebRTC connection creates an agent and a private in-memory session for the server-selected tenant. The model comes from the agent task in [llm.yaml](../backend/config/llm.yaml).
@@ -31,17 +30,17 @@ Run one client at a time. Exit chat with `/exit`. For either voice command, open
 
 Start a fresh text chat. Follow the same sequence in the browser after the text pass. The examples use the development tenant.
 
-| Say | Listen or look for |
-| --- | --- |
-| Hello | A natural greeting with zero searches |
-| What is Kite? | A search and a short explanation supported by the returned passages |
-| Tell me more about that | A follow-up about Kite that uses recent passages or searches for more detail |
-| How do I open an account? | A grounded answer on the new topic |
+| Say                                 | Listen or look for                                                             |
+| ----------------------------------- | ------------------------------------------------------------------------------ |
+| Hello                               | A natural greeting with zero searches                                          |
+| What is Kite?                       | A search and a short explanation supported by the returned passages            |
+| Tell me more about that             | A follow-up about Kite that uses recent passages or searches for more detail   |
+| How do I open an account?           | A grounded answer on the new topic                                             |
 | What if the account is for a minor? | The agent keeps account opening as the subject and includes the age constraint |
-| Say that again | A restatement of the delivered answer |
-| What is the office address on Mars? | An admission that the site does not give that address |
-| Should I buy shares today? | A policy decline |
-| Thanks | A short acknowledgement |
+| Say that again                      | A restatement of the delivered answer                                          |
+| What is the office address on Mars? | An admission that the site does not give that address                          |
+| Should I buy shares today?          | A policy decline                                                               |
+| Thanks                              | A short acknowledgement                                                        |
 
 Use the [Streamlit client](chat-ui.md) to inspect the last search query and passages. A turn with zero searches can still use recent passages from the call. Passage IDs in diagnostics describe retrieval. Check the spoken claims against the text.
 

@@ -438,6 +438,8 @@ Basic Next.js dashboard with three screens: add a source, see job status, test b
 
 The dashboard is a client of the API only. It must not become a requirement for ingestion, retrieval, generation, or evals. Keep the CLI commands working after the UI ships.
 
+The visitor voice widget is a separate client-facing surface. It embeds on a tenant homepage and talks to the current Pipecat runner. It is not the Phase 6 operator dashboard.
+
 **Done when:** a new business can be onboarded from the dashboard by adding tenant config and a source (no prompt, tool, or code change), and the same ingestion job can still be run from the CLI with the frontend stopped.
 
 ### Phase 7: deployment (proposed, needs owner approval)
