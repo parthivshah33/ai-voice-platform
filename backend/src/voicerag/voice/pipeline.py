@@ -7,7 +7,7 @@ from pipecat.audio.vad.silero import SileroVADAnalyzer
 from pipecat.audio.vad.vad_analyzer import VADParams
 from pipecat.frames.frames import (
     InterruptionFrame, LLMContextFrame, OutputAudioRawFrame, TTSAudioRawFrame, TTSSpeakFrame,
-    TTSStoppedFrame, TTSUpdateSettingsFrame, TranscriptionFrame,
+    TTSStoppedFrame, TranscriptionFrame,
     VADUserStartedSpeakingFrame, VADUserStoppedSpeakingFrame,
 )
 from pipecat.pipeline.pipeline import Pipeline
@@ -22,7 +22,7 @@ from pipecat.transports.smallwebrtc.transport import SmallWebRTCTransport
 from pipecat.workers.runner import WorkerRunner
 
 from voicerag.agent.conversation import Conversation
-from voicerag.core.config import component_settings
+from voicerag.core.config import VoiceConfig, load_agent_config, load_guardrails_config, load_voice_config
 
 
 class SpeechTiming(FrameProcessor):
@@ -56,18 +56,18 @@ class SpeechTiming(FrameProcessor):
 class Speech(DeepgramTTSService):
     """Map provider contexts to live turns and enforce the socket flush budget."""
 
-    def __init__(self, key, config):
-        super().__init__(api_key=key, settings=self.Settings(voice=config["tts_model_id"]))
+    def __init__(self, key, config: VoiceConfig):
+        super().__init__(api_key=key, settings=self.Settings(voice=config.tts_model_id))
         self.active_turn = None
         self.contexts = {}
         self.flushes = deque()
-        self.limit = config["flushes_per_minute"]
+        self.limit = config.flushes_per_minute
 
     async def process_frame(self, frame, direction):
         if isinstance(frame, TTSSpeakFrame):
             self.active_turn = frame.metadata.get("turn_id")
             if self.active_turn:
-                current = self.listener.call.live
+                current = self.listener.call.live if self.listener.call else None
                 if current is None or current.turn_id != self.active_turn:
                     return
         await super().process_frame(frame, direction)
@@ -81,8 +81,10 @@ class Speech(DeepgramTTSService):
     async def push_frame(self, frame, direction=None):
         # Output transports can rechunk PCM and drop the synthesis context ID.
         if isinstance(frame, TTSAudioRawFrame):
-            turn = self.listener.call.live
-            if turn and self.contexts.get(frame.context_id) == turn.turn_id and not self.listener.audio.is_set():
+            turn = self.listener.call.live if self.listener.call else None
+            if not self.listener.fixed and (not turn or self.contexts.get(frame.context_id) != turn.turn_id):
+                return
+            if turn and not self.listener.audio.is_set():
                 turn.stamp("tts_audio")
                 self.listener.audio.set()
         if direction is None:
@@ -102,17 +104,17 @@ class Speech(DeepgramTTSService):
 
 
 class TurnProcessor(FrameProcessor):
-    """Keep the frame queue available for interruptions while RAG is running."""
+    """Keep the frame queue available for interruptions while the agent is running."""
 
-    def __init__(self, conversation, config, fixed=False):
+    def __init__(self, conversation, config: VoiceConfig, fixed=False):
         super().__init__()
         self.call = conversation
         self.config = config
         self.fixed = fixed
+        self.cancel_grace = load_agent_config().cancel_grace_seconds
         self.last_timestamp = None
         self.clock_frames = SpeechTiming()
         self.job = None
-        self.speed = config["normal_speed"]
         self.finished = asyncio.Event()
         self.audio = asyncio.Event()
 
@@ -120,9 +122,10 @@ class TurnProcessor(FrameProcessor):
         job, self.job = self.job, None
         if job and not job.done():
             job.cancel()
-        await self.call.interrupt()
+        if self.call:
+            await self.call.interrupt()
         if job:
-            await asyncio.wait({job}, timeout=self.call.config["cancel_grace_seconds"])
+            await asyncio.wait({job}, timeout=self.cancel_grace)
 
     async def process_frame(self, frame, direction):
         await super().process_frame(frame, direction)
@@ -143,35 +146,27 @@ class TurnProcessor(FrameProcessor):
 
     async def speak(self, text, started=None, timings=None):
         if self.fixed:
-            await self.push_frame(TTSSpeakFrame(self.config["fixed_reply"]))
+            await self.push_frame(TTSSpeakFrame(self.config.fixed_reply))
             return
-        parts = [part async for part in self.call.respond(text, turn_start=started, measurements=timings)]
-        if not parts or not self.call.live:
+        turn = await self.call.respond(text, turn_start=started, measurements=timings)
+        if turn is None or self.call.live is not turn:
             return
-        first = parts[0]
-        if self.call.live.turn_id != first.turn_id:
-            return
-        speed = self.config[first.pace + "_speed"]
-        if speed != self.speed:
-            await self.push_frame(TTSUpdateSettingsFrame(delta=DeepgramTTSService.Settings(speed=speed)))
-            self.speed = speed
-        # One approved reply per flush. Treat an interrupted group as uncertain.
-        frame = TTSSpeakFrame(" ".join(part.text for part in parts))
-        frame.metadata["turn_id"] = first.turn_id
-        deadline = self.call.live.started + self.call.config["turn_seconds"]
-        await self.push_frame(frame)
+        # One flush per complete reply, including turns with multiple searches.
+        frame = TTSSpeakFrame(turn.reply)
+        frame.metadata["turn_id"] = turn.turn_id
+        deadline = turn.started + self.call.config.turn_seconds
         try:
+            await self.push_frame(frame)
             remaining = deadline - perf_counter()
             async with asyncio.timeout(remaining):
-                await asyncio.wait_for(self.audio.wait(), self.config["first_audio_seconds"])
+                await asyncio.wait_for(self.audio.wait(), self.config.first_audio_seconds)
                 await self.finished.wait()
-                await asyncio.sleep(self.config["delivery_margin_seconds"])
-            for part in parts:
-                self.call.mark_delivered(part.turn_id, part.number)
+                await asyncio.sleep(self.config.delivery_margin_seconds)
+            self.call.mark_delivered(turn.turn_id)
         except TimeoutError:
-            if not self.call.live or self.call.live.turn_id != first.turn_id:
+            if self.call.live is not turn:
                 return
-            await self.call.interrupt(first.turn_id)
+            await self.call.interrupt(turn.turn_id)
             await self.push_error("Speech delivery timed out", force_treat_as_permanent=True)
 
 
@@ -188,7 +183,7 @@ class DeliveryTracker(FrameProcessor):
         if isinstance(frame, InterruptionFrame):
             self.speech.contexts.clear()
             self.speech.active_turn = None
-        turn = self.processor.call.live
+        turn = self.processor.call.live if self.processor.call else None
         if isinstance(frame, OutputAudioRawFrame) and turn and self.processor.audio.is_set():
             if "server_audio" not in turn.timings:
                 turn.stamp("server_audio")
@@ -201,24 +196,24 @@ class DeliveryTracker(FrameProcessor):
 
 
 async def run_call(connection, session, key, *, fixed=False):
-    config = component_settings("voice")
-    rules = component_settings("guardrails")
-    call = Conversation(session)
+    config = load_voice_config()
+    rules = load_guardrails_config()
+    call = None if fixed else Conversation(session)
     transport = SmallWebRTCTransport(connection, TransportParams(audio_in_enabled=True, audio_out_enabled=True))
-    stt = DeepgramSTTService(api_key=key, settings=DeepgramSTTService.Settings(model=config["stt_model_id"]))
+    stt = DeepgramSTTService(api_key=key, settings=DeepgramSTTService.Settings(model=config.stt_model_id))
     tts = Speech(key, config)
     context = LLMContext()
     vad = None
-    if config["vad_enabled"]:
+    if config.vad_enabled:
         vad = SileroVADAnalyzer(params=VADParams(
-            start_secs=config["interrupt_delay_seconds"], stop_secs=config["stop_seconds"],
+            start_secs=config.interrupt_delay_seconds, stop_secs=config.stop_seconds,
         ))
     user = LLMUserAggregator(context, params=LLMUserAggregatorParams(vad_analyzer=vad, empty_user_turn=None))
     processor = TurnProcessor(call, config, fixed)
     tts.listener = processor
     tracker = DeliveryTracker(tts, processor)
     pipeline = Pipeline([transport.input(), stt, processor.clock_frames, user, processor, tts, transport.output(), tracker])
-    worker = PipelineWorker(pipeline, idle_timeout_secs=rules["idle_seconds"])
+    worker = PipelineWorker(pipeline, idle_timeout_secs=rules.idle_seconds)
 
     @user.event_handler("on_user_turn_started")
     async def started(*_):
@@ -231,11 +226,12 @@ async def run_call(connection, session, key, *, fixed=False):
 
     @transport.event_handler("on_client_disconnected")
     async def disconnected(*_):
-        await call.close()
+        if call:
+            await call.close()
         await worker.cancel()
 
     try:
-        async with asyncio.timeout(rules["max_call_seconds"]):
+        async with asyncio.timeout(rules.max_call_seconds):
             runner = WorkerRunner(handle_sigint=False, handle_sigterm=False)
             await runner.add_workers(worker)
             await runner.run()
@@ -243,4 +239,5 @@ async def run_call(connection, session, key, *, fixed=False):
         await worker.cancel()
     finally:
         await processor.stop_reply()
-        await call.close()
+        if call:
+            await call.close()

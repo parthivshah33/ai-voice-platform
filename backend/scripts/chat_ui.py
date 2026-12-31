@@ -19,6 +19,7 @@ from voicerag.core.models import RetrievalResult, Turn
 from voicerag.core.paths import config_dir
 from voicerag.generation.answer import answer
 from voicerag.rag.pipeline import RagSession, local_session
+from voicerag.retrieval.search import chunk_context_text
 
 os.environ.setdefault("HF_HUB_OFFLINE", "1")
 
@@ -57,7 +58,7 @@ def passages(result: RetrievalResult | None) -> list[dict[str, Any]]:
             "chunk_id": hit.chunk.chunk_id,
             "title": hit.chunk.title,
             "url": hit.chunk.url,
-            "text": hit.chunk.text,
+            "text": chunk_context_text(hit.chunk),
         }
         for hit in result.chunks
     ]
@@ -87,13 +88,11 @@ async def ask_agent(rag: RagSession, question: str) -> tuple[str, dict[str, Any]
     result = record.result
     return record.reply, {
         "mode": "agent",
-        "route": record.route,
         "outcome": record.outcome,
-        "rewritten": record.rewritten,
         "sources": record.sources,
         "timings_ms": record.timings,
         "searches": record.searches,
-        "generations": record.generations,
+        "usage": record.usage,
         "is_confident": None if result is None else result.is_confident,
         "query": None if result is None else result.query,
         "passages": passages(result),
@@ -119,13 +118,10 @@ async def ask_rag(rag: RagSession, question: str) -> tuple[str, dict[str, Any]]:
     history.append(Turn(role="assistant", text=reply))
     return reply, {
         "mode": "rag",
-        "route": "standalone",
         "outcome": "answered" if result.is_confident else "refused",
-        "rewritten": question,
         "sources": [hit.chunk.chunk_id for hit in result.chunks],
         "timings_ms": {},
         "searches": 1,
-        "generations": 1 if result.is_confident else 0,
         "is_confident": result.is_confident,
         "query": result.query,
         "passages": passages(result),
@@ -139,13 +135,12 @@ def render_debug(debug: dict[str, Any] | None) -> None:
     st.write(
         {
             "mode": debug["mode"],
-            "route": debug["route"],
+            "query": debug["query"],
+            "usage": debug.get("usage"),
             "outcome": debug["outcome"],
-            "rewritten": debug["rewritten"],
             "is_confident": debug["is_confident"],
             "sources": debug["sources"],
             "searches": debug["searches"],
-            "generations": debug["generations"],
             "timings_ms": debug["timings_ms"],
         }
     )
@@ -177,7 +172,7 @@ def main() -> None:
         mode = st.radio(
             "Path",
             ("Agent conversation", "Standalone RAG"),
-            help="Agent conversation uses routing, reuse, and refusals. Standalone RAG retrieves and answers every turn.",
+            help="The agent can search or use recent passages. Standalone RAG retrieves on every turn.",
         )
         if st.button("New chat"):
             reset_chat()
@@ -217,13 +212,10 @@ def main() -> None:
         reply = "The chat turn failed. Check the terminal for details."
         debug = {
             "mode": "error",
-            "route": "",
             "outcome": type(error).__name__,
-            "rewritten": prompt,
             "sources": [],
             "timings_ms": {},
             "searches": 0,
-            "generations": 0,
             "is_confident": None,
             "query": prompt,
             "passages": [],

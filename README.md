@@ -4,7 +4,7 @@ A multi-tenant voice agent that answers as a company's representative, using onl
 
 ## Current status
 
-[Local voice and text prototype](docs/phase-4.md) includes WebRTC, speech, Agno routing, evidence reuse and the original standalone answer path. Chromium received audio on a search and a slower replay. The extended interruption and latency checks are open.
+The [Phase 4 prototype](docs/phase-4.md) shares one Agno agent per chat or WebRTC call. It uses recent conversation history and can search the current tenant’s website for missing facts. The owner verified the prototype conversation. Latency tables, concurrency and speech-provider comparison remain open.
 
 Phase 1 ingestion and Phase 2 retrieval are available from the CLI. Phase 3 generation code is in place; judge answers with the generation CLI. Eval runs stay owner-triggered. See [docs/phase-3.md](docs/phase-3.md).
 
@@ -16,6 +16,7 @@ docker compose up -d
 python -m voicerag.ingestion --tenant zerodha
 python -m voicerag.retrieval --tenant zerodha --query "delivery brokerage"
 python -m voicerag.generation --tenant zerodha --query "delivery brokerage"
+python -m voicerag.agent --tenant zerodha
 ```
 
 Qdrant listens on `http://localhost:6333`. Copy `.env.example` to `.env` and fill in secrets.

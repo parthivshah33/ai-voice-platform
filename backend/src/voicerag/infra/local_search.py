@@ -4,9 +4,7 @@ from functools import partial
 
 from qdrant_client import QdrantClient
 
-from voicerag.core.config import (
-    component_settings, load_embedding_config, qdrant_url,
-)
+from voicerag.core.config import load_agent_config, load_embedding_config, qdrant_url
 from voicerag.infra.embedder import get_embedder
 
 
@@ -16,7 +14,7 @@ def local_search():
     config = load_embedding_config()
     if config.provider != "huggingface":
         raise ValueError("Voice requires local Hugging Face embeddings")
-    timeout = component_settings("agent")["search_seconds"]
+    timeout = load_agent_config().search_seconds
     # Avoid the measured IPv6 retry for the default local Docker endpoint on Windows.
     endpoint = qdrant_url()
     if endpoint == "http://localhost:6333":

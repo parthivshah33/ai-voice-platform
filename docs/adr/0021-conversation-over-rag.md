@@ -1,6 +1,6 @@
 # 0021. Route conversation turns over a standalone RAG pipeline
 
-- Status: Accepted
+- Status: Superseded by [0022](0022-agentic-conversation.md) for conversation
 - Date: 2026-12-31
 - Plan refs: A6 and A7
 - Supersedes [0006](0006-agno-for-generation-only.md) and [0007](0007-retrieve-then-one-llm-call.md) for conversation

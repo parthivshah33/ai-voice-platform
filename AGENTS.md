@@ -1,8 +1,10 @@
 # Agent notes
 
-Current phase: Phase 4 local prototype approved. Spoken acceptance and latency checks remain open in [docs/phase-4.md](docs/phase-4.md). Formal evals need an explicit owner request. Wait before Phase 5.
+Current phase: Phase 4 agentic conversation under [ADR 0022](docs/adr/0022-agentic-conversation.md). The owner verified the text and voice prototype. Latency tables, concurrency and speech-provider comparison remain open in [docs/phase-4.md](docs/phase-4.md). Formal evals require an explicit owner request. Wait before Phase 5.
 
 Read first:
+
+- [Agno reference notebook](notebooks/agno_agent_rag_poc.ipynb) for Phase 4 dialogue, history and optional tenant search. Production uses `RagSession.search()` and commits history on delivery.
 
 - [Voice RAG Agent — Development Plan.md](Voice%20RAG%20Agent%20%E2%80%94%20Development%20Plan.md) — source of truth. This plan wins if older notes disagree.
 - [DECISIONS.md](DECISIONS.md) — chronological decision index.
@@ -15,6 +17,7 @@ Read first:
 Working rules:
 
 - Build the smallest thing that works. Put later ideas in [TODO_LATER.md](TODO_LATER.md).
+- Model structured data with Pydantic v2. Keep YAML loaders and pipeline records as `BaseModel` types.
 - Leave crawl output, chunk files, embedding caches, Qdrant data, and golden labels unchanged unless the owner approves. Write new outputs to new paths.
 - Keep secrets in `.env`. Never commit them.
 - Every pipeline stage must run from the CLI with no frontend and no FastAPI process.

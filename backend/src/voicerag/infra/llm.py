@@ -1,4 +1,4 @@
-"""Resolved model construction and usage shared by the router and generator."""
+"""Resolved model construction and usage shared by the conversation agent and generator."""
 from voicerag.core.config import GenerationConfig, require_generation_runtime, load_generation_config
 
 
@@ -37,8 +37,3 @@ def task_model(task: str):
             timeout=config.timeout_seconds,
         )
     return build_model(config, key)
-
-
-def record_usage(result, usage) -> None:
-    if usage and result.metrics:
-        usage(result.metrics)

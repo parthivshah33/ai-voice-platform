@@ -8,7 +8,7 @@ from voicerag.rag.pipeline import RagSession
 
 
 async def run(tenant: str, query: str) -> None:
-    response = await RagSession(load_tenant_config(tenant)).ask(query)
+    response = await RagSession(tenant=load_tenant_config(tenant)).ask(query)
     async with aclosing(response.tokens) as tokens:
         async for token in tokens:
             print(token, end="", flush=True)

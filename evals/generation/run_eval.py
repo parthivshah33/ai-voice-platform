@@ -34,7 +34,7 @@ from voicerag.core.config import (
 )
 from voicerag.generation.prompts import SHARED_SYSTEM_TEMPLATE
 from voicerag.generation.reply import reply
-from voicerag.generation.speakable import speakable_text
+from voicerag.core.speakable import speakable_text
 from voicerag.infra.embedder import get_embedder
 
 
@@ -98,8 +98,7 @@ def _answer_fields(row: dict[str, Any]) -> dict[str, Any]:
         return {**fields, "error": row["error"]}
     return {
         **fields,
-        **row.get("details", {}),
-        "is_confident": row["result"].is_confident if row["result"] is not None else None,
+        "is_confident": row["result"].is_confident,
         "llm_skipped": row["llm_skipped"],
         "answer": row["answer"],
         "answer_length": row["answer_length"],
@@ -140,16 +139,13 @@ def score_generation_rows(
         if "error" in row:
             entry = {**_answer_fields(row), "metrics": {}}
         else:
-            details = row.get("details", {})
-            refused = details["outcome"] in {"refused", "declined", "blocked", "invalid"} if details else is_refusal(
+            refused = is_refusal(
                 row["answer"],
                 refusal_text=generation.refusal_text,
                 llm_skipped=row["llm_skipped"],
             )
             metric_names = [] if skip_deepeval else generation_metrics_for_record(record, config.generation_metrics)
             metric_scores: dict[str, dict[str, Any]] = {}
-            if row["result"] is None and not refused:
-                metric_names = []
             if metric_names and refused:
                 metric_scores = refusal_scores(metric_names, config.thresholds)
                 metric_names = []
@@ -273,7 +269,6 @@ async def run_generation_eval(
     write_bundle: bool = True,
     stage: str = "generation",
     contexts=None,
-    common_rules: bool = False,
 ) -> dict[str, Any]:
     """Run generation evals and optionally write evals/results/<run_id>/."""
     evals = load_evals_config()
@@ -286,7 +281,7 @@ async def run_generation_eval(
         sample=sample,
         seed=seed,
     )
-    from evals.generation.stages import collect_stage, decision_hash, validate_snapshot
+    from evals.generation.stages import collect_stage, validate_snapshot
 
     saved = {}
     metadata = {"stage": stage}
@@ -298,10 +293,6 @@ async def run_generation_eval(
                         retrieval_settings=snapshot.retrieval, corpus_sha256=snapshot.corpus_sha256,
                         top_k=snapshot.retrieval["top_k"],
                         confidence_threshold=snapshot.retrieval["confidence_threshold"])
-    if common_rules or stage == "agent":
-        metadata.update(prompt_sha256=decision_hash(), common_rules=True)
-    if stage == "agent":
-        metadata["agent_model"] = load_generation_config("agent").model_id
     require_generation_runtime(generation)
     judge = None if skip_deepeval else build_judge(evals)
     run_id = new_run_id(stage)
@@ -343,7 +334,7 @@ async def run_generation_eval(
             if stage == "generation":
                 payload = await collect_answer(record.tenant_id, record.input)
             else:
-                payload = await collect_stage(record, stage, saved, common_rules)
+                payload = await collect_stage(record, stage, saved)
         except Exception as error:
             logger.exception("answer failed %s/%s golden_id=%s", index, total, record.golden_id)
             payload = {"error": error_text(error)}
@@ -355,7 +346,7 @@ async def run_generation_eval(
                 record.golden_id,
                 latency_ms=payload["latency_ms"],
                 ttft_ms=payload["ttft_ms"] if payload["ttft_ms"] is not None else "none",
-                hits=len(payload['result'].chunks) if payload['result'] is not None else 0,
+                hits=len(payload['result'].chunks),
                 llm_skipped=payload["llm_skipped"],
             )
         payload["record"] = record
@@ -381,21 +372,6 @@ async def run_generation_eval(
     if stopped:
         logger.error("generation stopped early: %s", stopped)
     metrics = aggregate_generation_metrics(per_query, evals.bootstrap_samples, stopped)
-    if stage == "agent":
-        from collections import Counter
-        rows = [row for row in per_query if "route" in row]
-        factual = [row for row in rows if row["outcome"] == "answered"]
-        metrics["agent"] = {
-            "routes": dict(Counter(row["route"] for row in rows)),
-            "outcomes": dict(Counter(row["outcome"] for row in rows)),
-            "attempted": len(per_query), "completed": len(rows),
-            "grounding_failures": sum(row["grounding_failure"] for row in rows),
-            "with_sources": sum(row["evidence_present"] for row in factual),
-            "factual_answers": len(factual),
-            "searches": sum(row["searches"] for row in rows),
-            "generations": sum(row["generations"] for row in rows),
-            "model_calls": sum(len(row["usage"]) for row in rows),
-        }
     usage = judge_usage_totals(judge)
     if usage is not None:
         metrics["judge_usage"] = usage

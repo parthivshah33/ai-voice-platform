@@ -3,7 +3,7 @@ from __future__ import annotations
 
 import os
 from pathlib import Path
-from typing import Annotated, Any
+from typing import Annotated, Any, TypeVar
 
 import yaml
 from dotenv import load_dotenv
@@ -302,6 +302,63 @@ class GenerationEvalConfig(BaseModel):
     max_consecutive_errors: int = Field(default=3, ge=1)
 
 
+class AgentReplies(BaseModel):
+    """Recovery wording for blocked, empty, and failed turns."""
+
+    model_config = ConfigDict(frozen=True, extra="forbid")
+
+    decline_unsafe: str
+    recovery: str
+    repeat: str
+
+
+class AgentConfig(BaseModel):
+    """Call-scoped agent history, tool budget, and turn deadlines."""
+
+    model_config = ConfigDict(frozen=True, extra="forbid")
+
+    temperature: float
+    max_tokens: int
+    history_turns: int
+    max_tool_calls_from_history: int
+    tool_call_limit: int
+    search_seconds: float
+    response_seconds: float
+    turn_seconds: float
+    cancel_grace_seconds: float
+    replies: AgentReplies
+
+
+class GuardrailsConfig(BaseModel):
+    """Caller-text, spoken-output, and call-length checks."""
+
+    model_config = ConfigDict(frozen=True, extra="forbid")
+
+    input_limit: int
+    max_answer_chars: int
+    max_call_seconds: float
+    idle_seconds: float
+    blocked_phrases: list[str]
+    output_pattern: str
+    rules: str
+
+
+class VoiceConfig(BaseModel):
+    """Local Pipecat speech, VAD, and delivery knobs."""
+
+    model_config = ConfigDict(frozen=True, extra="forbid")
+
+    stt_model_id: str
+    tts_model_id: str
+    fixed_reply: str
+    stop_seconds: float
+    first_audio_seconds: float
+    delivery_margin_seconds: float
+    flushes_per_minute: int
+    vad_enabled: bool
+    interrupt_delay_seconds: float
+
+
 class EvalsConfig(BaseModel):
     """Eval split, metrics, judge, and golden mapping."""
 
@@ -491,11 +548,39 @@ def component_settings(name: str) -> dict[str, Any]:
     return _read_yaml(config_dir() / f"{name}.yaml")
 
 
+TModel = TypeVar("TModel", bound=BaseModel)
+
+
+def _load_component(name: str, model: type[TModel]) -> TModel:
+    try:
+        return model.model_validate(component_settings(name))
+    except ValidationError as error:
+        raise ConfigError(f"Invalid {name}.yaml: {error}") from error
+
+
+def load_agent_config() -> AgentConfig:
+    """Load conversation history, tool, and deadline settings from `agent.yaml`."""
+    return _load_component("agent", AgentConfig)
+
+
+def load_guardrails_config() -> GuardrailsConfig:
+    """Load caller and spoken-output checks from `guardrails.yaml`."""
+    return _load_component("guardrails", GuardrailsConfig)
+
+
+def load_voice_config() -> VoiceConfig:
+    """Load local speech and delivery settings from `voice.yaml`."""
+    return _load_component("voice", VoiceConfig)
+
+
 def load_generation_config(task_name: str = "generation") -> GenerationConfig:
     """Load the resolved generation task and knobs from `generation.yaml`."""
     data = _read_yaml(config_dir() / "generation.yaml")
     if task_name == "agent":
-        data.update(component_settings("agent"))
+        agent = load_agent_config()
+        data["temperature"] = agent.temperature
+        data["max_tokens"] = agent.max_tokens
+        data["history_turns"] = agent.history_turns
     task = resolve_llm_task(task_name)
     return GenerationConfig(
         reasoning_effort=task.reasoning_effort,
@@ -526,16 +611,6 @@ def require_generation_runtime(config: GenerationConfig | None = None) -> tuple[
     if not api_key:
         raise ConfigError(f"{generation.api_key_env} is required for generation provider {generation.provider}")
     return generation, api_key
-
-
-def require_eval_runtime(task: LlmTaskConfig | None = None) -> tuple[LlmTaskConfig, str]:
-    """Return the eval judge task and API key, or raise if a judge call cannot run."""
-    load_environment()
-    judge = task or resolve_llm_task("eval")
-    api_key = os.getenv(judge.api_key_env, "").strip()
-    if not api_key:
-        raise ConfigError(f"{judge.api_key_env} is required for eval provider {judge.provider}")
-    return judge, api_key
 
 
 def load_retrieval_config() -> RetrievalConfig:

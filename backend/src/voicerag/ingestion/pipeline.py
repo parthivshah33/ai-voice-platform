@@ -17,7 +17,7 @@ from voicerag.core.config import (
 from voicerag.core.errors import VoiceragError
 from voicerag.core.paths import repo_root
 from voicerag.infra.embedder import get_embedder
-from voicerag.infra.vector_store import delete_collection, replace_tenant_chunks, tenant_count
+from voicerag.infra.vector_store import delete_collection, replace_tenant_chunks
 from voicerag.ingestion.chunker import chunk_pages
 from voicerag.ingestion.crawler import crawl_website
 
@@ -180,13 +180,3 @@ def ingest_from_crawl(
     summary = ingest_pages(tenant_id, pages, variant=variant, output_dir=output_dir)
     summary["crawl_path"] = str(crawl_path)
     return summary
-
-
-def tenant_point_count(tenant_id: str) -> int:
-    """Return the current Qdrant point count for a tenant."""
-    embedding = load_embedding_config()
-    client = QdrantClient(url=qdrant_url(), timeout=60)
-    try:
-        return tenant_count(client, embedding.collection_name, tenant_id)
-    finally:
-        client.close()

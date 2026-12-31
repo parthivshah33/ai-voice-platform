@@ -8,7 +8,7 @@ from voicerag.core.models import RetrievalResult, TenantId, Turn
 from voicerag.generation.history import trim_history
 from voicerag.generation.llm import TokenStreamer, default_streamer
 from voicerag.generation.prompts import build_messages
-from voicerag.generation.speakable import SpeakableBuffer
+from voicerag.core.speakable import SpeakableBuffer
 
 
 def validate_context(tenant_id: str, context: RetrievalResult, tenant: TenantConfig | None = None) -> None:

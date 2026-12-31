@@ -50,4 +50,5 @@ This folder records why the system looks the way it does. Format follows Michael
 | [0018](0018-task-based-llm-provider-routing.md) | Task-based LLM provider routing      | Accepted           | 2026-12-29 | A6, A11, A15, A16, Phase 3 |
 | [0019](0019-embedding-provider-gemini.md)       | Embedding providers include Gemini   | Accepted           | 2026-12-29 | A5                         |
 | [0020](0020-slim-golden-openai-luna-judge.md)   | Slim golden dataset and Luna judge   | Accepted           | 2026-12-30 | A13, A16                   |
-| [0021](0021-conversation-over-rag.md) | Standalone RAG and conversational routing | Accepted | 2026-12-31 | A6, A7 |
+| [0021](0021-conversation-over-rag.md) | Standalone RAG and conversational routing | Superseded by 0022 | 2026-12-31 | A6, A7 |
+| [0022](0022-agentic-conversation.md) | Agno dialogue with tenant search | Accepted | 2026-12-31 | A6, A7 |

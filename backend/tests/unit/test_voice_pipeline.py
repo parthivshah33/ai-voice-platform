@@ -3,11 +3,10 @@ import asyncio
 import importlib.util
 from types import SimpleNamespace
 from unittest import IsolatedAsyncioTestCase, skipUnless
-from unittest.mock import AsyncMock, patch
+from unittest.mock import AsyncMock, Mock, patch
 
 from voicerag.agent.conversation import Conversation
-from voicerag.agent.runtime import Action
-from voicerag.core.config import component_settings, load_tenant_config
+from voicerag.core.config import load_tenant_config, load_voice_config
 from voicerag.rag.pipeline import RagSession
 
 
@@ -17,9 +16,11 @@ class TransportChecks(IsolatedAsyncioTestCase):
         from voicerag.voice import pipeline as voice
 
         self.voice = voice
-        self.config = component_settings("voice")
-        self.call = Conversation(RagSession(load_tenant_config("zerodha")),
-                                 AsyncMock(return_value=Action("direct", kind="greet")))
+        self.config = load_voice_config().model_copy(update={"delivery_margin_seconds": 0})
+        self.runtime = SimpleNamespace(
+            run=AsyncMock(return_value="Hello."), settle=Mock(), close=Mock(), cancel=AsyncMock()
+        )
+        self.call = Conversation(RagSession(tenant=load_tenant_config("zerodha")), runtime=self.runtime)
         self.processor = voice.TurnProcessor(self.call, self.config)
         self.addAsyncCleanup(self.call.close)
 
@@ -36,9 +37,22 @@ class TransportChecks(IsolatedAsyncioTestCase):
         await asyncio.wait_for(sent.wait(), 2)
         turn = self.call.live
         await self.processor.stop_reply()
-        self.call.mark_delivered(turn.turn_id, 0)
-        self.assertEqual(len(self.call.history[-1]), 1)
-        self.assertFalse(self.call.replay)
+        self.call.mark_delivered(turn.turn_id)
+        self.assertIsNone(self.call.live)
+        self.runtime.settle.assert_called_once_with(turn, delivered=False)
+
+    async def test_delivery_commits_one_reply(self):
+        self.processor.push_frame = AsyncMock()
+        self.processor.audio.set()
+        self.processor.finished.set()
+        await self.processor.speak("hello")
+        self.processor.push_frame.assert_awaited_once()
+        frame = self.processor.push_frame.await_args.args[0]
+        self.assertIsInstance(frame, self.voice.TTSSpeakFrame)
+        self.assertEqual(frame.text, "Hello.")
+        turn = self.runtime.settle.call_args.args[0]
+        self.assertEqual(frame.metadata["turn_id"], turn.turn_id)
+        self.runtime.settle.assert_called_once_with(turn, delivered=True)
 
     async def test_deduplication_uses_the_aggregated_turn(self):
         self.processor.create_task = lambda coro, **kwargs: asyncio.create_task(coro)
@@ -52,8 +66,8 @@ class TransportChecks(IsolatedAsyncioTestCase):
 
     async def test_transport_stop_belongs_to_its_turn(self):
         v = self.voice
-        parts = [piece async for piece in self.call.respond("hello")]
-        ctx = SimpleNamespace(contexts={"active": parts[0].turn_id, "stale": "other"})
+        turn = await self.call.respond("hello")
+        ctx = SimpleNamespace(contexts={"active": turn.turn_id, "stale": "other"})
         tracker = v.DeliveryTracker(ctx, self.processor)
         tracker.push_frame = AsyncMock()
         with patch.object(v.FrameProcessor, "process_frame", new=AsyncMock()):
@@ -97,5 +111,5 @@ class TransportChecks(IsolatedAsyncioTestCase):
 
         v = self.voice
         with patch.object(v.WorkerRunner, "run", new_callable=AsyncMock) as run:
-            await v.run_call(MagicMock(), self.call.rag, "fake")
+            await v.run_call(MagicMock(), self.call.rag, "fake", fixed=True)
             run.assert_awaited_once()

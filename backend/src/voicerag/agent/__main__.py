@@ -14,11 +14,9 @@ async def chat(session, query):
             text = query if query is not None else await asyncio.to_thread(input, "> ")
             if text.strip() in {"/exit", "/quit"}:
                 break
-            async for part in conversation.respond(text):
-                print(part.text, flush=True)
-                conversation.mark_delivered(part.turn_id, part.number, confirmed=True)
-            record = conversation.last
-            print(record.route, record.outcome, record.sources, record.timings, record.usage)
+            record = await conversation.chat(text)
+            print(record.reply, flush=True)
+            print(record.outcome, "searches", record.searches, "sources", record.sources, record.timings, record.usage)
             if query is not None:
                 break
     except EOFError:

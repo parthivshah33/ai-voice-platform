@@ -6,7 +6,7 @@ from typing import Protocol
 from uuid import uuid4
 
 from voicerag.core.config import GenerationConfig, require_generation_runtime
-from voicerag.infra.llm import build_model, task_model, record_usage
+from voicerag.infra.llm import build_model
 
 
 class TokenStreamer(Protocol):
@@ -14,19 +14,6 @@ class TokenStreamer(Protocol):
 
     def stream(self, messages: list[dict[str, str]]) -> AsyncIterator[str]:
         """Yield content deltas."""
-
-
-async def structured_answer(prompt, payload, schema, usage=None):
-    """Use Agno's validated structured output without emitting intermediate events."""
-    from agno.agent import Agent
-
-    agent = Agent(model=task_model("generation"), system_message=prompt,
-                  output_schema=schema, telemetry=False, markdown=False)
-    result = await agent.arun(payload)
-    record_usage(result, usage)
-    if not isinstance(result.content, schema):
-        raise RuntimeError("Invalid answer decision")
-    return result.content
 
 
 class AgnoStreamer:

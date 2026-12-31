@@ -1,4 +1,4 @@
-"""CLI: python -m evals.run_eval --stage retrieval|generation|full.
+"""CLI: python -m evals.run_eval --stage retrieval|generation|generator|rag|full.
 
 OpenAI billing and free daily caps (generation eval cost estimates): docs/owner-openai.md.
 """
@@ -21,11 +21,8 @@ from voicerag.core.config import load_evals_config, load_generation_config, load
 
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(description="Run retrieval or generation evals from the CLI.")
-    parser.add_argument("--stage", required=True, choices=["retrieval", "generation", "full", "generator", "rag", "agent"])
+    parser.add_argument("--stage", required=True, choices=["retrieval", "generation", "full", "generator", "rag"])
     parser.add_argument("--contexts", help="Saved contexts for generator or full")
-    parser.add_argument("--common-rules", action="store_true")
-    parser.add_argument("--scenarios", action="store_true", help="Run the scripted calls only")
-    parser.add_argument("--tenant", help="Scenario tenant")
     parser.add_argument("--split", default=None, help="Override evals.yaml split")
     parser.add_argument("--limit", type=int, default=None, help="Score only the first N goldens")
     parser.add_argument("--sample", type=int, default=None, help="Score N random goldens from the split")
@@ -70,10 +67,6 @@ async def _run_stage(args: argparse.Namespace) -> int:
     from evals.generation.stages import validate_snapshot
     from evals.golden_loader import select_goldens
 
-    if args.scenarios:
-        from evals.agent.scenarios import run_scenarios
-
-        return await run_scenarios(args.tenant)
     setup_eval_logging()
     logger = get_eval_logger()
     retrieval = load_retrieval_config()
@@ -113,7 +106,7 @@ async def _run_stage(args: argparse.Namespace) -> int:
         if stage == "retrieval":
             continue
         extra = {} if stage == "generation" else {
-            "stage": stage, "contexts": args.contexts, "common_rules": args.common_rules,
+            "stage": stage, "contexts": args.contexts,
         }
         summary = await run_generation_eval(
             **extra,
@@ -141,12 +134,6 @@ def main(argv: list[str] | None = None) -> None:
         parser.error("--contexts requires generator or full")
     if args.contexts and args.sample and args.seed is None:
         parser.error("Snapshot sampling needs an explicit seed")
-    if args.common_rules and args.stage not in {"generator", "rag"}:
-        parser.error("--common-rules requires rag or generator")
-    if args.scenarios and (args.stage != "agent" or not args.tenant):
-        parser.error("--scenarios requires --stage agent --tenant <id>")
-    if args.tenant and not args.scenarios:
-        parser.error("--tenant applies only to scenarios")
     code = asyncio.run(_run_stage(args))
     if code:
         raise SystemExit(code)

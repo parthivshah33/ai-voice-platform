@@ -1,7 +1,7 @@
 """Speakable cleanup for streamed answers."""
 import unittest
 
-from voicerag.generation.speakable import SpeakableBuffer, speakable_delta, speakable_text
+from voicerag.core.speakable import SpeakableBuffer, speakable_delta, speakable_text
 
 
 class SpeakableTests(unittest.TestCase):

@@ -25,7 +25,7 @@ Also deferred:
 - Recognize reworded refusals in generation evals, add a runner for `behaviour.jsonl`, and spot-check scores with a different judge model.
 - Choose the answer LLM and write that ADR.
 - Apply `llm.yaml` resilience: honor timeout, retry transient 429/5xx up to `max_retries`, then use the fallback provider/model if set. Production fallback, if enabled, must also be OpenAI.
-- Phase 4 follow-ups are tracked in [the voice walkthrough](docs/phase-4.md). After that, consider word timing, prompt cache measurements, longer context compaction, multi-source questions and hand-curated passages. Retire legacy reply/history only after callers migrate.
+- Phase 4 follow-ups are tracked in [the voice walkthrough](docs/phase-4.md). After that, consider word timing, prompt cache measurements, longer context compaction, multi-source questions and hand-curated passages. Keep the standalone generation `reply()` and history helpers as the retrieve-first baseline.
 - A fuller voice agent.
 - Voice, API, and dashboard.
 - Compare a `fit_markdown` chunk variant if needed.
