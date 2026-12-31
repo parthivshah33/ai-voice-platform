@@ -92,6 +92,7 @@ class TenantConfig(BaseModel):
 
     tenant_id: str
     display_name: str
+    company_summary: str | None = None
     site_url: str
     seed_urls: list[str]
     collection_suffix: str
@@ -366,7 +367,11 @@ def load_ingestion_config() -> IngestionConfig:
 
 def load_tenant_config(tenant_id: str) -> TenantConfig:
     """Load tenant overrides from `backend/config/tenants/<tenant>.yaml`."""
+    if not tenant_id or any(c in tenant_id for c in "/\\:") or ".." in tenant_id:
+        raise ConfigError("Invalid tenant identifier")
     data = _read_yaml(config_dir() / "tenants" / f"{tenant_id}.yaml")
+    if str(data.get("tenant_id", "")) != tenant_id:
+        raise ConfigError("Tenant identifier mismatch")
     display_name = str(data.get("display_name") or "").strip()
     policy_lines = [str(line).strip() for line in (data.get("policy_lines") or []) if str(line).strip()]
     if not display_name:
@@ -376,6 +381,7 @@ def load_tenant_config(tenant_id: str) -> TenantConfig:
     return TenantConfig(
         tenant_id=str(data["tenant_id"]),
         display_name=display_name,
+        company_summary=data.get("company_summary"),
         site_url=str(data["site_url"]),
         seed_urls=list(data["seed_urls"]),
         collection_suffix=str(data["collection_suffix"]),
@@ -447,7 +453,7 @@ def load_llm_config() -> LlmConfig:
 
 def resolve_llm_task(task: str) -> LlmTaskConfig:
     """Resolve provider and model for generation or eval, applying the production lock."""
-    if task not in {"generation", "eval"}:
+    if task not in {"generation", "agent", "eval"}:
         raise ConfigError(f"Unknown LLM task: {task}")
     llm = load_llm_config()
     mapping = llm.production.get(task) if app_env() == "production" else llm.tasks.get(task)
@@ -480,10 +486,17 @@ def resolve_llm_task(task: str) -> LlmTaskConfig:
     )
 
 
-def load_generation_config() -> GenerationConfig:
+def component_settings(name: str) -> dict[str, Any]:
+    """Load settings for a named component."""
+    return _read_yaml(config_dir() / f"{name}.yaml")
+
+
+def load_generation_config(task_name: str = "generation") -> GenerationConfig:
     """Load the resolved generation task and knobs from `generation.yaml`."""
     data = _read_yaml(config_dir() / "generation.yaml")
-    task = resolve_llm_task("generation")
+    if task_name == "agent":
+        data.update(component_settings("agent"))
+    task = resolve_llm_task(task_name)
     return GenerationConfig(
         reasoning_effort=task.reasoning_effort,
         provider=task.provider,

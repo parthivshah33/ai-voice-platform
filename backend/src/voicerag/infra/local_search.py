@@ -1,0 +1,30 @@
+"""Shared local vector client and query embedder for a demo server."""
+from contextlib import closing, contextmanager
+from functools import partial
+
+from qdrant_client import QdrantClient
+
+from voicerag.core.config import (
+    component_settings, load_embedding_config, qdrant_url,
+)
+from voicerag.infra.embedder import get_embedder
+
+
+@contextmanager
+def local_search():
+    """Warm up local retrieval before accepting calls. Close after the event loop drains."""
+    config = load_embedding_config()
+    if config.provider != "huggingface":
+        raise ValueError("Voice requires local Hugging Face embeddings")
+    timeout = component_settings("agent")["search_seconds"]
+    # Avoid the measured IPv6 retry for the default local Docker endpoint on Windows.
+    endpoint = qdrant_url()
+    if endpoint == "http://localhost:6333":
+        endpoint = "http://127.0.0.1:6333"
+    with closing(QdrantClient(url=endpoint, timeout=timeout)) as client:
+        info = client.get_collection(config.collection_name)
+        if info.config.params.vectors.size != config.dimensions or "tenant_id" not in info.payload_schema:
+            raise ValueError("Embedding dimensions or tenant index mismatch")
+        embedder = get_embedder()
+        embedder.embed_query("warm up")
+        yield client, embedder

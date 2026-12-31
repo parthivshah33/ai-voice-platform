@@ -27,6 +27,10 @@ tasks:
     provider: openai
     model_id: gpt-6-luna
     reasoning_effort: low
+  agent:
+    provider: openai
+    model_id: gpt-6-luna
+    reasoning_effort: low
   eval:
     provider: openai
     model_id: gpt-6-luna
@@ -34,6 +38,10 @@ tasks:
 
 production:
   generation:
+    provider: openai
+    model_id: gpt-6-luna
+    reasoning_effort: low
+  agent:
     provider: openai
     model_id: gpt-6-luna
     reasoning_effort: low

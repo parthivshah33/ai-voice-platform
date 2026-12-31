@@ -11,6 +11,14 @@ from voicerag.generation.prompts import build_messages
 from voicerag.generation.speakable import SpeakableBuffer
 
 
+def validate_context(tenant_id: str, context: RetrievalResult, tenant: TenantConfig | None = None) -> None:
+    """Reject mixed evidence even when a caller bypasses retrieval."""
+    if tenant and tenant.tenant_id != tenant_id:
+        raise ValueError("Tenant configuration mismatch")
+    if any(hit.chunk.tenant_id != tenant_id for hit in context.chunks):
+        raise ValueError("Passage tenant mismatch")
+
+
 async def answer(
     tenant_id: TenantId | str,
     query: str,
@@ -22,6 +30,7 @@ async def answer(
     tenant: TenantConfig | None = None,
 ) -> AsyncIterator[str]:
     """Yield speakable answer chunks. Skip the LLM when retrieval is not confident."""
+    validate_context(tenant_id, context, tenant)
     generation = config or load_generation_config()
     if not context.is_confident:
         yield generation.refusal_text

@@ -1,6 +1,7 @@
 """CLI: python -m voicerag.generation --tenant <tenant_id> --query "..."."""
 from __future__ import annotations
 
+from pathlib import Path
 import argparse
 import asyncio
 
@@ -12,6 +13,7 @@ def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(description="Retrieve tenant context and stream a grounded answer.")
     parser.add_argument("--tenant", required=True, help="Tenant id from backend/config/tenants/<tenant>.yaml")
     parser.add_argument("--query", required=True, help="Caller question")
+    parser.add_argument("--context", type=Path, help="Saved passages for this exact question")
     return parser
 
 
@@ -30,9 +32,24 @@ async def _run(tenant_id: str, query: str) -> None:
     print()
 
 
+async def _saved(tenant_id: str, query: str, path: Path):
+    from voicerag.generation.answer import answer
+    from voicerag.rag.snapshot import read_snapshot
+
+    snapshot, digest = read_snapshot(path)
+    context = snapshot.lookup(tenant_id, query)
+    print(f"snapshot={digest} hits={len(context.chunks)}")
+    async for token in answer(tenant_id, query, context, []):
+        print(token, end="", flush=True)
+    print()
+
+
 def main(argv: list[str] | None = None) -> None:
     args = build_parser().parse_args(argv)
-    asyncio.run(_run(args.tenant, args.query))
+    if args.context:
+        asyncio.run(_saved(args.tenant, args.query, args.context))
+    else:
+        asyncio.run(_run(args.tenant, args.query))
 
 
 if __name__ == "__main__":

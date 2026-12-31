@@ -6,6 +6,7 @@ from typing import Protocol
 from uuid import uuid4
 
 from voicerag.core.config import GenerationConfig, require_generation_runtime
+from voicerag.infra.llm import build_model, task_model, record_usage
 
 
 class TokenStreamer(Protocol):
@@ -15,27 +16,17 @@ class TokenStreamer(Protocol):
         """Yield content deltas."""
 
 
-def build_model(config: GenerationConfig, api_key: str):
-    """Build an agno model from the resolved generation task."""
-    if config.client == "gemini":
-        from agno.models.google import Gemini
+async def structured_answer(prompt, payload, schema, usage=None):
+    """Use Agno's validated structured output without emitting intermediate events."""
+    from agno.agent import Agent
 
-        return Gemini(
-            id=config.model_id or "not-provided",
-            api_key=api_key,
-            temperature=config.temperature,
-            max_output_tokens=config.max_tokens,
-        )
-    from agno.models.openai.like import OpenAILike
-
-    return OpenAILike(
-        id=config.model_id or "not-provided",
-        api_key=api_key,
-        base_url=config.base_url,
-        temperature=None if config.reasoning_effort else config.temperature,
-        reasoning_effort=config.reasoning_effort,
-        **({"max_completion_tokens": config.max_tokens} if config.reasoning_effort else {"max_tokens": config.max_tokens}),
-    )
+    agent = Agent(model=task_model("generation"), system_message=prompt,
+                  output_schema=schema, telemetry=False, markdown=False)
+    result = await agent.arun(payload)
+    record_usage(result, usage)
+    if not isinstance(result.content, schema):
+        raise RuntimeError("Invalid answer decision")
+    return result.content
 
 
 class AgnoStreamer:

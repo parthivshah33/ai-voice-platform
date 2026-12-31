@@ -1,0 +1,22 @@
+# Phase 4, no reference notebook
+temperature: 0.2
+max_tokens: 512
+history_turns: 6
+max_evidence_records: 2
+routing_seconds: 8
+search_seconds: 5
+generation_seconds: 8
+turn_seconds: 45
+cancel_grace_seconds: 0.25
+replies:
+  greet: "Hello, I'm the AI representative for {display_name}. How can I help?"
+  identity: "I'm the AI representative for {display_name}."
+  thanks: "You're welcome."
+  goodbye: "Thanks for calling."
+  clarify: "Could you clarify what you mean?"
+  nothing_to_repeat: "Which question would you like me to answer again?"
+  decline_off_topic: "I can only help with questions about {display_name}."
+  decline_policy: "I can't advise on that."
+  decline_unsafe: "I can't help with that request."
+  recovery: "I couldn't get that answer. Could you try again?"
+  repeat: "Could you repeat that, please?"
