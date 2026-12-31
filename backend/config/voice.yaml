@@ -1,6 +1,13 @@
-# Reference: none yet. STT and TTS ids are OPEN until Phase 4.
+# Reference: none yet. Phase 4 local demo settings.
 
-stt_model_id: null
-tts_model_id: null
+stt_model_id: nova-3
+tts_model_id: aura-2-thalia-en
+fixed_reply: "I heard you. The audio connection works."
+normal_speed: 1.0
+slow_speed: 0.8
+stop_seconds: 0.3
+first_audio_seconds: 5
+delivery_margin_seconds: 0.25
+flushes_per_minute: 20
 vad_enabled: true
 interrupt_delay_seconds: 0.5
