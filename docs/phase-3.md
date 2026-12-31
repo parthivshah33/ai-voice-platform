@@ -74,3 +74,7 @@ A refusal on an answerable question skips faithfulness and answer relevancy and 
 ## Later owner runs
 
 Judge answers by running the generation CLI. Approve the draft GEval rubric and `evals/generation/behaviour.jsonl` before the first real eval run. Start with a small sample such as `--sample 10 --seed 42`, because the first four dev questions are unanswerable. Show a time estimate before a full DeepEval pass. A generation eval writes the same `run.log` progress file as retrieval eval.
+
+## Related voice prototype
+
+The default CLI still retrieves live passages. Use an optional --context file for frozen passages. See [phase 4](phase-4.md) for the standalone RAG, conversation, and speech commands.

@@ -1,6 +1,6 @@
 # Agent notes
 
-Current phase: Phase 3 generation **code** is implemented. The owner judges answers by running the generation CLI. OpenAI prepaid credit and usage caps are in [docs/owner-openai.md](docs/owner-openai.md). Generation eval runs only when the owner asks. Stop and wait before Phase 4.
+Current phase: Phase 4 local prototype approved. Spoken acceptance and latency checks remain open in [docs/phase-4.md](docs/phase-4.md). Formal evals need an explicit owner request. Wait before Phase 5.
 
 Read first:
 

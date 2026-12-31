@@ -1,6 +1,6 @@
 # 0006. Agno for generation only
 
-- Status: Accepted
+- Status: Superseded by [0021](0021-conversation-over-rag.md) for conversation
 - Date: 2026-12-25
 - Plan ref: A6
 

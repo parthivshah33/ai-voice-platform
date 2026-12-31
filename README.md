@@ -4,6 +4,8 @@ A multi-tenant voice agent that answers as a company's representative, using onl
 
 ## Current status
 
+[Local voice and text prototype](docs/phase-4.md) includes WebRTC, speech, Agno routing, evidence reuse and the original standalone answer path. Chromium received audio on a search and a slower replay. The extended interruption and latency checks are open.
+
 Phase 1 ingestion and Phase 2 retrieval are available from the CLI. Phase 3 generation code is in place; judge answers with the generation CLI. Eval runs stay owner-triggered. See [docs/phase-3.md](docs/phase-3.md).
 
 ## Run locally
