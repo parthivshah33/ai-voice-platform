@@ -24,7 +24,6 @@ from voicerag.retrieval.search import chunk_context_text
 os.environ.setdefault("HF_HUB_OFFLINE", "1")
 
 TENANTS = sorted(path.stem for path in (config_dir() / "tenants").glob("*.yaml"))
-_RAG_MANAGERS = []
 
 
 def _loop() -> asyncio.AbstractEventLoop:
@@ -40,13 +39,14 @@ def run(coro):
 
 
 @st.cache_resource(show_spinner="Loading the local retriever...")
-def load_rag(tenant_id: str) -> RagSession:
+def load_rag(tenant_id: str) -> tuple[RagSession, object]:
     """Keep one warmed Qdrant client and embedder for this Streamlit process."""
     tenant = load_tenant_config(tenant_id)
     manager = local_session(tenant)
     rag = manager.__enter__()
-    _RAG_MANAGERS.append(manager)
-    return rag
+    # Cache the context manager with the session. Streamlit reruns reset module
+    # globals, and dropping the manager closes the Qdrant HTTP client.
+    return rag, manager
 
 
 def passages(result: RetrievalResult | None) -> list[dict[str, Any]]:
@@ -181,7 +181,7 @@ def main() -> None:
         st.subheader("Last turn")
         render_debug(st.session_state.get("last_debug"))
 
-    rag = load_rag(tenant_id)
+    rag, _manager = load_rag(tenant_id)
     if st.session_state.get("active_tenant") != tenant_id or st.session_state.get("active_mode") != mode:
         reset_chat()
         st.session_state.active_tenant = tenant_id
