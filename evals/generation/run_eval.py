@@ -141,7 +141,7 @@ def score_generation_rows(
             entry = {**_answer_fields(row), "metrics": {}}
         else:
             details = row.get("details", {})
-            refused = details["outcome"] in {"refused", "declined", "blocked"} if details else is_refusal(
+            refused = details["outcome"] in {"refused", "declined", "blocked", "invalid"} if details else is_refusal(
                 row["answer"],
                 refusal_text=generation.refusal_text,
                 llm_skipped=row["llm_skipped"],

@@ -8,7 +8,6 @@ from evals.deepeval_adapter import retrieval_context_from_result
 from evals.golden_loader import resolve_repo_path
 from voicerag.agent.conversation import Conversation
 from voicerag.core.config import component_settings, load_generation_config, load_tenant_config
-from voicerag.core.models import RetrievalResult
 from voicerag.generation.decision import INSTRUCTIONS, Decision
 from voicerag.generation.speakable import speakable_text
 from voicerag.rag.pipeline import RagSession
@@ -76,6 +75,12 @@ async def collect_stage(record, stage, contexts, common_rules, conversation=None
                     first = (time.perf_counter() - started) * 1000
                 parts.append(piece)
             answer = speakable_text("".join(parts))
+    if result is not None and extra.get("outcome") == "answered":
+        # Restrict the judge to cited passages while preserving the caller's evidence.
+        cited = set(extra["source_ids"])
+        chunks = [hit for hit in result.chunks if hit.chunk.chunk_id in cited]
+        extra["grounding_failure"] = not cited or cited != {hit.chunk.chunk_id for hit in chunks}
+        result = result.model_copy(update={"chunks": chunks})
     return {
         "result": result, "answer": answer, "llm_skipped": skipped,
         "answer_length": len(answer), "ttft_ms": first,

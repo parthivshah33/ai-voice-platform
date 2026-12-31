@@ -31,6 +31,18 @@ class ComponentChecks(unittest.IsolatedAsyncioTestCase):
         decision.assert_awaited_once()
         self.assertEqual(item["answer"], "Approved.")
 
+    async def test_judge_only_receives_cited_passages(self):
+        original = self.result.chunks[0]
+        other = original.chunk.model_copy(update={"chunk_id": "uncited", "text": "Different evidence."})
+        self.result.chunks.append(original.model_copy(update={"chunk": other}))
+        saved = SavedContext(tenant_id=self.golden.tenant_id, golden_id="fake", question=self.golden.input,
+                             result=self.result)
+        with patch.object(RagSession, "decide", return_value=("answered", "A fact.", ["c1"])):
+            item = await collect_stage(self.golden, "generator", {"fake": saved}, True)
+        self.assertEqual(len(self.result.chunks), 2)
+        self.assertEqual([hit.chunk.chunk_id for hit in item["result"].chunks], ["c1"])
+        self.assertFalse(item["details"]["grounding_failure"])
+
     async def test_direct_has_no_fake_evidence(self):
         router = AsyncMock(return_value=Action("direct", kind="greet"))
         call = Conversation(self.rag, router)

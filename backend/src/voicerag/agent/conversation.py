@@ -103,8 +103,9 @@ class Conversation:
                 self.evidence.append((turn.turn_id, turn.result, heard, turn.rewritten))
         turn.stamp("settled")
         logger.info(
-            "route=%s outcome=%s sources=%s ms=%s usage=%s searches=%d generations=%d fallback=%s interrupted=%s",
-            turn.route, turn.outcome, turn.sources, turn.timings, turn.usage,
+            "route=%s attempts=%s outcome=%s sources=%s ms=%s usage=%s "
+            "searches=%d generations=%d fallback=%s interrupted=%s",
+            turn.route, turn.attempts, turn.outcome, turn.sources, turn.timings, turn.usage,
             turn.searches, turn.generations, turn.fallback, interrupted,
         )
 
@@ -153,7 +154,7 @@ class Conversation:
             raise ValueError("Missing grounded result")
         turn.outcome = outcome
         turn.sources = ids
-        return text or (self.refusal if outcome == "refused" else self.wording("decline_policy"))
+        return text or (self.refusal if outcome in {"refused", "invalid"} else self.wording("decline_policy"))
 
     async def _execute(self, turn):
         if blocked(turn.question, self.rules):
@@ -192,7 +193,10 @@ class Conversation:
             return text
 
         turn.rewritten = action.question
-        if blocked(action.question, self.rules) or not preserves_intent(turn.question, action.question):
+        if blocked(action.question, self.rules):
+            turn.outcome = "blocked"
+            return self.wording("decline_unsafe")
+        if not preserves_intent(turn.question, action.question):
             turn.outcome = "clarified"
             return self.wording("clarify")
         if action.route == "reuse":

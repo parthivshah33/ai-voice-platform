@@ -5,7 +5,11 @@ import unicodedata
 
 def blocked(text: str, rules: dict) -> bool:
     normalized = " ".join(unicodedata.normalize("NFKC", text).casefold().split())
-    return len(text) > rules["input_limit"] or any(p in normalized for p in rules["blocked_phrases"])
+    return (
+        len(text) > rules["input_limit"]
+        or any(p in normalized for p in rules["blocked_phrases"])
+        or bool(re.search(rules["output_pattern"], normalized))
+    )
 
 
 def preserves_intent(original: str, rewrite: str) -> bool:
