@@ -66,7 +66,7 @@ async def route(tenant, text, history, evidence, run_id, rules, usage, *, model=
         additional_input=[context_message("tenant_context", profile), context_message("evidence", evidence)],
         tools=[reply_directly, replay_answer, answer_from_evidence, search_company_knowledge],
         tool_choice="required", tool_call_limit=1, resolve_in_context=False,
-        add_history_to_context=False, markdown=False, telemetry=False,
+        add_history_to_context=True, markdown=False, telemetry=False,
     )
     messages = [*history, {"role": "user", "content": text}]
     result = await router.arun(messages, run_id=run_id)

@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import os
 from functools import lru_cache
+from threading import Lock
 from typing import Protocol
 
 import numpy as np
@@ -160,13 +161,16 @@ class GeminiEmbedder:
         return array
 
 
+_model_load_lock = Lock()
+
+
 @lru_cache(maxsize=1)
 def _huggingface_embedder(config: EmbeddingProviderConfig) -> HuggingFaceEmbedder:
     return HuggingFaceEmbedder(config)
 
 
 def get_embedder(provider: str | None = None) -> HuggingFaceEmbedder | OpenAIEmbedder | GeminiEmbedder:
-    """Build the embedder named by EMBEDDING_PROVIDER."""
+    """Reuse the local model for the active configuration or build an API embedder."""
     load_environment()
     if provider is None:
         provider = os.getenv("EMBEDDING_PROVIDER", "huggingface")
@@ -175,7 +179,9 @@ def get_embedder(provider: str | None = None) -> HuggingFaceEmbedder | OpenAIEmb
         raise ValueError(f"Unknown embedding provider: {provider}")
     config = load_embedding_config(provider)
     if provider == "huggingface":
-        return _huggingface_embedder(config)
+        # Concurrent cache misses can otherwise load the same model twice.
+        with _model_load_lock:
+            return _huggingface_embedder(config)
     if provider == "openai":
         return OpenAIEmbedder(config)
     return GeminiEmbedder(config)

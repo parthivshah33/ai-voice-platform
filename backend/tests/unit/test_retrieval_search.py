@@ -1,10 +1,16 @@
 """Dense tenant search wiring."""
+import os
 import unittest
+from concurrent.futures import ThreadPoolExecutor
+from threading import Barrier
+from time import sleep
 from types import SimpleNamespace
+from unittest.mock import patch
 
 import numpy as np
 
 from voicerag.core.config import RetrievalConfig
+from voicerag.infra.embedder import _huggingface_embedder
 from voicerag.infra.vector_store import search_tenant, tenant_filter
 from voicerag.retrieval.retrieve import retrieve_sync
 from voicerag.retrieval.search import chunk_context_text, scored_chunks_from_hits
@@ -71,6 +77,29 @@ class SearchTenantTests(unittest.TestCase):
 
 
 class RetrieveSyncTests(unittest.TestCase):
+    def test_concurrent_first_queries_share_one_local_model(self) -> None:
+        _huggingface_embedder.cache_clear()
+        self.addCleanup(_huggingface_embedder.cache_clear)
+        start = Barrier(2)
+        embedder = FakeEmbedder()
+
+        def load_model(config):
+            sleep(0.1)  # Simulate a slow model load while the other query starts.
+            return embedder
+
+        def query(text):
+            start.wait(timeout=5)
+            return retrieve_sync("zerodha", text, client=FakeQdrant([]))
+
+        with patch.dict(os.environ, {"EMBEDDING_PROVIDER": "huggingface"}):
+            with patch("voicerag.infra.embedder.HuggingFaceEmbedder", side_effect=load_model) as constructor:
+                with ThreadPoolExecutor(max_workers=2) as pool:
+                    list(pool.map(query, ["brokerage", "fees"]))
+                retrieve_sync("zerodha", "delivery", client=FakeQdrant([]))
+
+        constructor.assert_called_once()
+        self.assertCountEqual(embedder.queries, ["brokerage", "fees", "delivery"])
+
     def test_retrieve_uses_embed_query_and_yaml_top_k(self) -> None:
         client = FakeQdrant(
             [

@@ -20,6 +20,8 @@ python -m voicerag.generation --tenant zerodha --query "delivery brokerage"
 
 Qdrant listens on `http://localhost:6333`. Copy `.env.example` to `.env` and fill in secrets.
 
+For a local text chat with the RAG agent, see [docs/chat-ui.md](docs/chat-ui.md).
+
 ## Docs
 
 - Development plan: [Voice RAG Agent — Development Plan.md](Voice%20RAG%20Agent%20%E2%80%94%20Development%20Plan.md)

@@ -35,6 +35,9 @@ notebook = [
 voice = [
     "pipecat-ai[deepgram,runner,webrtc]==1.19.0",
 ]
+ui = [
+    "streamlit==1.69.0",
+]
 
 [tool.setuptools.packages.find]
 where = ["src"]
