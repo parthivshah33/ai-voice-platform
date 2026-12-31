@@ -21,7 +21,11 @@ from voicerag.core.config import load_evals_config, load_generation_config, load
 
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(description="Run retrieval or generation evals from the CLI.")
-    parser.add_argument("--stage", required=True, choices=["retrieval", "generation", "full"])
+    parser.add_argument("--stage", required=True, choices=["retrieval", "generation", "full", "generator", "rag", "agent"])
+    parser.add_argument("--contexts", help="Saved contexts for generator or full")
+    parser.add_argument("--common-rules", action="store_true")
+    parser.add_argument("--scenarios", action="store_true", help="Run the scripted calls only")
+    parser.add_argument("--tenant", help="Scenario tenant")
     parser.add_argument("--split", default=None, help="Override evals.yaml split")
     parser.add_argument("--limit", type=int, default=None, help="Score only the first N goldens")
     parser.add_argument("--sample", type=int, default=None, help="Score N random goldens from the split")
@@ -63,6 +67,13 @@ def write_calibration_sheet(limit: int = 30) -> None:
 
 
 async def _run_stage(args: argparse.Namespace) -> int:
+    from evals.generation.stages import validate_snapshot
+    from evals.golden_loader import select_goldens
+
+    if args.scenarios:
+        from evals.agent.scenarios import run_scenarios
+
+        return await run_scenarios(args.tenant)
     setup_eval_logging()
     logger = get_eval_logger()
     retrieval = load_retrieval_config()
@@ -80,6 +91,11 @@ async def _run_stage(args: argparse.Namespace) -> int:
         evals.deepeval_version,
         args.skip_deepeval,
     )
+    if args.contexts:
+        split = args.split or evals.split
+        selection = select_goldens(load_goldens(evals, split=split), limit=args.limit,
+                                   sample=args.sample, seed=args.seed)
+        validate_snapshot(args.contexts, split, selection, evals)
     if args.stage in {"retrieval", "full"}:
         summary = await run_retrieval_eval(
             split=args.split,
@@ -90,8 +106,17 @@ async def _run_stage(args: argparse.Namespace) -> int:
         )
         logger.info("retrieval_run_id=%s results=%s", summary["run_id"], summary["directory"])
         logger.info("retrieval_metrics=%s", summary["metrics"])
-    if args.stage in {"generation", "full"}:
+    stages = ["generation"] if args.stage == "full" else [args.stage]
+    if args.stage == "full" and args.contexts:
+        stages.append("generator")
+    for stage in stages:
+        if stage == "retrieval":
+            continue
+        extra = {} if stage == "generation" else {
+            "stage": stage, "contexts": args.contexts, "common_rules": args.common_rules,
+        }
         summary = await run_generation_eval(
+            **extra,
             split=args.split,
             limit=args.limit,
             sample=args.sample,
@@ -100,15 +125,28 @@ async def _run_stage(args: argparse.Namespace) -> int:
         )
         logger.info("generation_run_id=%s results=%s", summary["run_id"], summary["directory"])
         logger.info("generation_metrics=%s", summary["metrics"])
+        if summary["metrics"]["errors"]["count"]:
+            return 1
     if args.write_calibration:
         write_calibration_sheet()
-    if args.stage in {"generation", "full"} and summary["metrics"]["errors"]["count"]:
-        return 1
     return 0
 
 
 def main(argv: list[str] | None = None) -> None:
-    args = build_parser().parse_args(argv)
+    parser = build_parser()
+    args = parser.parse_args(argv)
+    if args.stage == "generator" and not args.contexts:
+        parser.error("generator requires --contexts")
+    if args.contexts and args.stage not in {"generator", "full"}:
+        parser.error("--contexts requires generator or full")
+    if args.contexts and args.sample and args.seed is None:
+        parser.error("Snapshot sampling needs an explicit seed")
+    if args.common_rules and args.stage not in {"generator", "rag"}:
+        parser.error("--common-rules requires rag or generator")
+    if args.scenarios and (args.stage != "agent" or not args.tenant):
+        parser.error("--scenarios requires --stage agent --tenant <id>")
+    if args.tenant and not args.scenarios:
+        parser.error("--tenant applies only to scenarios")
     code = asyncio.run(_run_stage(args))
     if code:
         raise SystemExit(code)
