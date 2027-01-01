@@ -35,6 +35,18 @@ def tenant_count(client, collection, tenant) -> int:
     ).count
 
 
+def delete_tenant_points(client, collection: str, tenant: str) -> int:
+    """Delete one tenant's points and return how many there were."""
+    count = tenant_count(client, collection, tenant)
+    if count:
+        client.delete(
+            collection_name=collection,
+            points_selector=models.FilterSelector(filter=tenant_filter(tenant)),
+            wait=True,
+        )
+    return count
+
+
 def point_id(tenant: str, chunk_id: str) -> str:
     """Stable Qdrant point id for a tenant chunk."""
     return str(uuid.uuid5(uuid.NAMESPACE_URL, f"{tenant}:{chunk_id}"))

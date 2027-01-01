@@ -44,8 +44,13 @@ class RagSession(BaseModel):
         return RagResponse(retrieval=result, tokens=self.answer(query, result))
 
 
+def bound_session(tenant: TenantConfig, client, embedder) -> RagSession:
+    """A tenant session over an already-open client and embedder."""
+    return RagSession(tenant=tenant, retrieve_fn=partial(retrieve, client=client, embedder=embedder))
+
+
 @contextmanager
 def local_session(tenant: TenantConfig):
     """Share the warmed client and embedder across sessions of one tenant."""
     with local_search() as (client, embedder):
-        yield RagSession(tenant=tenant, retrieve_fn=partial(retrieve, client=client, embedder=embedder))
+        yield bound_session(tenant, client, embedder)

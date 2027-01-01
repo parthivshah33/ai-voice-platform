@@ -1,6 +1,6 @@
 # Agent notes
 
-Current phase: Phase 4 agentic conversation under [ADR 0022](docs/adr/0022-agentic-conversation.md). The owner verified the text and voice prototype. Latency tables, concurrency and speech-provider comparison remain open in [docs/phase-4.md](docs/phase-4.md). Formal evals require an explicit owner request. Wait before Phase 5.
+Current phase: Phase 5 API, jobs database and worker under [ADR 0025](docs/adr/0025-sqlite-keys-jobs-yaml-tenants.md). See [docs/db-design.md](docs/db-design.md) and [docs/phase-5.md](docs/phase-5.md). The Phase 4 latency tables, concurrency and speech-provider comparison are deferred, not finished; they remain open in [docs/phase-4.md](docs/phase-4.md). Formal evals require an explicit owner request. Wait before Phase 6.
 
 Read first:
 

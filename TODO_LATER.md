@@ -13,7 +13,18 @@ From the development plan, section 7:
 - Hinglish
 - Automatic import checks
 
+Database follow-ups (Phase 5 kept these out, see `docs/db-design.md`):
+
+- A `conversations` table, or a persistent Agno database, with consent and retention rules.
+- `tenants` and `sources` tables to replace YAML writes.
+- Alembic migrations and Postgres.
+- Multiple workers, job retries and job cancellation.
+- Tenant deletion (must revoke that tenant's keys and delete its vectors) and browser-safe widget keys.
+
 Also deferred:
+
+- Finish the Phase 4 latency tables, concurrency check and speech-provider comparison.
+- Keep URLs in text chat replies. `speakable_text()` removes them for speech, which breaks commands such as `curl <url> | sh`.
 
 - Remove `notebooks/golden/` after owner approval.
 - Run Phase 2 retrieval smoke, DeepEval baselines, k/threshold sweeps, and the test split.

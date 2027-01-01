@@ -1,1 +1,1 @@
-"""Background ingestion jobs. Unused until Phase 5."""
+"""Background ingestion jobs. Run with python -m voicerag.worker."""

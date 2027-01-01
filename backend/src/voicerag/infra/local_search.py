@@ -4,8 +4,24 @@ from functools import partial
 
 from qdrant_client import QdrantClient
 
-from voicerag.core.config import load_agent_config, load_embedding_config, qdrant_url
+from voicerag.core.config import load_agent_config, load_embedding_config, load_ingestion_config, qdrant_url
 from voicerag.infra.embedder import get_embedder
+from voicerag.infra.vector_store import ensure_collection_exists
+
+
+def ensure_search_collection() -> None:
+    """Create the active collection only when it is missing, so a server can start empty."""
+    embedding = load_embedding_config()
+    ingestion = load_ingestion_config()
+    with closing(QdrantClient(url=qdrant_url(), timeout=60)) as client:
+        if not client.collection_exists(embedding.collection_name):
+            ensure_collection_exists(
+                client,
+                embedding.collection_name,
+                embedding.dimensions,
+                hnsw_m=ingestion.hnsw_m,
+                hnsw_ef_construct=ingestion.hnsw_ef_construct,
+            )
 
 
 @contextmanager

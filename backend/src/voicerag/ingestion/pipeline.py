@@ -15,9 +15,10 @@ from voicerag.core.config import (
     qdrant_url,
 )
 from voicerag.core.errors import VoiceragError
+from voicerag.core.models import IngestionSummary
 from voicerag.core.paths import repo_root
 from voicerag.infra.embedder import get_embedder
-from voicerag.infra.vector_store import delete_collection, replace_tenant_chunks
+from voicerag.infra.vector_store import delete_tenant_points, replace_tenant_chunks
 from voicerag.ingestion.chunker import chunk_pages
 from voicerag.ingestion.crawler import crawl_website
 
@@ -50,8 +51,7 @@ def purge_tenant_artifacts(tenant_id: str, output_dir: Path | None = None) -> li
     removed: list[str] = []
     root = repo_root() / "data"
     targets = [tenant_output_dir(tenant_id, output_dir)]
-    for pattern in (f"{tenant_id}_*.jsonl", f"*{tenant_id}*.jsonl"):
-        targets.extend(root.glob(pattern))
+    targets.extend(root.glob(f"{tenant_id}_*.jsonl"))
     seen: set[Path] = set()
     for target in targets:
         if target in seen:
@@ -67,21 +67,16 @@ def purge_tenant_artifacts(tenant_id: str, output_dir: Path | None = None) -> li
     return removed
 
 
-def purge_vector_store(collection: str | None = None) -> list[str]:
-    """Drop ingestion collections from Qdrant. Uses the active embedding collection by default."""
-    embedding = load_embedding_config()
-    names = [collection or embedding.collection_name]
-    dropped: list[str] = []
+def purge_tenant_vectors(tenant_id: str, collection: str | None = None) -> int:
+    """Delete one tenant's points from the shared collection. Other tenants stay."""
+    name = collection or load_embedding_config().collection_name
     client = QdrantClient(url=qdrant_url(), timeout=60)
     try:
-        for name in names:
-            if delete_collection(client, name):
-                dropped.append(name)
+        return delete_tenant_points(client, name, tenant_id)
     except Exception as exc:
         raise VoiceragError(f"Could not reach Qdrant at {qdrant_url()}: {exc}") from exc
     finally:
         client.close()
-    return dropped
 
 
 def document_text(chunk: dict) -> str:
@@ -96,7 +91,7 @@ def ingest_pages(
     pages: list[dict],
     variant: str | None = None,
     output_dir: Path | None = None,
-) -> dict:
+) -> IngestionSummary:
     """Chunk, embed, and upsert one tenant. Returns a short run summary."""
     ingestion = load_ingestion_config()
     tenant = load_tenant_config(tenant_id)
@@ -129,20 +124,20 @@ def ingest_pages(
             hnsw_m=ingestion.hnsw_m,
             hnsw_ef_construct=ingestion.hnsw_ef_construct,
         )
-        summary = {
-            "tenant_id": tenant.tenant_id,
-            "provider": embedding.provider,
-            "model_id": embedding.model_id,
-            "collection": embedding.collection_name,
-            "pages": len(pages),
-            "chunks": len(chunks),
-            "points": count,
-            "chunk_path": str(chunk_path),
-        }
+        summary = IngestionSummary(
+            tenant_id=tenant.tenant_id,
+            provider=embedding.provider,
+            model_id=embedding.model_id,
+            collection=embedding.collection_name,
+            pages=len(pages),
+            chunks=len(chunks),
+            points=count,
+            chunk_path=str(chunk_path),
+        )
         print(
             "Ingestion complete | "
-            f"provider={summary['provider']} collection={summary['collection']} "
-            f"chunks={summary['chunks']} points={summary['points']} "
+            f"provider={summary.provider} collection={summary.collection} "
+            f"chunks={summary.chunks} points={summary.points} "
             f"chunk_tokens={ingestion.chunk_tokens} overlap={ingestion.chunk_overlap}"
         )
         return summary
@@ -155,7 +150,7 @@ async def crawl_and_ingest(
     variant: str | None = "raw_markdown",
     output_dir: Path | None = None,
     max_pages_per_seed: int | None = None,
-) -> dict:
+) -> IngestionSummary:
     """Crawl a tenant website, save JSONL under data/, then chunk, embed, and upsert."""
     tenant = load_tenant_config(tenant_id)
     ingestion = load_ingestion_config()
@@ -165,8 +160,7 @@ async def crawl_and_ingest(
     write_jsonl(crawl_path, pages)
     print(f"Wrote crawl to {crawl_path}")
     summary = ingest_pages(tenant_id, pages, variant=variant, output_dir=output_dir)
-    summary["crawl_path"] = str(crawl_path)
-    return summary
+    return summary.model_copy(update={"crawl_path": str(crawl_path)})
 
 
 def ingest_from_crawl(
@@ -174,9 +168,8 @@ def ingest_from_crawl(
     crawl_path: Path,
     variant: str | None = "raw_markdown",
     output_dir: Path | None = None,
-) -> dict:
+) -> IngestionSummary:
     """Chunk, embed, and upsert from an existing crawl JSONL."""
     pages = load_pages(crawl_path)
     summary = ingest_pages(tenant_id, pages, variant=variant, output_dir=output_dir)
-    summary["crawl_path"] = str(crawl_path)
-    return summary
+    return summary.model_copy(update={"crawl_path": str(crawl_path)})

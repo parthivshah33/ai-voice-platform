@@ -1,0 +1,11 @@
+# Reference: docs/db-design.md
+# Keep the bind on loopback. The API has no TLS.
+host: 127.0.0.1
+port: 8000
+# Per API key, held in memory.
+requests_per_minute: 60
+# Open chats live in memory and are forgotten on restart.
+conversation_idle_seconds: 900
+max_conversations: 100
+# Phase 4 concurrency is untested.
+max_voice_calls: 1

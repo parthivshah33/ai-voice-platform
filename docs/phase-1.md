@@ -16,7 +16,7 @@ Replay an existing crawl without crawling again:
 python -m voicerag.ingestion --tenant zerodha --from-crawl data/zerodha/crawled_pages.jsonl --variant raw_markdown
 ```
 
-Fresh local and vector state before a full re-run:
+Fresh local and vector state before a full re-run. `--purge` and `--purge-only` delete only this tenant's files and Qdrant points; other tenants stay in the shared collection:
 
 ```powershell
 python -m voicerag.ingestion --tenant zerodha --purge-only

@@ -1,16 +1,24 @@
 """Load component YAML, tenant overrides, and environment switches."""
 from __future__ import annotations
 
+import ipaddress
 import os
+import tempfile
+import threading
 from pathlib import Path
 from typing import Annotated, Any, TypeVar
+from urllib.parse import urlsplit
 
 import yaml
 from dotenv import load_dotenv
 from pydantic import BaseModel, ConfigDict, Field, StringConstraints, ValidationError, field_validator, model_validator
 
-from voicerag.core.errors import ConfigError
+from voicerag.core.errors import ConfigError, TenantExistsError, UnsafeUrlError
+from voicerag.core.models import AddSourceRequest, CreateTenantRequest
 from voicerag.core.paths import config_dir, repo_root
+
+# Serializes tenant YAML writes inside one process. Run one API process.
+_tenant_write_lock = threading.Lock()
 
 
 def _read_yaml(path: Path) -> dict[str, Any]:
@@ -359,6 +367,27 @@ class VoiceConfig(BaseModel):
     interrupt_delay_seconds: float
 
 
+class ApiConfig(BaseModel):
+    """API bind address and in-memory limits."""
+
+    model_config = ConfigDict(frozen=True, extra="forbid")
+
+    host: str
+    port: int = Field(ge=1, le=65535)
+    requests_per_minute: int = Field(ge=1)
+    conversation_idle_seconds: float = Field(gt=0)
+    max_conversations: int = Field(ge=1)
+    max_voice_calls: int = Field(ge=1)
+
+
+class WorkerConfig(BaseModel):
+    """Job polling."""
+
+    model_config = ConfigDict(frozen=True, extra="forbid")
+
+    poll_seconds: float = Field(gt=0)
+
+
 class EvalsConfig(BaseModel):
     """Eval split, metrics, judge, and golden mapping."""
 
@@ -422,11 +451,16 @@ def load_ingestion_config() -> IngestionConfig:
     )
 
 
-def load_tenant_config(tenant_id: str) -> TenantConfig:
-    """Load tenant overrides from `backend/config/tenants/<tenant>.yaml`."""
+def tenant_path(tenant_id: str) -> Path:
+    """Return the YAML path for a tenant id, refusing anything that is a path."""
     if not tenant_id or any(c in tenant_id for c in "/\\:") or ".." in tenant_id:
         raise ConfigError("Invalid tenant identifier")
-    data = _read_yaml(config_dir() / "tenants" / f"{tenant_id}.yaml")
+    return config_dir() / "tenants" / f"{tenant_id}.yaml"
+
+
+def load_tenant_config(tenant_id: str) -> TenantConfig:
+    """Load tenant overrides from `backend/config/tenants/<tenant>.yaml`."""
+    data = _read_yaml(tenant_path(tenant_id))
     if str(data.get("tenant_id", "")) != tenant_id:
         raise ConfigError("Tenant identifier mismatch")
     display_name = str(data.get("display_name") or "").strip()
@@ -445,6 +479,87 @@ def load_tenant_config(tenant_id: str) -> TenantConfig:
         allow_hosts=list(data.get("allow_hosts") or []),
         policy_lines=policy_lines,
     )
+
+
+def _safe_hosts(url: str) -> list[str]:
+    """Check a crawl URL and return its host with and without `www.`."""
+    # Imported here because ingestion.urls imports this module.
+    from voicerag.ingestion.urls import is_safe_url
+
+    try:
+        safe = is_safe_url(url)
+        host = (urlsplit(url).hostname or "").lower()
+    except ValueError:
+        safe = False
+    if not safe:
+        raise UnsafeUrlError(f"Blocked unsafe URL: {url}")
+    try:
+        ipaddress.ip_address(host)
+        return [host]
+    except ValueError:
+        return [host, host[4:] if host.startswith("www.") else f"www.{host}"]
+
+
+def _hosts_for(urls: list[str], known: list[str] | None = None) -> list[str]:
+    hosts = list(known or [])
+    for url in urls:
+        hosts += _safe_hosts(url)
+    return list(dict.fromkeys(hosts))
+
+
+def _write_tenant(path: Path, data: dict[str, Any]) -> None:
+    """Replace a tenant YAML file in one step so readers never see half a file."""
+    text = yaml.safe_dump(data, sort_keys=False, allow_unicode=True)
+    handle, temp_name = tempfile.mkstemp(dir=path.parent, suffix=".tmp")
+    try:
+        with os.fdopen(handle, "w", encoding="utf-8") as stream:
+            stream.write(text)
+        os.replace(temp_name, path)
+    finally:
+        Path(temp_name).unlink(missing_ok=True)
+
+
+def create_tenant_config(request: CreateTenantRequest) -> TenantConfig:
+    """Write a new tenant YAML. Never overwrites an existing tenant."""
+    seeds = request.seed_urls or [request.site_url]
+    tenant = TenantConfig(
+        tenant_id=request.tenant_id,
+        display_name=request.display_name,
+        company_summary=request.company_summary,
+        site_url=request.site_url,
+        seed_urls=seeds,
+        collection_suffix=load_embedding_config().collection_name.removeprefix("chunks__"),
+        allow_hosts=_hosts_for([request.site_url, *seeds]),
+        policy_lines=request.policy_lines,
+    )
+    with _tenant_write_lock:
+        path = tenant_path(tenant.tenant_id)
+        if path.exists():
+            raise TenantExistsError(f"Tenant {tenant.tenant_id} already exists")
+        _write_tenant(path, tenant.model_dump(exclude_none=True))
+    return tenant
+
+
+def add_tenant_source(tenant_id: str, request: AddSourceRequest) -> TenantConfig:
+    """Add a seed URL and its host. Rewrites the YAML, so comments are lost."""
+    # Imported here because ingestion.urls imports this module.
+    from voicerag.ingestion.urls import normalize_url
+
+    new_hosts = _safe_hosts(request.url)
+    with _tenant_write_lock:
+        tenant = load_tenant_config(tenant_id)
+        path = tenant_path(tenant_id)
+        data = _read_yaml(path)
+        seeds = list(tenant.seed_urls)
+        if normalize_url(request.url) not in {normalize_url(seed) for seed in seeds}:
+            seeds.append(request.url)
+        # An empty allow list means any host, so list the existing ones before narrowing it.
+        known = tenant.allow_hosts or _hosts_for([tenant.site_url, *tenant.seed_urls])
+        data["seed_urls"] = seeds
+        data["allow_hosts"] = list(dict.fromkeys([*known, *new_hosts]))
+        updated = TenantConfig.model_validate(data)
+        _write_tenant(path, data)
+    return updated
 
 
 def load_embedding_config(provider: str | None = None) -> EmbeddingProviderConfig:
@@ -571,6 +686,16 @@ def load_guardrails_config() -> GuardrailsConfig:
 def load_voice_config() -> VoiceConfig:
     """Load local speech and delivery settings from `voice.yaml`."""
     return _load_component("voice", VoiceConfig)
+
+
+def load_api_config() -> ApiConfig:
+    """Load the API bind address and limits from `api.yaml`."""
+    return _load_component("api", ApiConfig)
+
+
+def load_worker_config() -> WorkerConfig:
+    """Load job polling settings from `worker.yaml`."""
+    return _load_component("worker", WorkerConfig)
 
 
 def load_generation_config(task_name: str = "generation") -> GenerationConfig:

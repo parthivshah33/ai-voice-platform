@@ -54,3 +54,4 @@ This folder records why the system looks the way it does. Format follows Michael
 | [0022](0022-agentic-conversation.md)                | Agno dialogue with tenant search                   | Accepted           | 2026-12-31 | A6, A7                     |
 | [0023](0023-iframe-embed-pipecat-client.md)         | Iframe embed with Pipecat client                   | Accepted           | 2026-12-31 | visitor widget, A8, A10    |
 | [0024](0024-chat-voice-honor-embedding-provider.md) | Chat and voice honor the embedding provider switch | Accepted           | 2026-12-31 | A5                         |
+| [0025](0025-sqlite-keys-jobs-yaml-tenants.md)       | SQLite for keys and jobs, YAML for tenants         | Accepted           | 2027-01-01 | A12, A9, A14, A18          |

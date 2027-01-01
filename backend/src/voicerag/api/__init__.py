@@ -1,1 +1,1 @@
-"""FastAPI routes and schemas. Unused until Phase 5."""
+"""FastAPI routes and schemas. Run with python -m voicerag.api."""

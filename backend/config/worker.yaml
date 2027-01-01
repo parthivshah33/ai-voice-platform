@@ -1,0 +1,3 @@
+# Reference: docs/db-design.md
+# Seconds the worker waits before looking for another queued job.
+poll_seconds: 2

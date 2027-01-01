@@ -10,7 +10,7 @@ from voicerag.ingestion.pipeline import (
     crawl_and_ingest,
     ingest_from_crawl,
     purge_tenant_artifacts,
-    purge_vector_store,
+    purge_tenant_vectors,
     tenant_output_dir,
 )
 
@@ -31,12 +31,12 @@ def build_parser() -> argparse.ArgumentParser:
     parser.add_argument(
         "--purge",
         action="store_true",
-        help="Delete this tenant's local artifacts and the active Qdrant collection before running",
+        help="Delete this tenant's local artifacts and Qdrant points before running",
     )
     parser.add_argument(
         "--purge-only",
         action="store_true",
-        help="Delete local artifacts and the active Qdrant collection, then exit",
+        help="Delete this tenant's local artifacts and Qdrant points, then exit",
     )
     return parser
 
@@ -57,10 +57,10 @@ def main(argv: list[str] | None = None) -> None:
         removed = purge_tenant_artifacts(args.tenant, output_dir=output_dir)
         for path in removed:
             print(f"Removed local artifact: {path}")
-        dropped = purge_vector_store()
-        for name in dropped:
-            print(f"Dropped Qdrant collection: {name}")
-        if not removed and not dropped:
+        points = purge_tenant_vectors(args.tenant)
+        if points:
+            print(f"Deleted {points} Qdrant points for tenant {args.tenant}")
+        if not removed and not points:
             print("Nothing to purge locally or in Qdrant.")
         if args.purge_only:
             return
