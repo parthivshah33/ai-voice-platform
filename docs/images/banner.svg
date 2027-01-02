@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-labelledby="title desc">
+  <title id="title">AI Voice Platform</title>
+  <desc id="desc">A spoken representative that answers only from a business website.</desc>
+  <rect width="1280" height="360" fill="#1b2430"/>
+  <rect x="0" y="0" width="8" height="360" fill="#e8b86d"/>
+  <g fill="none" stroke="#e8b86d" stroke-width="3" stroke-linecap="round">
+    <path d="M72 198c10-28 20-28 30 0s20 28 30 0 20-28 30 0 20 28 30 0"/>
+  </g>
+  <text x="72" y="118" fill="#e8b86d" font-family="Georgia, 'Times New Roman', serif" font-size="22" letter-spacing="1.5">AI VOICE PLATFORM</text>
+  <text x="72" y="178" fill="#f4efe6" font-family="Georgia, 'Times New Roman', serif" font-size="46">A company representative</text>
+  <text x="72" y="232" fill="#f4efe6" font-family="Georgia, 'Times New Roman', serif" font-size="46">that speaks from your website.</text>
+  <text x="72" y="292" fill="#c5c0b6" font-family="'Segoe UI', Arial, sans-serif" font-size="20">Sign up. Train on your pages. Paste one line. Visitors talk, and the agent answers only from that site.</text>
+</svg>

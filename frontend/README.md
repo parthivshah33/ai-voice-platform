@@ -1,25 +1,23 @@
 # Frontend
 
-This app is the visitor voice widget. The Phase 6 operator dashboard is still later.
+The owner dashboard and the visitor voice widget. Both talk to the FastAPI server.
 
-## Run the local widget
+## Run
 
-From the repository root, start Qdrant and the voice server, then this app:
+Start Qdrant, the API, and the worker from the project root, then:
 
-```powershell
-docker compose up -d qdrant
-.\backend\.venv\Scripts\Activate.ps1
-$env:HF_HUB_OFFLINE = "1"
-python -m voicerag.voice --tenant zerodha
-```
-
-```powershell
+```bash
 cd frontend
-copy .env.example .env.local
 npm install
 npm run dev
 ```
 
-Open [http://localhost:3000/demo](http://localhost:3000/demo). Full walkthrough: [docs/widget.md](../docs/widget.md). The Pipecat client at [http://localhost:7860/client/](http://localhost:7860/client/) stays available.
+Open [http://localhost:3000](http://localhost:3000).
 
-Public browser config is `NEXT_PUBLIC_VOICE_ORIGIN` only. Deepgram and OpenAI keys stay in the repository `.env` and never enter this app.
+## Settings
+
+Set `API_ORIGIN` and `PUBLIC_ORIGIN` in the server environment. The session token stays in an HttpOnly cookie.
+
+## API types
+
+With the API running, generate `src/lib/api-types.ts` with `npm run types`.

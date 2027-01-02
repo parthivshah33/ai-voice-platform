@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="620" viewBox="0 0 1280 620" role="img" aria-labelledby="title desc">
+  <title id="title">How a business and a visitor use the voice agent</title>
+  <desc id="desc">A business signs up, adds websites, trains the agent, and pastes a snippet. A visitor talks to the agent and gets answers grounded in that website.</desc>
+  <rect width="1280" height="620" fill="#f7f5f1"/>
+  <text x="48" y="58" fill="#1b2430" font-family="Georgia, 'Times New Roman', serif" font-size="32">From a website to a spoken representative</text>
+  <text x="48" y="90" fill="#5c6773" font-family="'Segoe UI', Arial, sans-serif" font-size="16">The business sets the agent up once. Visitors then talk to it on the company site.</text>
+
+  <text x="48" y="140" fill="#8a6a32" font-family="'Segoe UI', Arial, sans-serif" font-size="13" letter-spacing="1.4">THE BUSINESS SETS IT UP</text>
+
+  <g font-family="'Segoe UI', Arial, sans-serif">
+    <rect x="48" y="158" width="250" height="150" rx="16" fill="#ffffff" stroke="#d9d3c7"/>
+    <circle cx="78" cy="188" r="16" fill="#1b2430"/>
+    <text x="78" y="193" text-anchor="middle" fill="#f4efe6" font-size="14">1</text>
+    <text x="68" y="236" fill="#1b2430" font-size="20" font-family="Georgia, 'Times New Roman', serif">Signs up</text>
+    <text x="68" y="264" fill="#5c6773" font-size="15">Creates an account</text>
+    <text x="68" y="286" fill="#5c6773" font-size="15">and names the company</text>
+
+    <rect x="348" y="158" width="250" height="150" rx="16" fill="#ffffff" stroke="#d9d3c7"/>
+    <circle cx="378" cy="188" r="16" fill="#1b2430"/>
+    <text x="378" y="193" text-anchor="middle" fill="#f4efe6" font-size="14">2</text>
+    <text x="368" y="236" fill="#1b2430" font-size="20" font-family="Georgia, 'Times New Roman', serif">Adds pages</text>
+    <text x="368" y="264" fill="#5c6773" font-size="15">Chooses up to three</text>
+    <text x="368" y="286" fill="#5c6773" font-size="15">addresses on its site</text>
+
+    <rect x="648" y="158" width="250" height="150" rx="16" fill="#ffffff" stroke="#d9d3c7"/>
+    <circle cx="678" cy="188" r="16" fill="#1b2430"/>
+    <text x="678" y="193" text-anchor="middle" fill="#f4efe6" font-size="14">3</text>
+    <text x="668" y="236" fill="#1b2430" font-size="20" font-family="Georgia, 'Times New Roman', serif">Trains the agent</text>
+    <text x="668" y="264" fill="#5c6773" font-size="15">Crawl, chunk, embed,</text>
+    <text x="668" y="286" fill="#5c6773" font-size="15">and index those pages</text>
+
+    <rect x="948" y="158" width="284" height="150" rx="16" fill="#ffffff" stroke="#d9d3c7"/>
+    <circle cx="978" cy="188" r="16" fill="#1b2430"/>
+    <text x="978" y="193" text-anchor="middle" fill="#f4efe6" font-size="14">4</text>
+    <text x="968" y="236" fill="#1b2430" font-size="20" font-family="Georgia, 'Times New Roman', serif">Pastes a snippet</text>
+    <text x="968" y="264" fill="#5c6773" font-size="15">One script tag adds the</text>
+    <text x="968" y="286" fill="#5c6773" font-size="15">voice button to the site</text>
+  </g>
+
+  <g stroke="#c4b8a4" stroke-width="2" fill="none">
+    <path d="M298 233h50"/>
+    <path d="M598 233h50"/>
+    <path d="M898 233h50"/>
+  </g>
+
+  <text x="48" y="360" fill="#8a6a32" font-family="'Segoe UI', Arial, sans-serif" font-size="13" letter-spacing="1.4">A VISITOR USES IT</text>
+
+  <g font-family="'Segoe UI', Arial, sans-serif">
+    <rect x="48" y="378" width="560" height="170" rx="16" fill="#ffffff" stroke="#d9d3c7"/>
+    <circle cx="78" cy="408" r="16" fill="#1b2430"/>
+    <text x="78" y="413" text-anchor="middle" fill="#f4efe6" font-size="14">5</text>
+    <text x="68" y="456" fill="#1b2430" font-size="22" font-family="Georgia, 'Times New Roman', serif">Visitor talks to the agent</text>
+    <text x="68" y="488" fill="#5c6773" font-size="16">By voice, on the business website.</text>
+    <text x="68" y="514" fill="#5c6773" font-size="16">The visitor stays on the page for the whole call.</text>
+
+    <rect x="672" y="378" width="560" height="170" rx="16" fill="#1b2430"/>
+    <circle cx="702" cy="408" r="16" fill="#e8b86d"/>
+    <text x="702" y="413" text-anchor="middle" fill="#1b2430" font-size="14">6</text>
+    <text x="692" y="456" fill="#f4efe6" font-size="22" font-family="Georgia, 'Times New Roman', serif">Grounded answers</text>
+    <text x="692" y="488" fill="#c5c0b6" font-size="16">The agent answers only from that business’s website.</text>
+    <text x="692" y="514" fill="#c5c0b6" font-size="16">If the pages do not cover the question, it says so.</text>
+  </g>
+
+  <path d="M1090 308v40c0 16-12 30-30 30H608" stroke="#c4b8a4" stroke-width="2" fill="none"/>
+</svg>
