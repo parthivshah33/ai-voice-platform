@@ -78,9 +78,9 @@ class TenantWriteTests(unittest.TestCase):
     def test_a_failed_replace_leaves_no_partial_file(self) -> None:
         with patch("voicerag.core.config.os.replace", side_effect=OSError), self.assertRaises(OSError):
             create_tenant_config(request())
-        self.assertEqual(
-            sorted(path.name for path in (self.config / "tenants").iterdir()), ["zerodha.yaml"]
-        )
+        self.assertFalse((self.config / "tenants" / "acme.yaml").exists())
+        self.assertEqual(list((self.config / "tenants").glob("*.tmp")), [])
+        self.assertTrue((self.config / "tenants" / "zerodha.yaml").exists())
 
 
 if __name__ == "__main__":

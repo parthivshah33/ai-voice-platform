@@ -1,0 +1,12 @@
+# Build context for backend/Dockerfile. Allow only what the image needs, so no secrets or data get in.
+*
+!backend/pyproject.toml
+!backend/uv.lock
+!backend/config
+!backend/src
+!backend/scripts
+**/__pycache__
+**/*.egg-info
+# Businesses created on a laptop stay there. Zerodha is the committed demo tenant.
+backend/config/tenants/*
+!backend/config/tenants/zerodha.yaml

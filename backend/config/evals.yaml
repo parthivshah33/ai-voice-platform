@@ -1,6 +1,5 @@
-# Reference: Voice RAG Agent — Development Plan.md, decisions A13 and A16.
 # DeepEval judge is the eval task in llm.yaml. It stays a different model from generation.
-# OpenAI account caps and prepaid credit: docs/owner-openai.md
+# OpenAI account caps and prepaid credit apply to judge calls.
 # Golden column names are mapped here so a schema change is a YAML edit.
 
 split: dev

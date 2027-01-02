@@ -1,42 +1,17 @@
-import { readFile } from "node:fs/promises";
-import path from "node:path";
-import { parse } from "yaml";
+import "server-only";
 
-export type PublicTenantConfig = {
-  tenant_id: string;
-  display_name: string;
-  site_url: string;
-};
+import { ApiRequestError, apiRequest, type WidgetConfig } from "./api";
 
-const TENANT_ID = /^[A-Za-z0-9][A-Za-z0-9_-]*$/;
-
-function tenantsDir() {
-  return path.resolve(process.cwd(), "..", "backend", "config", "tenants");
-}
+const TENANT_ID = /^[a-z0-9][a-z0-9_-]{0,62}$/;
 
 export function isSafeTenantId(tenantId: string) {
-  return Boolean(tenantId) && TENANT_ID.test(tenantId) && !tenantId.includes("..");
+  return TENANT_ID.test(tenantId);
 }
 
-export async function loadPublicTenant(tenantId: string): Promise<PublicTenantConfig> {
+/** Public widget settings for one business. Throws ApiRequestError with status 404 when unknown. */
+export async function loadWidgetConfig(tenantId: string, clientIp: string | null): Promise<WidgetConfig> {
   if (!isSafeTenantId(tenantId)) {
-    throw new Error("Unknown tenant");
+    throw new ApiRequestError(404, "widget_not_found", "No business uses that widget id.");
   }
-
-  const file = path.join(tenantsDir(), `${tenantId}.yaml`);
-  const raw = await readFile(file, "utf8");
-  const data = parse(raw) as Record<string, unknown>;
-  const loadedId = String(data.tenant_id ?? "").trim();
-  const displayName = String(data.display_name ?? "").trim();
-  const siteUrl = String(data.site_url ?? "").trim();
-
-  if (loadedId !== tenantId || !displayName || !siteUrl) {
-    throw new Error("Unknown tenant");
-  }
-
-  return {
-    tenant_id: loadedId,
-    display_name: displayName,
-    site_url: siteUrl,
-  };
+  return apiRequest<WidgetConfig>(`/v1/widget/${tenantId}`, { clientIp });
 }

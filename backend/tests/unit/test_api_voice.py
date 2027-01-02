@@ -1,6 +1,7 @@
 """Real SDP negotiation on loopback. The call pipeline itself is replaced."""
 import asyncio
 import unittest
+from unittest.mock import patch
 
 from aiortc import RTCConfiguration, RTCPeerConnection
 
@@ -86,6 +87,53 @@ class ApiVoiceTests(unittest.TestCase):
         self.assertEqual(self.calls, [])
         self.sdp = good
         self.assertEqual(self.offer(self.alpha).status_code, 200)
+
+
+class VoiceWatchTests(unittest.TestCase):
+    def test_a_call_that_never_connects_gives_its_line_back(self) -> None:
+        async def run_call(_connection, _session, _key):
+            await asyncio.sleep(60)
+
+        api = ApiFixture(self, run_call=run_call, voice_connect_seconds=0.2)
+        body = {"sdp": asyncio.run(_offer()), "type": "offer"}
+        alpha, beta = auth(api.keys["alpha"]), auth(api.keys["beta"])
+        with patch("voicerag.api.voice._WATCH_SECONDS", 0.05), patch("voicerag.api.voice._HANGUP_SECONDS", 0.1):
+            self.assertEqual(api.client.post("/v1/voice/offer", json=body, headers=alpha).status_code, 200)
+            calls = api.app.state.services.calls
+
+            async def wait_for_hangup() -> None:
+                await asyncio.wait(set(calls.tasks), timeout=10)
+
+            api.client.portal.call(wait_for_hangup)
+        self.assertEqual((len(calls.tasks), calls.owners), (0, {}))
+        self.assertEqual(api.client.post("/v1/voice/offer", json=body, headers=beta).status_code, 200)
+
+    def test_a_connected_call_is_hung_up_only_after_it_goes_quiet(self) -> None:
+        api = ApiFixture(self, voice_silence_seconds=0.2)
+        calls = api.app.state.services.calls
+
+        class Connection:
+            answering = True
+            hung_up = False
+
+            def is_connected(self):
+                return self.answering
+
+            async def disconnect(self):
+                self.hung_up = True
+
+        async def scenario() -> tuple[bool, bool]:
+            connection = Connection()
+            call = asyncio.create_task(asyncio.sleep(60))
+            watch = asyncio.create_task(calls._watch(connection, call))
+            await asyncio.sleep(0.4)
+            while_answering = connection.hung_up
+            connection.answering = False
+            await asyncio.wait_for(watch, 5)
+            return while_answering, connection.hung_up
+
+        with patch("voicerag.api.voice._WATCH_SECONDS", 0.05), patch("voicerag.api.voice._HANGUP_SECONDS", 0.1):
+            self.assertEqual(api.client.portal.call(scenario), (False, True))
 
 
 class VoiceUnavailableTests(unittest.TestCase):

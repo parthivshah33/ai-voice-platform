@@ -18,12 +18,12 @@ import {
 } from "react";
 
 import { Button } from "@/components/ui/button";
-import { voiceOrigin } from "@/lib/voice";
 
 type PublicTenant = {
   tenant_id: string;
   display_name: string;
   site_url: string;
+  ice_servers: { urls: string; username?: string | null; credential?: string | null }[];
 };
 
 type Line = {
@@ -47,7 +47,8 @@ const MIC_BLOCKED =
 const CALL_BUSY = "A call is already in progress. Try again in a moment.";
 const CALL_ENDED = "The call ended. Start a new conversation.";
 const CONNECT_FAILED =
-  "The call could not start. Check the voice server, then try again.";
+  "The call could not start. Check your connection, then try again.";
+const CALLS_OFF = "Calls are unavailable right now. Try again later.";
 
 function formatTimer(totalSeconds: number) {
   const minutes = Math.floor(totalSeconds / 60);
@@ -93,9 +94,11 @@ function WaveMark() {
 function WidgetPanel({
   tenant,
   embedded,
+  inline,
 }: {
   tenant: PublicTenant;
   embedded: boolean;
+  inline: boolean;
 }) {
   const client = usePipecatClient();
   const panelRef = useRef<HTMLElement>(null);
@@ -109,8 +112,9 @@ function WidgetPanel({
   const inCall = state !== "idle" && state !== "ended" && state !== "error";
 
   useEffect(() => {
-    panelRef.current?.focus();
-  }, []);
+    // Inside the dashboard the widget is one part of a page, so it must not take focus.
+    if (!inline) panelRef.current?.focus();
+  }, [inline]);
 
   useEffect(() => {
     if (!callStartedAt) return;
@@ -204,20 +208,29 @@ function WidgetPanel({
     }
     try {
       setCallStartedAt(Date.now());
-      await client.startBotAndConnect({
-        endpoint: `${voiceOrigin()}/start`,
-        requestData: { transport: "webrtc" },
+      await client.connect({
+        webrtcRequestParams: {
+          endpoint: `/api/widget/${encodeURIComponent(tenant.tenant_id)}/offer`,
+        },
+        iceConfig: {
+          iceServers: tenant.ice_servers.map((server) => ({
+            urls: server.urls,
+            username: server.username ?? undefined,
+            credential: server.credential ?? undefined,
+          })),
+        },
       });
       setState("listening");
     } catch (caught) {
       setCallStartedAt(null);
-      const message =
-        caught instanceof Error ? caught.message.toLowerCase() : "";
+      const status = (caught as { status?: number } | null)?.status;
       setState("error");
       setError(
-        message.includes("already") || message.includes("busy")
+        status === 409
           ? CALL_BUSY
-          : CONNECT_FAILED,
+          : status === 424
+            ? CALLS_OFF
+            : CONNECT_FAILED,
       );
       try {
         await client.disconnect();
@@ -225,7 +238,7 @@ function WidgetPanel({
         /* The next Start creates a fresh call. */
       }
     }
-  }, [client]);
+  }, [client, tenant]);
 
   const endCall = useCallback(async () => {
     if (!client) return;
@@ -252,22 +265,22 @@ function WidgetPanel({
         <p id="widget-tenant" className="widget-tenant" translate="no">
           {tenant.display_name}
         </p>
-        <Button
-          type="button"
-          variant="ghost"
-          className="widget-end"
-          onClick={() => {
-            if (inCall) {
-              void endCall();
-              return;
-            }
-            if (embedded) {
+        {inCall || (embedded && !inline) ? (
+          <Button
+            type="button"
+            variant="ghost"
+            className="widget-end"
+            onClick={() => {
+              if (inCall) {
+                void endCall();
+                return;
+              }
               window.parent.postMessage({ type: "voicerag:minimize" }, "*");
-            }
-          }}
-        >
-          End
-        </Button>
+            }}
+          >
+            {inCall ? "End" : "Close"}
+          </Button>
+        ) : null}
       </header>
 
       <div className="widget-status-field">
@@ -351,12 +364,21 @@ function ConnectingPanel() {
   );
 }
 
+function frameClass(embedded: boolean, inline: boolean) {
+  if (inline) return "widget-inline";
+  return embedded ? "widget-embed" : "widget-stage";
+}
+
 export function VoiceWidget({
   tenantId,
-  embedded,
+  embedded = false,
+  inline = false,
 }: {
   tenantId: string;
-  embedded: boolean;
+  /** Loaded in the snippet's iframe. */
+  embedded?: boolean;
+  /** Part of the dashboard page. */
+  inline?: boolean;
 }) {
   const mounted = useSyncExternalStore(
     subscribeToNothing,
@@ -365,20 +387,24 @@ export function VoiceWidget({
   );
   if (!mounted) {
     return (
-      <div className={embedded ? "widget-embed" : "widget-stage"}>
+      <div className={frameClass(embedded, inline)}>
         <ConnectingPanel />
       </div>
     );
   }
-  return <MountedVoiceWidget tenantId={tenantId} embedded={embedded} />;
+  return (
+    <MountedVoiceWidget tenantId={tenantId} embedded={embedded} inline={inline} />
+  );
 }
 
 function MountedVoiceWidget({
   tenantId,
   embedded,
+  inline,
 }: {
   tenantId: string;
   embedded: boolean;
+  inline: boolean;
 }) {
   const [tenant, setTenant] = useState<PublicTenant | null>(null);
   const [loadError, setLoadError] = useState<string | null>(null);
@@ -404,7 +430,7 @@ function MountedVoiceWidget({
       .catch(() => {
         if (!cancelled)
           setLoadError(
-            "This company widget is unavailable. Check the tenant name.",
+            "This widget is unavailable. Check the data-tenant value in the snippet.",
           );
       });
     return () => {
@@ -431,12 +457,10 @@ function MountedVoiceWidget({
     }
     return (
       <PipecatClientProvider client={client}>
-        <WidgetPanel tenant={tenant} embedded={embedded} />
+        <WidgetPanel tenant={tenant} embedded={embedded} inline={inline} />
       </PipecatClientProvider>
     );
-  }, [client, embedded, loadError, tenant]);
+  }, [client, embedded, inline, loadError, tenant]);
 
-  return (
-    <div className={embedded ? "widget-embed" : "widget-stage"}>{body}</div>
-  );
+  return <div className={frameClass(embedded, inline)}>{body}</div>;
 }

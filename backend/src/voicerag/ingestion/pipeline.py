@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import json
 import shutil
+from collections.abc import Callable
 from pathlib import Path
 
 import numpy as np
@@ -14,8 +15,8 @@ from voicerag.core.config import (
     load_tenant_config,
     qdrant_url,
 )
-from voicerag.core.errors import VoiceragError
-from voicerag.core.models import IngestionSummary
+from voicerag.core.errors import NoContentError, VoiceragError
+from voicerag.core.models import IngestionSummary, JobStage
 from voicerag.core.paths import repo_root
 from voicerag.infra.embedder import get_embedder
 from voicerag.infra.vector_store import delete_tenant_points, replace_tenant_chunks
@@ -99,7 +100,7 @@ def ingest_pages(
     output_dir = tenant_output_dir(tenant_id, output_dir)
     chunks = chunk_pages(pages, tenant.tenant_id, ingestion, variant=variant)
     if not chunks:
-        raise RuntimeError("Chunker produced no chunks")
+        raise NoContentError("Chunker produced no chunks")
 
     chunk_path = output_dir / "chunks.jsonl"
     write_jsonl(chunk_path, chunks)
@@ -150,15 +151,20 @@ async def crawl_and_ingest(
     variant: str | None = "raw_markdown",
     output_dir: Path | None = None,
     max_pages_per_seed: int | None = None,
+    on_stage: Callable[[JobStage], None] | None = None,
 ) -> IngestionSummary:
     """Crawl a tenant website, save JSONL under data/, then chunk, embed, and upsert."""
     tenant = load_tenant_config(tenant_id)
     ingestion = load_ingestion_config()
     output_dir = tenant_output_dir(tenant_id, output_dir)
+    if on_stage:
+        on_stage("crawling")
     pages = await crawl_website(tenant, ingestion, max_pages_per_seed=max_pages_per_seed)
     crawl_path = output_dir / "crawled_pages.jsonl"
     write_jsonl(crawl_path, pages)
     print(f"Wrote crawl to {crawl_path}")
+    if on_stage:
+        on_stage("indexing")
     summary = ingest_pages(tenant_id, pages, variant=variant, output_dir=output_dir)
     return summary.model_copy(update={"crawl_path": str(crawl_path)})
 

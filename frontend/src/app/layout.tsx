@@ -17,7 +17,7 @@ const plex = IBM_Plex_Sans({
 
 export const metadata: Metadata = {
   title: "Company representative",
-  description: "Spoken company representative widget",
+  description: "A voice agent for your website that answers from your own pages",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

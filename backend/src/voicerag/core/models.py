@@ -2,7 +2,7 @@
 from datetime import datetime, timezone
 from typing import Annotated, Literal, NewType
 
-from pydantic import AfterValidator, BaseModel, ConfigDict, Field, StringConstraints, field_validator
+from pydantic import AfterValidator, BaseModel, BeforeValidator, ConfigDict, Field, StringConstraints, field_validator
 
 TenantId = NewType("TenantId", str)
 
@@ -12,8 +12,16 @@ def _as_utc(value: datetime) -> datetime:
     return value if value.tzinfo else value.replace(tzinfo=timezone.utc)
 
 
+def _with_scheme(value):
+    # People type "acme.com". Assume HTTPS when no scheme is given.
+    if isinstance(value, str) and value.strip() and "://" not in value:
+        return f"https://{value.strip()}"
+    return value
+
+
 UtcDatetime = Annotated[datetime, AfterValidator(_as_utc)]
 JobStatus = Literal["queued", "running", "succeeded", "failed"]
+JobStage = Literal["crawling", "indexing"]
 
 # A tenant id becomes a file and folder name, so keep it a plain slug.
 TENANT_ID_PATTERN = r"^[a-z0-9][a-z0-9_-]{0,62}$"
@@ -21,7 +29,13 @@ WINDOWS_RESERVED_NAMES = frozenset(
     {"con", "prn", "aux", "nul", *(f"com{n}" for n in range(10)), *(f"lpt{n}" for n in range(10))}
 )
 Url = Annotated[str, StringConstraints(strip_whitespace=True, min_length=1, max_length=2048)]
+TypedUrl = Annotated[Url, BeforeValidator(_with_scheme)]
 PolicyLine = Annotated[str, StringConstraints(strip_whitespace=True, min_length=1, max_length=500)]
+Email = Annotated[
+    str,
+    StringConstraints(strip_whitespace=True, to_lower=True, max_length=254, pattern=r"^[^@\s]+@[^@\s]+\.[^@\s]+$"),
+]
+Password = Annotated[str, StringConstraints(min_length=10, max_length=200)]
 
 
 class Chunk(BaseModel):
@@ -123,6 +137,26 @@ class CreatedApiKey(ApiKeyRecord):
     key: str
 
 
+class UserRecord(BaseModel):
+    """A business login without its password hash."""
+
+    model_config = ConfigDict(frozen=True, from_attributes=True)
+
+    id: str
+    tenant_id: str
+    email: str
+    created_at: UtcDatetime
+
+
+class SessionToken(BaseModel):
+    """A new login session. The plaintext token exists only here."""
+
+    model_config = ConfigDict(frozen=True)
+
+    token: str
+    expires_at: UtcDatetime
+
+
 class IngestionJobRecord(BaseModel):
     """One ingestion job as stored."""
 
@@ -131,6 +165,7 @@ class IngestionJobRecord(BaseModel):
     id: str
     tenant_id: str
     status: JobStatus
+    stage: JobStage | None = None
     max_pages: int | None = None
     pages: int | None = None
     chunks: int | None = None

@@ -1,4 +1,3 @@
-# Reference: docs/db-design.md
 # Keep the bind on loopback. The API has no TLS.
 host: 127.0.0.1
 port: 8000
@@ -9,3 +8,18 @@ conversation_idle_seconds: 900
 max_conversations: 100
 # Phase 4 concurrency is untested.
 max_voice_calls: 1
+# Free the line when a browser never connects, or stops sending its keep-alive.
+voice_connect_seconds: 20
+voice_silence_seconds: 10
+# A caller who has just hung up releases the line in about a second.
+voice_busy_wait_seconds: 3
+
+# Admin webapp.
+max_sources: 3
+session_days: 7
+# Login and signup attempts per client address.
+auth_attempts_per_minute: 10
+# Written into every tenant created by signup.
+default_policy_lines:
+  - If the website text does not cover the question, say you do not know.
+  - Do not discuss other companies' products or services.

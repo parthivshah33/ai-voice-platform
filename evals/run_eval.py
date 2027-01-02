@@ -1,6 +1,6 @@
 """CLI: python -m evals.run_eval --stage retrieval|generation|generator|rag|full.
 
-OpenAI billing and free daily caps (generation eval cost estimates): docs/owner-openai.md.
+OpenAI billing and free daily caps apply to generation eval cost estimates.
 """
 from __future__ import annotations
 

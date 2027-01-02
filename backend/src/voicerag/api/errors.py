@@ -9,7 +9,14 @@ from fastapi.responses import JSONResponse
 from starlette.exceptions import HTTPException
 
 from voicerag.api.schemas import ErrorBody, ErrorResponse
-from voicerag.core.errors import ActiveJobError, ConfigError, TenantExistsError, UnsafeUrlError
+from voicerag.core.errors import (
+    AccountExistsError,
+    ActiveJobError,
+    ConfigError,
+    SourceLimitError,
+    TenantExistsError,
+    UnsafeUrlError,
+)
 
 logger = logging.getLogger(__name__)
 
@@ -58,6 +65,12 @@ def install_error_handlers(app: FastAPI) -> None:
     async def unsafe_url(_: Request, __: UnsafeUrlError):
         return error_response(422, "unsafe_url", "A URL is blocked as unsafe.")
 
+    async def account_exists(_: Request, __: AccountExistsError):
+        return error_response(409, "email_taken", "That email already has an account. Sign in instead.")
+
+    async def source_limit(_: Request, error: SourceLimitError):
+        return error_response(422, "source_limit", f"{error}.")
+
     async def not_configured(_: Request, error: ConfigError):
         logger.error("Configuration error: %s", error)
         return error_response(503, "not_configured", "The server is not configured for this request.")
@@ -72,6 +85,8 @@ def install_error_handlers(app: FastAPI) -> None:
         (TenantExistsError, tenant_exists),
         (ActiveJobError, job_active),
         (UnsafeUrlError, unsafe_url),
+        (AccountExistsError, account_exists),
+        (SourceLimitError, source_limit),
         (ConfigError, not_configured),
         (Exception, internal_error),
     ):

@@ -2,8 +2,8 @@
 # Switch a task by editing tasks.<task>.provider and model_id.
 # APP_ENV=production ignores tasks.* and uses the production.* OpenAI blocks.
 # Groq free quota is about 10 RPM per model; use it for testing.
-# OpenRouter may rate-limit. OpenAI billing and free daily caps: docs/owner-openai.md
-# Resilience fields are loaded but not applied yet (see TODO_LATER.md).
+# OpenRouter may rate-limit. OpenAI billing and free daily caps apply.
+# Resilience fields are loaded but not applied yet.
 
 providers:
   groq:

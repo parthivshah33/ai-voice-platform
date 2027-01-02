@@ -19,7 +19,7 @@ function serverSearch() {
 export default function WidgetPage() {
   const search = useSyncExternalStore(subscribe, readSearch, serverSearch);
   const params = new URLSearchParams(search);
-  const tenant = params.get("tenant")?.trim() || "zerodha";
+  const tenant = params.get("tenant")?.trim() ?? "";
   const embedded = params.get("embedded") === "1";
 
   return <VoiceWidget tenantId={tenant} embedded={embedded} />;

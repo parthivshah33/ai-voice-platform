@@ -1,0 +1,79 @@
+# One-server deployment. Linux only: calls need host networking.
+#   docker compose -f compose.prod.yaml up -d --build
+name: voicerag
+
+x-backend: &backend
+  build:
+    context: .
+    dockerfile: backend/Dockerfile
+  image: voicerag-backend
+  network_mode: host
+  restart: unless-stopped
+  env_file: .env
+  environment:
+    QDRANT_URL: http://127.0.0.1:6333
+    HF_HOME: /app/.hf-cache
+    # Required here: a public server without a code lets anyone spend your API credit.
+    SIGNUP_CODE: ${SIGNUP_CODE:?Set SIGNUP_CODE in .env}
+    STUN_URL: ${STUN_URL:-stun:stun.l.google.com:19302}
+  volumes:
+    - app_data:/app/data
+    - tenants:/app/backend/config/tenants
+    - hf_cache:/app/.hf-cache
+
+services:
+  qdrant:
+    image: qdrant/qdrant:v1.20.3
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:6333:6333"
+    volumes:
+      - qdrant_data:/qdrant/storage
+
+  api:
+    <<: *backend
+    command: ["python", "-m", "voicerag.api"]
+    depends_on: [qdrant]
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/v1/health', timeout=5)
+      interval: 30s
+      timeout: 10s
+      # The first start downloads the embedding model.
+      start_period: 10m
+
+  worker:
+    <<: *backend
+    command: ["python", "-m", "voicerag.worker"]
+    depends_on: [qdrant]
+
+  web:
+    build: ./frontend
+    image: voicerag-web
+    network_mode: host
+    restart: unless-stopped
+    environment:
+      API_ORIGIN: http://127.0.0.1:8000
+      PUBLIC_ORIGIN: https://${DOMAIN:?Set DOMAIN in .env}
+
+  caddy:
+    image: caddy:2.10-alpine
+    network_mode: host
+    restart: unless-stopped
+    environment:
+      DOMAIN: ${DOMAIN:?Set DOMAIN in .env}
+    volumes:
+      - ./deploy/Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+
+volumes:
+  app_data:
+  tenants:
+  hf_cache:
+  qdrant_data:
+  caddy_data:
+  caddy_config:

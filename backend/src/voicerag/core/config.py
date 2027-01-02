@@ -13,8 +13,8 @@ import yaml
 from dotenv import load_dotenv
 from pydantic import BaseModel, ConfigDict, Field, StringConstraints, ValidationError, field_validator, model_validator
 
-from voicerag.core.errors import ConfigError, TenantExistsError, UnsafeUrlError
-from voicerag.core.models import AddSourceRequest, CreateTenantRequest
+from voicerag.core.errors import ConfigError, SourceLimitError, TenantExistsError, UnsafeUrlError
+from voicerag.core.models import AddSourceRequest, CreateTenantRequest, PolicyLine
 from voicerag.core.paths import config_dir, repo_root
 
 # Serializes tenant YAML writes inside one process. Run one API process.
@@ -378,6 +378,45 @@ class ApiConfig(BaseModel):
     conversation_idle_seconds: float = Field(gt=0)
     max_conversations: int = Field(ge=1)
     max_voice_calls: int = Field(ge=1)
+    # Hang up a call that has not connected, or has gone quiet, for this long.
+    voice_connect_seconds: float = Field(gt=0)
+    voice_silence_seconds: float = Field(gt=0)
+    # How long a new caller waits for a line that is just closing.
+    voice_busy_wait_seconds: float = Field(ge=0)
+    max_sources: int = Field(ge=1, le=20)
+    session_days: int = Field(ge=1)
+    default_policy_lines: list[PolicyLine] = Field(min_length=1, max_length=20)
+    # Login and signup attempts per client address.
+    auth_attempts_per_minute: int = Field(ge=1)
+
+
+class IceServerConfig(BaseModel):
+    """One STUN or TURN server for WebRTC calls."""
+
+    model_config = ConfigDict(frozen=True)
+
+    urls: str
+    username: str | None = None
+    credential: str | None = None
+
+
+def load_ice_servers() -> list[IceServerConfig]:
+    """Read optional STUN_URL and TURN_* settings from the environment."""
+    load_environment()
+    servers = []
+    stun = os.getenv("STUN_URL", "").strip()
+    if stun:
+        servers.append(IceServerConfig(urls=stun))
+    turn = os.getenv("TURN_URL", "").strip()
+    if turn:
+        servers.append(
+            IceServerConfig(
+                urls=turn,
+                username=os.getenv("TURN_USERNAME", "").strip() or None,
+                credential=os.getenv("TURN_CREDENTIAL", "").strip() or None,
+            )
+        )
+    return servers
 
 
 class WorkerConfig(BaseModel):
@@ -540,7 +579,39 @@ def create_tenant_config(request: CreateTenantRequest) -> TenantConfig:
     return tenant
 
 
-def add_tenant_source(tenant_id: str, request: AddSourceRequest) -> TenantConfig:
+def delete_tenant_config(tenant_id: str) -> None:
+    """Remove a tenant YAML. Used to undo a signup that could not finish."""
+    with _tenant_write_lock:
+        tenant_path(tenant_id).unlink(missing_ok=True)
+
+
+def set_tenant_sources(tenant_id: str, urls: list[str], max_sources: int) -> TenantConfig:
+    """Replace the seed list and its allowed hosts. An unchanged list writes nothing."""
+    # Imported here because ingestion.urls imports this module.
+    from voicerag.ingestion.urls import normalize_url
+
+    unique = list({normalize_url(url): url for url in urls}.values())
+    if not unique or len(unique) > max_sources:
+        raise SourceLimitError(f"Give between 1 and {max_sources} URLs")
+    wanted = {normalize_url(url) for url in unique}
+    current = load_tenant_config(tenant_id)
+    if wanted == {normalize_url(url) for url in current.seed_urls}:
+        return current
+    hosts = _hosts_for(unique)
+    with _tenant_write_lock:
+        load_tenant_config(tenant_id)
+        path = tenant_path(tenant_id)
+        data = _read_yaml(path)
+        data["seed_urls"] = unique
+        data["allow_hosts"] = hosts
+        updated = TenantConfig.model_validate(data)
+        _write_tenant(path, data)
+    return updated
+
+
+def add_tenant_source(
+    tenant_id: str, request: AddSourceRequest, max_sources: int | None = None
+) -> TenantConfig:
     """Add a seed URL and its host. Rewrites the YAML, so comments are lost."""
     # Imported here because ingestion.urls imports this module.
     from voicerag.ingestion.urls import normalize_url
@@ -552,6 +623,8 @@ def add_tenant_source(tenant_id: str, request: AddSourceRequest) -> TenantConfig
         data = _read_yaml(path)
         seeds = list(tenant.seed_urls)
         if normalize_url(request.url) not in {normalize_url(seed) for seed in seeds}:
+            if max_sources is not None and len(seeds) >= max_sources:
+                raise SourceLimitError(f"At most {max_sources} URLs are allowed")
             seeds.append(request.url)
         # An empty allow list means any host, so list the existing ones before narrowing it.
         known = tenant.allow_hosts or _hosts_for([tenant.site_url, *tenant.seed_urls])

@@ -6,7 +6,11 @@
   }
   if (!current) return;
 
-  var tenant = current.getAttribute("data-tenant") || "zerodha";
+  var tenant = current.getAttribute("data-tenant");
+  if (!tenant) {
+    console.warn("voicerag: add data-tenant to the embed script tag.");
+    return;
+  }
   var origin = new URL(current.src, window.location.href).origin;
   var open = false;
   var iframe = null;

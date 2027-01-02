@@ -5,10 +5,22 @@ from typing import Literal
 
 from pydantic import AliasChoices, BaseModel, ConfigDict, Field, JsonValue, field_validator
 
-from voicerag.core.models import AddSourceRequest, CreateTenantRequest, IngestionJobRecord, JobStatus
+from voicerag.core.config import IceServerConfig
+from voicerag.core.models import (
+    AddSourceRequest,
+    CreateTenantRequest,
+    Email,
+    IngestionJobRecord,
+    JobStatus,
+    Password,
+    TypedUrl,
+    UtcDatetime,
+)
 
 __all__ = [
     "AddSourceRequest",
+    "AuthOptionsResponse",
+    "Caller",
     "ChatAnswerEvent",
     "ChatErrorEvent",
     "ChatRequest",
@@ -21,12 +33,18 @@ __all__ = [
     "IceCandidateModel",
     "IngestionAcceptedResponse",
     "IngestionJobRecord",
+    "LoginRequest",
+    "MeResponse",
+    "ReplaceSourcesRequest",
+    "SessionResponse",
+    "SignupRequest",
     "SourceResponse",
     "TenantCreatedResponse",
     "VoiceOfferRequest",
     "VoiceOfferResponse",
     "VoicePatchRequest",
     "VoicePatchResponse",
+    "WidgetResponse",
 ]
 
 
@@ -45,6 +63,66 @@ class ErrorBody(_Response):
 
 class ErrorResponse(_Response):
     error: ErrorBody
+
+
+class Caller(_Response):
+    """Who sent a request: an API key or a logged-in user."""
+
+    id: str
+    tenant_id: str
+
+
+class SignupRequest(_Request):
+    company_name: str = Field(min_length=1, max_length=200)
+    website_url: TypedUrl
+    email: Email
+    password: Password
+    access_code: str | None = Field(default=None, max_length=200)
+
+    @field_validator("company_name")
+    @classmethod
+    def _not_blank(cls, value: str) -> str:
+        if not value.strip():
+            raise ValueError("Enter your company name")
+        return value.strip()
+
+
+class LoginRequest(_Request):
+    email: str = Field(min_length=1, max_length=254)
+    password: str = Field(min_length=1, max_length=200)
+
+
+class SessionResponse(_Response):
+    token: str
+    expires_at: UtcDatetime
+    tenant_id: str
+
+
+class AuthOptionsResponse(_Response):
+    access_code_required: bool
+
+
+class MeResponse(_Response):
+    tenant_id: str
+    company_name: str
+    email: str
+    site_url: str
+    seed_urls: list[str]
+    max_sources: int
+    latest_job: IngestionJobRecord | None
+    # True once the agent has indexed text to answer from.
+    has_content: bool
+
+
+class ReplaceSourcesRequest(_Request):
+    urls: list[TypedUrl] = Field(min_length=1, max_length=20)
+
+
+class WidgetResponse(_Response):
+    tenant_id: str
+    display_name: str
+    site_url: str
+    ice_servers: list[IceServerConfig]
 
 
 class TenantCreatedResponse(_Response):

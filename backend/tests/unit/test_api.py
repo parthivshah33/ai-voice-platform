@@ -78,6 +78,11 @@ class ApiTests(unittest.TestCase):
         too_many = self.client.post("/v1/ingestions", json={"max_pages": 100000}, headers=self.beta)
         self.assert_error(too_many, 422, "invalid_request")
 
+    def test_the_api_description_can_be_generated(self) -> None:
+        paths = self.client.get("/openapi.json").json()["paths"]
+        self.assertIn("/v1/chat", paths)
+        self.assertIn("/v1/widget/{tenant_id}/voice/offer", paths)
+
     def test_framework_errors_use_the_same_shape(self) -> None:
         self.assert_error(self.client.get("/v1/nothing"), 404, "not_found")
         self.assert_error(self.client.delete("/v1/health"), 405, "method_not_allowed")

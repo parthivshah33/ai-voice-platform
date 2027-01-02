@@ -19,3 +19,15 @@ class TenantExistsError(ConfigError):
 
 class ActiveJobError(VoiceragError):
     """Raised when a tenant already has a queued or running job."""
+
+
+class AccountExistsError(VoiceragError):
+    """Raised when an email or tenant already has a login."""
+
+
+class SourceLimitError(VoiceragError):
+    """Raised when a tenant would exceed its website URL limit."""
+
+
+class NoContentError(VoiceragError, RuntimeError):
+    """Raised when a crawl yields no text to index."""

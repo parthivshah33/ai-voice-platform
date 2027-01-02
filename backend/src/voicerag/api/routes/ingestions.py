@@ -5,10 +5,9 @@ from fastapi import APIRouter, Depends, Request
 
 from voicerag.api.auth import require_tenant
 from voicerag.api.errors import ApiError
-from voicerag.api.schemas import CreateIngestionRequest, IngestionAcceptedResponse, IngestionJobRecord
+from voicerag.api.schemas import Caller, CreateIngestionRequest, IngestionAcceptedResponse, IngestionJobRecord
 from voicerag.core.config import load_ingestion_config
-from voicerag.core.models import ApiKeyRecord
-from voicerag.infra.database import create_job, get_job
+from voicerag.infra.database import create_job, get_job, list_jobs
 
 router = APIRouter(prefix="/v1/ingestions")
 
@@ -17,7 +16,7 @@ router = APIRouter(prefix="/v1/ingestions")
 def queue_ingestion(
     request: Request,
     body: CreateIngestionRequest | None = None,
-    key: ApiKeyRecord = Depends(require_tenant),
+    key: Caller = Depends(require_tenant),
 ) -> IngestionAcceptedResponse:
     max_pages = body.max_pages if body else None
     limit = load_ingestion_config().max_pages_per_seed
@@ -27,10 +26,13 @@ def queue_ingestion(
     return IngestionAcceptedResponse(id=job.id, status=job.status)
 
 
+@router.get("")
+def read_latest_ingestions(request: Request, key: Caller = Depends(require_tenant)) -> list[IngestionJobRecord]:
+    return list_jobs(request.app.state.services.engine, key.tenant_id)
+
+
 @router.get("/{job_id}")
-def read_ingestion(
-    job_id: str, request: Request, key: ApiKeyRecord = Depends(require_tenant)
-) -> IngestionJobRecord:
+def read_ingestion(job_id: str, request: Request, key: Caller = Depends(require_tenant)) -> IngestionJobRecord:
     job = get_job(request.app.state.services.engine, key.tenant_id, job_id)
     if job is None:
         raise ApiError(404, "job_not_found", "No job has that id.")

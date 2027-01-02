@@ -5,12 +5,19 @@ import asyncio
 import logging
 import os
 from collections.abc import Callable
+from contextlib import suppress
+from time import monotonic
 
 from voicerag.api.errors import ApiError
 from voicerag.api.schemas import VoiceOfferRequest, VoiceOfferResponse, VoicePatchRequest
+from voicerag.core.config import ApiConfig, IceServerConfig
 from voicerag.rag.pipeline import RagSession
 
 logger = logging.getLogger(__name__)
+# How often a call is checked for a browser that has gone.
+_WATCH_SECONDS = 0.5
+# How long a hung-up call gets to finish before its task is cancelled.
+_HANGUP_SECONDS = 5
 
 
 def _unknown_connection() -> ApiError:
@@ -22,16 +29,18 @@ class VoiceCalls:
 
     def __init__(
         self,
-        max_calls: int,
+        config: ApiConfig,
         open_session: Callable[[str], RagSession],
         *,
         run_call=None,
         speech_key: str | None = None,
+        ice_servers: list[IceServerConfig] | None = None,
     ):
-        self.max_calls = max_calls
+        self.config = config
         self.open_session = open_session
         self.run_call = run_call
         self.speech_key = speech_key
+        self.ice_servers = ice_servers or []
         self.handler = None
         # pc_id -> (tenant_id, connection). A restarted connection gets a second id.
         self.owners: dict[str, tuple[str, object]] = {}
@@ -51,6 +60,7 @@ class VoiceCalls:
 
                 # Pipecat debug logs include what callers say.
                 pipecat_logger.disable("pipecat")
+                from pipecat.transports.smallwebrtc.connection import IceServer
                 from pipecat.transports.smallwebrtc.request_handler import SmallWebRTCRequestHandler
 
                 if self.run_call is None:
@@ -60,7 +70,9 @@ class VoiceCalls:
             except ImportError as error:
                 logger.warning("Voice dependencies are missing: %s", error)
                 raise unavailable from error
-            self.handler = SmallWebRTCRequestHandler()
+            self.handler = SmallWebRTCRequestHandler(
+                ice_servers=[IceServer(**server.model_dump()) for server in self.ice_servers]
+            )
         return self.handler
 
     async def offer(self, tenant_id: str, body: VoiceOfferRequest) -> VoiceOfferResponse:
@@ -75,7 +87,13 @@ class VoiceCalls:
         request = SmallWebRTCRequest(sdp=body.sdp, type=body.type, pc_id=body.pc_id, restart_pc=body.restart_pc)
         if body.pc_id is not None:
             return await self._renegotiate(tenant_id, request)
-        if len(self.tasks) + self.starting >= self.max_calls:
+        if self._full() and self.tasks:
+            # A caller who has just hung up frees the line within a moment.
+            await asyncio.wait(
+                set(self.tasks), timeout=self.config.voice_busy_wait_seconds, return_when=asyncio.FIRST_COMPLETED
+            )
+        # No await between this check and `starting`, so two offers cannot take one line.
+        if self._full():
             raise ApiError(503, "voice_busy", "All voice lines are busy. Try again later.")
         session = self.open_session(tenant_id)
 
@@ -90,6 +108,9 @@ class VoiceCalls:
             return await self._answer(request, start)
         finally:
             self.starting -= 1
+
+    def _full(self) -> bool:
+        return len(self.tasks) + self.starting >= self.config.max_voice_calls
 
     async def _answer(self, request, callback) -> VoiceOfferResponse:
         try:
@@ -115,15 +136,34 @@ class VoiceCalls:
         return answer
 
     async def _run(self, connection, session: RagSession) -> None:
+        watch = asyncio.create_task(self._watch(connection, asyncio.current_task()))
         try:
             await self.run_call(connection, session, self.speech_key)
         except Exception as error:
             logger.warning("Voice call failed: %s", type(error).__name__)
         finally:
+            watch.cancel()
             for pc_id, (_, owned) in list(self.owners.items()):
                 if owned is connection:
                     del self.owners[pc_id]
             await connection.disconnect()
+
+    async def _watch(self, connection, call: asyncio.Task) -> None:
+        """Hang up a browser that never connects or has stopped answering, so its line frees up."""
+        connected, last_seen = False, monotonic()
+        while True:
+            await asyncio.sleep(_WATCH_SECONDS)
+            if connection.is_connected():
+                connected, last_seen = True, monotonic()
+                continue
+            limit = self.config.voice_silence_seconds if connected else self.config.voice_connect_seconds
+            if monotonic() - last_seen >= limit:
+                break
+        logger.info("Hanging up a %s voice call", "silent" if connected else "never connected")
+        with suppress(Exception):
+            await connection.disconnect()
+        await asyncio.wait({call}, timeout=_HANGUP_SECONDS)
+        call.cancel()
 
     async def patch(self, tenant_id: str, body: VoicePatchRequest) -> None:
         """Add ICE candidates to a connection this tenant owns."""

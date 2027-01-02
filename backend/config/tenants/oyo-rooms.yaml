@@ -1,0 +1,12 @@
+tenant_id: oyo-rooms
+display_name: OYO Rooms
+site_url: https://www.oyorooms.com/
+seed_urls:
+- https://www.oyorooms.com/
+collection_suffix: baai_bge_base_en_v1_5
+allow_hosts:
+- www.oyorooms.com
+- oyorooms.com
+policy_lines:
+- If the website text does not cover the question, say you do not know.
+- Do not discuss other companies' products or services.

@@ -77,8 +77,10 @@ def auth(key: str) -> dict[str, str]:
 class ApiFixture:
     """Call `setup(case)` from setUp. Gives `client`, `keys` and `runtimes`."""
 
-    def __init__(self, case, *, run_call=None, speech_key="test-speech-key", **limits):
-        use_temp_config(case)
+    def __init__(
+        self, case, *, run_call=None, speech_key="test-speech-key", signup_code="", ice_servers=None, **limits
+    ):
+        self.config_dir = use_temp_config(case)
         temp = tempfile.TemporaryDirectory()
         case.addCleanup(temp.cleanup)
         self.engine = db.open_database(Path(temp.name) / "app.db")
@@ -116,6 +118,13 @@ class ApiFixture:
             "conversation_idle_seconds": 900,
             "max_conversations": 10,
             "max_voice_calls": 1,
+            "voice_connect_seconds": 20,
+            "voice_silence_seconds": 10,
+            "voice_busy_wait_seconds": 0.05,
+            "max_sources": 3,
+            "session_days": 7,
+            "default_policy_lines": ["Say you do not know."],
+            "auth_attempts_per_minute": 100,
         }
         self.app = create_app(
             config=ApiConfig(**{**settings, **limits}),
@@ -125,6 +134,8 @@ class ApiFixture:
             open_conversation=open_conversation,
             run_call=run_call,
             speech_key=speech_key,
+            signup_code=signup_code,
+            ice_servers=ice_servers or [],
         )
         self.client = TestClient(self.app)
         self.client.__enter__()

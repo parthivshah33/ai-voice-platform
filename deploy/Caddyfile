@@ -1,0 +1,8 @@
+# HTTPS for the dashboard and widget. Caddy gets and renews the certificate for DOMAIN.
+{$DOMAIN} {
+	encode zstd gzip
+	reverse_proxy 127.0.0.1:3000 {
+		# Overwrites anything the visitor sent. Rate limits use this address.
+		header_up X-Real-IP {remote_host}
+	}
+}
